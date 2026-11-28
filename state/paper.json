@@ -7603,7 +7603,7 @@
    "settled": null,
    "side": "no",
    "start": "2026-11-28T20:00:00+00:00",
-   "status": "pending",
+   "status": "cancelled",
    "strategy": "no-longshot",
    "team": "Alaves",
    "ticker": "KXLALIGAGAME-26NOV28RMAALA-ALA"
@@ -8059,7 +8059,7 @@
    "settled": null,
    "side": "yes",
    "start": "2026-11-28T20:00:00+00:00",
-   "status": "pending",
+   "status": "cancelled",
    "strategy": "fav-maker",
    "team": "South Carolina",
    "ticker": "KXNCAAFGAME-26NOV28SCARCLEM-SCAR"
@@ -8111,6 +8111,30 @@
    "strategy": "fav-maker",
    "team": "South Florida",
    "ticker": "KXNCAAFGAME-26NOV28TULNUSF-USF"
+  },
+  {
+   "close": null,
+   "cost": 0.0,
+   "event": "KXNBAGAME-26NOV28PHIHOU",
+   "fair": 0.8437,
+   "fee": 0.0,
+   "id": "202611282020-KXNBAGAME-26NOV28PHIHOU-HOU-yes",
+   "last_seen": 0.82,
+   "league": "NBA",
+   "limit": 0.82,
+   "payout": null,
+   "placed": "2026-11-28T20:20:25.086865+00:00",
+   "pnl": null,
+   "price": null,
+   "qty": 33,
+   "reason": "Favorite, limit 0.82 (bid 0.82, ask 0.83), sportsbook 0.844",
+   "settled": null,
+   "side": "yes",
+   "start": "2026-11-29T01:30:00+00:00",
+   "status": "pending",
+   "strategy": "fav-maker",
+   "team": "Houston",
+   "ticker": "KXNBAGAME-26NOV28PHIHOU-HOU"
   }
  ],
  "cash": 853.34,
@@ -12048,6 +12072,18 @@
    "markets": 869,
    "matched": 102,
    "t": "2026-11-28T19:28:50.866383+00:00"
+  },
+  {
+   "cash": 853.34,
+   "equity": 927.94,
+   "events": [
+    "cancelled KXLALIGAGAME-26NOV28RMAALA-ALA no (not filled before start)",
+    "cancelled KXNCAAFGAME-26NOV28SCARCLEM-SCAR yes (not filled before start)",
+    "new fav-maker KXNBAGAME-26NOV28PHIHOU-HOU yes x33 @ 0.82"
+   ],
+   "markets": 836,
+   "matched": 91,
+   "t": "2026-11-28T20:20:25.086865+00:00"
   }
  ],
  "peak": 1020.2900000000001
