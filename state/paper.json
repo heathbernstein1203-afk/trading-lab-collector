@@ -7579,7 +7579,7 @@
    "settled": null,
    "side": "yes",
    "start": "2026-11-28T19:00:00+00:00",
-   "status": "pending",
+   "status": "cancelled",
    "strategy": "fav-maker",
    "team": "Florida International",
    "ticker": "KXNCAAFGAME-26NOV28SHSUFIU-FIU"
@@ -7753,7 +7753,7 @@
    "ticker": "KXNCAAFGAME-26NOV28DUKEWAKE-WAKE"
   },
   {
-   "close": null,
+   "close": 0.915,
    "cost": 19.53,
    "event": "KXNCAAFGAME-26NOV28DAYTNTC",
    "fair": null,
@@ -8087,6 +8087,30 @@
    "strategy": "fav-maker",
    "team": "Charlotte",
    "ticker": "KXNBAGAME-26NOV28BKNCHA-CHA"
+  },
+  {
+   "close": null,
+   "cost": 0.0,
+   "event": "KXNCAAFGAME-26NOV28TULNUSF",
+   "fair": 0.7186,
+   "fee": 0.0,
+   "id": "202611281928-KXNCAAFGAME-26NOV28TULNUSF-USF-yes",
+   "last_seen": 0.71,
+   "league": "CFB",
+   "limit": 0.71,
+   "payout": null,
+   "placed": "2026-11-28T19:28:50.866383+00:00",
+   "pnl": null,
+   "price": null,
+   "qty": 9,
+   "reason": "Favorite, limit 0.71 (bid 0.71, ask 0.72), sportsbook 0.719",
+   "settled": null,
+   "side": "yes",
+   "start": "2026-11-28T20:30:00+00:00",
+   "status": "pending",
+   "strategy": "fav-maker",
+   "team": "South Florida",
+   "ticker": "KXNCAAFGAME-26NOV28TULNUSF-USF"
   }
  ],
  "cash": 853.34,
@@ -12013,6 +12037,17 @@
    "markets": 912,
    "matched": 120,
    "t": "2026-11-28T18:15:52.708262+00:00"
+  },
+  {
+   "cash": 853.34,
+   "equity": 927.94,
+   "events": [
+    "cancelled KXNCAAFGAME-26NOV28SHSUFIU-FIU yes (not filled before start)",
+    "new fav-maker KXNCAAFGAME-26NOV28TULNUSF-USF yes x9 @ 0.71"
+   ],
+   "markets": 869,
+   "matched": 102,
+   "t": "2026-11-28T19:28:50.866383+00:00"
   }
  ],
  "peak": 1020.2900000000001
