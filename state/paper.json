@@ -7711,7 +7711,7 @@
    "fair": 0.8625,
    "fee": 0.0,
    "id": "202611272127-KXNCAAFGAME-26NOV28AUBALA-ALA-yes",
-   "last_seen": 0.845,
+   "last_seen": 0.835,
    "league": "CFB",
    "limit": 0.85,
    "payout": null,
@@ -7762,16 +7762,16 @@
    "last_seen": 0.915,
    "league": "",
    "limit": 0.93,
-   "payout": null,
+   "payout": 21.0,
    "placed": "2026-11-28T01:51:34.845984+00:00",
-   "pnl": null,
+   "pnl": 1.47,
    "price": 0.93,
    "qty": 21,
    "reason": "YES at 0.07: fading the longshot with a NO limit at 0.93",
-   "settled": null,
+   "settled": "2026-11-28T22:17:36.294706+00:00",
    "side": "no",
    "start": "2026-11-28T19:00:00+00:00",
-   "status": "open",
+   "status": "won",
    "strategy": "no-longshot",
    "team": "Dayton",
    "ticker": "KXNCAAFGAME-26NOV28DAYTNTC-DAY"
@@ -8207,9 +8207,33 @@
    "strategy": "fav-maker",
    "team": "Houston",
    "ticker": "KXNFLGAME-26NOV29BALHOU-HOU"
+  },
+  {
+   "close": null,
+   "cost": 0.0,
+   "event": "KXNCAAFGAME-26NOV28BSUCSU",
+   "fair": 0.9389,
+   "fee": 0.0,
+   "id": "202611282217-KXNCAAFGAME-26NOV28BSUCSU-CSU-no",
+   "last_seen": 0.92,
+   "league": "CFB",
+   "limit": 0.92,
+   "payout": null,
+   "placed": "2026-11-28T22:17:36.294706+00:00",
+   "pnl": null,
+   "price": null,
+   "qty": 21,
+   "reason": "YES at 0.08: fading the longshot with a NO limit at 0.92",
+   "settled": null,
+   "side": "no",
+   "start": "2026-11-28T23:00:00+00:00",
+   "status": "pending",
+   "strategy": "no-longshot",
+   "team": "Colorado St.",
+   "ticker": "KXNCAAFGAME-26NOV28BSUCSU-CSU"
   }
  ],
- "cash": 874.34,
+ "cash": 895.34,
  "log": [
   {
    "cash": 1000,
@@ -12172,6 +12196,17 @@
    "markets": 760,
    "matched": 67,
    "t": "2026-11-28T21:20:31.223207+00:00"
+  },
+  {
+   "cash": 895.34,
+   "equity": 930.46,
+   "events": [
+    "won KXNCAAFGAME-26NOV28DAYTNTC-DAY no pnl 1.47",
+    "new no-longshot KXNCAAFGAME-26NOV28BSUCSU-CSU no x21 @ 0.92"
+   ],
+   "markets": 691,
+   "matched": 62,
+   "t": "2026-11-28T22:17:36.294706+00:00"
   }
  ],
  "peak": 1020.2900000000001
