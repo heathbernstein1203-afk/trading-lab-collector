@@ -8362,16 +8362,16 @@
    "last_seen": 0.925,
    "league": "",
    "limit": 0.93,
-   "payout": null,
+   "payout": 21.0,
    "placed": "2026-11-29T01:50:38.094248+00:00",
-   "pnl": null,
+   "pnl": 1.47,
    "price": 0.93,
    "qty": 21,
    "reason": "YES at 0.07: fading the longshot with a NO limit at 0.93",
-   "settled": null,
+   "settled": "2026-11-29T19:51:56.623000+00:00",
    "side": "no",
    "start": "2026-11-29T17:00:00+00:00",
-   "status": "open",
+   "status": "won",
    "strategy": "no-longshot",
    "team": "Monza",
    "ticker": "KXSERIEAGAME-26NOV29ROMMON-MON"
@@ -8521,7 +8521,7 @@
    "ticker": "KXNCAAMBGAME-26NOV29TNSTOKST-TNST"
   },
   {
-   "close": null,
+   "close": 0.805,
    "cost": 5.67,
    "event": "KXNCAAMBGAME-26NOV29UNDGB",
    "fair": 0.8151,
@@ -8569,7 +8569,7 @@
    "ticker": "KXNBAGAME-26NOV29MINSAC-MIN"
   },
   {
-   "close": null,
+   "close": 0.695,
    "cost": 2.1,
    "event": "KXNHLGAME-26NOV29MINCHI",
    "fair": 0.7034,
@@ -8617,7 +8617,7 @@
    "ticker": "KXNFLGAME-26NOV29NYJMIA-NYJ"
   },
   {
-   "close": null,
+   "close": 0.725,
    "cost": 5.11,
    "event": "KXNCAAMBGAME-26NOV29NJITSHU",
    "fair": 0.7367,
@@ -8659,7 +8659,7 @@
    "settled": null,
    "side": "yes",
    "start": "2026-11-29T19:00:00+00:00",
-   "status": "pending",
+   "status": "cancelled",
    "strategy": "fav-maker",
    "team": "Arkansas St.",
    "ticker": "KXNCAAMBGAME-26NOV29RICEARST-ARST"
@@ -8687,9 +8687,33 @@
    "strategy": "fav-maker",
    "team": "Southern Miss",
    "ticker": "KXNCAAMBGAME-26NOV29GRAMUSM-USM"
+  },
+  {
+   "close": null,
+   "cost": 0.0,
+   "event": "KXNCAAMBGAME-26NOV29LIPOSU",
+   "fair": 0.9931,
+   "fee": 0.0,
+   "id": "202611291951-KXNCAAMBGAME-26NOV29LIPOSU-LIP-no",
+   "last_seen": 0.97,
+   "league": "NCAAMB",
+   "limit": 0.97,
+   "payout": null,
+   "placed": "2026-11-29T19:51:56.623000+00:00",
+   "pnl": null,
+   "price": null,
+   "qty": 20,
+   "reason": "YES at 0.03: fading the longshot with a NO limit at 0.97",
+   "settled": null,
+   "side": "no",
+   "start": "2026-11-29T22:30:00+00:00",
+   "status": "pending",
+   "strategy": "no-longshot",
+   "team": "Lipscomb",
+   "ticker": "KXNCAAMBGAME-26NOV29LIPOSU-LIP"
   }
  ],
- "cash": 743.8,
+ "cash": 764.8,
  "log": [
   {
    "cash": 1000,
@@ -12888,6 +12912,18 @@
    "markets": 433,
    "matched": 59,
    "t": "2026-11-29T18:47:41.277351+00:00"
+  },
+  {
+   "cash": 764.8,
+   "equity": 911.05,
+   "events": [
+    "cancelled KXNCAAMBGAME-26NOV29RICEARST-ARST yes (not filled before start)",
+    "won KXSERIEAGAME-26NOV29ROMMON-MON no pnl 1.47",
+    "new no-longshot KXNCAAMBGAME-26NOV29LIPOSU-LIP no x20 @ 0.97"
+   ],
+   "markets": 409,
+   "matched": 44,
+   "t": "2026-11-29T19:51:56.623000+00:00"
   }
  ],
  "peak": 1020.2900000000001
