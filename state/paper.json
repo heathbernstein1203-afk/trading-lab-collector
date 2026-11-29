@@ -7921,7 +7921,7 @@
    "ticker": "KXNCAAFGAME-26NOV28SMUSTAN-SMU"
   },
   {
-   "close": null,
+   "close": 0.875,
    "cost": 22.88,
    "event": "KXNFLGAME-26NOV29TENJAC",
    "fair": 0.892,
@@ -7945,7 +7945,7 @@
    "ticker": "KXNFLGAME-26NOV29TENJAC-JAC"
   },
   {
-   "close": null,
+   "close": 0.665,
    "cost": 6.3,
    "event": "KXNFLGAME-26NOV29NYGIND",
    "fair": 0.709,
@@ -8011,13 +8011,13 @@
    "settled": null,
    "side": "yes",
    "start": "2026-11-29T18:00:00+00:00",
-   "status": "pending",
+   "status": "cancelled",
    "strategy": "fav-maker",
    "team": "Minnesota",
    "ticker": "KXNFLGAME-26NOV29ATLMIN-MIN"
   },
   {
-   "close": null,
+   "close": 0.805,
    "cost": 4.15,
    "event": "KXNFLGAME-26NOV29NOCIN",
    "fair": 0.8332,
@@ -8167,7 +8167,7 @@
    "fair": 0.763,
    "fee": 0.0,
    "id": "202611282120-KXNFLGAME-26NOV29WASARI-WAS-yes",
-   "last_seen": 0.735,
+   "last_seen": 0.725,
    "league": "NFL",
    "limit": 0.74,
    "payout": null,
@@ -8185,7 +8185,7 @@
    "ticker": "KXNFLGAME-26NOV29WASARI-WAS"
   },
   {
-   "close": null,
+   "close": 0.725,
    "cost": 16.06,
    "event": "KXNFLGAME-26NOV29BALHOU",
    "fair": 0.7487,
@@ -8329,7 +8329,7 @@
    "ticker": "KXNBAGAME-26NOV29NOPPOR-POR"
   },
   {
-   "close": null,
+   "close": 0.965,
    "cost": 19.4,
    "event": "KXNCAAMBGAME-26NOV29CANUIC",
    "fair": null,
@@ -8455,7 +8455,7 @@
    "fair": 0.7131,
    "fee": 0.0,
    "id": "202611290252-KXNCAAMBGAME-26NOV29WMJMU-JMU-yes",
-   "last_seen": 0.695,
+   "last_seen": 0.685,
    "league": "NCAAMB",
    "limit": 0.71,
    "payout": null,
@@ -8473,7 +8473,7 @@
    "ticker": "KXNCAAMBGAME-26NOV29WMJMU-JMU"
   },
   {
-   "close": null,
+   "close": 0.69,
    "cost": 15.33,
    "event": "KXNCAAMBGAME-26NOV29MEMDAY",
    "fair": 0.7488,
@@ -8527,7 +8527,7 @@
    "fair": 0.8151,
    "fee": 0.0,
    "id": "202611290502-KXNCAAMBGAME-26NOV29UNDGB-GB-yes",
-   "last_seen": 0.795,
+   "last_seen": 0.805,
    "league": "NCAAMB",
    "limit": 0.81,
    "payout": null,
@@ -8551,7 +8551,7 @@
    "fair": 0.7487,
    "fee": 0.0,
    "id": "202611290702-KXNBAGAME-26NOV29MINSAC-MIN-yes",
-   "last_seen": 0.765,
+   "last_seen": 0.755,
    "league": "NBA",
    "limit": 0.74,
    "payout": null,
@@ -8575,7 +8575,7 @@
    "fair": 0.7034,
    "fee": 0.0,
    "id": "202611290816-KXNHLGAME-26NOV29MINCHI-MIN-yes",
-   "last_seen": 0.685,
+   "last_seen": 0.695,
    "league": "NHL",
    "limit": 0.7,
    "payout": null,
@@ -8611,7 +8611,7 @@
    "settled": null,
    "side": "yes",
    "start": "2026-11-29T18:00:00+00:00",
-   "status": "pending",
+   "status": "cancelled",
    "strategy": "fav-maker",
    "team": "New York J",
    "ticker": "KXNFLGAME-26NOV29NYJMIA-NYJ"
@@ -8663,6 +8663,30 @@
    "strategy": "fav-maker",
    "team": "Arkansas St.",
    "ticker": "KXNCAAMBGAME-26NOV29RICEARST-ARST"
+  },
+  {
+   "close": null,
+   "cost": 0.0,
+   "event": "KXNCAAMBGAME-26NOV29GRAMUSM",
+   "fair": 0.7672,
+   "fee": 0.0,
+   "id": "202611291847-KXNCAAMBGAME-26NOV29GRAMUSM-USM-yes",
+   "last_seen": 0.75,
+   "league": "NCAAMB",
+   "limit": 0.75,
+   "payout": null,
+   "placed": "2026-11-29T18:47:41.277351+00:00",
+   "pnl": null,
+   "price": null,
+   "qty": 20,
+   "reason": "Favorite, limit 0.75 (bid 0.75, ask 0.76), sportsbook 0.767",
+   "settled": null,
+   "side": "yes",
+   "start": "2026-11-29T21:00:00+00:00",
+   "status": "pending",
+   "strategy": "fav-maker",
+   "team": "Southern Miss",
+   "ticker": "KXNCAAMBGAME-26NOV29GRAMUSM-USM"
   }
  ],
  "cash": 743.8,
@@ -12852,6 +12876,18 @@
    "markets": 452,
    "matched": 68,
    "t": "2026-11-29T17:42:53.178474+00:00"
+  },
+  {
+   "cash": 743.8,
+   "equity": 909.58,
+   "events": [
+    "cancelled KXNFLGAME-26NOV29ATLMIN-MIN yes (not filled before start)",
+    "cancelled KXNFLGAME-26NOV29NYJMIA-NYJ yes (not filled before start)",
+    "new fav-maker KXNCAAMBGAME-26NOV29GRAMUSM-USM yes x20 @ 0.75"
+   ],
+   "markets": 433,
+   "matched": 59,
+   "t": "2026-11-29T18:47:41.277351+00:00"
   }
  ],
  "peak": 1020.2900000000001
