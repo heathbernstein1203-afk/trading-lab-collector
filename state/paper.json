@@ -7882,16 +7882,16 @@
    "last_seen": 0.705,
    "league": "NHL",
    "limit": 0.7,
-   "payout": null,
+   "payout": 9.0,
    "placed": "2026-11-28T04:57:00.254464+00:00",
-   "pnl": null,
+   "pnl": 2.7,
    "price": 0.7,
    "qty": 9,
    "reason": "Favorite, limit 0.70 (bid 0.70, ask 0.71), sportsbook 0.709",
-   "settled": null,
+   "settled": "2026-11-29T02:52:01.988740+00:00",
    "side": "yes",
    "start": "2026-11-29T00:00:00+00:00",
-   "status": "open",
+   "status": "won",
    "strategy": "fav-maker",
    "team": "Carolina",
    "ticker": "KXNHLGAME-26NOV28OTTCAR-CAR"
@@ -8155,7 +8155,7 @@
    "settled": null,
    "side": "yes",
    "start": "2026-11-29T02:00:00+00:00",
-   "status": "pending",
+   "status": "cancelled",
    "strategy": "fav-maker",
    "team": "Arizona",
    "ticker": "KXNCAAFGAME-26NOV28ASUARIZ-ARIZ"
@@ -8233,7 +8233,7 @@
    "ticker": "KXNCAAFGAME-26NOV28BSUCSU-CSU"
   },
   {
-   "close": null,
+   "close": 0.715,
    "cost": 5.76,
    "event": "KXNCAAFGAME-26NOV28TXSTUSU",
    "fair": 0.7273,
@@ -8447,9 +8447,33 @@
    "strategy": "fav-maker",
    "team": "Boston",
    "ticker": "KXNHLGAME-26NOV29VANBOS-BOS"
+  },
+  {
+   "close": null,
+   "cost": 0.0,
+   "event": "KXNCAAMBGAME-26NOV29WMJMU",
+   "fair": 0.7131,
+   "fee": 0.0,
+   "id": "202611290252-KXNCAAMBGAME-26NOV29WMJMU-JMU-yes",
+   "last_seen": 0.71,
+   "league": "NCAAMB",
+   "limit": 0.71,
+   "payout": null,
+   "placed": "2026-11-29T02:52:01.988740+00:00",
+   "pnl": null,
+   "price": null,
+   "qty": 3,
+   "reason": "Favorite, limit 0.71 (bid 0.71, ask 0.72), sportsbook 0.713",
+   "settled": null,
+   "side": "yes",
+   "start": "2026-11-29T21:00:00+00:00",
+   "status": "pending",
+   "strategy": "fav-maker",
+   "team": "James Madison",
+   "ticker": "KXNCAAMBGAME-26NOV29WMJMU-JMU"
   }
  ],
- "cash": 876.6,
+ "cash": 885.6,
  "log": [
   {
    "cash": 1000,
@@ -12475,6 +12499,18 @@
    "markets": 603,
    "matched": 53,
    "t": "2026-11-29T01:50:38.094248+00:00"
+  },
+  {
+   "cash": 885.6,
+   "equity": 934.21,
+   "events": [
+    "cancelled KXNCAAFGAME-26NOV28ASUARIZ-ARIZ yes (not filled before start)",
+    "won KXNHLGAME-26NOV28OTTCAR-CAR yes pnl 2.7",
+    "new fav-maker KXNCAAMBGAME-26NOV29WMJMU-JMU yes x3 @ 0.71"
+   ],
+   "markets": 557,
+   "matched": 48,
+   "t": "2026-11-29T02:52:01.988740+00:00"
   }
  ],
  "peak": 1020.2900000000001
