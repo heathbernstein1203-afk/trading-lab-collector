@@ -8479,7 +8479,7 @@
    "fair": 0.7488,
    "fee": 0.0,
    "id": "202611290502-KXNCAAMBGAME-26NOV29MEMDAY-MEM-yes",
-   "last_seen": 0.725,
+   "last_seen": 0.73,
    "league": "NCAAMB",
    "limit": 0.73,
    "payout": null,
@@ -8570,30 +8570,30 @@
   },
   {
    "close": null,
-   "cost": 0.0,
+   "cost": 2.1,
    "event": "KXNHLGAME-26NOV29MINCHI",
    "fair": 0.7034,
    "fee": 0.0,
    "id": "202611290816-KXNHLGAME-26NOV29MINCHI-MIN-yes",
-   "last_seen": 0.7,
+   "last_seen": 0.695,
    "league": "NHL",
    "limit": 0.7,
    "payout": null,
    "placed": "2026-11-29T08:16:07.566753+00:00",
    "pnl": null,
-   "price": null,
+   "price": 0.7,
    "qty": 3,
    "reason": "Favorite, limit 0.70 (bid 0.70, ask 0.71), sportsbook 0.703",
    "settled": null,
    "side": "yes",
    "start": "2026-11-29T19:00:00+00:00",
-   "status": "pending",
+   "status": "open",
    "strategy": "fav-maker",
    "team": "Minnesota",
    "ticker": "KXNHLGAME-26NOV29MINCHI-MIN"
   }
  ],
- "cash": 822.69,
+ "cash": 820.59,
  "log": [
   {
    "cash": 1000,
@@ -12691,6 +12691,16 @@
    "markets": 497,
    "matched": 61,
    "t": "2026-11-29T08:16:07.566753+00:00"
+  },
+  {
+   "cash": 820.59,
+   "equity": 909.58,
+   "events": [
+    "filled KXNHLGAME-26NOV29MINCHI-MIN yes at 0.7"
+   ],
+   "markets": 493,
+   "matched": 61,
+   "t": "2026-11-29T09:24:12.958986+00:00"
   }
  ],
  "peak": 1020.2900000000001
