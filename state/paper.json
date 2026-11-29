@@ -7618,16 +7618,16 @@
    "last_seen": 0.845,
    "league": "CFB",
    "limit": 0.83,
-   "payout": null,
+   "payout": 4.0,
    "placed": "2026-11-27T17:30:40.490505+00:00",
-   "pnl": null,
+   "pnl": 0.68,
    "price": 0.83,
    "qty": 4,
    "reason": "Favorite, limit 0.83 (bid 0.83, ask 0.84), sportsbook 0.833",
-   "settled": null,
+   "settled": "2026-11-29T03:54:44.285320+00:00",
    "side": "yes",
    "start": "2026-11-29T00:00:00+00:00",
-   "status": "open",
+   "status": "won",
    "strategy": "fav-maker",
    "team": "Tennessee",
    "ticker": "KXNCAAFGAME-26NOV28TENNVAN-TENN"
@@ -8473,7 +8473,7 @@
    "ticker": "KXNCAAMBGAME-26NOV29WMJMU-JMU"
   }
  ],
- "cash": 885.6,
+ "cash": 889.6,
  "log": [
   {
    "cash": 1000,
@@ -12511,6 +12511,16 @@
    "markets": 557,
    "matched": 48,
    "t": "2026-11-29T02:52:01.988740+00:00"
+  },
+  {
+   "cash": 889.6,
+   "equity": 934.89,
+   "events": [
+    "won KXNCAAFGAME-26NOV28TENNVAN-TENN yes pnl 0.68"
+   ],
+   "markets": 532,
+   "matched": 44,
+   "t": "2026-11-29T03:54:44.285320+00:00"
   }
  ],
  "peak": 1020.2900000000001
