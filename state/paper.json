@@ -8242,16 +8242,16 @@
    "last_seen": 0.715,
    "league": "CFB",
    "limit": 0.72,
-   "payout": null,
+   "payout": 0.0,
    "placed": "2026-11-28T23:16:04.119652+00:00",
-   "pnl": null,
+   "pnl": -5.76,
    "price": 0.72,
    "qty": 8,
    "reason": "Favorite, limit 0.72 (bid 0.72, ask 0.73), sportsbook 0.727",
-   "settled": null,
+   "settled": "2026-11-29T07:02:57.287046+00:00",
    "side": "yes",
    "start": "2026-11-29T02:30:00+00:00",
-   "status": "open",
+   "status": "lost",
    "strategy": "fav-maker",
    "team": "Texas St.",
    "ticker": "KXNCAAFGAME-26NOV28TXSTUSU-TXST"
@@ -8543,6 +8543,30 @@
    "strategy": "fav-maker",
    "team": "Green Bay",
    "ticker": "KXNCAAMBGAME-26NOV29UNDGB-GB"
+  },
+  {
+   "close": null,
+   "cost": 0.0,
+   "event": "KXNBAGAME-26NOV29MINSAC",
+   "fair": 0.7487,
+   "fee": 0.0,
+   "id": "202611290702-KXNBAGAME-26NOV29MINSAC-MIN-yes",
+   "last_seen": 0.74,
+   "league": "NBA",
+   "limit": 0.74,
+   "payout": null,
+   "placed": "2026-11-29T07:02:57.287046+00:00",
+   "pnl": null,
+   "price": null,
+   "qty": 10,
+   "reason": "Favorite, limit 0.74 (bid 0.74, ask 0.75), sportsbook 0.749",
+   "settled": null,
+   "side": "yes",
+   "start": "2026-11-30T02:00:00+00:00",
+   "status": "pending",
+   "strategy": "fav-maker",
+   "team": "Minnesota",
+   "ticker": "KXNBAGAME-26NOV29MINSAC-MIN"
   }
  ],
  "cash": 844.42,
@@ -12620,6 +12644,17 @@
    "markets": 508,
    "matched": 61,
    "t": "2026-11-29T05:57:04.147316+00:00"
+  },
+  {
+   "cash": 844.42,
+   "equity": 909.58,
+   "events": [
+    "lost KXNCAAFGAME-26NOV28TXSTUSU-TXST yes pnl -5.76",
+    "new fav-maker KXNBAGAME-26NOV29MINSAC-MIN yes x10 @ 0.74"
+   ],
+   "markets": 497,
+   "matched": 61,
+   "t": "2026-11-29T07:02:57.287046+00:00"
   }
  ],
  "peak": 1020.2900000000001
