@@ -7609,7 +7609,7 @@
    "ticker": "KXLALIGAGAME-26NOV28RMAALA-ALA"
   },
   {
-   "close": null,
+   "close": 0.845,
    "cost": 3.32,
    "event": "KXNCAAFGAME-26NOV28TENNVAN",
    "fair": 0.8326,
@@ -7738,16 +7738,16 @@
    "last_seen": 0.855,
    "league": "CFB",
    "limit": 0.85,
-   "payout": null,
+   "payout": 7.0,
    "placed": "2026-11-27T22:27:55.419581+00:00",
-   "pnl": null,
+   "pnl": 1.05,
    "price": 0.85,
    "qty": 7,
    "reason": "Favorite, limit 0.85 (bid 0.84, ask 0.86), sportsbook 0.854",
-   "settled": null,
+   "settled": "2026-11-29T00:15:05.657971+00:00",
    "side": "yes",
    "start": "2026-11-28T20:30:00+00:00",
-   "status": "open",
+   "status": "won",
    "strategy": "fav-maker",
    "team": "Wake Forest",
    "ticker": "KXNCAAFGAME-26NOV28DUKEWAKE-WAKE"
@@ -7819,7 +7819,7 @@
    "settled": null,
    "side": "no",
    "start": "2026-11-29T00:00:00+00:00",
-   "status": "pending",
+   "status": "cancelled",
    "strategy": "no-longshot",
    "team": "Purdue",
    "ticker": "KXNCAAFGAME-26NOV28PURIND-PUR"
@@ -7873,7 +7873,7 @@
    "ticker": "KXNBAGAME-26NOV28OKCMIL-OKC"
   },
   {
-   "close": null,
+   "close": 0.705,
    "cost": 6.3,
    "event": "KXNHLGAME-26NOV28OTTCAR",
    "fair": 0.7088,
@@ -8234,24 +8234,24 @@
   },
   {
    "close": null,
-   "cost": 0.0,
+   "cost": 5.76,
    "event": "KXNCAAFGAME-26NOV28TXSTUSU",
    "fair": 0.7273,
    "fee": 0.0,
    "id": "202611282316-KXNCAAFGAME-26NOV28TXSTUSU-TXST-yes",
-   "last_seen": 0.72,
+   "last_seen": 0.715,
    "league": "CFB",
    "limit": 0.72,
    "payout": null,
    "placed": "2026-11-28T23:16:04.119652+00:00",
    "pnl": null,
-   "price": null,
+   "price": 0.72,
    "qty": 8,
    "reason": "Favorite, limit 0.72 (bid 0.72, ask 0.73), sportsbook 0.727",
    "settled": null,
    "side": "yes",
    "start": "2026-11-29T02:30:00+00:00",
-   "status": "pending",
+   "status": "open",
    "strategy": "fav-maker",
    "team": "Texas St.",
    "ticker": "KXNCAAFGAME-26NOV28TXSTUSU-TXST"
@@ -8279,9 +8279,33 @@
    "strategy": "no-longshot",
    "team": "South Carolina St.",
    "ticker": "KXNCAAMBGAME-26NOV28SCSTDUQ-SCST"
+  },
+  {
+   "close": null,
+   "cost": 0.0,
+   "event": "KXNCAAFGAME-26NOV28WASHORE",
+   "fair": 0.8384,
+   "fee": 0.0,
+   "id": "202611290015-KXNCAAFGAME-26NOV28WASHORE-ORE-yes",
+   "last_seen": 0.82,
+   "league": "CFB",
+   "limit": 0.82,
+   "payout": null,
+   "placed": "2026-11-29T00:15:05.657971+00:00",
+   "pnl": null,
+   "price": null,
+   "qty": 29,
+   "reason": "Favorite, limit 0.82 (bid 0.82, ask 0.83), sportsbook 0.838",
+   "settled": null,
+   "side": "yes",
+   "start": "2026-11-29T00:30:00+00:00",
+   "status": "pending",
+   "strategy": "fav-maker",
+   "team": "Oregon",
+   "ticker": "KXNCAAFGAME-26NOV28WASHORE-ORE"
   }
  ],
- "cash": 895.34,
+ "cash": 896.58,
  "log": [
   {
    "cash": 1000,
@@ -12268,6 +12292,20 @@
    "markets": 653,
    "matched": 62,
    "t": "2026-11-28T23:16:04.119652+00:00"
+  },
+  {
+   "cash": 896.58,
+   "equity": 931.51,
+   "events": [
+    "cancelled KXNCAAFGAME-26NOV28PURIND-PUR no (not filled before start)",
+    "filled KXNCAAFGAME-26NOV28TXSTUSU-TXST yes at 0.72",
+    "won KXNCAAFGAME-26NOV28DUKEWAKE-WAKE yes pnl 1.05",
+    "new fav-maker KXNCAAFGAME-26NOV28WASHORE-ORE yes x29 @ 0.82",
+    "demo placed KXNCAAFGAME-26NOV28WASHORE-ORE yes x29 @ 82c"
+   ],
+   "markets": 620,
+   "matched": 54,
+   "t": "2026-11-29T00:15:05.657971+00:00"
   }
  ],
  "peak": 1020.2900000000001
