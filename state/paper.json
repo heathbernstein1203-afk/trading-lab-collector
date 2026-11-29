@@ -8443,7 +8443,7 @@
    "settled": null,
    "side": "yes",
    "start": "2026-11-29T22:00:00+00:00",
-   "status": "pending",
+   "status": "cancelled",
    "strategy": "fav-maker",
    "team": "Boston",
    "ticker": "KXNHLGAME-26NOV29VANBOS-BOS"
@@ -8551,7 +8551,7 @@
    "fair": 0.7487,
    "fee": 0.0,
    "id": "202611290702-KXNBAGAME-26NOV29MINSAC-MIN-yes",
-   "last_seen": 0.755,
+   "last_seen": 0.76,
    "league": "NBA",
    "limit": 0.74,
    "payout": null,
@@ -8707,7 +8707,7 @@
    "settled": null,
    "side": "no",
    "start": "2026-11-29T22:30:00+00:00",
-   "status": "pending",
+   "status": "cancelled",
    "strategy": "no-longshot",
    "team": "Lipscomb",
    "ticker": "KXNCAAMBGAME-26NOV29LIPOSU-LIP"
@@ -8779,7 +8779,7 @@
    "settled": null,
    "side": "no",
    "start": "2026-11-29T22:00:00+00:00",
-   "status": "pending",
+   "status": "cancelled",
    "strategy": "no-longshot",
    "team": "Nicholls St.",
    "ticker": "KXNCAAMBGAME-26NOV29NICHTXST-NICH"
@@ -8807,6 +8807,30 @@
    "strategy": "fav-maker",
    "team": "Winnipeg",
    "ticker": "KXNHLGAME-26NOV30CHIWPG-WPG"
+  },
+  {
+   "close": null,
+   "cost": 0.0,
+   "event": "KXNCAAMBGAME-26NOV30LINWMOSU",
+   "fair": 0.7644,
+   "fee": 0.0,
+   "id": "202611292244-KXNCAAMBGAME-26NOV30LINWMOSU-MOSU-yes",
+   "last_seen": 0.76,
+   "league": "NCAAMB",
+   "limit": 0.76,
+   "payout": null,
+   "placed": "2026-11-29T22:44:56.964762+00:00",
+   "pnl": null,
+   "price": null,
+   "qty": 5,
+   "reason": "Favorite, limit 0.76 (bid 0.75, ask 0.77), sportsbook 0.764",
+   "settled": null,
+   "side": "yes",
+   "start": "2026-12-01T01:00:00+00:00",
+   "status": "pending",
+   "strategy": "fav-maker",
+   "team": "Missouri St.",
+   "ticker": "KXNCAAMBGAME-26NOV30LINWMOSU-MOSU"
   }
  ],
  "cash": 838.8,
@@ -13053,6 +13077,19 @@
    "markets": 302,
    "matched": 23,
    "t": "2026-11-29T21:44:26.951711+00:00"
+  },
+  {
+   "cash": 838.8,
+   "equity": 903.05,
+   "events": [
+    "cancelled KXNHLGAME-26NOV29VANBOS-BOS yes (not filled before start)",
+    "cancelled KXNCAAMBGAME-26NOV29LIPOSU-LIP no (not filled before start)",
+    "cancelled KXNCAAMBGAME-26NOV29NICHTXST-NICH no (not filled before start)",
+    "new fav-maker KXNCAAMBGAME-26NOV30LINWMOSU-MOSU yes x5 @ 0.76"
+   ],
+   "markets": 266,
+   "matched": 19,
+   "t": "2026-11-29T22:44:56.964762+00:00"
   }
  ],
  "peak": 1020.2900000000001
