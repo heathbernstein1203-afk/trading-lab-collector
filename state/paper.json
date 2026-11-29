@@ -7922,24 +7922,24 @@
   },
   {
    "close": null,
-   "cost": 0.0,
+   "cost": 22.88,
    "event": "KXNFLGAME-26NOV29TENJAC",
    "fair": 0.892,
    "fee": 0.0,
    "id": "202611281720-KXNFLGAME-26NOV29TENJAC-JAC-yes",
-   "last_seen": 0.88,
+   "last_seen": 0.875,
    "league": "NFL",
    "limit": 0.88,
    "payout": null,
    "placed": "2026-11-28T17:20:27.371018+00:00",
    "pnl": null,
-   "price": null,
+   "price": 0.88,
    "qty": 26,
    "reason": "Favorite, limit 0.88 (bid 0.88, ask 0.89), sportsbook 0.892",
    "settled": null,
    "side": "yes",
    "start": "2026-11-29T18:00:00+00:00",
-   "status": "pending",
+   "status": "open",
    "strategy": "fav-maker",
    "team": "Jacksonville",
    "ticker": "KXNFLGAME-26NOV29TENJAC-JAC"
@@ -7951,7 +7951,7 @@
    "fair": 0.709,
    "fee": 0.0,
    "id": "202611281720-KXNFLGAME-26NOV29NYGIND-NYG-yes",
-   "last_seen": 0.685,
+   "last_seen": 0.665,
    "league": "NFL",
    "limit": 0.7,
    "payout": null,
@@ -8023,7 +8023,7 @@
    "fair": 0.8332,
    "fee": 0.0,
    "id": "202611281815-KXNFLGAME-26NOV29NOCIN-CIN-yes",
-   "last_seen": 0.815,
+   "last_seen": 0.805,
    "league": "NFL",
    "limit": 0.83,
    "payout": null,
@@ -8353,7 +8353,7 @@
    "ticker": "KXNCAAMBGAME-26NOV29CANUIC-CAN"
   },
   {
-   "close": null,
+   "close": 0.925,
    "cost": 19.53,
    "event": "KXSERIEAGAME-26NOV29ROMMON",
    "fair": null,
@@ -8455,7 +8455,7 @@
    "fair": 0.7131,
    "fee": 0.0,
    "id": "202611290252-KXNCAAMBGAME-26NOV29WMJMU-JMU-yes",
-   "last_seen": 0.705,
+   "last_seen": 0.695,
    "league": "NCAAMB",
    "limit": 0.71,
    "payout": null,
@@ -8479,7 +8479,7 @@
    "fair": 0.7488,
    "fee": 0.0,
    "id": "202611290502-KXNCAAMBGAME-26NOV29MEMDAY-MEM-yes",
-   "last_seen": 0.685,
+   "last_seen": 0.69,
    "league": "NCAAMB",
    "limit": 0.73,
    "payout": null,
@@ -8618,24 +8618,24 @@
   },
   {
    "close": null,
-   "cost": 0.0,
+   "cost": 5.11,
    "event": "KXNCAAMBGAME-26NOV29NJITSHU",
    "fair": 0.7367,
    "fee": 0.0,
    "id": "202611291541-KXNCAAMBGAME-26NOV29NJITSHU-SHU-yes",
-   "last_seen": 0.73,
+   "last_seen": 0.725,
    "league": "NCAAMB",
    "limit": 0.73,
    "payout": null,
    "placed": "2026-11-29T15:41:40.324588+00:00",
    "pnl": null,
-   "price": null,
+   "price": 0.73,
    "qty": 7,
    "reason": "Favorite, limit 0.73 (bid 0.73, ask 0.74), sportsbook 0.737",
    "settled": null,
    "side": "yes",
    "start": "2026-11-29T19:00:00+00:00",
-   "status": "pending",
+   "status": "open",
    "strategy": "fav-maker",
    "team": "Sacred Heart",
    "ticker": "KXNCAAMBGAME-26NOV29NJITSHU-SHU"
@@ -8665,7 +8665,7 @@
    "ticker": "KXNCAAMBGAME-26NOV29RICEARST-ARST"
   }
  ],
- "cash": 771.79,
+ "cash": 743.8,
  "log": [
   {
    "cash": 1000,
@@ -12841,6 +12841,17 @@
    "markets": 451,
    "matched": 63,
    "t": "2026-11-29T16:44:16.352920+00:00"
+  },
+  {
+   "cash": 743.8,
+   "equity": 909.58,
+   "events": [
+    "filled KXNFLGAME-26NOV29TENJAC-JAC yes at 0.88",
+    "filled KXNCAAMBGAME-26NOV29NJITSHU-SHU yes at 0.73"
+   ],
+   "markets": 452,
+   "matched": 68,
+   "t": "2026-11-29T17:42:53.178474+00:00"
   }
  ],
  "peak": 1020.2900000000001
