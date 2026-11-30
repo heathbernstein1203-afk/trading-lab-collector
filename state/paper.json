@@ -9002,24 +9002,24 @@
   },
   {
    "close": null,
-   "cost": 0.0,
+   "cost": 21.25,
    "event": "KXNBAGAME-26NOV30SASMIL",
    "fair": 0.8644,
    "fee": 0.0,
    "id": "202611300514-KXNBAGAME-26NOV30SASMIL-SAS-yes",
-   "last_seen": 0.85,
+   "last_seen": 0.845,
    "league": "NBA",
    "limit": 0.85,
    "payout": null,
    "placed": "2026-11-30T05:14:54.617257+00:00",
    "pnl": null,
-   "price": null,
+   "price": 0.85,
    "qty": 25,
    "reason": "Favorite, limit 0.85 (bid 0.85, ask 0.86), sportsbook 0.864",
    "settled": null,
    "side": "yes",
    "start": "2026-12-01T01:00:00+00:00",
-   "status": "pending",
+   "status": "open",
    "strategy": "fav-maker",
    "team": "San Antonio",
    "ticker": "KXNBAGAME-26NOV30SASMIL-SAS"
@@ -9097,7 +9097,7 @@
    "ticker": "KXNCAAMBGAME-26NOV30WIUHCU-HCU"
   }
  ],
- "cash": 857.99,
+ "cash": 836.74,
  "log": [
   {
    "cash": 1000,
@@ -13490,6 +13490,16 @@
    "markets": 340,
    "matched": 23,
    "t": "2026-11-30T15:59:48.200448+00:00"
+  },
+  {
+   "cash": 836.74,
+   "equity": 901.27,
+   "events": [
+    "filled KXNBAGAME-26NOV30SASMIL-SAS yes at 0.85"
+   ],
+   "markets": 370,
+   "matched": 27,
+   "t": "2026-11-30T16:59:10.484117+00:00"
   }
  ],
  "peak": 1020.2900000000001
