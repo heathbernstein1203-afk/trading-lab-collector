@@ -65035,17 +65035,17 @@
    "last_seen": 0.285,
    "league": "",
    "mid": 0.415,
-   "payout": null,
+   "payout": 4.0,
    "placed": "2026-11-30T06:51:09.288607+00:00",
-   "pnl": null,
+   "pnl": 2.01,
    "price": 0.48,
    "qty": 4,
    "series": "KXVALORANTGAME",
-   "settled": null,
+   "settled": "2026-11-30T15:59:48.200448+00:00",
    "side": "yes",
    "spread": 0.13,
    "start": "2026-11-30T12:00:00+00:00",
-   "status": "open",
+   "status": "won",
    "team": "Original Gaming",
    "ticker": "KXVALORANTGAME-26NOV300600ORISHA-ORI",
    "volume": 105
@@ -65076,7 +65076,7 @@
    "volume": 507
   },
   {
-   "close": null,
+   "close": 0.755,
    "cost": 1.56,
    "event": "KXT20MATCH-26NOV300930ADKREMI",
    "fair": null,
@@ -65101,7 +65101,7 @@
    "volume": 5372
   },
   {
-   "close": null,
+   "close": 0.53,
    "cost": 1.86,
    "event": "KXVALORANTGAME-26NOV300930FIRETT",
    "fair": null,
@@ -65132,7 +65132,7 @@
    "fair": null,
    "fee": 0.11,
    "id": "202611301137-KXSERIEAGAME-26NOV30LECATA-LEC-yes",
-   "last_seen": 0.235,
+   "last_seen": 0.225,
    "league": "",
    "mid": 0.235,
    "payout": null,
@@ -65182,7 +65182,7 @@
    "fair": null,
    "fee": 0.09,
    "id": "202611301310-KXVALORANTGAME-26NOV301230BJKPCFIC-PCFIC-yes",
-   "last_seen": 0.285,
+   "last_seen": 0.295,
    "league": "",
    "mid": 0.28,
    "payout": null,
@@ -65232,7 +65232,7 @@
    "fair": null,
    "fee": 0.11,
    "id": "202611301445-KXSERIEAGAME-26NOV30CAGACM-CAG-yes",
-   "last_seen": 0.205,
+   "last_seen": 0.195,
    "league": "",
    "mid": 0.205,
    "payout": null,
@@ -65251,7 +65251,7 @@
    "volume": 10003
   }
  ],
- "cash": 778.66,
+ "cash": 782.66,
  "seen_events": [
   "KXAHLGAME-26NOV131900TORSYR",
   "KXAHLGAME-26NOV131900WILHER",
@@ -68722,7 +68722,7 @@
    "won": 11
   },
   "KXVALORANTGAME": {
-   "avg_clv": -0.0275,
+   "avg_clv": -0.0287,
    "avg_price": 0.545,
    "buckets": {
     "00-10c": [
@@ -68742,8 +68742,8 @@
      5
     ],
     "40-50c": [
-     22,
-     10
+     23,
+     11
     ],
     "50-60c": [
      23,
@@ -68766,13 +68766,13 @@
      5
     ]
    },
-   "clv_n": 141,
-   "n": 146,
-   "pnl": -9.92,
-   "roi": -0.037,
-   "staked": 264.92,
-   "win_rate": 0.568,
-   "won": 83
+   "clv_n": 142,
+   "n": 147,
+   "pnl": -7.91,
+   "roi": -0.03,
+   "staked": 266.91,
+   "win_rate": 0.571,
+   "won": 84
   },
   "KXWTAMATCH": {
    "avg_clv": -0.0091,
@@ -68816,5 +68816,5 @@
    "won": 12
   }
  },
- "updated": "2026-11-30T14:45:28.551933+00:00"
+ "updated": "2026-11-30T15:59:48.200448+00:00"
 }
