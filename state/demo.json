@@ -19,8 +19,8 @@
   "2026-11-29": 99.49,
   "2026-11-30": 65.48
  },
- "last_balance": 2514.2,
- "last_check": "2026-11-30T01:06:29.550566+00:00",
+ "last_balance": 2579.68,
+ "last_check": "2026-11-30T02:25:06.647745+00:00",
  "orders": [
   {
    "bet": "202611131951-KXNCAAFGAME-26NOV14STANVT-VT-yes",
@@ -1105,7 +1105,44 @@
    "resp": "01a229fe-2438-716f-9fa6-9efe395e2622",
    "retry": 0,
    "t": "2026-11-30T01:06:29.550566+00:00"
+  },
+  {
+   "bet": "202611300225-KXNCAAMBGAME-26NOV30MONTASU-MONT-no",
+   "ok": false,
+   "price": 0.96,
+   "qty": 20,
+   "resp": "{\"error\":{\"code\":\"Trading_is_not_currently_allowed_in_Washington_on_markets_in_Sports,_Elections,_Politics,_Culture,_Tech_and_Science,_and_Mentions.\",\"message\":\"Trading is not currently allowed in Washington on markets in Sports, Elections, Politics, Culture, Tech and Science, and Mentions.\"}}",
+   "retry": 0,
+   "t": "2026-11-30T02:25:06.647745+00:00"
   }
  ],
- "retry": []
+ "retry": [
+  {
+   "bet": {
+    "close": null,
+    "cost": 0.0,
+    "event": "KXNCAAMBGAME-26NOV30MONTASU",
+    "fair": 0.9805,
+    "fee": 0.0,
+    "id": "202611300225-KXNCAAMBGAME-26NOV30MONTASU-MONT-no",
+    "last_seen": 0.96,
+    "league": "NCAAMB",
+    "limit": 0.96,
+    "payout": null,
+    "placed": "2026-11-30T02:25:06.647745+00:00",
+    "pnl": null,
+    "price": null,
+    "qty": 20,
+    "reason": "YES at 0.04: fading the longshot with a NO limit at 0.96",
+    "settled": null,
+    "side": "no",
+    "start": "2026-12-01T02:00:00+00:00",
+    "status": "pending",
+    "strategy": "no-longshot",
+    "team": "Montana",
+    "ticker": "KXNCAAMBGAME-26NOV30MONTASU-MONT"
+   },
+   "tries": 0
+  }
+ ]
 }
