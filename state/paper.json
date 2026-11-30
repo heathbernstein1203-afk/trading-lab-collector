@@ -9095,6 +9095,30 @@
    "strategy": "fav-maker",
    "team": "Houston Christian",
    "ticker": "KXNCAAMBGAME-26NOV30WIUHCU-HCU"
+  },
+  {
+   "close": null,
+   "cost": 0.0,
+   "event": "KXNHLGAME-26DEC01VANWSH",
+   "fair": 0.7488,
+   "fee": 0.0,
+   "id": "202611301800-KXNHLGAME-26DEC01VANWSH-WSH-yes",
+   "last_seen": 0.74,
+   "league": "NHL",
+   "limit": 0.74,
+   "payout": null,
+   "placed": "2026-11-30T18:00:37.141234+00:00",
+   "pnl": null,
+   "price": null,
+   "qty": 10,
+   "reason": "Favorite, limit 0.74 (bid 0.73, ask 0.75), sportsbook 0.749",
+   "settled": null,
+   "side": "yes",
+   "start": "2026-12-02T00:00:00+00:00",
+   "status": "pending",
+   "strategy": "fav-maker",
+   "team": "Washington",
+   "ticker": "KXNHLGAME-26DEC01VANWSH-WSH"
   }
  ],
  "cash": 836.74,
@@ -13500,6 +13524,16 @@
    "markets": 370,
    "matched": 27,
    "t": "2026-11-30T16:59:10.484117+00:00"
+  },
+  {
+   "cash": 836.74,
+   "equity": 901.27,
+   "events": [
+    "new fav-maker KXNHLGAME-26DEC01VANWSH-WSH yes x10 @ 0.74"
+   ],
+   "markets": 381,
+   "matched": 32,
+   "t": "2026-11-30T18:00:37.141234+00:00"
   }
  ],
  "peak": 1020.2900000000001
