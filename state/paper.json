@@ -8815,7 +8815,7 @@
    "fair": 0.7644,
    "fee": 0.0,
    "id": "202611292244-KXNCAAMBGAME-26NOV30LINWMOSU-MOSU-yes",
-   "last_seen": 0.755,
+   "last_seen": 0.745,
    "league": "NCAAMB",
    "limit": 0.76,
    "payout": null,
@@ -8911,7 +8911,7 @@
    "fair": 0.8625,
    "fee": 0.0,
    "id": "202611300106-KXNCAAMBGAME-26NOV30WSUMURR-MURR-yes",
-   "last_seen": 0.835,
+   "last_seen": 0.83,
    "league": "NCAAMB",
    "limit": 0.84,
    "payout": null,
@@ -9026,30 +9026,30 @@
   },
   {
    "close": null,
-   "cost": 0.0,
+   "cost": 19.53,
    "event": "KXVALORANTGAME-26NOV300300FORNS",
    "fair": null,
    "fee": 0.0,
    "id": "202611300514-KXVALORANTGAME-26NOV300300FORNS-FOR-no",
-   "last_seen": 0.93,
+   "last_seen": 0.74,
    "league": "",
    "limit": 0.93,
    "payout": null,
    "placed": "2026-11-30T05:14:54.617257+00:00",
    "pnl": null,
-   "price": null,
+   "price": 0.93,
    "qty": 21,
    "reason": "YES at 0.07: fading the longshot with a NO limit at 0.93",
    "settled": null,
    "side": "no",
    "start": "2026-11-30T09:00:00+00:00",
-   "status": "pending",
+   "status": "open",
    "strategy": "no-longshot",
    "team": "For You",
    "ticker": "KXVALORANTGAME-26NOV300300FORNS-FOR"
   }
  ],
- "cash": 869.12,
+ "cash": 849.59,
  "log": [
   {
    "cash": 1000,
@@ -13385,6 +13385,16 @@
    "markets": 350,
    "matched": 21,
    "t": "2026-11-30T06:51:09.288607+00:00"
+  },
+  {
+   "cash": 849.59,
+   "equity": 899.8,
+   "events": [
+    "filled KXVALORANTGAME-26NOV300300FORNS-FOR no at 0.93"
+   ],
+   "markets": 354,
+   "matched": 21,
+   "t": "2026-11-30T08:42:41.658923+00:00"
   }
  ],
  "peak": 1020.2900000000001
