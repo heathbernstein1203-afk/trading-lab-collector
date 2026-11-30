@@ -8951,6 +8951,54 @@
    "strategy": "no-longshot",
    "team": "Montana",
    "ticker": "KXNCAAMBGAME-26NOV30MONTASU-MONT"
+  },
+  {
+   "close": null,
+   "cost": 0.0,
+   "event": "KXNBAGAME-26NOV30OKCBKN",
+   "fair": 0.7622,
+   "fee": 0.0,
+   "id": "202611300339-KXNBAGAME-26NOV30OKCBKN-OKC-yes",
+   "last_seen": 0.73,
+   "league": "NBA",
+   "limit": 0.73,
+   "payout": null,
+   "placed": "2026-11-30T03:39:39.029765+00:00",
+   "pnl": null,
+   "price": null,
+   "qty": 36,
+   "reason": "Favorite, limit 0.73 (bid 0.73, ask 0.74), sportsbook 0.762",
+   "settled": null,
+   "side": "yes",
+   "start": "2026-12-01T00:30:00+00:00",
+   "status": "pending",
+   "strategy": "fav-maker",
+   "team": "Oklahoma City",
+   "ticker": "KXNBAGAME-26NOV30OKCBKN-OKC"
+  },
+  {
+   "close": null,
+   "cost": 0.0,
+   "event": "KXNCAAMBGAME-26NOV30CHSEVAN",
+   "fair": 0.7767,
+   "fee": 0.0,
+   "id": "202611300339-KXNCAAMBGAME-26NOV30CHSEVAN-EVAN-yes",
+   "last_seen": 0.75,
+   "league": "NCAAMB",
+   "limit": 0.75,
+   "payout": null,
+   "placed": "2026-11-30T03:39:39.029765+00:00",
+   "pnl": null,
+   "price": null,
+   "qty": 31,
+   "reason": "Favorite, limit 0.75 (bid 0.74, ask 0.76), sportsbook 0.777",
+   "settled": null,
+   "side": "yes",
+   "start": "2026-12-01T01:00:00+00:00",
+   "status": "pending",
+   "strategy": "fav-maker",
+   "team": "Evansville",
+   "ticker": "KXNCAAMBGAME-26NOV30CHSEVAN-EVAN"
   }
  ],
  "cash": 886.0,
@@ -13255,6 +13303,19 @@
    "markets": 328,
    "matched": 15,
    "t": "2026-11-30T02:25:06.647745+00:00"
+  },
+  {
+   "cash": 886.0,
+   "equity": 897.2,
+   "events": [
+    "new fav-maker KXNBAGAME-26NOV30OKCBKN-OKC yes x36 @ 0.73",
+    "new fav-maker KXNCAAMBGAME-26NOV30CHSEVAN-EVAN yes x31 @ 0.75",
+    "demo placed (retry 1) KXNCAAMBGAME-26NOV30MONTASU-MONT no x20 @ 96c",
+    "demo placed KXNBAGAME-26NOV30OKCBKN-OKC yes x20 @ 73c"
+   ],
+   "markets": 346,
+   "matched": 17,
+   "t": "2026-11-30T03:39:39.029765+00:00"
   }
  ],
  "peak": 1020.2900000000001
