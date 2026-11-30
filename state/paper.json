@@ -9119,6 +9119,30 @@
    "strategy": "fav-maker",
    "team": "Washington",
    "ticker": "KXNHLGAME-26DEC01VANWSH-WSH"
+  },
+  {
+   "close": null,
+   "cost": 0.0,
+   "event": "KXNHLGAME-26DEC01SJNJ",
+   "fair": 0.7088,
+   "fee": 0.0,
+   "id": "202611301902-KXNHLGAME-26DEC01SJNJ-NJ-yes",
+   "last_seen": 0.7,
+   "league": "NHL",
+   "limit": 0.7,
+   "payout": null,
+   "placed": "2026-11-30T19:02:12.449148+00:00",
+   "pnl": null,
+   "price": null,
+   "qty": 9,
+   "reason": "Favorite, limit 0.70 (bid 0.70, ask 0.71), sportsbook 0.709",
+   "settled": null,
+   "side": "yes",
+   "start": "2026-12-02T00:30:00+00:00",
+   "status": "pending",
+   "strategy": "fav-maker",
+   "team": "New Jersey",
+   "ticker": "KXNHLGAME-26DEC01SJNJ-NJ"
   }
  ],
  "cash": 836.74,
@@ -13534,6 +13558,17 @@
    "markets": 381,
    "matched": 32,
    "t": "2026-11-30T18:00:37.141234+00:00"
+  },
+  {
+   "cash": 836.74,
+   "equity": 901.27,
+   "events": [
+    "new fav-maker KXNHLGAME-26DEC01SJNJ-NJ yes x9 @ 0.7",
+    "demo placed KXNHLGAME-26DEC01SJNJ-NJ yes x1 @ 70c"
+   ],
+   "markets": 379,
+   "matched": 31,
+   "t": "2026-11-30T19:02:12.449148+00:00"
   }
  ],
  "peak": 1020.2900000000001
