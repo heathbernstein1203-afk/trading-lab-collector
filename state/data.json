@@ -64885,23 +64885,23 @@
    "last_seen": 0.305,
    "league": "",
    "mid": 0.405,
-   "payout": null,
+   "payout": 4.0,
    "placed": "2026-11-29T22:44:56.964762+00:00",
-   "pnl": null,
+   "pnl": 2.21,
    "price": 0.43,
    "qty": 4,
    "series": "KXT20MATCH",
-   "settled": null,
+   "settled": "2026-11-30T06:51:09.288607+00:00",
    "side": "yes",
    "spread": 0.05,
    "start": "2026-11-30T04:30:00+00:00",
-   "status": "open",
+   "status": "won",
    "team": "Rajasthan",
    "ticker": "KXT20MATCH-26NOV292230PNJBRAJ-RAJ",
    "volume": 532
   },
   {
-   "close": null,
+   "close": 0.59,
    "cost": 1.95,
    "event": "KXT20MATCH-26NOV300030VIDARKER",
    "fair": null,
@@ -64932,7 +64932,7 @@
    "fair": null,
    "fee": 0.03,
    "id": "202611300339-KXT20MATCH-26NOV300300MUMAP-MUM-yes",
-   "last_seen": 0.815,
+   "last_seen": 0.79,
    "league": "",
    "mid": 0.78,
    "payout": null,
@@ -64982,7 +64982,7 @@
    "fair": null,
    "fee": 0.05,
    "id": "202611300514-KXVALORANTGAME-26NOV300500OASMCD-OAS-yes",
-   "last_seen": 0.605,
+   "last_seen": 0.65,
    "league": "",
    "mid": 0.605,
    "payout": null,
@@ -64999,9 +64999,59 @@
    "team": "Oasis Gaming",
    "ticker": "KXVALORANTGAME-26NOV300500OASMCD-OAS",
    "volume": 206
+  },
+  {
+   "close": null,
+   "cost": 1.38,
+   "event": "KXT20MATCH-26NOV300600DELHIBRODA",
+   "fair": null,
+   "fee": 0.03,
+   "id": "202611300651-KXT20MATCH-26NOV300600DELHIBRODA-DELHI-yes",
+   "last_seen": 0.675,
+   "league": "",
+   "mid": 0.675,
+   "payout": null,
+   "placed": "2026-11-30T06:51:09.288607+00:00",
+   "pnl": null,
+   "price": 0.69,
+   "qty": 2,
+   "series": "KXT20MATCH",
+   "settled": null,
+   "side": "yes",
+   "spread": 0.03,
+   "start": "2026-11-30T12:00:00+00:00",
+   "status": "open",
+   "team": "Delhi",
+   "ticker": "KXT20MATCH-26NOV300600DELHIBRODA-DELHI",
+   "volume": 1222
+  },
+  {
+   "close": null,
+   "cost": 1.92,
+   "event": "KXVALORANTGAME-26NOV300600ORISHA",
+   "fair": null,
+   "fee": 0.07,
+   "id": "202611300651-KXVALORANTGAME-26NOV300600ORISHA-ORI-yes",
+   "last_seen": 0.415,
+   "league": "",
+   "mid": 0.415,
+   "payout": null,
+   "placed": "2026-11-30T06:51:09.288607+00:00",
+   "pnl": null,
+   "price": 0.48,
+   "qty": 4,
+   "series": "KXVALORANTGAME",
+   "settled": null,
+   "side": "yes",
+   "spread": 0.13,
+   "start": "2026-11-30T12:00:00+00:00",
+   "status": "open",
+   "team": "Original Gaming",
+   "ticker": "KXVALORANTGAME-26NOV300600ORISHA-ORI",
+   "volume": 105
   }
  ],
- "cash": 788.08,
+ "cash": 788.68,
  "seen_events": [
   "KXAHLGAME-26NOV131900TORSYR",
   "KXAHLGAME-26NOV131900WILHER",
@@ -67365,6 +67415,7 @@
   "KXT20MATCH-26NOV292230PNJBRAJ",
   "KXT20MATCH-26NOV300030VIDARKER",
   "KXT20MATCH-26NOV300300MUMAP",
+  "KXT20MATCH-26NOV300600DELHIBRODA",
   "KXUCLGAME-26NOV24ARSBVB",
   "KXUCLGAME-26NOV24BOGASK",
   "KXUCLGAME-26NOV24COMAEK",
@@ -67573,6 +67624,7 @@
   "KXVALORANTGAME-26NOV2918002GAMETS",
   "KXVALORANTGAME-26NOV300300FORNS",
   "KXVALORANTGAME-26NOV300500OASMCD",
+  "KXVALORANTGAME-26NOV300600ORISHA",
   "KXWTAMATCH-26NOV13ANDSHN",
   "KXWTAMATCH-26NOV13SABSVI",
   "KXWTAMATCH-26NOV14NOSSVI",
@@ -68286,8 +68338,8 @@
    "won": 7
   },
   "KXT20MATCH": {
-   "avg_clv": -0.0233,
-   "avg_price": 0.54,
+   "avg_clv": -0.0241,
+   "avg_price": 0.539,
    "buckets": {
     "10-20c": [
      8,
@@ -68302,8 +68354,8 @@
      3
     ],
     "40-50c": [
-     29,
-     16
+     30,
+     17
     ],
     "50-60c": [
      20,
@@ -68326,13 +68378,13 @@
      6
     ]
    },
-   "clv_n": 123,
-   "n": 124,
-   "pnl": -8.08,
-   "roi": -0.036,
-   "staked": 226.08,
-   "win_rate": 0.556,
-   "won": 69
+   "clv_n": 124,
+   "n": 125,
+   "pnl": -5.87,
+   "roi": -0.026,
+   "staked": 227.87,
+   "win_rate": 0.56,
+   "won": 70
   },
   "KXUCLGAME": {
    "avg_clv": -0.0022,
@@ -68556,5 +68608,5 @@
    "won": 12
   }
  },
- "updated": "2026-11-30T05:14:54.617257+00:00"
+ "updated": "2026-11-30T06:51:09.288607+00:00"
 }
