@@ -9034,22 +9034,46 @@
    "last_seen": 0.74,
    "league": "",
    "limit": 0.93,
-   "payout": null,
+   "payout": 21.0,
    "placed": "2026-11-30T05:14:54.617257+00:00",
-   "pnl": null,
+   "pnl": 1.47,
    "price": 0.93,
    "qty": 21,
    "reason": "YES at 0.07: fading the longshot with a NO limit at 0.93",
-   "settled": null,
+   "settled": "2026-11-30T11:37:40.647194+00:00",
    "side": "no",
    "start": "2026-11-30T09:00:00+00:00",
-   "status": "open",
+   "status": "won",
    "strategy": "no-longshot",
    "team": "For You",
    "ticker": "KXVALORANTGAME-26NOV300300FORNS-FOR"
+  },
+  {
+   "close": null,
+   "cost": 0.0,
+   "event": "KXNCAAMBGAME-26DEC01CLMBSJU",
+   "fair": null,
+   "fee": 0.0,
+   "id": "202611301137-KXNCAAMBGAME-26DEC01CLMBSJU-CLMB-no",
+   "last_seen": 0.97,
+   "league": "NCAAMB",
+   "limit": 0.97,
+   "payout": null,
+   "placed": "2026-11-30T11:37:40.647194+00:00",
+   "pnl": null,
+   "price": null,
+   "qty": 20,
+   "reason": "YES at 0.03: fading the longshot with a NO limit at 0.97",
+   "settled": null,
+   "side": "no",
+   "start": "2026-12-01T23:30:00+00:00",
+   "status": "pending",
+   "strategy": "no-longshot",
+   "team": "Columbia",
+   "ticker": "KXNCAAMBGAME-26DEC01CLMBSJU-CLMB"
   }
  ],
- "cash": 849.59,
+ "cash": 870.59,
  "log": [
   {
    "cash": 1000,
@@ -13403,6 +13427,17 @@
    "markets": 350,
    "matched": 21,
    "t": "2026-11-30T10:18:55.114655+00:00"
+  },
+  {
+   "cash": 870.59,
+   "equity": 901.27,
+   "events": [
+    "won KXVALORANTGAME-26NOV300300FORNS-FOR no pnl 1.47",
+    "new no-longshot KXNCAAMBGAME-26DEC01CLMBSJU-CLMB no x20 @ 0.97"
+   ],
+   "markets": 348,
+   "matched": 21,
+   "t": "2026-11-30T11:37:40.647194+00:00"
   }
  ],
  "peak": 1020.2900000000001
