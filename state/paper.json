@@ -8815,7 +8815,7 @@
    "fair": 0.7644,
    "fee": 0.0,
    "id": "202611292244-KXNCAAMBGAME-26NOV30LINWMOSU-MOSU-yes",
-   "last_seen": 0.745,
+   "last_seen": 0.755,
    "league": "NCAAMB",
    "limit": 0.76,
    "payout": null,
@@ -8911,7 +8911,7 @@
    "fair": 0.8625,
    "fee": 0.0,
    "id": "202611300106-KXNCAAMBGAME-26NOV30WSUMURR-MURR-yes",
-   "last_seen": 0.825,
+   "last_seen": 0.835,
    "league": "NCAAMB",
    "limit": 0.84,
    "payout": null,
@@ -9071,6 +9071,30 @@
    "strategy": "no-longshot",
    "team": "Columbia",
    "ticker": "KXNCAAMBGAME-26DEC01CLMBSJU-CLMB"
+  },
+  {
+   "close": null,
+   "cost": 0.0,
+   "event": "KXNCAAMBGAME-26NOV30WIUHCU",
+   "fair": 0.9059,
+   "fee": 0.0,
+   "id": "202611301445-KXNCAAMBGAME-26NOV30WIUHCU-HCU-yes",
+   "last_seen": 0.9,
+   "league": "NCAAMB",
+   "limit": 0.9,
+   "payout": null,
+   "placed": "2026-11-30T14:45:28.551933+00:00",
+   "pnl": null,
+   "price": null,
+   "qty": 14,
+   "reason": "Favorite, limit 0.90 (bid 0.90, ask 0.91), sportsbook 0.906",
+   "settled": null,
+   "side": "yes",
+   "start": "2026-12-01T01:00:00+00:00",
+   "status": "pending",
+   "strategy": "fav-maker",
+   "team": "Houston Christian",
+   "ticker": "KXNCAAMBGAME-26NOV30WIUHCU-HCU"
   }
  ],
  "cash": 870.59,
@@ -13446,6 +13470,16 @@
    "markets": 344,
    "matched": 21,
    "t": "2026-11-30T13:10:15.558197+00:00"
+  },
+  {
+   "cash": 870.59,
+   "equity": 901.27,
+   "events": [
+    "new fav-maker KXNCAAMBGAME-26NOV30WIUHCU-HCU yes x14 @ 0.9"
+   ],
+   "markets": 338,
+   "matched": 22,
+   "t": "2026-11-30T14:45:28.551933+00:00"
   }
  ],
  "peak": 1020.2900000000001
