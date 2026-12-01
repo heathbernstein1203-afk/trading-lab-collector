@@ -66160,17 +66160,17 @@
    "last_seen": 0.865,
    "league": "",
    "mid": 0.86,
-   "payout": null,
+   "payout": 2.0,
    "placed": "2026-12-01T05:44:11.460093+00:00",
-   "pnl": null,
+   "pnl": 0.24,
    "price": 0.87,
    "qty": 2,
    "series": "KXVALORANTGAME",
-   "settled": null,
+   "settled": "2026-12-01T15:42:43.886826+00:00",
    "side": "yes",
    "spread": 0.02,
    "start": "2026-12-01T11:00:00+00:00",
-   "status": "open",
+   "status": "won",
    "team": "Nongshim RedForce",
    "ticker": "KXVALORANTGAME-26DEC010500NOTNS-NS",
    "volume": 640
@@ -66182,7 +66182,7 @@
    "fair": 0.5674,
    "fee": 0.06,
    "id": "202612011100-KXNCAAMBGAME-26DEC01USIUWGA-UWGA-yes",
-   "last_seen": 0.565,
+   "last_seen": 0.585,
    "league": "NCAAMB",
    "mid": 0.565,
    "payout": null,
@@ -66276,7 +66276,7 @@
    "volume": 2305
   },
   {
-   "close": null,
+   "close": 0.425,
    "cost": 1.76,
    "event": "KXT20MATCH-26DEC010930SWGUL",
    "fair": null,
@@ -66324,9 +66324,59 @@
    "team": "HooK Esport",
    "ticker": "KXVALORANTGAME-26DEC011300ENIHK-HK",
    "volume": 226
+  },
+  {
+   "close": null,
+   "cost": 1.96,
+   "event": "KXEPLGAME-26DEC01COVIPS",
+   "fair": null,
+   "fee": 0.1,
+   "id": "202612011542-KXEPLGAME-26DEC01COVIPS-TIE-yes",
+   "last_seen": 0.275,
+   "league": "",
+   "mid": 0.275,
+   "payout": null,
+   "placed": "2026-12-01T15:42:43.886826+00:00",
+   "pnl": null,
+   "price": 0.28,
+   "qty": 7,
+   "series": "KXEPLGAME",
+   "settled": null,
+   "side": "yes",
+   "spread": 0.01,
+   "start": "2026-12-01T20:00:00+00:00",
+   "status": "open",
+   "team": "Tie",
+   "ticker": "KXEPLGAME-26DEC01COVIPS-TIE",
+   "volume": 19009
+  },
+  {
+   "close": null,
+   "cost": 1.86,
+   "event": "KXLIIGAGAME-26DEC011130HPKMIK",
+   "fair": null,
+   "fee": 0.05,
+   "id": "202612011542-KXLIIGAGAME-26DEC011130HPKMIK-MIK-yes",
+   "last_seen": 0.615,
+   "league": "",
+   "mid": 0.615,
+   "payout": null,
+   "placed": "2026-12-01T15:42:43.886826+00:00",
+   "pnl": null,
+   "price": 0.62,
+   "qty": 3,
+   "series": "KXLIIGAGAME",
+   "settled": null,
+   "side": "yes",
+   "spread": 0.01,
+   "start": "2026-12-01T16:30:00+00:00",
+   "status": "open",
+   "team": "Mikkelin Jukurit",
+   "ticker": "KXLIIGAGAME-26DEC011130HPKMIK-MIK",
+   "volume": 1732
   }
  ],
- "cash": 792.16,
+ "cash": 790.19,
  "seen_events": [
   "KXAHLGAME-26NOV131900TORSYR",
   "KXAHLGAME-26NOV131900WILHER",
@@ -66427,6 +66477,7 @@
   "KXBUNDESLIGAGAME-26NOV29BVBLEV",
   "KXBUNDESLIGAGAME-26NOV29SCFRBL",
   "KXBUNDESLIGAGAME-26NOV29TSGFCA",
+  "KXEPLGAME-26DEC01COVIPS",
   "KXEPLGAME-26NOV21AVLSUN",
   "KXEPLGAME-26NOV21BOUNFO",
   "KXEPLGAME-26NOV21CFCLEE",
@@ -66485,6 +66536,7 @@
   "KXLIGUE1GAME-26NOV29AUXOLM",
   "KXLIGUE1GAME-26NOV29OLASM",
   "KXLIGUE1GAME-26NOV29TFCREN",
+  "KXLIIGAGAME-26DEC011130HPKMIK",
   "KXLIIGAGAME-26NOV131130JOKTPS",
   "KXLIIGAGAME-26NOV131130JYPKOO",
   "KXLIIGAGAME-26NOV131130MIKHPK",
@@ -69840,8 +69892,8 @@
    "won": 11
   },
   "KXVALORANTGAME": {
-   "avg_clv": -0.0263,
-   "avg_price": 0.54,
+   "avg_clv": -0.0262,
+   "avg_price": 0.542,
    "buckets": {
     "00-10c": [
      2,
@@ -69876,21 +69928,21 @@
      16
     ],
     "80-90c": [
-     9,
-     7
+     10,
+     8
     ],
     "90-100c": [
      5,
      5
     ]
    },
-   "clv_n": 146,
-   "n": 151,
-   "pnl": -6.76,
-   "roi": -0.025,
-   "staked": 274.76,
-   "win_rate": 0.57,
-   "won": 86
+   "clv_n": 147,
+   "n": 152,
+   "pnl": -6.52,
+   "roi": -0.024,
+   "staked": 276.52,
+   "win_rate": 0.572,
+   "won": 87
   },
   "KXWTAMATCH": {
    "avg_clv": -0.0091,
@@ -69934,5 +69986,5 @@
    "won": 12
   }
  },
- "updated": "2026-12-01T13:10:05.545908+00:00"
+ "updated": "2026-12-01T15:42:43.886826+00:00"
 }
