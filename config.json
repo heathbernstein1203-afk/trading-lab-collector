@@ -57,8 +57,11 @@
       "min_edge": 0.08,
       "stake": 5,
       "sd_today": 2.0,
-      "sd_tomorrow": 2.0,
-      "max_per_day": 1
+      "sd_tomorrow": 3.0,
+      "max_per_day": 1,
+      "bias": 0.7,
+      "market_weight": 0.5,
+      "note": "Dec 1 fix (Heath asked): settled highs ran 0.7F warmer than the NWS next-day forecast on 66 city-days, and the model alone was overconfident (72% predicted vs 42.5% won on 120 bets). Now: forecast +0.7F, sd 3.0F, and the price is half model, half Kalshi mid."
     },
     "note": "Separate fake $1,000 pot for Kalshi weather (7 cities), crypto (BTC/ETH hourly) and economics (CPI, jobs, Fed). $2 data bets on one random live outcome per event, plus the weather-forecast strategy vs the National Weather Service forecast. Never copied to the demo."
   },

@@ -24,7 +24,10 @@ import collector as col
 
 STATE = os.environ.get("BOT_OTHER_STATE", "state/other.json")
 DEFAULTS = {"on": True, "bankroll": 1000, "data_stake": 2.0, "max_open": 500, "min_volume": 100,
-            "weather": {"on": True, "min_edge": 0.08, "stake": 5.0, "sd_today": 2.0, "sd_tomorrow": 3.0, "max_per_day": 1}}
+            "weather": {"on": True, "min_edge": 0.08, "stake": 5.0, "sd_today": 2.0, "sd_tomorrow": 3.0, "max_per_day": 1,
+                        # bias: degrees F added to the NWS forecast (settled highs ran warmer than forecast).
+                        # market_weight: share of the price given to the Kalshi mid; the rest is the model.
+                        "bias": 0.0, "market_weight": 0.0}}
 
 # Kalshi series -> (kind, how many days ahead to look)
 SERIES = {
@@ -97,6 +100,22 @@ def bucket_prob(strike_type, floor, cap, mu, sd):
     if strike_type == "between" and floor is not None and cap is not None:  # 52-53
         return ncdf((cap + 0.5 - mu) / sd) - ncdf((floor - 0.5 - mu) / sd)
     return None
+
+
+def blended_prob(m, mu, sd, market_weight):
+    """Model probability for a bucket, pulled toward the Kalshi mid by market_weight (0 = model only).
+
+    The pure forecast model was overconfident (it gave the side it bought 72% on average and won
+    42.5% of 120 bets through Dec 1), so part of the price comes from the market, which already
+    knows about newer weather model runs.
+    """
+    p = bucket_prob(m["strike_type"], m["floor"], m["cap"], mu, sd)
+    if p is None:
+        return None
+    if market_weight > 0 and m.get("bid") is not None and m.get("ask") is not None:
+        mid = (m["bid"] + m["ask"]) / 2
+        p = (1 - market_weight) * p + market_weight * mid
+    return p
 
 
 # ---------------- collection ----------------
@@ -295,11 +314,12 @@ def run(now, cfg, markets=None, forecasts=None):
             if day <= (now - dt.timedelta(hours=5)).strftime("%Y-%m-%d"):
                 continue
             sd = W["sd_tomorrow"]
+            mu_adj = mu + float(W.get("bias", 0.0))
             best = None
             for m in ms:
                 if not ok(m):
                     continue
-                p = bucket_prob(m["strike_type"], m["floor"], m["cap"], mu, sd)
+                p = blended_prob(m, mu_adj, sd, float(W.get("market_weight", 0.0)))
                 if p is None:
                     continue
                 for side, prob, ask in (("yes", p, m["ask"]), ("no", 1 - p, round(1 - m["bid"], 4))):
@@ -314,7 +334,8 @@ def run(now, cfg, markets=None, forecasts=None):
                 if exposure + qty * ask > d["max_open"] or qty * ask > st["cash"]:
                     continue
                 b = place(st, now, m, side, ask, qty, "weather-forecast",
-                          f"NWS forecast high {mu:.0f}F (sd {sd}); model {p if side == 'yes' else 1 - p:.2f} vs ask {ask:.2f}, edge {edge * 100:.0f}c after fees", p)
+                          f"NWS forecast high {mu:.0f}F (bias {W.get('bias', 0.0):+.1f}F, sd {sd}, market weight {W.get('market_weight', 0.0)}); "
+                          f"model {p if side == 'yes' else 1 - p:.2f} vs ask {ask:.2f}, edge {edge * 100:.0f}c after fees", p)
                 exposure += b["cost"] + b["fee"]
                 wx_today[ev] = wx_today.get(ev, 0) + 1
                 events.append(f"weather {m['ticker']} {side} x{qty} @ {ask}")
