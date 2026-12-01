@@ -9067,7 +9067,7 @@
    "settled": null,
    "side": "no",
    "start": "2026-12-01T23:30:00+00:00",
-   "status": "pending",
+   "status": "cancelled",
    "strategy": "no-longshot",
    "team": "Columbia",
    "ticker": "KXNCAAMBGAME-26DEC01CLMBSJU-CLMB"
@@ -9151,7 +9151,7 @@
    "fair": 0.7034,
    "fee": 0.0,
    "id": "202611302359-KXNCAAMBGAME-26DEC01FSUTENN-TENN-yes",
-   "last_seen": 0.675,
+   "last_seen": 0.685,
    "league": "NCAAMB",
    "limit": 0.7,
    "payout": null,
@@ -9313,7 +9313,7 @@
    "ticker": "KXNCAAMBGAME-26DEC01OREUCLA-UCLA"
   },
   {
-   "close": null,
+   "close": 0.785,
    "cost": 11.2,
    "event": "KXNCAAMBGAME-26DEC01BCUGA",
    "fair": 0.8104,
@@ -9409,7 +9409,7 @@
    "ticker": "KXNCAAMBGAME-26DEC01HAWUSD-USD"
   },
   {
-   "close": null,
+   "close": 0.815,
    "cost": 5.67,
    "event": "KXNCAAMBGAME-26DEC01VILLTEM",
    "fair": 0.8151,
@@ -9506,24 +9506,24 @@
   },
   {
    "close": null,
-   "cost": 0.0,
+   "cost": 19.2,
    "event": "KXNCAAMBGAME-26DEC01JACUCF",
    "fair": 0.9669,
    "fee": 0.0,
    "id": "202612011753-KXNCAAMBGAME-26DEC01JACUCF-JAC-no",
-   "last_seen": 0.96,
+   "last_seen": 0.955,
    "league": "NCAAMB",
    "limit": 0.96,
    "payout": null,
    "placed": "2026-12-01T17:53:02.017031+00:00",
    "pnl": null,
-   "price": null,
+   "price": 0.96,
    "qty": 20,
    "reason": "YES at 0.04: fading the longshot with a NO limit at 0.96",
    "settled": null,
    "side": "no",
    "start": "2026-12-02T00:00:00+00:00",
-   "status": "pending",
+   "status": "open",
    "strategy": "no-longshot",
    "team": "Jacksonville",
    "ticker": "KXNCAAMBGAME-26DEC01JACUCF-JAC"
@@ -9551,9 +9551,57 @@
    "strategy": "no-longshot",
    "team": "Utah St.",
    "ticker": "KXNCAAWBGAME-26DEC01USUUTAH-USU"
+  },
+  {
+   "close": null,
+   "cost": 0.0,
+   "event": "KXNCAAMBGAME-26DEC01SCARNCST",
+   "fair": 0.7741,
+   "fee": 0.0,
+   "id": "202612012340-KXNCAAMBGAME-26DEC01SCARNCST-NCST-yes",
+   "last_seen": 0.77,
+   "league": "NCAAMB",
+   "limit": 0.77,
+   "payout": null,
+   "placed": "2026-12-01T23:40:32.408397+00:00",
+   "pnl": null,
+   "price": null,
+   "qty": 5,
+   "reason": "Favorite, limit 0.77 (bid 0.77, ask 0.78), sportsbook 0.774",
+   "settled": null,
+   "side": "yes",
+   "start": "2026-12-02T00:00:00+00:00",
+   "status": "pending",
+   "strategy": "fav-maker",
+   "team": "NC St.",
+   "ticker": "KXNCAAMBGAME-26DEC01SCARNCST-NCST"
+  },
+  {
+   "close": null,
+   "cost": 0.0,
+   "event": "KXNCAAMBGAME-26DEC01RUTGIND",
+   "fair": 0.87,
+   "fee": 0.0,
+   "id": "202612012340-KXNCAAMBGAME-26DEC01RUTGIND-IND-yes",
+   "last_seen": 0.86,
+   "league": "NCAAMB",
+   "limit": 0.86,
+   "payout": null,
+   "placed": "2026-12-01T23:40:32.408397+00:00",
+   "pnl": null,
+   "price": null,
+   "qty": 18,
+   "reason": "Favorite, limit 0.86 (bid 0.86, ask 0.87), sportsbook 0.870",
+   "settled": null,
+   "side": "yes",
+   "start": "2026-12-02T01:00:00+00:00",
+   "status": "pending",
+   "strategy": "fav-maker",
+   "team": "Indiana",
+   "ticker": "KXNCAAMBGAME-26DEC01RUTGIND-IND"
   }
  ],
- "cash": 785.9,
+ "cash": 766.7,
  "log": [
   {
    "cash": 1000,
@@ -14151,6 +14199,19 @@
    "markets": 628,
    "matched": 96,
    "t": "2026-12-01T21:53:48.455145+00:00"
+  },
+  {
+   "cash": 766.7,
+   "equity": 884.63,
+   "events": [
+    "cancelled KXNCAAMBGAME-26DEC01CLMBSJU-CLMB no (not filled before start)",
+    "filled KXNCAAMBGAME-26DEC01JACUCF-JAC no at 0.96",
+    "new fav-maker KXNCAAMBGAME-26DEC01SCARNCST-NCST yes x5 @ 0.77",
+    "new fav-maker KXNCAAMBGAME-26DEC01RUTGIND-IND yes x18 @ 0.86"
+   ],
+   "markets": 651,
+   "matched": 96,
+   "t": "2026-12-01T23:40:32.408397+00:00"
   }
  ],
  "peak": 1020.2900000000001
