@@ -9235,7 +9235,7 @@
    "settled": null,
    "side": "no",
    "start": "2026-12-01T17:00:00+00:00",
-   "status": "pending",
+   "status": "cancelled",
    "strategy": "no-longshot",
    "team": "Norfolk St.",
    "ticker": "KXNCAAWBGAME-26DEC01NORFISU-NORF"
@@ -9295,7 +9295,7 @@
    "fair": 0.8827,
    "fee": 0.0,
    "id": "202612010132-KXNCAAMBGAME-26DEC01OREUCLA-UCLA-yes",
-   "last_seen": 0.865,
+   "last_seen": 0.855,
    "league": "NCAAMB",
    "limit": 0.88,
    "payout": null,
@@ -9361,7 +9361,7 @@
    "ticker": "KXNBAGAME-26DEC01NYKCHI-NYK"
   },
   {
-   "close": null,
+   "close": 0.86,
    "cost": 19.11,
    "event": "KXNCAAWBGAME-26DEC01MURRUAB",
    "fair": null,
@@ -9391,7 +9391,7 @@
    "fair": 0.7234,
    "fee": 0.0,
    "id": "202612010335-KXNCAAMBGAME-26DEC01HAWUSD-USD-yes",
-   "last_seen": 0.68,
+   "last_seen": 0.685,
    "league": "NCAAMB",
    "limit": 0.7,
    "payout": null,
@@ -9503,6 +9503,30 @@
    "strategy": "fav-maker",
    "team": "Colorado",
    "ticker": "KXNCAAMBGAME-26DEC01UTEPCOLO-COLO"
+  },
+  {
+   "close": null,
+   "cost": 0.0,
+   "event": "KXNCAAMBGAME-26DEC01JACUCF",
+   "fair": 0.9669,
+   "fee": 0.0,
+   "id": "202612011753-KXNCAAMBGAME-26DEC01JACUCF-JAC-no",
+   "last_seen": 0.96,
+   "league": "NCAAMB",
+   "limit": 0.96,
+   "payout": null,
+   "placed": "2026-12-01T17:53:02.017031+00:00",
+   "pnl": null,
+   "price": null,
+   "qty": 20,
+   "reason": "YES at 0.04: fading the longshot with a NO limit at 0.96",
+   "settled": null,
+   "side": "no",
+   "start": "2026-12-02T00:00:00+00:00",
+   "status": "pending",
+   "strategy": "no-longshot",
+   "team": "Jacksonville",
+   "ticker": "KXNCAAMBGAME-26DEC01JACUCF-JAC"
   }
  ],
  "cash": 764.9,
@@ -14073,6 +14097,17 @@
    "markets": 630,
    "matched": 61,
    "t": "2026-12-01T15:42:43.886826+00:00"
+  },
+  {
+   "cash": 764.9,
+   "equity": 882.74,
+   "events": [
+    "cancelled KXNCAAWBGAME-26DEC01NORFISU-NORF no (not filled before start)",
+    "new no-longshot KXNCAAMBGAME-26DEC01JACUCF-JAC no x20 @ 0.96"
+   ],
+   "markets": 645,
+   "matched": 63,
+   "t": "2026-12-01T17:53:02.017031+00:00"
   }
  ],
  "peak": 1020.2900000000001
