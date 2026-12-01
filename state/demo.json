@@ -17,10 +17,11 @@
   "2026-11-27": 99.85,
   "2026-11-28": 99.8,
   "2026-11-29": 99.49,
-  "2026-11-30": 99.98
+  "2026-11-30": 99.98,
+  "2026-12-01": 99.68
  },
- "last_balance": 2579.68,
- "last_check": "2026-11-30T23:59:02.922567+00:00",
+ "last_balance": 2480.0,
+ "last_check": "2026-12-01T01:32:11.000543+00:00",
  "orders": [
   {
    "bet": "202611131951-KXNCAAFGAME-26NOV14STANVT-VT-yes",
@@ -1141,6 +1142,69 @@
    "resp": "01a22dd7-0520-7bc8-ade8-1dfb430a6375",
    "retry": 0,
    "t": "2026-11-30T19:02:12.449148+00:00"
+  },
+  {
+   "bet": "202612010132-KXNCAAWBGAME-26NOV30SOUORST-SOU-no",
+   "ok": true,
+   "price": 0.94,
+   "qty": 21,
+   "resp": "01a22f3c-0f78-7c02-b6fc-c0d1bfbfc7e7",
+   "retry": 0,
+   "t": "2026-12-01T01:32:11.000543+00:00"
+  },
+  {
+   "bet": "202612010132-KXNCAAMBGAME-26DEC01UNADEP-UNA-no",
+   "ok": true,
+   "price": 0.98,
+   "qty": 20,
+   "resp": "01a22f3c-0f78-7ac7-b2f0-912993bee038",
+   "retry": 0,
+   "t": "2026-12-01T01:32:11.000543+00:00"
+  },
+  {
+   "bet": "202612010132-KXNCAAWBGAME-26DEC01NORFISU-NORF-no",
+   "ok": true,
+   "price": 0.97,
+   "qty": 20,
+   "resp": "01a22f3c-0f78-7e6e-badc-f845e28fa0a7",
+   "retry": 0,
+   "t": "2026-12-01T01:32:11.000543+00:00"
+  },
+  {
+   "bet": "202612010132-KXNCAAMBGAME-26DEC01HOFSMC-HOF-no",
+   "ok": true,
+   "price": 0.97,
+   "qty": 20,
+   "resp": "01a22f3c-1360-7649-a67a-8aa15ce1f044",
+   "retry": 0,
+   "t": "2026-12-01T01:32:11.000543+00:00"
+  },
+  {
+   "bet": "202612010132-KXNCAAMBGAME-26DEC01PITTMIZZ-MIZZ-yes",
+   "ok": true,
+   "price": 0.71,
+   "qty": 14,
+   "resp": "01a22f3c-1360-73ea-b290-c9ca5148c2d9",
+   "retry": 0,
+   "t": "2026-12-01T01:32:11.000543+00:00"
+  },
+  {
+   "bet": "202612010132-KXNCAAMBGAME-26DEC01OREUCLA-UCLA-yes",
+   "ok": true,
+   "price": 0.88,
+   "qty": 5,
+   "resp": "01a22f3c-1360-7f33-a093-ec1c56e19a4c",
+   "retry": 0,
+   "t": "2026-12-01T01:32:11.000543+00:00"
+  },
+  {
+   "bet": "202612010132-KXNCAAMBGAME-26DEC01BCUGA-UGA-yes",
+   "ok": true,
+   "price": 0.8,
+   "qty": 9,
+   "resp": "01a22f3c-1748-77dd-9ea5-80ece77973d9",
+   "retry": 0,
+   "t": "2026-12-01T01:32:11.000543+00:00"
   }
  ],
  "retry": []
