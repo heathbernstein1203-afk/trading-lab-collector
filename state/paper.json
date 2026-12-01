@@ -9151,7 +9151,7 @@
    "fair": 0.7034,
    "fee": 0.0,
    "id": "202611302359-KXNCAAMBGAME-26DEC01FSUTENN-TENN-yes",
-   "last_seen": 0.68,
+   "last_seen": 0.685,
    "league": "NCAAMB",
    "limit": 0.7,
    "payout": null,
@@ -9290,24 +9290,24 @@
   },
   {
    "close": null,
-   "cost": 0.0,
+   "cost": 4.4,
    "event": "KXNCAAMBGAME-26DEC01OREUCLA",
    "fair": 0.8827,
    "fee": 0.0,
    "id": "202612010132-KXNCAAMBGAME-26DEC01OREUCLA-UCLA-yes",
-   "last_seen": 0.88,
+   "last_seen": 0.865,
    "league": "NCAAMB",
    "limit": 0.88,
    "payout": null,
    "placed": "2026-12-01T01:32:11.000543+00:00",
    "pnl": null,
-   "price": null,
+   "price": 0.88,
    "qty": 5,
    "reason": "Favorite, limit 0.88 (bid 0.88, ask 0.89), sportsbook 0.883",
    "settled": null,
    "side": "yes",
    "start": "2026-12-02T03:00:00+00:00",
-   "status": "pending",
+   "status": "open",
    "strategy": "fav-maker",
    "team": "UCLA",
    "ticker": "KXNCAAMBGAME-26DEC01OREUCLA-UCLA"
@@ -9362,24 +9362,24 @@
   },
   {
    "close": null,
-   "cost": 0.0,
+   "cost": 19.11,
    "event": "KXNCAAWBGAME-26DEC01MURRUAB",
    "fair": null,
    "fee": 0.0,
    "id": "202612010335-KXNCAAWBGAME-26DEC01MURRUAB-UAB-no",
-   "last_seen": 0.91,
+   "last_seen": 0.89,
    "league": "",
    "limit": 0.91,
    "payout": null,
    "placed": "2026-12-01T03:35:48.777879+00:00",
    "pnl": null,
-   "price": null,
+   "price": 0.91,
    "qty": 21,
    "reason": "YES at 0.09: fading the longshot with a NO limit at 0.91",
    "settled": null,
    "side": "no",
    "start": "2026-12-01T17:00:00+00:00",
-   "status": "pending",
+   "status": "open",
    "strategy": "no-longshot",
    "team": "UAB",
    "ticker": "KXNCAAWBGAME-26DEC01MURRUAB-UAB"
@@ -9415,7 +9415,7 @@
    "fair": 0.8151,
    "fee": 0.0,
    "id": "202612010335-KXNCAAMBGAME-26DEC01VILLTEM-VILL-yes",
-   "last_seen": 0.795,
+   "last_seen": 0.8,
    "league": "NCAAMB",
    "limit": 0.81,
    "payout": null,
@@ -9463,7 +9463,7 @@
    "fair": 0.8003,
    "fee": 0.0,
    "id": "202612010335-KXNCAAMBGAME-26DEC01BELWKU-WKU-yes",
-   "last_seen": 0.765,
+   "last_seen": 0.755,
    "league": "NCAAMB",
    "limit": 0.77,
    "payout": null,
@@ -9481,7 +9481,7 @@
    "ticker": "KXNCAAMBGAME-26DEC01BELWKU-WKU"
   }
  ],
- "cash": 788.41,
+ "cash": 764.9,
  "log": [
   {
    "cash": 1000,
@@ -14012,6 +14012,17 @@
    "markets": 622,
    "matched": 61,
    "t": "2026-12-01T05:44:11.460093+00:00"
+  },
+  {
+   "cash": 764.9,
+   "equity": 882.74,
+   "events": [
+    "filled KXNCAAMBGAME-26DEC01OREUCLA-UCLA yes at 0.88",
+    "filled KXNCAAWBGAME-26DEC01MURRUAB-UAB no at 0.91"
+   ],
+   "markets": 626,
+   "matched": 61,
+   "t": "2026-12-01T08:24:25.289466+00:00"
   }
  ],
  "peak": 1020.2900000000001
