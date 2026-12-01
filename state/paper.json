@@ -9367,7 +9367,7 @@
    "fair": null,
    "fee": 0.0,
    "id": "202612010335-KXNCAAWBGAME-26DEC01MURRUAB-UAB-no",
-   "last_seen": 0.865,
+   "last_seen": 0.855,
    "league": "",
    "limit": 0.91,
    "payout": null,
@@ -9391,7 +9391,7 @@
    "fair": 0.7234,
    "fee": 0.0,
    "id": "202612010335-KXNCAAMBGAME-26DEC01HAWUSD-USD-yes",
-   "last_seen": 0.68,
+   "last_seen": 0.675,
    "league": "NCAAMB",
    "limit": 0.7,
    "payout": null,
@@ -9415,7 +9415,7 @@
    "fair": 0.8151,
    "fee": 0.0,
    "id": "202612010335-KXNCAAMBGAME-26DEC01VILLTEM-VILL-yes",
-   "last_seen": 0.8,
+   "last_seen": 0.795,
    "league": "NCAAMB",
    "limit": 0.81,
    "payout": null,
@@ -9479,6 +9479,30 @@
    "strategy": "fav-maker",
    "team": "Western Kentucky",
    "ticker": "KXNCAAMBGAME-26DEC01BELWKU-WKU"
+  },
+  {
+   "close": null,
+   "cost": 0.0,
+   "event": "KXNCAAMBGAME-26DEC01UTEPCOLO",
+   "fair": 0.7568,
+   "fee": 0.0,
+   "id": "202612011310-KXNCAAMBGAME-26DEC01UTEPCOLO-COLO-yes",
+   "last_seen": 0.75,
+   "league": "NCAAMB",
+   "limit": 0.75,
+   "payout": null,
+   "placed": "2026-12-01T13:10:05.545908+00:00",
+   "pnl": null,
+   "price": null,
+   "qty": 8,
+   "reason": "Favorite, limit 0.75 (bid 0.75, ask 0.76), sportsbook 0.757",
+   "settled": null,
+   "side": "yes",
+   "start": "2026-12-02T02:00:00+00:00",
+   "status": "pending",
+   "strategy": "fav-maker",
+   "team": "Colorado",
+   "ticker": "KXNCAAMBGAME-26DEC01UTEPCOLO-COLO"
   }
  ],
  "cash": 764.9,
@@ -14031,6 +14055,16 @@
    "markets": 624,
    "matched": 61,
    "t": "2026-12-01T11:00:52.737696+00:00"
+  },
+  {
+   "cash": 764.9,
+   "equity": 882.74,
+   "events": [
+    "new fav-maker KXNCAAMBGAME-26DEC01UTEPCOLO-COLO yes x8 @ 0.75"
+   ],
+   "markets": 626,
+   "matched": 60,
+   "t": "2026-12-01T13:10:05.545908+00:00"
   }
  ],
  "peak": 1020.2900000000001
