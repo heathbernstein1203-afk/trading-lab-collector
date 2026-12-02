@@ -9655,7 +9655,7 @@
    "fair": 0.8055,
    "fee": 0.0,
    "id": "202612020152-KXNCAAMBGAME-26DEC02MINNMSU-MSU-yes",
-   "last_seen": 0.765,
+   "last_seen": 0.775,
    "league": "NCAAMB",
    "limit": 0.79,
    "payout": null,
@@ -9703,7 +9703,7 @@
    "fair": 0.8482,
    "fee": 0.0,
    "id": "202612020414-KXNBAGAME-26DEC02CHABOS-BOS-yes",
-   "last_seen": 0.825,
+   "last_seen": 0.83,
    "league": "NBA",
    "limit": 0.84,
    "payout": null,
@@ -9938,30 +9938,30 @@
   },
   {
    "close": null,
-   "cost": 0.0,
+   "cost": 8.76,
    "event": "KXNBAGAME-26DEC02NYKMIL",
    "fair": 0.7405,
    "fee": 0.0,
    "id": "202612021148-KXNBAGAME-26DEC02NYKMIL-NYK-yes",
-   "last_seen": 0.73,
+   "last_seen": 0.725,
    "league": "NBA",
    "limit": 0.73,
    "payout": null,
    "placed": "2026-12-02T11:48:04.712879+00:00",
    "pnl": null,
-   "price": null,
+   "price": 0.73,
    "qty": 12,
    "reason": "Favorite, limit 0.73 (bid 0.73, ask 0.74), sportsbook 0.741",
    "settled": null,
    "side": "yes",
    "start": "2026-12-03T01:00:00+00:00",
-   "status": "pending",
+   "status": "open",
    "strategy": "fav-maker",
    "team": "New York",
    "ticker": "KXNBAGAME-26DEC02NYKMIL-NYK"
   }
  ],
- "cash": 811.56,
+ "cash": 802.8,
  "log": [
   {
    "cash": 1000,
@@ -14666,6 +14666,16 @@
    "markets": 655,
    "matched": 74,
    "t": "2026-12-02T11:48:04.712879+00:00"
+  },
+  {
+   "cash": 802.8,
+   "equity": 912.1,
+   "events": [
+    "filled KXNBAGAME-26DEC02NYKMIL-NYK yes at 0.73"
+   ],
+   "markets": 653,
+   "matched": 74,
+   "t": "2026-12-02T14:03:20.588316+00:00"
   }
  ],
  "peak": 1020.2900000000001
