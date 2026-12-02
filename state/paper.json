@@ -9703,7 +9703,7 @@
    "fair": 0.8482,
    "fee": 0.0,
    "id": "202612020414-KXNBAGAME-26DEC02CHABOS-BOS-yes",
-   "last_seen": 0.835,
+   "last_seen": 0.83,
    "league": "NBA",
    "limit": 0.84,
    "payout": null,
@@ -9722,48 +9722,48 @@
   },
   {
    "close": null,
-   "cost": 0.0,
+   "cost": 24.03,
    "event": "KXNCAAMBGAME-26DEC02UKUVA",
    "fair": 0.902,
    "fee": 0.0,
    "id": "202612020414-KXNCAAMBGAME-26DEC02UKUVA-UVA-yes",
-   "last_seen": 0.89,
+   "last_seen": 0.885,
    "league": "NCAAMB",
    "limit": 0.89,
    "payout": null,
    "placed": "2026-12-02T04:14:04.393303+00:00",
    "pnl": null,
-   "price": null,
+   "price": 0.89,
    "qty": 27,
    "reason": "Favorite, limit 0.89 (bid 0.88, ask 0.90), sportsbook 0.902",
    "settled": null,
    "side": "yes",
    "start": "2026-12-03T00:15:00+00:00",
-   "status": "pending",
+   "status": "open",
    "strategy": "fav-maker",
    "team": "Virginia",
    "ticker": "KXNCAAMBGAME-26DEC02UKUVA-UVA"
   },
   {
    "close": null,
-   "cost": 0.0,
+   "cost": 4.15,
    "event": "KXNBAGAME-26DEC02BKNOKC",
    "fair": 0.8335,
    "fee": 0.0,
    "id": "202612020414-KXNBAGAME-26DEC02BKNOKC-OKC-yes",
-   "last_seen": 0.83,
+   "last_seen": 0.825,
    "league": "NBA",
    "limit": 0.83,
    "payout": null,
    "placed": "2026-12-02T04:14:04.393303+00:00",
    "pnl": null,
-   "price": null,
+   "price": 0.83,
    "qty": 5,
    "reason": "Favorite, limit 0.83 (bid 0.82, ask 0.84), sportsbook 0.834",
    "settled": null,
    "side": "yes",
    "start": "2026-12-03T01:00:00+00:00",
-   "status": "pending",
+   "status": "open",
    "strategy": "fav-maker",
    "team": "Oklahoma City",
    "ticker": "KXNBAGAME-26DEC02BKNOKC-OKC"
@@ -9937,7 +9937,7 @@
    "ticker": "KXNBAGAME-26DEC02LALNOP-LAL"
   }
  ],
- "cash": 865.43,
+ "cash": 837.25,
  "log": [
   {
    "cash": 1000,
@@ -14619,6 +14619,17 @@
    "markets": 661,
    "matched": 70,
    "t": "2026-12-02T06:41:34.850583+00:00"
+  },
+  {
+   "cash": 837.25,
+   "equity": 912.1,
+   "events": [
+    "filled KXNCAAMBGAME-26DEC02UKUVA-UVA yes at 0.89",
+    "filled KXNBAGAME-26DEC02BKNOKC-OKC yes at 0.83"
+   ],
+   "markets": 657,
+   "matched": 70,
+   "t": "2026-12-02T09:32:44.266834+00:00"
   }
  ],
  "peak": 1020.2900000000001

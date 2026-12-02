@@ -68385,17 +68385,17 @@
    "last_seen": 0.455,
    "league": "",
    "mid": 0.445,
-   "payout": null,
+   "payout": 0.0,
    "placed": "2026-12-01T23:40:32.408397+00:00",
-   "pnl": null,
+   "pnl": -1.87,
    "price": 0.45,
    "qty": 4,
    "series": "KXT20MATCH",
-   "settled": null,
+   "settled": "2026-12-02T09:32:44.266834+00:00",
    "side": "yes",
    "spread": 0.01,
    "start": "2026-12-02T04:30:00+00:00",
-   "status": "open",
+   "status": "lost",
    "team": "Kerala",
    "ticker": "KXT20MATCH-26DEC012230KERBRODA-KER",
    "volume": 1522
@@ -68410,23 +68410,23 @@
    "last_seen": 0.555,
    "league": "",
    "mid": 0.56,
-   "payout": null,
+   "payout": 0.0,
    "placed": "2026-12-02T01:52:58.049822+00:00",
-   "pnl": null,
+   "pnl": -1.77,
    "price": 0.57,
    "qty": 3,
    "series": "KXT20MATCH",
-   "settled": null,
+   "settled": "2026-12-02T09:32:44.266834+00:00",
    "side": "yes",
    "spread": 0.02,
    "start": "2026-12-02T06:30:00+00:00",
-   "status": "open",
+   "status": "lost",
    "team": "Rajasthan",
    "ticker": "KXT20MATCH-26DEC020030APRAJ-RAJ",
    "volume": 3766
   },
   {
-   "close": null,
+   "close": 0.3,
    "cost": 1.8,
    "event": "KXT20MATCH-26DEC020300VIDARDELHI",
    "fair": null,
@@ -68451,7 +68451,7 @@
    "volume": 394
   },
   {
-   "close": null,
+   "close": 0.475,
    "cost": 1.92,
    "event": "KXT20MATCH-26DEC020315ENGAUS",
    "fair": null,
@@ -68476,7 +68476,7 @@
    "volume": 37009
   },
   {
-   "close": null,
+   "close": 0.505,
    "cost": 1.92,
    "event": "KXVALORANTGAME-26DEC020100DRXVAR",
    "fair": null,
@@ -68485,23 +68485,23 @@
    "last_seen": 0.505,
    "league": "",
    "mid": 0.315,
-   "payout": null,
+   "payout": 0.0,
    "placed": "2026-12-02T04:14:04.393303+00:00",
-   "pnl": null,
+   "pnl": -2.02,
    "price": 0.32,
    "qty": 6,
    "series": "KXVALORANTGAME",
-   "settled": null,
+   "settled": "2026-12-02T09:32:44.266834+00:00",
    "side": "yes",
    "spread": 0.01,
    "start": "2026-12-02T07:00:00+00:00",
-   "status": "open",
+   "status": "lost",
    "team": "DRX",
    "ticker": "KXVALORANTGAME-26DEC020100DRXVAR-DRX",
    "volume": 502
   },
   {
-   "close": null,
+   "close": 0.64,
    "cost": 1.95,
    "event": "KXVALORANTGAME-26DEC020300TOBFOR",
    "fair": null,
@@ -68532,7 +68532,7 @@
    "fair": null,
    "fee": 0.06,
    "id": "202612020641-KXT20MATCH-26DEC020500DESADKR-ADKR-yes",
-   "last_seen": 0.545,
+   "last_seen": 0.575,
    "league": "",
    "mid": 0.545,
    "payout": null,
@@ -68582,7 +68582,7 @@
    "fair": null,
    "fee": 0.05,
    "id": "202612020641-KXVALORANTGAME-26DEC020500MRGDFM-DFM-yes",
-   "last_seen": 0.625,
+   "last_seen": 0.595,
    "league": "",
    "mid": 0.625,
    "payout": null,
@@ -68599,9 +68599,84 @@
    "team": "DetonatioN FocusMe",
    "ticker": "KXVALORANTGAME-26DEC020500MRGDFM-DFM",
    "volume": 128
+  },
+  {
+   "close": null,
+   "cost": 1.68,
+   "event": "KXT20MATCH-26DEC020930EMIDUB",
+   "fair": null,
+   "fee": 0.07,
+   "id": "202612020932-KXT20MATCH-26DEC020930EMIDUB-DUB-yes",
+   "last_seen": 0.415,
+   "league": "",
+   "mid": 0.415,
+   "payout": null,
+   "placed": "2026-12-02T09:32:44.266834+00:00",
+   "pnl": null,
+   "price": 0.42,
+   "qty": 4,
+   "series": "KXT20MATCH",
+   "settled": null,
+   "side": "yes",
+   "spread": 0.01,
+   "start": "2026-12-02T15:30:00+00:00",
+   "status": "open",
+   "team": "Dubai Capitals",
+   "ticker": "KXT20MATCH-26DEC020930EMIDUB-DUB",
+   "volume": 4312
+  },
+  {
+   "close": null,
+   "cost": 1.8,
+   "event": "KXVALORANTGAME-26DEC020500ATTDK",
+   "fair": null,
+   "fee": 0.09,
+   "id": "202612020932-KXVALORANTGAME-26DEC020500ATTDK-ATT-yes",
+   "last_seen": 0.345,
+   "league": "",
+   "mid": 0.345,
+   "payout": null,
+   "placed": "2026-12-02T09:32:44.266834+00:00",
+   "pnl": null,
+   "price": 0.36,
+   "qty": 5,
+   "series": "KXVALORANTGAME",
+   "settled": null,
+   "side": "yes",
+   "spread": 0.03,
+   "start": "2026-12-02T11:00:00+00:00",
+   "status": "open",
+   "team": "30 Attack",
+   "ticker": "KXVALORANTGAME-26DEC020500ATTDK-ATT",
+   "volume": 156
+  },
+  {
+   "close": null,
+   "cost": 1.89,
+   "event": "KXVALORANTGAME-26DEC020930PCFICEF",
+   "fair": null,
+   "fee": 0.11,
+   "id": "202612020932-KXVALORANTGAME-26DEC020930PCFICEF-PCFIC-yes",
+   "last_seen": 0.205,
+   "league": "",
+   "mid": 0.205,
+   "payout": null,
+   "placed": "2026-12-02T09:32:44.266834+00:00",
+   "pnl": null,
+   "price": 0.21,
+   "qty": 9,
+   "series": "KXVALORANTGAME",
+   "settled": null,
+   "side": "yes",
+   "spread": 0.01,
+   "start": "2026-12-02T15:30:00+00:00",
+   "status": "open",
+   "team": "Pcific Esports",
+   "ticker": "KXVALORANTGAME-26DEC020930PCFICEF-PCFIC",
+   "volume": 125
   }
  ],
- "cash": 804.22,
+ "cash": 798.58,
  "seen_events": [
   "KXAHLGAME-26DEC012000CHIIOW",
   "KXAHLGAME-26DEC012000TEXMIL",
@@ -70960,6 +71035,7 @@
   "KXT20MATCH-26DEC020315ENGAUS",
   "KXT20MATCH-26DEC020500DESADKR",
   "KXT20MATCH-26DEC020600MUMPNJB",
+  "KXT20MATCH-26DEC020930EMIDUB",
   "KXT20MATCH-26NOV132230MUMHYD",
   "KXT20MATCH-26NOV140030APTPURA",
   "KXT20MATCH-26NOV140030BIHARSAU",
@@ -71164,7 +71240,9 @@
   "KXVALORANTGAME-26DEC011930WLDNV",
   "KXVALORANTGAME-26DEC020100DRXVAR",
   "KXVALORANTGAME-26DEC020300TOBFOR",
+  "KXVALORANTGAME-26DEC020500ATTDK",
   "KXVALORANTGAME-26DEC020500MRGDFM",
+  "KXVALORANTGAME-26DEC020930PCFICEF",
   "KXVALORANTGAME-26NOV140000ZFAC",
   "KXVALORANTGAME-26NOV140100LNGKBG",
   "KXVALORANTGAME-26NOV140330FPXYOU",
@@ -72030,7 +72108,7 @@
    "won": 7
   },
   "KXT20MATCH": {
-   "avg_clv": -0.0231,
+   "avg_clv": -0.0229,
    "avg_price": 0.542,
    "buckets": {
     "10-20c": [
@@ -72046,11 +72124,11 @@
      3
     ],
     "40-50c": [
-     31,
+     32,
      17
     ],
     "50-60c": [
-     21,
+     22,
      13
     ],
     "60-70c": [
@@ -72070,12 +72148,12 @@
      6
     ]
    },
-   "clv_n": 129,
-   "n": 130,
-   "pnl": -11.34,
-   "roi": -0.048,
-   "staked": 236.34,
-   "win_rate": 0.546,
+   "clv_n": 131,
+   "n": 132,
+   "pnl": -14.98,
+   "roi": -0.062,
+   "staked": 239.98,
+   "win_rate": 0.538,
    "won": 71
   },
   "KXUCLGAME": {
@@ -72206,8 +72284,8 @@
    "won": 11
   },
   "KXVALORANTGAME": {
-   "avg_clv": -0.0249,
-   "avg_price": 0.544,
+   "avg_clv": -0.0235,
+   "avg_price": 0.543,
    "buckets": {
     "00-10c": [
      2,
@@ -72222,7 +72300,7 @@
      6
     ],
     "30-40c": [
-     16,
+     17,
      5
     ],
     "40-50c": [
@@ -72250,12 +72328,12 @@
      5
     ]
    },
-   "clv_n": 152,
-   "n": 157,
-   "pnl": -13.53,
-   "roi": -0.047,
-   "staked": 285.53,
-   "win_rate": 0.561,
+   "clv_n": 153,
+   "n": 158,
+   "pnl": -15.55,
+   "roi": -0.054,
+   "staked": 287.55,
+   "win_rate": 0.557,
    "won": 88
   },
   "KXWTAMATCH": {
@@ -72300,5 +72378,5 @@
    "won": 12
   }
  },
- "updated": "2026-12-02T06:41:34.850583+00:00"
+ "updated": "2026-12-02T09:32:44.266834+00:00"
 }
