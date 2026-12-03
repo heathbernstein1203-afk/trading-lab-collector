@@ -10106,24 +10106,24 @@
   },
   {
    "close": null,
-   "cost": 0.0,
+   "cost": 14.04,
    "event": "KXNBAGAME-26DEC03UTAPOR",
    "fair": 0.7942,
    "fee": 0.0,
    "id": "202612030510-KXNBAGAME-26DEC03UTAPOR-POR-yes",
-   "last_seen": 0.78,
+   "last_seen": 0.775,
    "league": "NBA",
    "limit": 0.78,
    "payout": null,
    "placed": "2026-12-03T05:10:48.844795+00:00",
    "pnl": null,
-   "price": null,
+   "price": 0.78,
    "qty": 18,
    "reason": "Favorite, limit 0.78 (bid 0.77, ask 0.79), sportsbook 0.794",
    "settled": null,
    "side": "yes",
    "start": "2026-12-04T03:00:00+00:00",
-   "status": "pending",
+   "status": "open",
    "strategy": "fav-maker",
    "team": "Portland",
    "ticker": "KXNBAGAME-26DEC03UTAPOR-POR"
@@ -10178,24 +10178,24 @@
   },
   {
    "close": null,
-   "cost": 0.0,
+   "cost": 26.04,
    "event": "KXNCAAMBGAME-26DEC03UCRVUCI",
    "fair": 0.8587,
    "fee": 0.0,
    "id": "202612030510-KXNCAAMBGAME-26DEC03UCRVUCI-UCI-yes",
-   "last_seen": 0.84,
+   "last_seen": 0.835,
    "league": "NCAAMB",
    "limit": 0.84,
    "payout": null,
    "placed": "2026-12-03T05:10:48.844795+00:00",
    "pnl": null,
-   "price": null,
+   "price": 0.84,
    "qty": 31,
    "reason": "Favorite, limit 0.84 (bid 0.84, ask 0.85), sportsbook 0.859",
    "settled": null,
    "side": "yes",
    "start": "2026-12-04T03:00:00+00:00",
-   "status": "pending",
+   "status": "open",
    "strategy": "fav-maker",
    "team": "UC Irvine",
    "ticker": "KXNCAAMBGAME-26DEC03UCRVUCI-UCI"
@@ -10231,7 +10231,7 @@
    "fair": 0.8538,
    "fee": 0.0,
    "id": "202612030510-KXNCAAMBGAME-26DEC03UCSBCSB-UCSB-yes",
-   "last_seen": 0.825,
+   "last_seen": 0.82,
    "league": "NCAAMB",
    "limit": 0.83,
    "payout": null,
@@ -10393,7 +10393,7 @@
    "ticker": "KXNCAAMBGAME-26DEC03SACCSF-CSF"
   }
  ],
- "cash": 852.07,
+ "cash": 811.99,
  "log": [
   {
    "cash": 1000,
@@ -15228,6 +15228,17 @@
    "markets": 444,
    "matched": 44,
    "t": "2026-12-03T07:48:34.804780+00:00"
+  },
+  {
+   "cash": 811.99,
+   "equity": 895.16,
+   "events": [
+    "filled KXNBAGAME-26DEC03UTAPOR-POR yes at 0.78",
+    "filled KXNCAAMBGAME-26DEC03UCRVUCI-UCI yes at 0.84"
+   ],
+   "markets": 442,
+   "matched": 44,
+   "t": "2026-12-03T10:41:28.097151+00:00"
   }
  ],
  "peak": 1020.2900000000001
