@@ -10267,7 +10267,7 @@
    "settled": null,
    "side": "no",
    "start": "2026-12-04T19:30:00+00:00",
-   "status": "pending",
+   "status": "cancelled",
    "strategy": "no-longshot",
    "team": "Paderborn",
    "ticker": "KXBUNDESLIGAGAME-26DEC04BMUPAD-PAD"
@@ -10751,6 +10751,30 @@
    "strategy": "fav-maker",
    "team": "Indiana",
    "ticker": "KXNCAAFGAME-26DEC05INDUCLA-IND"
+  },
+  {
+   "close": null,
+   "cost": 0.0,
+   "event": "KXLALIGAGAME-26DEC05BARRCC",
+   "fair": null,
+   "fee": 0.0,
+   "id": "202612042007-KXLALIGAGAME-26DEC05BARRCC-RCC-no",
+   "last_seen": 0.94,
+   "league": "",
+   "limit": 0.94,
+   "payout": null,
+   "placed": "2026-12-04T20:07:04.694147+00:00",
+   "pnl": null,
+   "price": null,
+   "qty": 21,
+   "reason": "YES at 0.06: fading the longshot with a NO limit at 0.94",
+   "settled": null,
+   "side": "no",
+   "start": "2026-12-05T20:00:00+00:00",
+   "status": "pending",
+   "strategy": "no-longshot",
+   "team": "Celta Vigo",
+   "ticker": "KXLALIGAGAME-26DEC05BARRCC-RCC"
   }
  ],
  "cash": 802.89,
@@ -15828,6 +15852,17 @@
    "markets": 929,
    "matched": 52,
    "t": "2026-12-04T19:00:19.757233+00:00"
+  },
+  {
+   "cash": 802.89,
+   "equity": 876.45,
+   "events": [
+    "cancelled KXBUNDESLIGAGAME-26DEC04BMUPAD-PAD no (not filled before start)",
+    "new no-longshot KXLALIGAGAME-26DEC05BARRCC-RCC no x21 @ 0.94"
+   ],
+   "markets": 967,
+   "matched": 52,
+   "t": "2026-12-04T20:07:04.694147+00:00"
   }
  ],
  "peak": 1020.2900000000001
