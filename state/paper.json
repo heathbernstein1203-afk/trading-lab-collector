@@ -10679,6 +10679,30 @@
    "strategy": "no-longshot",
    "team": "Hofstra",
    "ticker": "KXNCAAMBGAME-26DEC05HOFLSU-HOF"
+  },
+  {
+   "close": null,
+   "cost": 0.0,
+   "event": "KXNCAAFGAME-26DEC05TEXUGA",
+   "fair": 0.7598,
+   "fee": 0.0,
+   "id": "202612040904-KXNCAAFGAME-26DEC05TEXUGA-UGA-yes",
+   "last_seen": 0.75,
+   "league": "CFB",
+   "limit": 0.75,
+   "payout": null,
+   "placed": "2026-12-04T09:04:02.137369+00:00",
+   "pnl": null,
+   "price": null,
+   "qty": 11,
+   "reason": "Favorite, limit 0.75 (bid 0.75, ask 0.76), sportsbook 0.760",
+   "settled": null,
+   "side": "yes",
+   "start": "2026-12-05T21:00:00+00:00",
+   "status": "pending",
+   "strategy": "fav-maker",
+   "team": "Georgia",
+   "ticker": "KXNCAAFGAME-26DEC05TEXUGA-UGA"
   }
  ],
  "cash": 839.54,
@@ -15664,6 +15688,16 @@
    "markets": 774,
    "matched": 40,
    "t": "2026-12-04T07:58:25.401005+00:00"
+  },
+  {
+   "cash": 839.54,
+   "equity": 876.45,
+   "events": [
+    "new fav-maker KXNCAAFGAME-26DEC05TEXUGA-UGA yes x11 @ 0.75"
+   ],
+   "markets": 772,
+   "matched": 40,
+   "t": "2026-12-04T09:04:02.137369+00:00"
   }
  ],
  "peak": 1020.2900000000001
