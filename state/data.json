@@ -75485,23 +75485,23 @@
    "last_seen": 0.63,
    "league": "",
    "mid": 0.635,
-   "payout": null,
+   "payout": 3.0,
    "placed": "2026-12-04T03:55:35.702904+00:00",
-   "pnl": null,
+   "pnl": 1.03,
    "price": 0.64,
    "qty": 3,
    "series": "KXVALORANTGAME",
-   "settled": null,
+   "settled": "2026-12-04T11:29:39.298773+00:00",
    "side": "yes",
    "spread": 0.01,
    "start": "2026-12-04T09:00:00+00:00",
-   "status": "open",
+   "status": "won",
    "team": "Nongshim RedForce",
    "ticker": "KXVALORANTGAME-26DEC040300VARNS-NS",
    "volume": 228
   },
   {
-   "close": null,
+   "close": 0.44,
    "cost": 1.53,
    "event": "KXVALORANTGAME-26DEC040500NOTDRX",
    "fair": null,
@@ -75532,7 +75532,7 @@
    "fair": null,
    "fee": 0.09,
    "id": "202612040631-KXT20MATCH-26DEC040600KERDELHI-KER-yes",
-   "last_seen": 0.295,
+   "last_seen": 0.185,
    "league": "",
    "mid": 0.285,
    "payout": null,
@@ -75557,7 +75557,7 @@
    "fair": null,
    "fee": 0.09,
    "id": "202612040631-KXT20MATCH-26DEC040600MUMRAJ-RAJ-yes",
-   "last_seen": 0.28,
+   "last_seen": 0.42,
    "league": "",
    "mid": 0.285,
    "payout": null,
@@ -75582,7 +75582,7 @@
    "fair": null,
    "fee": 0.11,
    "id": "202612040758-KXSAUDIPLGAME-26DEC04KHAITJ-KHA-yes",
-   "last_seen": 0.225,
+   "last_seen": 0.235,
    "league": "",
    "mid": 0.205,
    "payout": null,
@@ -75607,7 +75607,7 @@
    "fair": null,
    "fee": 0.1,
    "id": "202612040758-KXSAUDIPLGAME-26DEC04NEOAKH-TIE-yes",
-   "last_seen": 0.235,
+   "last_seen": 0.24,
    "league": "",
    "mid": 0.225,
    "payout": null,
@@ -75635,23 +75635,23 @@
    "last_seen": 0.435,
    "league": "",
    "mid": 0.435,
-   "payout": null,
+   "payout": 0.0,
    "placed": "2026-12-04T07:58:25.401005+00:00",
-   "pnl": null,
+   "pnl": -1.87,
    "price": 0.45,
    "qty": 4,
    "series": "KXT20MATCH",
-   "settled": null,
+   "settled": "2026-12-04T11:29:39.298773+00:00",
    "side": "yes",
    "spread": 0.03,
    "start": "2026-12-04T09:00:00+00:00",
-   "status": "open",
+   "status": "lost",
    "team": "London Giants",
    "ticker": "KXT20MATCH-26DEC040300LGINRL-LGI",
    "volume": 175
   },
   {
-   "close": null,
+   "close": 0.595,
    "cost": 1.83,
    "event": "KXVALORANTGAME-26DEC040500FLLFT",
    "fair": null,
@@ -75682,7 +75682,7 @@
    "fair": null,
    "fee": 0.07,
    "id": "202612041010-KXNCAAWBGAME-26DEC04MARQXAV-MARQ-yes",
-   "last_seen": 0.475,
+   "last_seen": 0.45,
    "league": "",
    "mid": 0.475,
    "payout": null,
@@ -75707,7 +75707,7 @@
    "fair": null,
    "fee": 0.07,
    "id": "202612041010-KXT20MATCH-26DEC040930SWDES-DES-yes",
-   "last_seen": 0.47,
+   "last_seen": 0.475,
    "league": "",
    "mid": 0.47,
    "payout": null,
@@ -75724,9 +75724,59 @@
    "team": "Desert Vipers",
    "ticker": "KXT20MATCH-26DEC040930SWDES-DES",
    "volume": 18306
+  },
+  {
+   "close": null,
+   "cost": 1.84,
+   "event": "KXT20MATCH-26DEC040600DROHWA",
+   "fair": null,
+   "fee": 0.07,
+   "id": "202612041129-KXT20MATCH-26DEC040600DROHWA-DRO-yes",
+   "last_seen": 0.455,
+   "league": "",
+   "mid": 0.455,
+   "payout": null,
+   "placed": "2026-12-04T11:29:39.298773+00:00",
+   "pnl": null,
+   "price": 0.46,
+   "qty": 4,
+   "series": "KXT20MATCH",
+   "settled": null,
+   "side": "yes",
+   "spread": 0.01,
+   "start": "2026-12-04T12:00:00+00:00",
+   "status": "open",
+   "team": "Delhi Royals",
+   "ticker": "KXT20MATCH-26DEC040600DROHWA-DRO",
+   "volume": 179
+  },
+  {
+   "close": null,
+   "cost": 1.58,
+   "event": "KXVALORANTGAME-26DEC041100BARF9",
+   "fair": null,
+   "fee": 0.03,
+   "id": "202612041129-KXVALORANTGAME-26DEC041100BARF9-BAR-yes",
+   "last_seen": 0.785,
+   "league": "",
+   "mid": 0.785,
+   "payout": null,
+   "placed": "2026-12-04T11:29:39.298773+00:00",
+   "pnl": null,
+   "price": 0.79,
+   "qty": 2,
+   "series": "KXVALORANTGAME",
+   "settled": null,
+   "side": "yes",
+   "spread": 0.01,
+   "start": "2026-12-04T17:00:00+00:00",
+   "status": "open",
+   "team": "Bar\u00e7a eSports",
+   "ticker": "KXVALORANTGAME-26DEC041100BARF9-BAR",
+   "volume": 170
   }
  ],
- "cash": 783.81,
+ "cash": 783.29,
  "seen_events": [
   "KXAHLGAME-26DEC012000CHIIOW",
   "KXAHLGAME-26DEC012000TEXMIL",
@@ -78343,6 +78393,7 @@
   "KXT20MATCH-26DEC040030VIDARBRODA",
   "KXT20MATCH-26DEC040230MDVTHA",
   "KXT20MATCH-26DEC040300LGINRL",
+  "KXT20MATCH-26DEC040600DROHWA",
   "KXT20MATCH-26DEC040600KERDELHI",
   "KXT20MATCH-26DEC040600MUMRAJ",
   "KXT20MATCH-26DEC040930SWDES",
@@ -78575,6 +78626,7 @@
   "KXVALORANTGAME-26DEC040300VARNS",
   "KXVALORANTGAME-26DEC040500FLLFT",
   "KXVALORANTGAME-26DEC040500NOTDRX",
+  "KXVALORANTGAME-26DEC041100BARF9",
   "KXVALORANTGAME-26NOV140000ZFAC",
   "KXVALORANTGAME-26NOV140100LNGKBG",
   "KXVALORANTGAME-26NOV140330FPXYOU",
@@ -79448,8 +79500,8 @@
    "won": 7
   },
   "KXT20MATCH": {
-   "avg_clv": -0.0195,
-   "avg_price": 0.54,
+   "avg_clv": -0.0194,
+   "avg_price": 0.539,
    "buckets": {
     "10-20c": [
      9,
@@ -79464,7 +79516,7 @@
      3
     ],
     "40-50c": [
-     36,
+     37,
      18
     ],
     "50-60c": [
@@ -79488,12 +79540,12 @@
      7
     ]
    },
-   "clv_n": 143,
-   "n": 144,
-   "pnl": -18.85,
-   "roi": -0.072,
-   "staked": 261.85,
-   "win_rate": 0.528,
+   "clv_n": 144,
+   "n": 145,
+   "pnl": -20.72,
+   "roi": -0.079,
+   "staked": 263.72,
+   "win_rate": 0.524,
    "won": 76
   },
   "KXUCLGAME": {
@@ -79624,8 +79676,8 @@
    "won": 11
   },
   "KXVALORANTGAME": {
-   "avg_clv": -0.0259,
-   "avg_price": 0.542,
+   "avg_clv": -0.0258,
+   "avg_price": 0.543,
    "buckets": {
     "00-10c": [
      2,
@@ -79652,8 +79704,8 @@
      14
     ],
     "60-70c": [
-     35,
-     25
+     36,
+     26
     ],
     "70-80c": [
      23,
@@ -79668,13 +79720,13 @@
      6
     ]
    },
-   "clv_n": 176,
-   "n": 181,
-   "pnl": -20.83,
-   "roi": -0.063,
-   "staked": 329.83,
-   "win_rate": 0.547,
-   "won": 99
+   "clv_n": 177,
+   "n": 182,
+   "pnl": -19.8,
+   "roi": -0.06,
+   "staked": 331.8,
+   "win_rate": 0.549,
+   "won": 100
   },
   "KXWTAMATCH": {
    "avg_clv": -0.0091,
@@ -79718,5 +79770,5 @@
    "won": 12
   }
  },
- "updated": "2026-12-04T10:10:35.633467+00:00"
+ "updated": "2026-12-04T11:29:39.298773+00:00"
 }
