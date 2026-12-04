@@ -10234,16 +10234,16 @@
    "last_seen": 0.805,
    "league": "NCAAMB",
    "limit": 0.83,
-   "payout": null,
+   "payout": 0.0,
    "placed": "2026-12-03T05:10:48.844795+00:00",
-   "pnl": null,
+   "pnl": -26.56,
    "price": 0.83,
    "qty": 32,
    "reason": "Favorite, limit 0.83 (bid 0.82, ask 0.84), sportsbook 0.854",
-   "settled": null,
+   "settled": "2026-12-04T05:08:21.415398+00:00",
    "side": "yes",
    "start": "2026-12-04T02:30:00+00:00",
-   "status": "open",
+   "status": "lost",
    "strategy": "fav-maker",
    "team": "UC Santa Barbara",
    "ticker": "KXNCAAMBGAME-26DEC03UCSBCSB-UCSB"
@@ -15503,6 +15503,17 @@
    "markets": 814,
    "matched": 31,
    "t": "2026-12-04T03:55:35.702904+00:00"
+  },
+  {
+   "cash": 803.87,
+   "equity": 867.42,
+   "events": [
+    "lost KXNCAAMBGAME-26DEC03UCSBCSB-UCSB yes pnl -26.56",
+    "demo placed (retry 1) KXNCAAMBGAME-26DEC04BRADUNT-UNT yes x27 @ 79c"
+   ],
+   "markets": 794,
+   "matched": 37,
+   "t": "2026-12-04T05:08:21.415398+00:00"
   }
  ],
  "peak": 1020.2900000000001
