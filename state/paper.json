@@ -10417,7 +10417,7 @@
    "ticker": "KXNCAAFGAME-26DEC04NDSUUNM-UNM"
   },
   {
-   "close": null,
+   "close": 0.815,
    "cost": 15.58,
    "event": "KXNCAAFGAME-26DEC04JVSTLIB",
    "fair": 0.8326,
@@ -10442,24 +10442,24 @@
   },
   {
    "close": null,
-   "cost": 0.0,
+   "cost": 11.31,
    "event": "KXNCAAFGAME-26DEC04SDSUBSU",
    "fair": 0.8766,
    "fee": 0.0,
    "id": "202612040208-KXNCAAFGAME-26DEC04SDSUBSU-BSU-yes",
-   "last_seen": 0.87,
+   "last_seen": 0.865,
    "league": "CFB",
    "limit": 0.87,
    "payout": null,
    "placed": "2026-12-04T02:08:35.660655+00:00",
    "pnl": null,
-   "price": null,
+   "price": 0.87,
    "qty": 13,
    "reason": "Favorite, limit 0.87 (bid 0.87, ask 0.88), sportsbook 0.877",
    "settled": null,
    "side": "yes",
    "start": "2026-12-05T01:00:00+00:00",
-   "status": "pending",
+   "status": "open",
    "strategy": "fav-maker",
    "team": "Boise St.",
    "ticker": "KXNCAAFGAME-26DEC04SDSUBSU-BSU"
@@ -10627,7 +10627,7 @@
    "settled": null,
    "side": "yes",
    "start": "2026-12-04T23:00:00+00:00",
-   "status": "pending",
+   "status": "cancelled",
    "strategy": "fav-maker",
    "team": "Tennessee St.",
    "ticker": "KXNCAAMBGAME-26DEC04TNSTGRAM-TNST"
@@ -10775,9 +10775,33 @@
    "strategy": "no-longshot",
    "team": "Celta Vigo",
    "ticker": "KXLALIGAGAME-26DEC05BARRCC-RCC"
+  },
+  {
+   "close": null,
+   "cost": 0.0,
+   "event": "KXNCAAWBGAME-26DEC04YALEGONZ",
+   "fair": null,
+   "fee": 0.0,
+   "id": "202612042352-KXNCAAWBGAME-26DEC04YALEGONZ-YALE-no",
+   "last_seen": 0.9,
+   "league": "",
+   "limit": 0.9,
+   "payout": null,
+   "placed": "2026-12-04T23:52:30.198295+00:00",
+   "pnl": null,
+   "price": null,
+   "qty": 22,
+   "reason": "YES at 0.10: fading the longshot with a NO limit at 0.90",
+   "settled": null,
+   "side": "no",
+   "start": "2026-12-05T02:00:00+00:00",
+   "status": "pending",
+   "strategy": "no-longshot",
+   "team": "Yale",
+   "ticker": "KXNCAAWBGAME-26DEC04YALEGONZ-YALE"
   }
  ],
- "cash": 783.15,
+ "cash": 771.84,
  "log": [
   {
    "cash": 1000,
@@ -15889,6 +15913,18 @@
    "markets": 1018,
    "matched": 83,
    "t": "2026-12-04T22:52:10.512417+00:00"
+  },
+  {
+   "cash": 771.84,
+   "equity": 876.45,
+   "events": [
+    "filled KXNCAAFGAME-26DEC04SDSUBSU-BSU yes at 0.87",
+    "cancelled KXNCAAMBGAME-26DEC04TNSTGRAM-TNST yes (not filled before start)",
+    "new no-longshot KXNCAAWBGAME-26DEC04YALEGONZ-YALE no x22 @ 0.9"
+   ],
+   "markets": 1031,
+   "matched": 85,
+   "t": "2026-12-04T23:52:30.198295+00:00"
   }
  ],
  "peak": 1020.2900000000001
