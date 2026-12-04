@@ -10658,24 +10658,24 @@
   },
   {
    "close": null,
-   "cost": 0.0,
+   "cost": 19.4,
    "event": "KXNCAAMBGAME-26DEC05HOFLSU",
    "fair": null,
    "fee": 0.0,
    "id": "202612040758-KXNCAAMBGAME-26DEC05HOFLSU-HOF-no",
-   "last_seen": 0.97,
+   "last_seen": 0.965,
    "league": "NCAAMB",
    "limit": 0.97,
    "payout": null,
    "placed": "2026-12-04T07:58:25.401005+00:00",
    "pnl": null,
-   "price": null,
+   "price": 0.97,
    "qty": 20,
    "reason": "YES at 0.04: fading the longshot with a NO limit at 0.97",
    "settled": null,
    "side": "no",
    "start": "2026-12-05T19:00:00+00:00",
-   "status": "pending",
+   "status": "open",
    "strategy": "no-longshot",
    "team": "Hofstra",
    "ticker": "KXNCAAMBGAME-26DEC05HOFLSU-HOF"
@@ -10705,7 +10705,7 @@
    "ticker": "KXNCAAFGAME-26DEC05TEXUGA-UGA"
   }
  ],
- "cash": 839.54,
+ "cash": 820.14,
  "log": [
   {
    "cash": 1000,
@@ -15714,6 +15714,16 @@
    "markets": 764,
    "matched": 40,
    "t": "2026-12-04T11:29:39.298773+00:00"
+  },
+  {
+   "cash": 820.14,
+   "equity": 876.45,
+   "events": [
+    "filled KXNCAAMBGAME-26DEC05HOFLSU-HOF no at 0.97"
+   ],
+   "markets": 769,
+   "matched": 40,
+   "t": "2026-12-04T12:35:01.142952+00:00"
   }
  ],
  "peak": 1020.2900000000001
