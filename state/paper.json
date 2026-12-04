@@ -10466,24 +10466,24 @@
   },
   {
    "close": null,
-   "cost": 0.0,
+   "cost": 9.0,
    "event": "KXNBAGAME-26DEC04SASDAL",
    "fair": 0.7601,
    "fee": 0.0,
    "id": "202612040208-KXNBAGAME-26DEC04SASDAL-SAS-yes",
-   "last_seen": 0.75,
+   "last_seen": 0.745,
    "league": "NBA",
    "limit": 0.75,
    "payout": null,
    "placed": "2026-12-04T02:08:35.660655+00:00",
    "pnl": null,
-   "price": null,
+   "price": 0.75,
    "qty": 12,
    "reason": "Favorite, limit 0.75 (bid 0.75, ask 0.76), sportsbook 0.760",
    "settled": null,
    "side": "yes",
    "start": "2026-12-05T02:30:00+00:00",
-   "status": "pending",
+   "status": "open",
    "strategy": "fav-maker",
    "team": "San Antonio",
    "ticker": "KXNBAGAME-26DEC04SASDAL-SAS"
@@ -10729,7 +10729,7 @@
    "ticker": "KXNHLGAME-26DEC05TORCAR-CAR"
   }
  ],
- "cash": 811.89,
+ "cash": 802.89,
  "log": [
   {
    "cash": 1000,
@@ -15783,6 +15783,16 @@
    "markets": 777,
    "matched": 51,
    "t": "2026-12-04T16:58:35.475867+00:00"
+  },
+  {
+   "cash": 802.89,
+   "equity": 876.45,
+   "events": [
+    "filled KXNBAGAME-26DEC04SASDAL-SAS yes at 0.75"
+   ],
+   "markets": 799,
+   "matched": 52,
+   "t": "2026-12-04T17:56:32.208083+00:00"
   }
  ],
  "peak": 1020.2900000000001
