@@ -75676,7 +75676,7 @@
    "volume": 248
   },
   {
-   "close": null,
+   "close": 0.435,
    "cost": 1.92,
    "event": "KXNCAAWBGAME-26DEC04MARQXAV",
    "fair": null,
@@ -75701,7 +75701,7 @@
    "volume": 7765
   },
   {
-   "close": null,
+   "close": 0.565,
    "cost": 1.92,
    "event": "KXT20MATCH-26DEC040930SWDES",
    "fair": null,
@@ -75776,7 +75776,7 @@
    "volume": 170
   },
   {
-   "close": null,
+   "close": 0.145,
    "cost": 1.95,
    "event": "KXSAUDIPLGAME-26DEC04AASFAI",
    "fair": null,
@@ -75826,7 +75826,7 @@
    "volume": 9121
   },
   {
-   "close": null,
+   "close": 0.855,
    "cost": 1.7,
    "event": "KXVALORANTGAME-26DEC041000PCFICEF",
    "fair": null,
@@ -75907,7 +75907,7 @@
    "fair": null,
    "fee": 0.01,
    "id": "202612041351-KXNCAAWBGAME-26DEC04PROVSJU-SJU-yes",
-   "last_seen": 0.955,
+   "last_seen": 0.945,
    "league": "",
    "mid": 0.94,
    "payout": null,
@@ -75982,7 +75982,7 @@
    "fair": null,
    "fee": 0.09,
    "id": "202612041502-KXLIIGAGAME-26DEC041230KOOHIF-KOO-yes",
-   "last_seen": 0.28,
+   "last_seen": 0.295,
    "league": "",
    "mid": 0.28,
    "payout": null,
@@ -76024,9 +76024,34 @@
    "team": "Prairie View A&M",
    "ticker": "KXNCAAMBGAME-26DEC04JARVPV-PV",
    "volume": 5174
+  },
+  {
+   "close": null,
+   "cost": 2.0,
+   "event": "KXLIIGAGAME-26DEC041130KALVAA",
+   "fair": null,
+   "fee": 0.08,
+   "id": "202612041600-KXLIIGAGAME-26DEC041130KALVAA-KAL-yes",
+   "last_seen": 0.485,
+   "league": "",
+   "mid": 0.485,
+   "payout": null,
+   "placed": "2026-12-04T16:00:12.972285+00:00",
+   "pnl": null,
+   "price": 0.5,
+   "qty": 4,
+   "series": "KXLIIGAGAME",
+   "settled": null,
+   "side": "yes",
+   "spread": 0.03,
+   "start": "2026-12-04T16:30:00+00:00",
+   "status": "open",
+   "team": "KalPa Kuopio",
+   "ticker": "KXLIIGAGAME-26DEC041130KALVAA-KAL",
+   "volume": 230
   }
  ],
- "cash": 773.34,
+ "cash": 771.26,
  "seen_events": [
   "KXAHLGAME-26DEC012000CHIIOW",
   "KXAHLGAME-26DEC012000TEXMIL",
@@ -76210,6 +76235,7 @@
   "KXLIIGAGAME-26DEC021130LUKKOO",
   "KXLIIGAGAME-26DEC021130OULTAM",
   "KXLIIGAGAME-26DEC031130JYPTAP",
+  "KXLIIGAGAME-26DEC041130KALVAA",
   "KXLIIGAGAME-26DEC041230KOOHIF",
   "KXLIIGAGAME-26NOV131130JOKTPS",
   "KXLIIGAGAME-26NOV131130JYPKOO",
@@ -80030,5 +80056,5 @@
    "won": 12
   }
  },
- "updated": "2026-12-04T15:02:50.420246+00:00"
+ "updated": "2026-12-04T16:00:12.972285+00:00"
 }
