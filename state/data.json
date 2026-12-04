@@ -75757,7 +75757,7 @@
    "fair": null,
    "fee": 0.03,
    "id": "202612041129-KXVALORANTGAME-26DEC041100BARF9-BAR-yes",
-   "last_seen": 0.775,
+   "last_seen": 0.875,
    "league": "",
    "mid": 0.785,
    "payout": null,
@@ -75807,7 +75807,7 @@
    "fair": null,
    "fee": 0.08,
    "id": "202612041235-KXSAUDIPLGAME-26DEC04ALNQAD-QAD-yes",
-   "last_seen": 0.345,
+   "last_seen": 0.325,
    "league": "",
    "mid": 0.335,
    "payout": null,
@@ -75882,7 +75882,7 @@
    "fair": null,
    "fee": 0.12,
    "id": "202612041351-KXLIGUE1GAME-26DEC04TFCPSG-TFC-yes",
-   "last_seen": 0.135,
+   "last_seen": 0.125,
    "league": "",
    "mid": 0.135,
    "payout": null,
@@ -75907,7 +75907,7 @@
    "fair": null,
    "fee": 0.01,
    "id": "202612041351-KXNCAAWBGAME-26DEC04PROVSJU-SJU-yes",
-   "last_seen": 0.945,
+   "last_seen": 0.935,
    "league": "",
    "mid": 0.94,
    "payout": null,
@@ -75932,7 +75932,7 @@
    "fair": null,
    "fee": 0.11,
    "id": "202612041351-KXSERIEAGAME-26DEC04BFCROM-BFC-yes",
-   "last_seen": 0.195,
+   "last_seen": 0.185,
    "league": "",
    "mid": 0.195,
    "payout": null,
@@ -75982,7 +75982,7 @@
    "fair": null,
    "fee": 0.09,
    "id": "202612041502-KXLIIGAGAME-26DEC041230KOOHIF-KOO-yes",
-   "last_seen": 0.295,
+   "last_seen": 0.305,
    "league": "",
    "mid": 0.28,
    "payout": null,
@@ -76026,7 +76026,7 @@
    "volume": 5174
   },
   {
-   "close": null,
+   "close": 0.485,
    "cost": 2.0,
    "event": "KXLIIGAGAME-26DEC041130KALVAA",
    "fair": null,
@@ -76049,9 +76049,34 @@
    "team": "KalPa Kuopio",
    "ticker": "KXLIIGAGAME-26DEC041130KALVAA-KAL",
    "volume": 230
+  },
+  {
+   "close": null,
+   "cost": 1.9,
+   "event": "KXLIIGAGAME-26DEC041230OULLUK",
+   "fair": null,
+   "fee": 0.09,
+   "id": "202612041658-KXLIIGAGAME-26DEC041230OULLUK-OUL-yes",
+   "last_seen": 0.365,
+   "league": "",
+   "mid": 0.365,
+   "payout": null,
+   "placed": "2026-12-04T16:58:35.475867+00:00",
+   "pnl": null,
+   "price": 0.38,
+   "qty": 5,
+   "series": "KXLIIGAGAME",
+   "settled": null,
+   "side": "yes",
+   "spread": 0.03,
+   "start": "2026-12-04T17:30:00+00:00",
+   "status": "open",
+   "team": "Oulun Karpat",
+   "ticker": "KXLIIGAGAME-26DEC041230OULLUK-OUL",
+   "volume": 1190
   }
  ],
- "cash": 771.26,
+ "cash": 769.27,
  "seen_events": [
   "KXAHLGAME-26DEC012000CHIIOW",
   "KXAHLGAME-26DEC012000TEXMIL",
@@ -76237,6 +76262,7 @@
   "KXLIIGAGAME-26DEC031130JYPTAP",
   "KXLIIGAGAME-26DEC041130KALVAA",
   "KXLIIGAGAME-26DEC041230KOOHIF",
+  "KXLIIGAGAME-26DEC041230OULLUK",
   "KXLIIGAGAME-26NOV131130JOKTPS",
   "KXLIIGAGAME-26NOV131130JYPKOO",
   "KXLIIGAGAME-26NOV131130MIKHPK",
@@ -80056,5 +80082,5 @@
    "won": 12
   }
  },
- "updated": "2026-12-04T16:00:12.972285+00:00"
+ "updated": "2026-12-04T16:58:35.475867+00:00"
 }
