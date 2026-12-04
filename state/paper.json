@@ -10579,7 +10579,7 @@
    "settled": null,
    "side": "no",
    "start": "2026-12-04T19:00:00+00:00",
-   "status": "pending",
+   "status": "cancelled",
    "strategy": "no-longshot",
    "team": "Providence",
    "ticker": "KXNCAAWBGAME-26DEC04PROVSJU-PROV"
@@ -10727,6 +10727,30 @@
    "strategy": "fav-maker",
    "team": "Carolina",
    "ticker": "KXNHLGAME-26DEC05TORCAR-CAR"
+  },
+  {
+   "close": null,
+   "cost": 0.0,
+   "event": "KXNCAAFGAME-26DEC05INDUCLA",
+   "fair": 0.8538,
+   "fee": 0.0,
+   "id": "202612041900-KXNCAAFGAME-26DEC05INDUCLA-IND-yes",
+   "last_seen": 0.84,
+   "league": "CFB",
+   "limit": 0.84,
+   "payout": null,
+   "placed": "2026-12-04T19:00:19.757233+00:00",
+   "pnl": null,
+   "price": null,
+   "qty": 22,
+   "reason": "Favorite, limit 0.84 (bid 0.83, ask 0.85), sportsbook 0.854",
+   "settled": null,
+   "side": "yes",
+   "start": "2026-12-06T01:00:00+00:00",
+   "status": "pending",
+   "strategy": "fav-maker",
+   "team": "Indiana",
+   "ticker": "KXNCAAFGAME-26DEC05INDUCLA-IND"
   }
  ],
  "cash": 802.89,
@@ -15793,6 +15817,17 @@
    "markets": 799,
    "matched": 52,
    "t": "2026-12-04T17:56:32.208083+00:00"
+  },
+  {
+   "cash": 802.89,
+   "equity": 876.45,
+   "events": [
+    "cancelled KXNCAAWBGAME-26DEC04PROVSJU-PROV no (not filled before start)",
+    "new fav-maker KXNCAAFGAME-26DEC05INDUCLA-IND yes x22 @ 0.84"
+   ],
+   "markets": 929,
+   "matched": 52,
+   "t": "2026-12-04T19:00:19.757233+00:00"
   }
  ],
  "peak": 1020.2900000000001
