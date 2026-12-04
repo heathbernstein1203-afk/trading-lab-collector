@@ -10754,30 +10754,30 @@
   },
   {
    "close": null,
-   "cost": 0.0,
+   "cost": 19.74,
    "event": "KXLALIGAGAME-26DEC05BARRCC",
    "fair": null,
    "fee": 0.0,
    "id": "202612042007-KXLALIGAGAME-26DEC05BARRCC-RCC-no",
-   "last_seen": 0.94,
+   "last_seen": 0.935,
    "league": "",
    "limit": 0.94,
    "payout": null,
    "placed": "2026-12-04T20:07:04.694147+00:00",
    "pnl": null,
-   "price": null,
+   "price": 0.94,
    "qty": 21,
    "reason": "YES at 0.06: fading the longshot with a NO limit at 0.94",
    "settled": null,
    "side": "no",
    "start": "2026-12-05T20:00:00+00:00",
-   "status": "pending",
+   "status": "open",
    "strategy": "no-longshot",
    "team": "Celta Vigo",
    "ticker": "KXLALIGAGAME-26DEC05BARRCC-RCC"
   }
  ],
- "cash": 802.89,
+ "cash": 783.15,
  "log": [
   {
    "cash": 1000,
@@ -15863,6 +15863,16 @@
    "markets": 967,
    "matched": 52,
    "t": "2026-12-04T20:07:04.694147+00:00"
+  },
+  {
+   "cash": 783.15,
+   "equity": 876.45,
+   "events": [
+    "filled KXLALIGAGAME-26DEC05BARRCC-RCC no at 0.94"
+   ],
+   "markets": 978,
+   "matched": 52,
+   "t": "2026-12-04T20:54:41.842865+00:00"
   }
  ],
  "peak": 1020.2900000000001
