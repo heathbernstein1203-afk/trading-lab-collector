@@ -10450,16 +10450,16 @@
    "last_seen": 0.865,
    "league": "CFB",
    "limit": 0.87,
-   "payout": null,
+   "payout": 13.0,
    "placed": "2026-12-04T02:08:35.660655+00:00",
-   "pnl": null,
+   "pnl": 1.69,
    "price": 0.87,
    "qty": 13,
    "reason": "Favorite, limit 0.87 (bid 0.87, ask 0.88), sportsbook 0.877",
-   "settled": null,
+   "settled": "2026-12-05T04:58:24.828916+00:00",
    "side": "yes",
    "start": "2026-12-05T01:00:00+00:00",
-   "status": "open",
+   "status": "won",
    "strategy": "fav-maker",
    "team": "Boise St.",
    "ticker": "KXNCAAFGAME-26DEC04SDSUBSU-BSU"
@@ -10967,9 +10967,33 @@
    "strategy": "fav-maker",
    "team": "Marquette",
    "ticker": "KXNCAAMBGAME-26DEC05WISMARQ-MARQ"
+  },
+  {
+   "close": null,
+   "cost": 0.0,
+   "event": "KXNCAAMBGAME-26DEC05VTWVU",
+   "fair": 0.7644,
+   "fee": 0.0,
+   "id": "202612050458-KXNCAAMBGAME-26DEC05VTWVU-WVU-yes",
+   "last_seen": 0.75,
+   "league": "NCAAMB",
+   "limit": 0.75,
+   "payout": null,
+   "placed": "2026-12-05T04:58:24.828916+00:00",
+   "pnl": null,
+   "price": null,
+   "qty": 16,
+   "reason": "Favorite, limit 0.75 (bid 0.75, ask 0.76), sportsbook 0.764",
+   "settled": null,
+   "side": "yes",
+   "start": "2026-12-05T21:30:00+00:00",
+   "status": "pending",
+   "strategy": "fav-maker",
+   "team": "West Virginia",
+   "ticker": "KXNCAAMBGAME-26DEC05VTWVU-WVU"
   }
  ],
- "cash": 779.04,
+ "cash": 792.04,
  "log": [
   {
    "cash": 1000,
@@ -16141,6 +16165,17 @@
    "markets": 991,
    "matched": 132,
    "t": "2026-12-05T03:57:59.929641+00:00"
+  },
+  {
+   "cash": 792.04,
+   "equity": 868.23,
+   "events": [
+    "won KXNCAAFGAME-26DEC04SDSUBSU-BSU yes pnl 1.69",
+    "new fav-maker KXNCAAMBGAME-26DEC05VTWVU-WVU yes x16 @ 0.75"
+   ],
+   "markets": 985,
+   "matched": 143,
+   "t": "2026-12-05T04:58:24.828916+00:00"
   }
  ],
  "peak": 1020.2900000000001
