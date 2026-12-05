@@ -10441,7 +10441,7 @@
    "ticker": "KXNCAAFGAME-26DEC04JVSTLIB-LIB"
   },
   {
-   "close": null,
+   "close": 0.865,
    "cost": 11.31,
    "event": "KXNCAAFGAME-26DEC04SDSUBSU",
    "fair": 0.8766,
@@ -10507,7 +10507,7 @@
    "settled": null,
    "side": "yes",
    "start": "2026-12-05T01:00:00+00:00",
-   "status": "pending",
+   "status": "cancelled",
    "strategy": "fav-maker",
    "team": "St. Louis",
    "ticker": "KXNHLGAME-26DEC04CHISTL-STL"
@@ -10531,13 +10531,13 @@
    "settled": null,
    "side": "no",
    "start": "2026-12-05T00:00:00+00:00",
-   "status": "pending",
+   "status": "cancelled",
    "strategy": "no-longshot",
    "team": "Wagner",
    "ticker": "KXNCAAMBGAME-26DEC04WAGHP-WAG"
   },
   {
-   "close": null,
+   "close": 0.775,
    "cost": 21.33,
    "event": "KXNCAAMBGAME-26DEC04BRADUNT",
    "fair": 0.8104,
@@ -10799,6 +10799,30 @@
    "strategy": "no-longshot",
    "team": "Yale",
    "ticker": "KXNCAAWBGAME-26DEC04YALEGONZ-YALE"
+  },
+  {
+   "close": null,
+   "cost": 0.0,
+   "event": "KXNCAAMBGAME-26DEC04FAMUNORF",
+   "fair": 0.7568,
+   "fee": 0.0,
+   "id": "202612050115-KXNCAAMBGAME-26DEC04FAMUNORF-NORF-yes",
+   "last_seen": 0.73,
+   "league": "NCAAMB",
+   "limit": 0.73,
+   "payout": null,
+   "placed": "2026-12-05T01:15:51.674864+00:00",
+   "pnl": null,
+   "price": null,
+   "qty": 29,
+   "reason": "Favorite, limit 0.73 (bid 0.73, ask 0.74), sportsbook 0.757",
+   "settled": null,
+   "side": "yes",
+   "start": "2026-12-05T01:30:00+00:00",
+   "status": "pending",
+   "strategy": "fav-maker",
+   "team": "Norfolk St.",
+   "ticker": "KXNCAAMBGAME-26DEC04FAMUNORF-NORF"
   }
  ],
  "cash": 771.84,
@@ -15925,6 +15949,19 @@
    "markets": 1031,
    "matched": 85,
    "t": "2026-12-04T23:52:30.198295+00:00"
+  },
+  {
+   "cash": 771.84,
+   "equity": 876.45,
+   "events": [
+    "cancelled KXNHLGAME-26DEC04CHISTL-STL yes (not filled before start)",
+    "cancelled KXNCAAMBGAME-26DEC04WAGHP-WAG no (not filled before start)",
+    "new fav-maker KXNCAAMBGAME-26DEC04FAMUNORF-NORF yes x29 @ 0.73",
+    "demo placed KXNCAAMBGAME-26DEC04FAMUNORF-NORF yes x29 @ 73c"
+   ],
+   "markets": 1057,
+   "matched": 83,
+   "t": "2026-12-05T01:15:51.674864+00:00"
   }
  ],
  "peak": 1020.2900000000001
