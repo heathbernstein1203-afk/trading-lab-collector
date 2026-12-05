@@ -10922,24 +10922,24 @@
   },
   {
    "close": null,
-   "cost": 0.0,
+   "cost": 19.74,
    "event": "KXNCAAMBGAME-26DEC05NMSUUNM",
    "fair": 0.9632,
    "fee": 0.0,
    "id": "202612050357-KXNCAAMBGAME-26DEC05NMSUUNM-NMSU-no",
-   "last_seen": 0.94,
+   "last_seen": 0.935,
    "league": "NCAAMB",
    "limit": 0.94,
    "payout": null,
    "placed": "2026-12-05T03:57:59.929641+00:00",
    "pnl": null,
-   "price": null,
+   "price": 0.94,
    "qty": 21,
    "reason": "YES at 0.06: fading the longshot with a NO limit at 0.94",
    "settled": null,
    "side": "no",
    "start": "2026-12-05T19:15:00+00:00",
-   "status": "pending",
+   "status": "open",
    "strategy": "no-longshot",
    "team": "New Mexico St.",
    "ticker": "KXNCAAMBGAME-26DEC05NMSUUNM-NMSU"
@@ -11041,7 +11041,7 @@
    "ticker": "KXNCAAMBGAME-26DEC05HAMPHOW-HOW"
   }
  ],
- "cash": 801.91,
+ "cash": 782.17,
  "log": [
   {
    "cash": 1000,
@@ -16237,6 +16237,16 @@
    "markets": 975,
    "matched": 143,
    "t": "2026-12-05T05:57:11.459410+00:00"
+  },
+  {
+   "cash": 782.17,
+   "equity": 871.23,
+   "events": [
+    "filled KXNCAAMBGAME-26DEC05NMSUUNM-NMSU no at 0.94"
+   ],
+   "markets": 971,
+   "matched": 145,
+   "t": "2026-12-05T07:04:04.389316+00:00"
   }
  ],
  "peak": 1020.2900000000001
