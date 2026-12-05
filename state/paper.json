@@ -11039,6 +11039,30 @@
    "strategy": "fav-maker",
    "team": "Howard",
    "ticker": "KXNCAAMBGAME-26DEC05HAMPHOW-HOW"
+  },
+  {
+   "close": null,
+   "cost": 0.0,
+   "event": "KXNCAAMBGAME-26DEC05IDHOPRST",
+   "fair": 0.7131,
+   "fee": 0.0,
+   "id": "202612051341-KXNCAAMBGAME-26DEC05IDHOPRST-PRST-yes",
+   "last_seen": 0.71,
+   "league": "NCAAMB",
+   "limit": 0.71,
+   "payout": null,
+   "placed": "2026-12-05T13:41:34.294634+00:00",
+   "pnl": null,
+   "price": null,
+   "qty": 3,
+   "reason": "Favorite, limit 0.71 (bid 0.71, ask 0.72), sportsbook 0.713",
+   "settled": null,
+   "side": "yes",
+   "start": "2026-12-05T22:00:00+00:00",
+   "status": "pending",
+   "strategy": "fav-maker",
+   "team": "Portland St.",
+   "ticker": "KXNCAAMBGAME-26DEC05IDHOPRST-PRST"
   }
  ],
  "cash": 780.71,
@@ -16289,6 +16313,16 @@
    "markets": 963,
    "matched": 147,
    "t": "2026-12-05T12:25:58.000237+00:00"
+  },
+  {
+   "cash": 780.71,
+   "equity": 871.23,
+   "events": [
+    "new fav-maker KXNCAAMBGAME-26DEC05IDHOPRST-PRST yes x3 @ 0.71"
+   ],
+   "markets": 968,
+   "matched": 147,
+   "t": "2026-12-05T13:41:34.294634+00:00"
   }
  ],
  "peak": 1020.2900000000001
