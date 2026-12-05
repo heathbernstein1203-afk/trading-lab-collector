@@ -10706,24 +10706,24 @@
   },
   {
    "close": null,
-   "cost": 0.0,
+   "cost": 1.46,
    "event": "KXNHLGAME-26DEC05TORCAR",
    "fair": 0.7323,
    "fee": 0.0,
    "id": "202612041658-KXNHLGAME-26DEC05TORCAR-CAR-yes",
-   "last_seen": 0.73,
+   "last_seen": 0.715,
    "league": "NHL",
    "limit": 0.73,
    "payout": null,
    "placed": "2026-12-04T16:58:35.475867+00:00",
    "pnl": null,
-   "price": null,
+   "price": 0.73,
    "qty": 2,
    "reason": "Favorite, limit 0.73 (bid 0.72, ask 0.74), sportsbook 0.732",
    "settled": null,
    "side": "yes",
    "start": "2026-12-06T00:00:00+00:00",
-   "status": "pending",
+   "status": "open",
    "strategy": "fav-maker",
    "team": "Carolina",
    "ticker": "KXNHLGAME-26DEC05TORCAR-CAR"
@@ -11041,7 +11041,7 @@
    "ticker": "KXNCAAMBGAME-26DEC05HAMPHOW-HOW"
   }
  ],
- "cash": 782.17,
+ "cash": 780.71,
  "log": [
   {
    "cash": 1000,
@@ -16263,6 +16263,16 @@
    "markets": 969,
    "matched": 145,
    "t": "2026-12-05T09:26:31.547437+00:00"
+  },
+  {
+   "cash": 780.71,
+   "equity": 871.23,
+   "events": [
+    "filled KXNHLGAME-26DEC05TORCAR-CAR yes at 0.73"
+   ],
+   "markets": 967,
+   "matched": 147,
+   "t": "2026-12-05T10:28:13.668395+00:00"
   }
  ],
  "peak": 1020.2900000000001
