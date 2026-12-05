@@ -77407,7 +77407,7 @@
    "fair": null,
    "fee": 0.02,
    "id": "202612050241-KXT20MATCH-26DEC050230THANEPA-NEPA-yes",
-   "last_seen": 0.91,
+   "last_seen": 0.8,
    "league": "",
    "mid": 0.885,
    "payout": null,
@@ -77432,7 +77432,7 @@
    "fair": null,
    "fee": 0.09,
    "id": "202612050357-KXVALORANTGAME-26DEC050300NOTVAR-NOT-yes",
-   "last_seen": 0.295,
+   "last_seen": 0.2,
    "league": "",
    "mid": 0.29,
    "payout": null,
@@ -77457,7 +77457,7 @@
    "fair": null,
    "fee": 0.06,
    "id": "202612050458-KXT20MATCH-26DEC050300ETILGI-ETI-yes",
-   "last_seen": 0.515,
+   "last_seen": 0.525,
    "league": "",
    "mid": 0.54,
    "payout": null,
@@ -77476,7 +77476,7 @@
    "volume": 1409
   },
   {
-   "close": null,
+   "close": 0.49,
    "cost": 1.62,
    "event": "KXVALORANTGAME-26DEC050200MRGRC",
    "fair": null,
@@ -77551,7 +77551,7 @@
    "volume": 6383
   },
   {
-   "close": null,
+   "close": 0.78,
    "cost": 1.58,
    "event": "KXVALORANTGAME-26DEC050200FNCDRG",
    "fair": null,
@@ -77574,9 +77574,59 @@
    "team": "Fnatic",
    "ticker": "KXVALORANTGAME-26DEC050200FNCDRG-FNC",
    "volume": 1968
+  },
+  {
+   "close": null,
+   "cost": 1.8,
+   "event": "KXSAUDIPLGAME-26DEC05FAYFAT",
+   "fair": null,
+   "fee": 0.09,
+   "id": "202612050819-KXSAUDIPLGAME-26DEC05FAYFAT-FAT-yes",
+   "last_seen": 0.355,
+   "league": "",
+   "mid": 0.355,
+   "payout": null,
+   "placed": "2026-12-05T08:19:56.317779+00:00",
+   "pnl": null,
+   "price": 0.36,
+   "qty": 5,
+   "series": "KXSAUDIPLGAME",
+   "settled": null,
+   "side": "yes",
+   "spread": 0.01,
+   "start": "2026-12-05T12:15:00+00:00",
+   "status": "open",
+   "team": "Al-Fateh",
+   "ticker": "KXSAUDIPLGAME-26DEC05FAYFAT-FAT",
+   "volume": 642
+  },
+  {
+   "close": null,
+   "cost": 1.36,
+   "event": "KXSERIEAGAME-26DEC05MONCOM",
+   "fair": null,
+   "fee": 0.04,
+   "id": "202612050819-KXSERIEAGAME-26DEC05MONCOM-COM-yes",
+   "last_seen": 0.675,
+   "league": "",
+   "mid": 0.675,
+   "payout": null,
+   "placed": "2026-12-05T08:19:56.317779+00:00",
+   "pnl": null,
+   "price": 0.68,
+   "qty": 2,
+   "series": "KXSERIEAGAME",
+   "settled": null,
+   "side": "yes",
+   "spread": 0.01,
+   "start": "2026-12-05T14:00:00+00:00",
+   "status": "open",
+   "team": "Como",
+   "ticker": "KXSERIEAGAME-26DEC05MONCOM-COM",
+   "volume": 67153
   }
  ],
- "cash": 760.26,
+ "cash": 756.97,
  "seen_events": [
   "KXAHLGAME-26DEC012000CHIIOW",
   "KXAHLGAME-26DEC012000TEXMIL",
@@ -80207,6 +80257,7 @@
   "KXSAUDIPLGAME-26DEC04ALNQAD",
   "KXSAUDIPLGAME-26DEC04KHAITJ",
   "KXSAUDIPLGAME-26DEC04NEOAKH",
+  "KXSAUDIPLGAME-26DEC05FAYFAT",
   "KXSAUDIPLGAME-26NOV20AASALN",
   "KXSAUDIPLGAME-26NOV26FAIDIR",
   "KXSAUDIPLGAME-26NOV26FATRIY",
@@ -80215,6 +80266,7 @@
   "KXSAUDIPLGAME-26NOV28HAZALN",
   "KXSAUDIPLGAME-26NOV28ITTHIL",
   "KXSERIEAGAME-26DEC04BFCROM",
+  "KXSERIEAGAME-26DEC05MONCOM",
   "KXSERIEAGAME-26NOV21COMCAG",
   "KXSERIEAGAME-26NOV21LAZLEC",
   "KXSERIEAGAME-26NOV21NAPTOR",
@@ -81650,5 +81702,5 @@
    "won": 12
   }
  },
- "updated": "2026-12-05T07:04:04.389316+00:00"
+ "updated": "2026-12-05T08:19:56.317779+00:00"
 }
