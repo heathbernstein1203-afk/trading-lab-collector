@@ -10687,7 +10687,7 @@
    "fair": 0.7598,
    "fee": 0.0,
    "id": "202612040904-KXNCAAFGAME-26DEC05TEXUGA-UGA-yes",
-   "last_seen": 0.745,
+   "last_seen": 0.735,
    "league": "CFB",
    "limit": 0.75,
    "payout": null,
@@ -10753,7 +10753,7 @@
    "ticker": "KXNCAAFGAME-26DEC05INDUCLA-IND"
   },
   {
-   "close": null,
+   "close": 0.935,
    "cost": 19.74,
    "event": "KXLALIGAGAME-26DEC05BARRCC",
    "fair": null,
@@ -10825,7 +10825,7 @@
    "ticker": "KXNCAAMBGAME-26DEC04FAMUNORF-NORF"
   },
   {
-   "close": null,
+   "close": 0.905,
    "cost": 19.8,
    "event": "KXNCAAFGAME-26DEC05HARVMTST",
    "fair": null,
@@ -10906,16 +10906,16 @@
    "last_seen": 0.775,
    "league": "NCAAMB",
    "limit": 0.79,
-   "payout": null,
+   "payout": 20.0,
    "placed": "2026-12-05T02:41:37.291225+00:00",
-   "pnl": null,
+   "pnl": 4.2,
    "price": 0.79,
    "qty": 20,
    "reason": "Favorite, limit 0.79 (bid 0.78, ask 0.81), sportsbook 0.805",
-   "settled": null,
+   "settled": "2026-12-05T20:47:48.270423+00:00",
    "side": "yes",
    "start": "2026-12-05T18:00:00+00:00",
-   "status": "open",
+   "status": "won",
    "strategy": "fav-maker",
    "team": "Queens University",
    "ticker": "KXNCAAMBGAME-26DEC05QUCWEBB-QUC"
@@ -11183,9 +11183,57 @@
    "strategy": "fav-maker",
    "team": "San Diego St.",
    "ticker": "KXNCAAMBGAME-26DEC05UNLVSDSU-SDSU"
+  },
+  {
+   "close": null,
+   "cost": 0.0,
+   "event": "KXNBAGAME-26DEC06PHXHOU",
+   "fair": 0.7896,
+   "fee": 0.0,
+   "id": "202612052047-KXNBAGAME-26DEC06PHXHOU-HOU-yes",
+   "last_seen": 0.78,
+   "league": "NBA",
+   "limit": 0.78,
+   "payout": null,
+   "placed": "2026-12-05T20:47:48.270423+00:00",
+   "pnl": null,
+   "price": null,
+   "qty": 12,
+   "reason": "Favorite, limit 0.78 (bid 0.78, ask 0.79), sportsbook 0.790",
+   "settled": null,
+   "side": "yes",
+   "start": "2026-12-06T20:30:00+00:00",
+   "status": "pending",
+   "strategy": "fav-maker",
+   "team": "Houston",
+   "ticker": "KXNBAGAME-26DEC06PHXHOU-HOU"
+  },
+  {
+   "close": null,
+   "cost": 0.0,
+   "event": "KXNCAAMBGAME-26DEC05SCUGC",
+   "fair": 0.7488,
+   "fee": 0.0,
+   "id": "202612052047-KXNCAAMBGAME-26DEC05SCUGC-GC-yes",
+   "last_seen": 0.74,
+   "league": "NCAAMB",
+   "limit": 0.74,
+   "payout": null,
+   "placed": "2026-12-05T20:47:48.270423+00:00",
+   "pnl": null,
+   "price": null,
+   "qty": 10,
+   "reason": "Favorite, limit 0.74 (bid 0.74, ask 0.75), sportsbook 0.749",
+   "settled": null,
+   "side": "yes",
+   "start": "2026-12-06T01:00:00+00:00",
+   "status": "pending",
+   "strategy": "fav-maker",
+   "team": "Grand Canyon",
+   "ticker": "KXNCAAMBGAME-26DEC05SCUGC-GC"
   }
  ],
- "cash": 764.91,
+ "cash": 784.91,
  "log": [
   {
    "cash": 1000,
@@ -16505,6 +16553,18 @@
    "markets": 866,
    "matched": 103,
    "t": "2026-12-05T19:52:45.299008+00:00"
+  },
+  {
+   "cash": 784.91,
+   "equity": 875.43,
+   "events": [
+    "won KXNCAAMBGAME-26DEC05QUCWEBB-QUC yes pnl 4.2",
+    "new fav-maker KXNBAGAME-26DEC06PHXHOU-HOU yes x12 @ 0.78",
+    "new fav-maker KXNCAAMBGAME-26DEC05SCUGC-GC yes x10 @ 0.74"
+   ],
+   "markets": 831,
+   "matched": 93,
+   "t": "2026-12-05T20:47:48.270423+00:00"
   }
  ],
  "peak": 1020.2900000000001
