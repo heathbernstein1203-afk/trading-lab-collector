@@ -10711,7 +10711,7 @@
    "fair": 0.7323,
    "fee": 0.0,
    "id": "202612041658-KXNHLGAME-26DEC05TORCAR-CAR-yes",
-   "last_seen": 0.705,
+   "last_seen": 0.695,
    "league": "NHL",
    "limit": 0.73,
    "payout": null,
@@ -10891,7 +10891,7 @@
    "settled": null,
    "side": "yes",
    "start": "2026-12-05T17:00:00+00:00",
-   "status": "pending",
+   "status": "cancelled",
    "strategy": "fav-maker",
    "team": "Toledo",
    "ticker": "KXNCAAFGAME-26DEC05TOLBUFF-TOL"
@@ -11011,7 +11011,7 @@
    "settled": null,
    "side": "yes",
    "start": "2026-12-05T17:30:00+00:00",
-   "status": "pending",
+   "status": "cancelled",
    "strategy": "fav-maker",
    "team": "St. Bonaventure",
    "ticker": "KXNCAAMBGAME-26DEC05FAUSBON-SBON"
@@ -11063,6 +11063,30 @@
    "strategy": "fav-maker",
    "team": "Portland St.",
    "ticker": "KXNCAAMBGAME-26DEC05IDHOPRST-PRST"
+  },
+  {
+   "close": null,
+   "cost": 0.0,
+   "event": "KXNFLGAME-26DEC06SFNYG",
+   "fair": 0.7384,
+   "fee": 0.0,
+   "id": "202612051744-KXNFLGAME-26DEC06SFNYG-SF-yes",
+   "last_seen": 0.72,
+   "league": "NFL",
+   "limit": 0.72,
+   "payout": null,
+   "placed": "2026-12-05T17:44:48.790490+00:00",
+   "pnl": null,
+   "price": null,
+   "qty": 19,
+   "reason": "Favorite, limit 0.72 (bid 0.72, ask 0.73), sportsbook 0.738",
+   "settled": null,
+   "side": "yes",
+   "start": "2026-12-06T18:00:00+00:00",
+   "status": "pending",
+   "strategy": "fav-maker",
+   "team": "San Francisco",
+   "ticker": "KXNFLGAME-26DEC06SFNYG-SF"
   }
  ],
  "cash": 764.91,
@@ -16349,6 +16373,18 @@
    "markets": 932,
    "matched": 152,
    "t": "2026-12-05T16:47:25.863344+00:00"
+  },
+  {
+   "cash": 764.91,
+   "equity": 871.23,
+   "events": [
+    "cancelled KXNCAAFGAME-26DEC05TOLBUFF-TOL yes (not filled before start)",
+    "cancelled KXNCAAMBGAME-26DEC05FAUSBON-SBON yes (not filled before start)",
+    "new fav-maker KXNFLGAME-26DEC06SFNYG-SF yes x19 @ 0.72"
+   ],
+   "markets": 911,
+   "matched": 144,
+   "t": "2026-12-05T17:44:48.790490+00:00"
   }
  ],
  "peak": 1020.2900000000001
