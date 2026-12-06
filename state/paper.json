@@ -11185,7 +11185,7 @@
    "ticker": "KXNCAAMBGAME-26DEC05UNLVSDSU-SDSU"
   },
   {
-   "close": null,
+   "close": 0.775,
    "cost": 9.36,
    "event": "KXNBAGAME-26DEC06PHXHOU",
    "fair": 0.7896,
@@ -11311,7 +11311,7 @@
    "fair": 0.815,
    "fee": 0.0,
    "id": "202612052144-KXNBAGAME-26DEC06WASNYK-NYK-yes",
-   "last_seen": 0.8,
+   "last_seen": 0.785,
    "league": "NBA",
    "limit": 0.81,
    "payout": null,
@@ -11425,7 +11425,7 @@
    "ticker": "KXNCAAMBGAME-26DEC05CPUCSB-UCSB"
   },
   {
-   "close": null,
+   "close": 0.715,
    "cost": 2.16,
    "event": "KXNCAAMBGAME-26DEC06BUTUNC",
    "fair": 0.7234,
@@ -11641,7 +11641,7 @@
    "ticker": "KXNCAAMBGAME-26DEC06MIZZKU-KU"
   },
   {
-   "close": null,
+   "close": 0.835,
    "cost": 11.76,
    "event": "KXNCAAMBGAME-26DEC06UALRARST",
    "fair": 0.849,
@@ -11810,24 +11810,24 @@
   },
   {
    "close": null,
-   "cost": 0.0,
+   "cost": 19.4,
    "event": "KXNCAAMBGAME-26DEC06MVSUUNT",
    "fair": 0.9838,
    "fee": 0.0,
    "id": "202612061951-KXNCAAMBGAME-26DEC06MVSUUNT-MVSU-no",
-   "last_seen": 0.97,
+   "last_seen": 0.965,
    "league": "NCAAMB",
    "limit": 0.97,
    "payout": null,
    "placed": "2026-12-06T19:51:33.457234+00:00",
    "pnl": null,
-   "price": null,
+   "price": 0.97,
    "qty": 20,
    "reason": "YES at 0.03: fading the longshot with a NO limit at 0.97",
    "settled": null,
    "side": "no",
    "start": "2026-12-06T21:00:00+00:00",
-   "status": "pending",
+   "status": "open",
    "strategy": "no-longshot",
    "team": "Mississippi Valley St.",
    "ticker": "KXNCAAMBGAME-26DEC06MVSUUNT-MVSU"
@@ -11881,7 +11881,7 @@
    "ticker": "KXNCAAMBGAME-26DEC06LONGJMU-JMU"
   }
  ],
- "cash": 817.77,
+ "cash": 798.37,
  "log": [
   {
    "cash": 1000,
@@ -17484,6 +17484,16 @@
    "markets": 439,
    "matched": 37,
    "t": "2026-12-06T19:51:33.457234+00:00"
+  },
+  {
+   "cash": 798.37,
+   "equity": 874.93,
+   "events": [
+    "filled KXNCAAMBGAME-26DEC06MVSUUNT-MVSU no at 0.97"
+   ],
+   "markets": 422,
+   "matched": 32,
+   "t": "2026-12-06T20:47:10.887801+00:00"
   }
  ],
  "peak": 1020.2900000000001
