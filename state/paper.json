@@ -11114,24 +11114,24 @@
   },
   {
    "close": null,
-   "cost": 0.0,
+   "cost": 2.96,
    "event": "KXNFLGAME-26DEC06DETATL",
    "fair": 0.7441,
    "fee": 0.0,
    "id": "202612051952-KXNFLGAME-26DEC06DETATL-DET-yes",
-   "last_seen": 0.74,
+   "last_seen": 0.735,
    "league": "NFL",
    "limit": 0.74,
    "payout": null,
    "placed": "2026-12-05T19:52:45.299008+00:00",
    "pnl": null,
-   "price": null,
+   "price": 0.74,
    "qty": 4,
    "reason": "Favorite, limit 0.74 (bid 0.74, ask 0.75), sportsbook 0.744",
    "settled": null,
    "side": "yes",
    "start": "2026-12-06T18:00:00+00:00",
-   "status": "pending",
+   "status": "open",
    "strategy": "fav-maker",
    "team": "Detroit",
    "ticker": "KXNFLGAME-26DEC06DETATL-DET"
@@ -11311,7 +11311,7 @@
    "fair": 0.815,
    "fee": 0.0,
    "id": "202612052144-KXNBAGAME-26DEC06WASNYK-NYK-yes",
-   "last_seen": 0.805,
+   "last_seen": 0.795,
    "league": "NBA",
    "limit": 0.81,
    "payout": null,
@@ -11689,7 +11689,7 @@
    "ticker": "KXNFLGAME-26DEC06GBNO-GB"
   }
  ],
- "cash": 857.91,
+ "cash": 854.95,
  "log": [
   {
    "cash": 1000,
@@ -17197,6 +17197,16 @@
    "markets": 501,
    "matched": 57,
    "t": "2026-12-06T11:45:51.517350+00:00"
+  },
+  {
+   "cash": 854.95,
+   "equity": 888.99,
+   "events": [
+    "filled KXNFLGAME-26DEC06DETATL-DET yes at 0.74"
+   ],
+   "markets": 499,
+   "matched": 57,
+   "t": "2026-12-06T12:54:08.217460+00:00"
   }
  ],
  "peak": 1020.2900000000001
