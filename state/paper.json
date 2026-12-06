@@ -11311,7 +11311,7 @@
    "fair": 0.815,
    "fee": 0.0,
    "id": "202612052144-KXNBAGAME-26DEC06WASNYK-NYK-yes",
-   "last_seen": 0.8,
+   "last_seen": 0.805,
    "league": "NBA",
    "limit": 0.81,
    "payout": null,
@@ -11498,24 +11498,24 @@
   },
   {
    "close": null,
-   "cost": 0.0,
+   "cost": 5.6,
    "event": "KXNCAAMBGAME-26DEC06VANCAL",
    "fair": 0.8055,
    "fee": 0.0,
    "id": "202612052341-KXNCAAMBGAME-26DEC06VANCAL-VAN-yes",
-   "last_seen": 0.8,
+   "last_seen": 0.795,
    "league": "NCAAMB",
    "limit": 0.8,
    "payout": null,
    "placed": "2026-12-05T23:41:05.298635+00:00",
    "pnl": null,
-   "price": null,
+   "price": 0.8,
    "qty": 7,
    "reason": "Favorite, limit 0.80 (bid 0.79, ask 0.81), sportsbook 0.805",
    "settled": null,
    "side": "yes",
    "start": "2026-12-07T01:00:00+00:00",
-   "status": "pending",
+   "status": "open",
    "strategy": "fav-maker",
    "team": "Vanderbilt",
    "ticker": "KXNCAAMBGAME-26DEC06VANCAL-VAN"
@@ -11689,7 +11689,7 @@
    "ticker": "KXNFLGAME-26DEC06GBNO-GB"
   }
  ],
- "cash": 854.95,
+ "cash": 849.35,
  "log": [
   {
    "cash": 1000,
@@ -17223,6 +17223,16 @@
    "markets": 488,
    "matched": 58,
    "t": "2026-12-06T14:47:08.570076+00:00"
+  },
+  {
+   "cash": 849.35,
+   "equity": 888.99,
+   "events": [
+    "filled KXNCAAMBGAME-26DEC06VANCAL-VAN yes at 0.8"
+   ],
+   "markets": 485,
+   "matched": 58,
+   "t": "2026-12-06T15:43:30.521048+00:00"
   }
  ],
  "peak": 1020.2900000000001
