@@ -25,8 +25,8 @@
   "2026-12-05": 99.49,
   "2026-12-06": 0.0
  },
- "last_balance": 2569.6,
- "last_check": "2026-12-06T00:59:51.263452+00:00",
+ "last_balance": 2589.6,
+ "last_check": "2026-12-06T02:12:28.880905+00:00",
  "orders": [
   {
    "bet": "202611131951-KXNCAAFGAME-26NOV14STANVT-VT-yes",
@@ -1480,7 +1480,80 @@
    "resp": "01a2445a-ff40-719a-b254-3570d5d1cf0b",
    "retry": 0,
    "t": "2026-12-05T03:57:59.929641+00:00"
+  },
+  {
+   "bet": "202612060212-KXNCAAMBGAME-26DEC06LMCCLEM-LMC-no",
+   "ok": false,
+   "price": 0.98,
+   "qty": 20,
+   "resp": "{\"error\":{\"code\":\"Trading_is_not_currently_allowed_in_Washington_on_markets_in_Sports,_Elections,_Politics,_Culture,_Tech_and_Science,_and_Mentions.\",\"message\":\"Trading is not currently allowed in Washington on markets in Sports, Elections, Politics, Culture, Tech and Science, and Mentions.\"}}",
+   "retry": 0,
+   "t": "2026-12-06T02:12:28.880905+00:00"
+  },
+  {
+   "bet": "202612060212-KXNCAAMBGAME-26DEC06MDOSU-OSU-yes",
+   "ok": false,
+   "price": 0.74,
+   "qty": 19,
+   "resp": "{\"error\":{\"code\":\"Trading_is_not_currently_allowed_in_Washington_on_markets_in_Sports,_Elections,_Politics,_Culture,_Tech_and_Science,_and_Mentions.\",\"message\":\"Trading is not currently allowed in Washington on markets in Sports, Elections, Politics, Culture, Tech and Science, and Mentions.\"}}",
+   "retry": 0,
+   "t": "2026-12-06T02:12:28.880905+00:00"
   }
  ],
- "retry": []
+ "retry": [
+  {
+   "bet": {
+    "close": null,
+    "cost": 0.0,
+    "event": "KXNCAAMBGAME-26DEC06LMCCLEM",
+    "fair": null,
+    "fee": 0.0,
+    "id": "202612060212-KXNCAAMBGAME-26DEC06LMCCLEM-LMC-no",
+    "last_seen": 0.98,
+    "league": "NCAAMB",
+    "limit": 0.98,
+    "payout": null,
+    "placed": "2026-12-06T02:12:28.880905+00:00",
+    "pnl": null,
+    "price": null,
+    "qty": 20,
+    "reason": "YES at 0.03: fading the longshot with a NO limit at 0.98",
+    "settled": null,
+    "side": "no",
+    "start": "2026-12-06T18:00:00+00:00",
+    "status": "pending",
+    "strategy": "no-longshot",
+    "team": "Le Moyne",
+    "ticker": "KXNCAAMBGAME-26DEC06LMCCLEM-LMC"
+   },
+   "tries": 0
+  },
+  {
+   "bet": {
+    "close": null,
+    "cost": 0.0,
+    "event": "KXNCAAMBGAME-26DEC06MDOSU",
+    "fair": 0.7568,
+    "fee": 0.0,
+    "id": "202612060212-KXNCAAMBGAME-26DEC06MDOSU-OSU-yes",
+    "last_seen": 0.74,
+    "league": "NCAAMB",
+    "limit": 0.74,
+    "payout": null,
+    "placed": "2026-12-06T02:12:28.880905+00:00",
+    "pnl": null,
+    "price": null,
+    "qty": 19,
+    "reason": "Favorite, limit 0.74 (bid 0.74, ask 0.75), sportsbook 0.757",
+    "settled": null,
+    "side": "yes",
+    "start": "2026-12-06T17:00:00+00:00",
+    "status": "pending",
+    "strategy": "fav-maker",
+    "team": "Ohio St.",
+    "ticker": "KXNCAAMBGAME-26DEC06MDOSU-OSU"
+   },
+   "tries": 0
+  }
+ ]
 }
