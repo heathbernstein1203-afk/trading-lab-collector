@@ -11311,7 +11311,7 @@
    "fair": 0.815,
    "fee": 0.0,
    "id": "202612052144-KXNBAGAME-26DEC06WASNYK-NYK-yes",
-   "last_seen": 0.805,
+   "last_seen": 0.795,
    "league": "NBA",
    "limit": 0.81,
    "payout": null,
@@ -11663,6 +11663,30 @@
    "strategy": "fav-maker",
    "team": "Arkansas St.",
    "ticker": "KXNCAAMBGAME-26DEC06UALRARST-ARST"
+  },
+  {
+   "close": null,
+   "cost": 0.0,
+   "event": "KXNFLGAME-26DEC06GBNO",
+   "fair": 0.7253,
+   "fee": 0.0,
+   "id": "202612061051-KXNFLGAME-26DEC06GBNO-GB-yes",
+   "last_seen": 0.72,
+   "league": "NFL",
+   "limit": 0.72,
+   "payout": null,
+   "placed": "2026-12-06T10:51:17.772725+00:00",
+   "pnl": null,
+   "price": null,
+   "qty": 5,
+   "reason": "Favorite, limit 0.72 (bid 0.72, ask 0.73), sportsbook 0.725",
+   "settled": null,
+   "side": "yes",
+   "start": "2026-12-06T18:00:00+00:00",
+   "status": "pending",
+   "strategy": "fav-maker",
+   "team": "Green Bay",
+   "ticker": "KXNFLGAME-26DEC06GBNO-GB"
   }
  ],
  "cash": 857.91,
@@ -17154,6 +17178,17 @@
    "markets": 505,
    "matched": 57,
    "t": "2026-12-06T09:50:31.063625+00:00"
+  },
+  {
+   "cash": 857.91,
+   "equity": 888.99,
+   "events": [
+    "new fav-maker KXNFLGAME-26DEC06GBNO-GB yes x5 @ 0.72",
+    "demo placed KXNFLGAME-26DEC06GBNO-GB yes x5 @ 72c"
+   ],
+   "markets": 505,
+   "matched": 57,
+   "t": "2026-12-06T10:51:17.772725+00:00"
   }
  ],
  "peak": 1020.2900000000001
