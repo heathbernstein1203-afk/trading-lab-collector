@@ -11642,30 +11642,30 @@
   },
   {
    "close": null,
-   "cost": 0.0,
+   "cost": 11.76,
    "event": "KXNCAAMBGAME-26DEC06UALRARST",
    "fair": 0.849,
    "fee": 0.0,
    "id": "202612060434-KXNCAAMBGAME-26DEC06UALRARST-ARST-yes",
-   "last_seen": 0.84,
+   "last_seen": 0.835,
    "league": "NCAAMB",
    "limit": 0.84,
    "payout": null,
    "placed": "2026-12-06T04:34:48.021409+00:00",
    "pnl": null,
-   "price": null,
+   "price": 0.84,
    "qty": 14,
    "reason": "Favorite, limit 0.84 (bid 0.84, ask 0.85), sportsbook 0.849",
    "settled": null,
    "side": "yes",
    "start": "2026-12-06T20:00:00+00:00",
-   "status": "pending",
+   "status": "open",
    "strategy": "fav-maker",
    "team": "Arkansas St.",
    "ticker": "KXNCAAMBGAME-26DEC06UALRARST-ARST"
   }
  ],
- "cash": 869.67,
+ "cash": 857.91,
  "log": [
   {
    "cash": 1000,
@@ -17144,6 +17144,16 @@
    "markets": 505,
    "matched": 57,
    "t": "2026-12-06T08:47:57.657662+00:00"
+  },
+  {
+   "cash": 857.91,
+   "equity": 888.99,
+   "events": [
+    "filled KXNCAAMBGAME-26DEC06UALRARST-ARST yes at 0.84"
+   ],
+   "markets": 505,
+   "matched": 57,
+   "t": "2026-12-06T09:50:31.063625+00:00"
   }
  ],
  "peak": 1020.2900000000001
