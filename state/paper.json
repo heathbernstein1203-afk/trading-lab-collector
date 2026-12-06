@@ -11191,7 +11191,7 @@
    "fair": 0.7896,
    "fee": 0.0,
    "id": "202612052047-KXNBAGAME-26DEC06PHXHOU-HOU-yes",
-   "last_seen": 0.785,
+   "last_seen": 0.795,
    "league": "NBA",
    "limit": 0.78,
    "payout": null,
@@ -11311,7 +11311,7 @@
    "fair": 0.815,
    "fee": 0.0,
    "id": "202612052144-KXNBAGAME-26DEC06WASNYK-NYK-yes",
-   "last_seen": 0.805,
+   "last_seen": 0.815,
    "league": "NBA",
    "limit": 0.81,
    "payout": null,
@@ -11618,24 +11618,24 @@
   },
   {
    "close": null,
-   "cost": 0.0,
+   "cost": 2.13,
    "event": "KXNCAAMBGAME-26DEC06MIZZKU",
    "fair": 0.7131,
    "fee": 0.0,
    "id": "202612060434-KXNCAAMBGAME-26DEC06MIZZKU-KU-yes",
-   "last_seen": 0.71,
+   "last_seen": 0.695,
    "league": "NCAAMB",
    "limit": 0.71,
    "payout": null,
    "placed": "2026-12-06T04:34:48.021409+00:00",
    "pnl": null,
-   "price": null,
+   "price": 0.71,
    "qty": 3,
    "reason": "Favorite, limit 0.71 (bid 0.71, ask 0.72), sportsbook 0.713",
    "settled": null,
    "side": "yes",
    "start": "2026-12-06T22:00:00+00:00",
-   "status": "pending",
+   "status": "open",
    "strategy": "fav-maker",
    "team": "Kansas",
    "ticker": "KXNCAAMBGAME-26DEC06MIZZKU-KU"
@@ -11665,7 +11665,7 @@
    "ticker": "KXNCAAMBGAME-26DEC06UALRARST-ARST"
   }
  ],
- "cash": 871.8,
+ "cash": 869.67,
  "log": [
   {
    "cash": 1000,
@@ -17110,6 +17110,16 @@
    "markets": 531,
    "matched": 58,
    "t": "2026-12-06T04:34:48.021409+00:00"
+  },
+  {
+   "cash": 869.67,
+   "equity": 888.99,
+   "events": [
+    "filled KXNCAAMBGAME-26DEC06MIZZKU-KU yes at 0.71"
+   ],
+   "markets": 517,
+   "matched": 57,
+   "t": "2026-12-06T05:31:45.217249+00:00"
   }
  ],
  "peak": 1020.2900000000001
