@@ -11191,7 +11191,7 @@
    "fair": 0.7896,
    "fee": 0.0,
    "id": "202612052047-KXNBAGAME-26DEC06PHXHOU-HOU-yes",
-   "last_seen": 0.79,
+   "last_seen": 0.785,
    "league": "NBA",
    "limit": 0.78,
    "payout": null,
@@ -11311,7 +11311,7 @@
    "fair": 0.815,
    "fee": 0.0,
    "id": "202612052144-KXNBAGAME-26DEC06WASNYK-NYK-yes",
-   "last_seen": 0.8,
+   "last_seen": 0.795,
    "league": "NBA",
    "limit": 0.81,
    "payout": null,
@@ -11545,7 +11545,7 @@
    "ticker": "KXNCAAMBGAME-26DEC06LMCCLEM-LMC"
   },
   {
-   "close": null,
+   "close": 0.735,
    "cost": 14.06,
    "event": "KXNCAAMBGAME-26DEC06MDOSU",
    "fair": 0.7568,
@@ -11611,7 +11611,7 @@
    "settled": null,
    "side": "no",
    "start": "2026-12-06T17:00:00+00:00",
-   "status": "pending",
+   "status": "cancelled",
    "strategy": "no-longshot",
    "team": "Florida St.",
    "ticker": "KXNCAAWBGAME-26DEC06FSUND-FSU"
@@ -11687,6 +11687,54 @@
    "strategy": "fav-maker",
    "team": "Green Bay",
    "ticker": "KXNFLGAME-26DEC06GBNO-GB"
+  },
+  {
+   "close": null,
+   "cost": 0.0,
+   "event": "KXNFLGAME-26DEC07DALSEA",
+   "fair": 0.7516,
+   "fee": 0.0,
+   "id": "202612061743-KXNFLGAME-26DEC07DALSEA-SEA-yes",
+   "last_seen": 0.73,
+   "league": "NFL",
+   "limit": 0.73,
+   "payout": null,
+   "placed": "2026-12-06T17:43:09.970993+00:00",
+   "pnl": null,
+   "price": null,
+   "qty": 24,
+   "reason": "Favorite, limit 0.73 (bid 0.73, ask 0.74), sportsbook 0.752",
+   "settled": null,
+   "side": "yes",
+   "start": "2026-12-08T01:15:00+00:00",
+   "status": "pending",
+   "strategy": "fav-maker",
+   "team": "Seattle",
+   "ticker": "KXNFLGAME-26DEC07DALSEA-SEA"
+  },
+  {
+   "close": null,
+   "cost": 0.0,
+   "event": "KXNHLGAME-26DEC07WSHVAN",
+   "fair": 0.7131,
+   "fee": 0.0,
+   "id": "202612061743-KXNHLGAME-26DEC07WSHVAN-WSH-yes",
+   "last_seen": 0.71,
+   "league": "NHL",
+   "limit": 0.71,
+   "payout": null,
+   "placed": "2026-12-06T17:43:09.970993+00:00",
+   "pnl": null,
+   "price": null,
+   "qty": 3,
+   "reason": "Favorite, limit 0.71 (bid 0.70, ask 0.72), sportsbook 0.713",
+   "settled": null,
+   "side": "yes",
+   "start": "2026-12-08T02:00:00+00:00",
+   "status": "pending",
+   "strategy": "fav-maker",
+   "team": "Washington",
+   "ticker": "KXNHLGAME-26DEC07WSHVAN-WSH"
   }
  ],
  "cash": 835.29,
@@ -17243,6 +17291,20 @@
    "markets": 482,
    "matched": 58,
    "t": "2026-12-06T16:45:12.190258+00:00"
+  },
+  {
+   "cash": 835.29,
+   "equity": 888.99,
+   "events": [
+    "cancelled KXNCAAWBGAME-26DEC06FSUND-FSU no (not filled before start)",
+    "new fav-maker KXNFLGAME-26DEC07DALSEA-SEA yes x24 @ 0.73",
+    "new fav-maker KXNHLGAME-26DEC07WSHVAN-WSH yes x3 @ 0.71",
+    "demo placed KXNFLGAME-26DEC07DALSEA-SEA yes x24 @ 73c",
+    "demo placed KXNHLGAME-26DEC07WSHVAN-WSH yes x3 @ 71c"
+   ],
+   "markets": 479,
+   "matched": 59,
+   "t": "2026-12-06T17:43:09.970993+00:00"
   }
  ],
  "peak": 1020.2900000000001
