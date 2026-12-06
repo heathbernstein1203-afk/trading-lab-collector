@@ -10714,16 +10714,16 @@
    "last_seen": 0.705,
    "league": "NHL",
    "limit": 0.73,
-   "payout": null,
+   "payout": 2.0,
    "placed": "2026-12-04T16:58:35.475867+00:00",
-   "pnl": null,
+   "pnl": 0.54,
    "price": 0.73,
    "qty": 2,
    "reason": "Favorite, limit 0.73 (bid 0.72, ask 0.74), sportsbook 0.732",
-   "settled": null,
+   "settled": "2026-12-06T03:28:28.262023+00:00",
    "side": "yes",
    "start": "2026-12-06T00:00:00+00:00",
-   "status": "open",
+   "status": "won",
    "strategy": "fav-maker",
    "team": "Carolina",
    "ticker": "KXNHLGAME-26DEC05TORCAR-CAR"
@@ -11191,7 +11191,7 @@
    "fair": 0.7896,
    "fee": 0.0,
    "id": "202612052047-KXNBAGAME-26DEC06PHXHOU-HOU-yes",
-   "last_seen": 0.775,
+   "last_seen": 0.785,
    "league": "NBA",
    "limit": 0.78,
    "payout": null,
@@ -11395,7 +11395,7 @@
    "settled": null,
    "side": "yes",
    "start": "2026-12-06T03:00:00+00:00",
-   "status": "pending",
+   "status": "cancelled",
    "strategy": "fav-maker",
    "team": "UC Irvine",
    "ticker": "KXNCAAMBGAME-26DEC05UCSDUCI-UCI"
@@ -11431,7 +11431,7 @@
    "fair": 0.7234,
    "fee": 0.0,
    "id": "202612052243-KXNCAAMBGAME-26DEC06BUTUNC-UNC-yes",
-   "last_seen": 0.715,
+   "last_seen": 0.725,
    "league": "NCAAMB",
    "limit": 0.72,
    "payout": null,
@@ -11491,7 +11491,7 @@
    "settled": null,
    "side": "yes",
    "start": "2026-12-06T03:00:00+00:00",
-   "status": "pending",
+   "status": "cancelled",
    "strategy": "fav-maker",
    "team": "Dallas",
    "ticker": "KXNHLGAME-26DEC05DALVAN-DAL"
@@ -11567,9 +11567,33 @@
    "strategy": "fav-maker",
    "team": "Ohio St.",
    "ticker": "KXNCAAMBGAME-26DEC06MDOSU-OSU"
+  },
+  {
+   "close": null,
+   "cost": 0.0,
+   "event": "KXNBAGAME-26DEC06LACMIN",
+   "fair": 0.7318,
+   "fee": 0.0,
+   "id": "202612060328-KXNBAGAME-26DEC06LACMIN-MIN-yes",
+   "last_seen": 0.72,
+   "league": "NBA",
+   "limit": 0.72,
+   "payout": null,
+   "placed": "2026-12-06T03:28:28.262023+00:00",
+   "pnl": null,
+   "price": null,
+   "qty": 12,
+   "reason": "Favorite, limit 0.72 (bid 0.72, ask 0.73), sportsbook 0.732",
+   "settled": null,
+   "side": "yes",
+   "start": "2026-12-07T00:00:00+00:00",
+   "status": "pending",
+   "strategy": "fav-maker",
+   "team": "Minnesota",
+   "ticker": "KXNBAGAME-26DEC06LACMIN-MIN"
   }
  ],
- "cash": 849.47,
+ "cash": 851.47,
  "log": [
   {
    "cash": 1000,
@@ -16980,6 +17004,22 @@
    "markets": 602,
    "matched": 43,
    "t": "2026-12-06T02:12:28.880905+00:00"
+  },
+  {
+   "cash": 851.47,
+   "equity": 884.91,
+   "events": [
+    "cancelled KXNCAAMBGAME-26DEC05UCSDUCI-UCI yes (not filled before start)",
+    "cancelled KXNHLGAME-26DEC05DALVAN-DAL yes (not filled before start)",
+    "won KXNHLGAME-26DEC05TORCAR-CAR yes pnl 0.54",
+    "new fav-maker KXNBAGAME-26DEC06LACMIN-MIN yes x12 @ 0.72",
+    "demo placed (retry 1) KXNCAAMBGAME-26DEC06LMCCLEM-LMC no x20 @ 98c",
+    "demo placed (retry 1) KXNCAAMBGAME-26DEC06MDOSU-OSU yes x19 @ 74c",
+    "demo placed KXNBAGAME-26DEC06LACMIN-MIN yes x12 @ 72c"
+   ],
+   "markets": 547,
+   "matched": 38,
+   "t": "2026-12-06T03:28:28.262023+00:00"
   }
  ],
  "peak": 1020.2900000000001
