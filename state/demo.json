@@ -24,10 +24,10 @@
   "2026-12-04": 99.77,
   "2026-12-05": 99.49,
   "2026-12-06": 99.94,
-  "2026-12-07": 51.56
+  "2026-12-07": 130.82
  },
- "last_balance": 2594.54,
- "last_check": "2026-12-07T03:36:20.473708+00:00",
+ "last_balance": 2502.59,
+ "last_check": "2026-12-07T04:49:45.100448+00:00",
  "orders": [
   {
    "bet": "202611131951-KXNCAAFGAME-26NOV14STANVT-VT-yes",
@@ -1616,35 +1616,34 @@
    "resp": "{\"error\":{\"code\":\"Trading_is_not_currently_allowed_in_Washington_on_markets_in_Sports,_Elections,_Politics,_Culture,_Tech_and_Science,_and_Mentions.\",\"message\":\"Trading is not currently allowed in Washington on markets in Sports, Elections, Politics, Culture, Tech and Science, and Mentions.\"}}",
    "retry": 0,
    "t": "2026-12-07T03:36:20.473708+00:00"
+  },
+  {
+   "bet": "202612070336-KXNCAAMBGAME-26DEC07ETAMLAM-LAM-yes",
+   "ok": true,
+   "price": 0.86,
+   "qty": 31,
+   "resp": "01a24ed7-1440-7ac2-9eb8-b2e8d7fde6a2",
+   "retry": 1,
+   "t": "2026-12-07T04:49:45.100448+00:00"
+  },
+  {
+   "bet": "202612070449-KXNCAAWBGAME-26DEC07CHSOGASO-CHSO-no",
+   "ok": true,
+   "price": 0.96,
+   "qty": 27,
+   "resp": "01a24ed7-1440-718a-a235-9f7bfaf22386",
+   "retry": 0,
+   "t": "2026-12-07T04:49:45.100448+00:00"
+  },
+  {
+   "bet": "202612070449-KXNCAAMBGAME-26DEC07FDUFOR-FOR-yes",
+   "ok": true,
+   "price": 0.92,
+   "qty": 29,
+   "resp": "01a24ed7-1440-7d03-a010-4dc95954ce3d",
+   "retry": 0,
+   "t": "2026-12-07T04:49:45.100448+00:00"
   }
  ],
- "retry": [
-  {
-   "bet": {
-    "close": null,
-    "cost": 0.0,
-    "event": "KXNCAAMBGAME-26DEC07ETAMLAM",
-    "fair": 0.8882,
-    "fee": 0.0,
-    "id": "202612070336-KXNCAAMBGAME-26DEC07ETAMLAM-LAM-yes",
-    "last_seen": 0.86,
-    "league": "NCAAMB",
-    "limit": 0.86,
-    "payout": null,
-    "placed": "2026-12-07T03:36:20.473708+00:00",
-    "pnl": null,
-    "price": null,
-    "qty": 31,
-    "reason": "Favorite, limit 0.86 (bid 0.85, ask 0.87), sportsbook 0.888",
-    "settled": null,
-    "side": "yes",
-    "start": "2026-12-08T00:00:00+00:00",
-    "status": "pending",
-    "strategy": "fav-maker",
-    "team": "Lamar",
-    "ticker": "KXNCAAMBGAME-26DEC07ETAMLAM-LAM"
-   },
-   "tries": 0
-  }
- ]
+ "retry": []
 }
