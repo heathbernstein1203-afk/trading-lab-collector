@@ -12167,20 +12167,34 @@
    "strategy": "no-longshot",
    "team": "Sabah Masazir",
    "ticker": "KXUCLGAME-26DEC08VILSBH-SBH"
+  },
+  {
+   "close": null,
+   "cost": 0.0,
+   "event": "KXNHLGAME-26DEC08NYRCAR",
+   "fair": 0.7488,
+   "fee": 0.0,
+   "id": "202612071800-KXNHLGAME-26DEC08NYRCAR-CAR-yes",
+   "last_seen": 0.74,
+   "league": "NHL",
+   "limit": 0.74,
+   "payout": null,
+   "placed": "2026-12-07T18:00:09.460022+00:00",
+   "pnl": null,
+   "price": null,
+   "qty": 10,
+   "reason": "Favorite, limit 0.74 (bid 0.74, ask 0.75), sportsbook 0.749",
+   "settled": null,
+   "side": "yes",
+   "start": "2026-12-09T00:00:00+00:00",
+   "status": "pending",
+   "strategy": "fav-maker",
+   "team": "Carolina",
+   "ticker": "KXNHLGAME-26DEC08NYRCAR-CAR"
   }
  ],
  "cash": 733.07,
  "log": [
-  {
-   "cash": 1000,
-   "equity": 1000,
-   "events": [
-    "demo connection problem: {'error': 'secrets look wrong', 'checks': {'key_id_has_uuid': False, 'key_id_has_private_key': True, 'key_id_len': 118, 'private_key_has_begin': True, 'private_key_len': 118}}"
-   ],
-   "markets": 560,
-   "matched": 115,
-   "t": "2026-11-13T09:26:14.116863+00:00"
-  },
   {
    "cash": 1000,
    "equity": 1000,
@@ -17895,6 +17909,17 @@
    "markets": 362,
    "matched": 23,
    "t": "2026-12-07T17:02:00.690618+00:00"
+  },
+  {
+   "cash": 733.07,
+   "equity": 893.93,
+   "events": [
+    "new fav-maker KXNHLGAME-26DEC08NYRCAR-CAR yes x10 @ 0.74",
+    "demo placed KXNHLGAME-26DEC08NYRCAR-CAR yes x10 @ 74c"
+   ],
+   "markets": 370,
+   "matched": 33,
+   "t": "2026-12-07T18:00:09.460022+00:00"
   }
  ],
  "peak": 1020.2900000000001
