@@ -87982,7 +87982,7 @@
    "fair": null,
    "fee": 0.07,
    "id": "202612070952-KXT20MATCH-26DEC070930GULEMI-GUL-yes",
-   "last_seen": 0.485,
+   "last_seen": 0.655,
    "league": "",
    "mid": 0.485,
    "payout": null,
@@ -88032,7 +88032,7 @@
    "fair": null,
    "fee": 0.01,
    "id": "202612071110-KXNCAAWBGAME-26DEC07PVLAM-PV-no",
-   "last_seen": 0.925,
+   "last_seen": 0.93,
    "league": "",
    "mid": 0.925,
    "payout": null,
@@ -88107,7 +88107,7 @@
    "fair": null,
    "fee": 0.11,
    "id": "202612071355-KXSERIEAGAME-26DEC07FIOCAG-CAG-yes",
-   "last_seen": 0.195,
+   "last_seen": 0.185,
    "league": "",
    "mid": 0.195,
    "payout": null,
@@ -88124,9 +88124,34 @@
    "team": "Cagliari",
    "ticker": "KXSERIEAGAME-26DEC07FIOCAG-CAG",
    "volume": 11164
+  },
+  {
+   "close": null,
+   "cost": 1.95,
+   "event": "KXLALIGAGAME-26DEC07SEVMCF",
+   "fair": null,
+   "fee": 0.12,
+   "id": "202612071500-KXLALIGAGAME-26DEC07SEVMCF-MCF-yes",
+   "last_seen": 0.125,
+   "league": "",
+   "mid": 0.125,
+   "payout": null,
+   "placed": "2026-12-07T15:00:20.085244+00:00",
+   "pnl": null,
+   "price": 0.13,
+   "qty": 15,
+   "series": "KXLALIGAGAME",
+   "settled": null,
+   "side": "yes",
+   "spread": 0.01,
+   "start": "2026-12-07T20:00:00+00:00",
+   "status": "open",
+   "team": "Malaga",
+   "ticker": "KXLALIGAGAME-26DEC07SEVMCF-MCF",
+   "volume": 35847
   }
  ],
- "cash": 732.2,
+ "cash": 730.13,
  "seen_events": [
   "KXAHLGAME-26DEC012000CHIIOW",
   "KXAHLGAME-26DEC012000TEXMIL",
@@ -88313,6 +88338,7 @@
   "KXLALIGAGAME-26DEC06ATMRBB",
   "KXLALIGAGAME-26DEC06GETVCF",
   "KXLALIGAGAME-26DEC06OSAELC",
+  "KXLALIGAGAME-26DEC07SEVMCF",
   "KXLALIGAGAME-26NOV20ATHESP",
   "KXLALIGAGAME-26NOV21ALADEP",
   "KXLALIGAGAME-26NOV21RMARCC",
@@ -92630,5 +92656,5 @@
    "won": 12
   }
  },
- "updated": "2026-12-07T13:55:01.360936+00:00"
+ "updated": "2026-12-07T15:00:20.085244+00:00"
 }

@@ -12031,7 +12031,7 @@
    "fair": null,
    "fee": 0.0,
    "id": "202612070220-KXNCAAWBGAME-26DEC07PVLAM-PV-no",
-   "last_seen": 0.925,
+   "last_seen": 0.93,
    "league": "",
    "limit": 0.95,
    "payout": null,
@@ -12055,7 +12055,7 @@
    "fair": 0.8055,
    "fee": 0.0,
    "id": "202612070220-KXNCAAMBGAME-26DEC07FGCULMU-LMU-yes",
-   "last_seen": 0.755,
+   "last_seen": 0.745,
    "league": "NCAAMB",
    "limit": 0.78,
    "payout": null,
@@ -12079,7 +12079,7 @@
    "fair": 0.8882,
    "fee": 0.0,
    "id": "202612070336-KXNCAAMBGAME-26DEC07ETAMLAM-LAM-yes",
-   "last_seen": 0.835,
+   "last_seen": 0.845,
    "league": "NCAAMB",
    "limit": 0.86,
    "payout": null,
@@ -12171,16 +12171,6 @@
  ],
  "cash": 733.07,
  "log": [
-  {
-   "cash": 1000,
-   "equity": 1000,
-   "events": [
-    "demo connection problem: {'error': 401, 'detail': '{\"error\":{\"code\":\"authentication_error\",\"message\":\"We could not authenticate your request\",\"details\":\"INVALID_PARAMETER\"}}'}"
-   ],
-   "markets": 560,
-   "matched": 115,
-   "t": "2026-11-13T09:14:28.778025+00:00"
-  },
   {
    "cash": 1000,
    "equity": 1000,
@@ -17901,6 +17891,14 @@
    "markets": 331,
    "matched": 23,
    "t": "2026-12-07T13:55:01.360936+00:00"
+  },
+  {
+   "cash": 733.07,
+   "equity": 893.93,
+   "events": [],
+   "markets": 329,
+   "matched": 23,
+   "t": "2026-12-07T15:00:20.085244+00:00"
   }
  ],
  "peak": 1020.2900000000001
