@@ -11695,7 +11695,7 @@
    "fair": 0.7516,
    "fee": 0.0,
    "id": "202612061743-KXNFLGAME-26DEC07DALSEA-SEA-yes",
-   "last_seen": 0.725,
+   "last_seen": 0.715,
    "league": "NFL",
    "limit": 0.73,
    "payout": null,
@@ -11911,7 +11911,7 @@
    "fair": null,
    "fee": 0.0,
    "id": "202612062145-KXNCAAMBGAME-26DEC07AAMUMSST-AAMU-no",
-   "last_seen": 0.97,
+   "last_seen": 0.965,
    "league": "NCAAMB",
    "limit": 0.98,
    "payout": null,
@@ -12055,7 +12055,7 @@
    "fair": 0.8055,
    "fee": 0.0,
    "id": "202612070220-KXNCAAMBGAME-26DEC07FGCULMU-LMU-yes",
-   "last_seen": 0.76,
+   "last_seen": 0.755,
    "league": "NCAAMB",
    "limit": 0.78,
    "payout": null,
@@ -12098,24 +12098,24 @@
   },
   {
    "close": null,
-   "cost": 0.0,
+   "cost": 25.92,
    "event": "KXNCAAWBGAME-26DEC07CHSOGASO",
    "fair": null,
    "fee": 0.0,
    "id": "202612070449-KXNCAAWBGAME-26DEC07CHSOGASO-CHSO-no",
-   "last_seen": 0.96,
+   "last_seen": 0.955,
    "league": "",
    "limit": 0.96,
    "payout": null,
    "placed": "2026-12-07T04:49:45.100448+00:00",
    "pnl": null,
-   "price": null,
+   "price": 0.96,
    "qty": 27,
    "reason": "YES at 0.04: fading the longshot with a NO limit at 0.96",
    "settled": null,
    "side": "no",
    "start": "2026-12-07T16:00:00+00:00",
-   "status": "pending",
+   "status": "open",
    "strategy": "no-longshot",
    "team": "Charleston Southern",
    "ticker": "KXNCAAWBGAME-26DEC07CHSOGASO-CHSO"
@@ -12145,7 +12145,7 @@
    "ticker": "KXNCAAMBGAME-26DEC07FDUFOR-FOR"
   }
  ],
- "cash": 764.65,
+ "cash": 738.73,
  "log": [
   {
    "cash": 1000,
@@ -17864,6 +17864,16 @@
    "markets": 327,
    "matched": 21,
    "t": "2026-12-07T04:49:45.100448+00:00"
+  },
+  {
+   "cash": 738.73,
+   "equity": 892.25,
+   "events": [
+    "filled KXNCAAWBGAME-26DEC07CHSOGASO-CHSO no at 0.96"
+   ],
+   "markets": 327,
+   "matched": 23,
+   "t": "2026-12-07T06:09:46.584557+00:00"
   }
  ],
  "peak": 1020.2900000000001
