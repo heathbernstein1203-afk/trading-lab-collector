@@ -12268,17 +12268,6 @@
  "cash": 788.07,
  "log": [
   {
-   "cash": 966.55,
-   "equity": 1000.0,
-   "events": [
-    "filled KXNBAGAME-26NOV13ATLCHI-ATL yes at 0.71",
-    "filled KXNCAAFGAME-26NOV13HOUCOLO-HOU yes at 0.76"
-   ],
-   "markets": 564,
-   "matched": 116,
-   "t": "2026-11-13T12:25:50.151338+00:00"
-  },
-  {
    "cash": 946.15,
    "equity": 1000.0,
    "events": [
@@ -17996,6 +17985,16 @@
    "markets": 387,
    "matched": 53,
    "t": "2026-12-07T22:35:17.090530+00:00"
+  },
+  {
+   "cash": 788.07,
+   "equity": 896.41,
+   "events": [
+    "demo placed (retry 1) KXNCAAMBGAME-26DEC08ILLMINN-ILL yes x21 @ 85c"
+   ],
+   "markets": 421,
+   "matched": 53,
+   "t": "2026-12-07T23:31:25.644393+00:00"
   }
  ],
  "peak": 1020.2900000000001

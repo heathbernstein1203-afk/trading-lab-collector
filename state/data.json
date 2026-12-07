@@ -88151,7 +88151,7 @@
    "volume": 35847
   },
   {
-   "close": null,
+   "close": 0.965,
    "cost": 1.96,
    "event": "KXNCAAWBGAME-26DEC07COPPUMBC",
    "fair": null,
@@ -88176,7 +88176,7 @@
    "volume": 1317
   },
   {
-   "close": null,
+   "close": 0.735,
    "cost": 1.5,
    "event": "KXNCAAWBGAME-26DEC07GMUNAVY",
    "fair": null,
@@ -88201,7 +88201,7 @@
    "volume": 246
   },
   {
-   "close": null,
+   "close": 0.835,
    "cost": 1.72,
    "event": "KXNCAAWBGAME-26DEC07HCMASS",
    "fair": null,
@@ -88226,7 +88226,7 @@
    "volume": 215
   },
   {
-   "close": null,
+   "close": 0.88,
    "cost": 1.8,
    "event": "KXNCAAWBGAME-26DEC07PROVURI",
    "fair": null,
@@ -88257,7 +88257,7 @@
    "fair": 0.4546,
    "fee": 0.07,
    "id": "202612071800-KXNBAGAME-26DEC07MIAIND-MIA-yes",
-   "last_seen": 0.395,
+   "last_seen": 0.405,
    "league": "NBA",
    "mid": 0.455,
    "payout": null,
@@ -88282,7 +88282,7 @@
    "fair": 0.9857,
    "fee": 0.01,
    "id": "202612071800-KXNCAAMBGAME-26DEC07AAMUMSST-MSST-yes",
-   "last_seen": 0.985,
+   "last_seen": 0.975,
    "league": "NCAAMB",
    "mid": 0.975,
    "payout": null,
@@ -88382,7 +88382,7 @@
    "fair": 0.4722,
    "fee": 0.07,
    "id": "202612071800-KXNCAAMBGAME-26DEC07INDIOWA-IND-yes",
-   "last_seen": 0.485,
+   "last_seen": 0.465,
    "league": "NCAAMB",
    "mid": 0.485,
    "payout": null,
@@ -88407,7 +88407,7 @@
    "fair": 0.5454,
    "fee": 0.06,
    "id": "202612071800-KXNCAAMBGAME-26DEC07MHUCOPP-MHU-yes",
-   "last_seen": 0.545,
+   "last_seen": 0.535,
    "league": "NCAAMB",
    "mid": 0.545,
    "payout": null,
@@ -88482,7 +88482,7 @@
    "fair": 0.3696,
    "fee": 0.09,
    "id": "202612071800-KXNCAAMBGAME-26DEC07PENNLAF-LAF-yes",
-   "last_seen": 0.355,
+   "last_seen": 0.345,
    "league": "NCAAMB",
    "mid": 0.375,
    "payout": null,
@@ -88582,7 +88582,7 @@
    "fair": 0.4223,
    "fee": 0.07,
    "id": "202612071904-KXNBAGAME-26DEC07BKNCHI-BKN-yes",
-   "last_seen": 0.425,
+   "last_seen": 0.455,
    "league": "NBA",
    "mid": 0.435,
    "payout": null,
@@ -88757,7 +88757,7 @@
    "fair": null,
    "fee": 0.09,
    "id": "202612071904-KXNCAAWBGAME-26DEC07MEMLT-MEM-yes",
-   "last_seen": 0.285,
+   "last_seen": 0.295,
    "league": "",
    "mid": 0.285,
    "payout": null,
@@ -88776,7 +88776,7 @@
    "volume": 968
   },
   {
-   "close": null,
+   "close": 0.985,
    "cost": 1.98,
    "event": "KXNCAAWBGAME-26DEC07MORGUCF",
    "fair": null,
@@ -88807,7 +88807,7 @@
    "fair": null,
    "fee": 0.06,
    "id": "202612071904-KXNCAAWBGAME-26DEC07MTSTHOU-MTST-yes",
-   "last_seen": 0.395,
+   "last_seen": 0.385,
    "league": "",
    "mid": 0.505,
    "payout": null,
@@ -88832,7 +88832,7 @@
    "fair": null,
    "fee": 0.01,
    "id": "202612071904-KXNCAAWBGAME-26DEC07SEMOGC-SEMO-no",
-   "last_seen": 0.965,
+   "last_seen": 0.97,
    "league": "",
    "mid": 0.97,
    "payout": null,
@@ -88957,7 +88957,7 @@
    "fair": null,
    "fee": 0.02,
    "id": "202612072133-KXNCAAWBGAME-26DEC07CALLMU-CAL-yes",
-   "last_seen": 0.84,
+   "last_seen": 0.83,
    "league": "",
    "mid": 0.835,
    "payout": null,
@@ -89024,9 +89024,34 @@
    "team": "Nepal A",
    "ticker": "KXT20MATCH-26DEC072230BAHNEPA-NEPA",
    "volume": 510
+  },
+  {
+   "close": null,
+   "cost": 1.84,
+   "event": "KXT20MATCH-26DEC071800NYYORDALSMA",
+   "fair": null,
+   "fee": 0.07,
+   "id": "202612072331-KXT20MATCH-26DEC071800NYYORDALSMA-NYYOR-yes",
+   "last_seen": 0.415,
+   "league": "",
+   "mid": 0.415,
+   "payout": null,
+   "placed": "2026-12-07T23:31:25.644393+00:00",
+   "pnl": null,
+   "price": 0.46,
+   "qty": 4,
+   "series": "KXT20MATCH",
+   "settled": null,
+   "side": "yes",
+   "spread": 0.09,
+   "start": "2026-12-08T00:00:00+00:00",
+   "status": "open",
+   "team": "NY Yorkers",
+   "ticker": "KXT20MATCH-26DEC071800NYYORDALSMA-NYYOR",
+   "volume": 294
   }
  ],
- "cash": 678.16,
+ "cash": 676.25,
  "seen_events": [
   "KXAHLGAME-26DEC012000CHIIOW",
   "KXAHLGAME-26DEC012000TEXMIL",
@@ -92132,6 +92157,7 @@
   "KXT20MATCH-26DEC070600HWAPTI",
   "KXT20MATCH-26DEC070930GULEMI",
   "KXT20MATCH-26DEC071400LALIOCHICCH",
+  "KXT20MATCH-26DEC071800NYYORDALSMA",
   "KXT20MATCH-26DEC072230BAHNEPA",
   "KXT20MATCH-26NOV132230MUMHYD",
   "KXT20MATCH-26NOV140030APTPURA",
@@ -93566,5 +93592,5 @@
    "won": 12
   }
  },
- "updated": "2026-12-07T22:35:17.090530+00:00"
+ "updated": "2026-12-07T23:31:25.644393+00:00"
 }
