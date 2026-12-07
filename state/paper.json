@@ -12174,14 +12174,6 @@
   {
    "cash": 1000,
    "equity": 1000,
-   "events": [],
-   "markets": 560,
-   "matched": 115,
-   "t": "2026-11-13T08:54:55.408064+00:00"
-  },
-  {
-   "cash": 1000,
-   "equity": 1000,
    "events": [
     "demo connection problem: {'error': 401, 'detail': '{\"error\":{\"code\":\"authentication_error\",\"message\":\"We could not authenticate your request\",\"details\":\"INVALID_PARAMETER\"}}'}"
    ],
@@ -17903,6 +17895,14 @@
    "markets": 327,
    "matched": 23,
    "t": "2026-12-07T11:10:27.433437+00:00"
+  },
+  {
+   "cash": 733.07,
+   "equity": 893.93,
+   "events": [],
+   "markets": 325,
+   "matched": 23,
+   "t": "2026-12-07T12:32:24.418706+00:00"
   }
  ],
  "peak": 1020.2900000000001

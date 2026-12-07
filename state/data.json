@@ -87901,7 +87901,7 @@
    "volume": 415
   },
   {
-   "close": null,
+   "close": 0.54,
    "cost": 1.74,
    "event": "KXT20MATCH-26DEC070600HWAPTI",
    "fair": null,
@@ -87935,17 +87935,17 @@
    "last_seen": 0.575,
    "league": "",
    "mid": 0.565,
-   "payout": null,
+   "payout": 3.0,
    "placed": "2026-12-07T06:09:46.584557+00:00",
-   "pnl": null,
+   "pnl": 1.23,
    "price": 0.57,
    "qty": 3,
    "series": "KXVALORANTGAME",
-   "settled": null,
+   "settled": "2026-12-07T12:32:24.418706+00:00",
    "side": "yes",
    "spread": 0.01,
    "start": "2026-12-07T11:00:00+00:00",
-   "status": "open",
+   "status": "won",
    "team": "Oasis Gaming",
    "ticker": "KXVALORANTGAME-26DEC070500OASGOD-OAS",
    "volume": 1405
@@ -88049,9 +88049,59 @@
    "team": "Prairie View A&M",
    "ticker": "KXNCAAWBGAME-26DEC07PVLAM-PV",
    "volume": 7473
+  },
+  {
+   "close": null,
+   "cost": 1.68,
+   "event": "KXNHLGAME-26DEC07COLNYI",
+   "fair": 0.4117,
+   "fee": 0.07,
+   "id": "202612071232-KXNHLGAME-26DEC07COLNYI-NYI-yes",
+   "last_seen": 0.415,
+   "league": "NHL",
+   "mid": 0.415,
+   "payout": null,
+   "placed": "2026-12-07T12:32:24.418706+00:00",
+   "pnl": null,
+   "price": 0.42,
+   "qty": 4,
+   "series": "KXNHLGAME",
+   "settled": null,
+   "side": "yes",
+   "spread": 0.01,
+   "start": "2026-12-07T18:00:00+00:00",
+   "status": "open",
+   "team": "New York I",
+   "ticker": "KXNHLGAME-26DEC07COLNYI-NYI",
+   "volume": 16827
+  },
+  {
+   "close": null,
+   "cost": 1.68,
+   "event": "KXSERIEAGAME-26DEC07VENSAS",
+   "fair": null,
+   "fee": 0.07,
+   "id": "202612071232-KXSERIEAGAME-26DEC07VENSAS-VEN-yes",
+   "last_seen": 0.415,
+   "league": "",
+   "mid": 0.415,
+   "payout": null,
+   "placed": "2026-12-07T12:32:24.418706+00:00",
+   "pnl": null,
+   "price": 0.42,
+   "qty": 4,
+   "series": "KXSERIEAGAME",
+   "settled": null,
+   "side": "yes",
+   "spread": 0.01,
+   "start": "2026-12-07T17:30:00+00:00",
+   "status": "open",
+   "team": "Venezia",
+   "ticker": "KXSERIEAGAME-26DEC07VENSAS-VEN",
+   "volume": 3573
   }
  ],
- "cash": 734.61,
+ "cash": 734.11,
  "seen_events": [
   "KXAHLGAME-26DEC012000CHIIOW",
   "KXAHLGAME-26DEC012000TEXMIL",
@@ -90914,6 +90964,7 @@
   "KXNHLGAME-26DEC06OTTMTL",
   "KXNHLGAME-26DEC06SJPIT",
   "KXNHLGAME-26DEC06WPGANA",
+  "KXNHLGAME-26DEC07COLNYI",
   "KXNHLGAME-26NOV13NSHVGK",
   "KXNHLGAME-26NOV13NYRVAN",
   "KXNHLGAME-26NOV14BUFDAL",
@@ -91065,6 +91116,7 @@
   "KXSERIEAGAME-26DEC06GENTOR",
   "KXSERIEAGAME-26DEC06JUVUDI",
   "KXSERIEAGAME-26DEC06LAZATA",
+  "KXSERIEAGAME-26DEC07VENSAS",
   "KXSERIEAGAME-26NOV21COMCAG",
   "KXSERIEAGAME-26NOV21LAZLEC",
   "KXSERIEAGAME-26NOV21NAPTOR",
@@ -92458,7 +92510,7 @@
    "won": 15
   },
   "KXVALORANTGAME": {
-   "avg_clv": -0.0267,
+   "avg_clv": -0.0265,
    "avg_price": 0.534,
    "buckets": {
     "00-10c": [
@@ -92482,8 +92534,8 @@
      16
     ],
     "50-60c": [
-     28,
-     15
+     29,
+     16
     ],
     "60-70c": [
      41,
@@ -92502,13 +92554,13 @@
      6
     ]
    },
-   "clv_n": 207,
-   "n": 214,
-   "pnl": -22.75,
-   "roi": -0.058,
-   "staked": 389.75,
-   "win_rate": 0.537,
-   "won": 115
+   "clv_n": 208,
+   "n": 215,
+   "pnl": -21.52,
+   "roi": -0.055,
+   "staked": 391.52,
+   "win_rate": 0.54,
+   "won": 116
   },
   "KXWTAMATCH": {
    "avg_clv": -0.0091,
@@ -92552,5 +92604,5 @@
    "won": 12
   }
  },
- "updated": "2026-12-07T11:10:27.433437+00:00"
+ "updated": "2026-12-07T12:32:24.418706+00:00"
 }
