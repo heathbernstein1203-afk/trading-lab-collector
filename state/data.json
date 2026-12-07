@@ -87951,7 +87951,7 @@
    "volume": 1405
   },
   {
-   "close": null,
+   "close": 0.285,
    "cost": 1.74,
    "event": "KXSAUDIPLGAME-26DEC07ABHAKH",
    "fair": null,
@@ -88057,7 +88057,7 @@
    "fair": 0.4117,
    "fee": 0.07,
    "id": "202612071232-KXNHLGAME-26DEC07COLNYI-NYI-yes",
-   "last_seen": 0.415,
+   "last_seen": 0.405,
    "league": "NHL",
    "mid": 0.415,
    "payout": null,
@@ -88099,9 +88099,34 @@
    "team": "Venezia",
    "ticker": "KXSERIEAGAME-26DEC07VENSAS-VEN",
    "volume": 3573
+  },
+  {
+   "close": null,
+   "cost": 1.8,
+   "event": "KXSERIEAGAME-26DEC07FIOCAG",
+   "fair": null,
+   "fee": 0.11,
+   "id": "202612071355-KXSERIEAGAME-26DEC07FIOCAG-CAG-yes",
+   "last_seen": 0.195,
+   "league": "",
+   "mid": 0.195,
+   "payout": null,
+   "placed": "2026-12-07T13:55:01.360936+00:00",
+   "pnl": null,
+   "price": 0.2,
+   "qty": 9,
+   "series": "KXSERIEAGAME",
+   "settled": null,
+   "side": "yes",
+   "spread": 0.01,
+   "start": "2026-12-07T19:45:00+00:00",
+   "status": "open",
+   "team": "Cagliari",
+   "ticker": "KXSERIEAGAME-26DEC07FIOCAG-CAG",
+   "volume": 11164
   }
  ],
- "cash": 734.11,
+ "cash": 732.2,
  "seen_events": [
   "KXAHLGAME-26DEC012000CHIIOW",
   "KXAHLGAME-26DEC012000TEXMIL",
@@ -91116,6 +91141,7 @@
   "KXSERIEAGAME-26DEC06GENTOR",
   "KXSERIEAGAME-26DEC06JUVUDI",
   "KXSERIEAGAME-26DEC06LAZATA",
+  "KXSERIEAGAME-26DEC07FIOCAG",
   "KXSERIEAGAME-26DEC07VENSAS",
   "KXSERIEAGAME-26NOV21COMCAG",
   "KXSERIEAGAME-26NOV21LAZLEC",
@@ -92604,5 +92630,5 @@
    "won": 12
   }
  },
- "updated": "2026-12-07T12:32:24.418706+00:00"
+ "updated": "2026-12-07T13:55:01.360936+00:00"
 }
