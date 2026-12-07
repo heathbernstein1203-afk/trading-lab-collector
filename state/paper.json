@@ -11911,7 +11911,7 @@
    "fair": null,
    "fee": 0.0,
    "id": "202612062145-KXNCAAMBGAME-26DEC07AAMUMSST-AAMU-no",
-   "last_seen": 0.965,
+   "last_seen": 0.975,
    "league": "NCAAMB",
    "limit": 0.98,
    "payout": null,
@@ -12031,7 +12031,7 @@
    "fair": null,
    "fee": 0.0,
    "id": "202612070220-KXNCAAWBGAME-26DEC07PVLAM-PV-no",
-   "last_seen": 0.915,
+   "last_seen": 0.925,
    "league": "",
    "limit": 0.95,
    "payout": null,
@@ -12171,30 +12171,6 @@
  ],
  "cash": 733.07,
  "log": [
-  {
-   "cash": 1000,
-   "equity": 1000,
-   "events": [
-    "new fav-maker KXNCAAFGAME-26NOV13ILLUCLA-UCLA yes x18 @ 0.77",
-    "new fav-maker KXNBAGAME-26NOV13GSWSAS-SAS yes x24 @ 0.85",
-    "new no-longshot KXNCAAFGAME-26NOV14BCND-BC no x20 @ 0.97",
-    "new fav-maker KXNBAGAME-26NOV13NYKIND-NYK yes x3 @ 0.71",
-    "new no-longshot KXNCAAMBGAME-26NOV13UNAMIA-UNA no x20 @ 0.99",
-    "new fav-maker KXNCAAFGAME-26NOV14ALAVAN-ALA yes x31 @ 0.88",
-    "new no-longshot KXNCAAMBGAME-26NOV13VITGB-VIT no x20 @ 0.99",
-    "new fav-maker KXNCAAFGAME-26NOV14USCIND-IND yes x33 @ 0.73",
-    "new fav-maker KXNBAGAME-26NOV13OKCLAC-OKC yes x3 @ 0.72",
-    "new no-longshot KXNCAAMBGAME-26NOV13ULMASU-ULM no x20 @ 0.99",
-    "new fav-maker KXNBAGAME-26NOV13UTAHOU-HOU yes x32 @ 0.91",
-    "new fav-maker KXNBAGAME-26NOV13ATLCHI-ATL yes x10 @ 0.71",
-    "new no-longshot KXNCAAMBGAME-26NOV13MRMKFLA-MRMK no x20 @ 0.99",
-    "new fav-maker KXNCAAFGAME-26NOV13HOUCOLO-HOU yes x19 @ 0.76",
-    "new fav-maker KXNCAAFGAME-26NOV14WISMD-WIS yes x13 @ 0.75"
-   ],
-   "markets": 560,
-   "matched": 115,
-   "t": "2026-11-13T08:35:24.729443+00:00"
-  },
   {
    "cash": 1000,
    "equity": 1000,
@@ -17919,6 +17895,14 @@
    "markets": 331,
    "matched": 23,
    "t": "2026-12-07T09:52:43.037517+00:00"
+  },
+  {
+   "cash": 733.07,
+   "equity": 893.93,
+   "events": [],
+   "markets": 327,
+   "matched": 23,
+   "t": "2026-12-07T11:10:27.433437+00:00"
   }
  ],
  "peak": 1020.2900000000001
