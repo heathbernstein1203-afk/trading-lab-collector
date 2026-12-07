@@ -11911,7 +11911,7 @@
    "fair": null,
    "fee": 0.0,
    "id": "202612062145-KXNCAAMBGAME-26DEC07AAMUMSST-AAMU-no",
-   "last_seen": 0.985,
+   "last_seen": 0.975,
    "league": "NCAAMB",
    "limit": 0.98,
    "payout": null,
@@ -12239,20 +12239,34 @@
    "strategy": "no-longshot",
    "team": "Slavia Prague",
    "ticker": "KXUCLGAME-26DEC08BMUSLA-SLA"
+  },
+  {
+   "close": null,
+   "cost": 0.0,
+   "event": "KXNCAAMBGAME-26DEC08ILLMINN",
+   "fair": 0.8625,
+   "fee": 0.0,
+   "id": "202612072235-KXNCAAMBGAME-26DEC08ILLMINN-ILL-yes",
+   "last_seen": 0.85,
+   "league": "NCAAMB",
+   "limit": 0.85,
+   "payout": null,
+   "placed": "2026-12-07T22:35:17.090530+00:00",
+   "pnl": null,
+   "price": null,
+   "qty": 21,
+   "reason": "Favorite, limit 0.85 (bid 0.85, ask 0.86), sportsbook 0.863",
+   "settled": null,
+   "side": "yes",
+   "start": "2026-12-09T00:00:00+00:00",
+   "status": "pending",
+   "strategy": "fav-maker",
+   "team": "Illinois",
+   "ticker": "KXNCAAMBGAME-26DEC08ILLMINN-ILL"
   }
  ],
  "cash": 788.07,
  "log": [
-  {
-   "cash": 988.09,
-   "equity": 1000.0,
-   "events": [
-    "filled KXNBAGAME-26NOV13OKCLAC-OKC yes at 0.72"
-   ],
-   "markets": 564,
-   "matched": 116,
-   "t": "2026-11-13T11:25:29.385609+00:00"
-  },
   {
    "cash": 966.55,
    "equity": 1000.0,
@@ -17971,6 +17985,17 @@
    "markets": 387,
    "matched": 32,
    "t": "2026-12-07T21:33:03.325338+00:00"
+  },
+  {
+   "cash": 788.07,
+   "equity": 896.41,
+   "events": [
+    "new fav-maker KXNCAAMBGAME-26DEC08ILLMINN-ILL yes x21 @ 0.85",
+    "demo FAILED KXNCAAMBGAME-26DEC08ILLMINN-ILL yes x21 @ 85c - geo-blocked, will retry"
+   ],
+   "markets": 387,
+   "matched": 53,
+   "t": "2026-12-07T22:35:17.090530+00:00"
   }
  ],
  "peak": 1020.2900000000001

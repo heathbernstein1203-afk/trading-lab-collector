@@ -27,7 +27,7 @@
   "2026-12-07": 198.89
  },
  "last_balance": 2557.89,
- "last_check": "2026-12-07T21:33:03.325338+00:00",
+ "last_check": "2026-12-07T22:35:17.090530+00:00",
  "orders": [
   {
    "bet": "202611131951-KXNCAAFGAME-26NOV14STANVT-VT-yes",
@@ -1679,7 +1679,44 @@
    "resp": "01a251e5-7938-7c71-a9e5-4c3f6fa11e94",
    "retry": 0,
    "t": "2026-12-07T19:04:19.948317+00:00"
+  },
+  {
+   "bet": "202612072235-KXNCAAMBGAME-26DEC08ILLMINN-ILL-yes",
+   "ok": false,
+   "price": 0.85,
+   "qty": 21,
+   "resp": "{\"error\":{\"code\":\"Trading_is_not_currently_allowed_in_Washington_on_markets_in_Sports,_Elections,_Politics,_Culture,_Tech_and_Science,_and_Mentions.\",\"message\":\"Trading is not currently allowed in Washington on markets in Sports, Elections, Politics, Culture, Tech and Science, and Mentions.\"}}",
+   "retry": 0,
+   "t": "2026-12-07T22:35:17.090530+00:00"
   }
  ],
- "retry": []
+ "retry": [
+  {
+   "bet": {
+    "close": null,
+    "cost": 0.0,
+    "event": "KXNCAAMBGAME-26DEC08ILLMINN",
+    "fair": 0.8625,
+    "fee": 0.0,
+    "id": "202612072235-KXNCAAMBGAME-26DEC08ILLMINN-ILL-yes",
+    "last_seen": 0.85,
+    "league": "NCAAMB",
+    "limit": 0.85,
+    "payout": null,
+    "placed": "2026-12-07T22:35:17.090530+00:00",
+    "pnl": null,
+    "price": null,
+    "qty": 21,
+    "reason": "Favorite, limit 0.85 (bid 0.85, ask 0.86), sportsbook 0.863",
+    "settled": null,
+    "side": "yes",
+    "start": "2026-12-09T00:00:00+00:00",
+    "status": "pending",
+    "strategy": "fav-maker",
+    "team": "Illinois",
+    "ticker": "KXNCAAMBGAME-26DEC08ILLMINN-ILL"
+   },
+   "tries": 0
+  }
+ ]
 }
