@@ -12217,7 +12217,7 @@
    "ticker": "KXNBAGAME-26DEC08SASMEM-SAS"
   },
   {
-   "close": null,
+   "close": 0.945,
    "cost": 26.6,
    "event": "KXUCLGAME-26DEC08BMUSLA",
    "fair": null,
@@ -12483,21 +12483,6 @@
  ],
  "cash": 849.74,
  "log": [
-  {
-   "cash": 940.34,
-   "equity": 983.18,
-   "events": [
-    "filled KXNBAGAME-26NOV14DENNOP-DEN yes at 0.83",
-    "lost KXNBAGAME-26NOV13OKCLAC-OKC yes pnl -2.16",
-    "lost KXNCAAFGAME-26NOV13HOUCOLO-HOU yes pnl -14.44",
-    "new fav-maker KXNFLGAME-26NOV15BUFNYJ-BUF yes x7 @ 0.79",
-    "new fav-maker KXNBAGAME-26NOV14CHIMIN-MIN yes x4 @ 0.88",
-    "new fav-maker KXNHLGAME-26NOV14SEACAR-CAR yes x5 @ 0.77"
-   ],
-   "markets": 954,
-   "matched": 131,
-   "t": "2026-11-14T06:53:52.487464+00:00"
-  },
   {
    "cash": 923.96,
    "equity": 983.18,
@@ -18207,6 +18192,14 @@
    "markets": 524,
    "matched": 49,
    "t": "2026-12-08T18:57:31.271277+00:00"
+  },
+  {
+   "cash": 849.74,
+   "equity": 915.07,
+   "events": [],
+   "markets": 542,
+   "matched": 50,
+   "t": "2026-12-08T20:03:19.961438+00:00"
   }
  ],
  "peak": 1020.2900000000001
