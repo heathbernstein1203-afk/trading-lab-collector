@@ -25,10 +25,10 @@
   "2026-12-05": 99.49,
   "2026-12-06": 99.94,
   "2026-12-07": 216.74,
-  "2026-12-08": 26.24
+  "2026-12-08": 119.91
  },
- "last_balance": 2550.49,
- "last_check": "2026-12-08T02:54:58.493923+00:00",
+ "last_balance": 2488.82,
+ "last_check": "2026-12-08T03:59:23.884720+00:00",
  "orders": [
   {
    "bet": "202611131951-KXNCAAFGAME-26NOV14STANVT-VT-yes",
@@ -1734,89 +1734,43 @@
    "resp": "{\"error\":{\"code\":\"Trading_is_not_currently_allowed_in_Washington_on_markets_in_Sports,_Elections,_Politics,_Culture,_Tech_and_Science,_and_Mentions.\",\"message\":\"Trading is not currently allowed in Washington on markets in Sports, Elections, Politics, Culture, Tech and Science, and Mentions.\"}}",
    "retry": 0,
    "t": "2026-12-08T02:54:58.493923+00:00"
+  },
+  {
+   "bet": "202612080254-KXNCAAMBGAME-26DEC08HAMPWAKE-HAMP-no",
+   "ok": true,
+   "price": 0.97,
+   "qty": 28,
+   "resp": "01a253cf-5f48-7744-a9b1-5332d0683761",
+   "retry": 1,
+   "t": "2026-12-08T03:59:23.884720+00:00"
+  },
+  {
+   "bet": "202612080254-KXNCAAMBGAME-26DEC08FAIRPROV-FAIR-no",
+   "ok": true,
+   "price": 0.97,
+   "qty": 28,
+   "resp": "01a253cf-5f48-7388-8fc1-e65152c93f12",
+   "retry": 1,
+   "t": "2026-12-08T03:59:23.884720+00:00"
+  },
+  {
+   "bet": "202612080254-KXNCAAMBGAME-26DEC08NEBPSU-NEB-yes",
+   "ok": true,
+   "price": 0.75,
+   "qty": 17,
+   "resp": "01a253cf-5f48-7a56-b293-9d4994a71400",
+   "retry": 1,
+   "t": "2026-12-08T03:59:23.884720+00:00"
+  },
+  {
+   "bet": "202612080359-KXNCAAMBGAME-26DEC08UTSASMU-UTSA-no",
+   "ok": true,
+   "price": 0.95,
+   "qty": 28,
+   "resp": "01a253cf-5f48-72e0-abf0-19b3daf119f7",
+   "retry": 0,
+   "t": "2026-12-08T03:59:23.884720+00:00"
   }
  ],
- "retry": [
-  {
-   "bet": {
-    "close": null,
-    "cost": 0.0,
-    "event": "KXNCAAMBGAME-26DEC08HAMPWAKE",
-    "fair": null,
-    "fee": 0.0,
-    "id": "202612080254-KXNCAAMBGAME-26DEC08HAMPWAKE-HAMP-no",
-    "last_seen": 0.97,
-    "league": "NCAAMB",
-    "limit": 0.97,
-    "payout": null,
-    "placed": "2026-12-08T02:54:58.493923+00:00",
-    "pnl": null,
-    "price": null,
-    "qty": 28,
-    "reason": "YES at 0.03: fading the longshot with a NO limit at 0.97",
-    "settled": null,
-    "side": "no",
-    "start": "2026-12-09T00:00:00+00:00",
-    "status": "pending",
-    "strategy": "no-longshot",
-    "team": "Hampton",
-    "ticker": "KXNCAAMBGAME-26DEC08HAMPWAKE-HAMP"
-   },
-   "tries": 0
-  },
-  {
-   "bet": {
-    "close": null,
-    "cost": 0.0,
-    "event": "KXNCAAMBGAME-26DEC08FAIRPROV",
-    "fair": 0.9805,
-    "fee": 0.0,
-    "id": "202612080254-KXNCAAMBGAME-26DEC08FAIRPROV-FAIR-no",
-    "last_seen": 0.97,
-    "league": "NCAAMB",
-    "limit": 0.97,
-    "payout": null,
-    "placed": "2026-12-08T02:54:58.493923+00:00",
-    "pnl": null,
-    "price": null,
-    "qty": 28,
-    "reason": "YES at 0.03: fading the longshot with a NO limit at 0.97",
-    "settled": null,
-    "side": "no",
-    "start": "2026-12-09T00:00:00+00:00",
-    "status": "pending",
-    "strategy": "no-longshot",
-    "team": "Fairfield",
-    "ticker": "KXNCAAMBGAME-26DEC08FAIRPROV-FAIR"
-   },
-   "tries": 0
-  },
-  {
-   "bet": {
-    "close": null,
-    "cost": 0.0,
-    "event": "KXNCAAMBGAME-26DEC08NEBPSU",
-    "fair": 0.7644,
-    "fee": 0.0,
-    "id": "202612080254-KXNCAAMBGAME-26DEC08NEBPSU-NEB-yes",
-    "last_seen": 0.75,
-    "league": "NCAAMB",
-    "limit": 0.75,
-    "payout": null,
-    "placed": "2026-12-08T02:54:58.493923+00:00",
-    "pnl": null,
-    "price": null,
-    "qty": 17,
-    "reason": "Favorite, limit 0.75 (bid 0.75, ask 0.76), sportsbook 0.764",
-    "settled": null,
-    "side": "yes",
-    "start": "2026-12-09T01:00:00+00:00",
-    "status": "pending",
-    "strategy": "fav-maker",
-    "team": "Nebraska",
-    "ticker": "KXNCAAMBGAME-26DEC08NEBPSU-NEB"
-   },
-   "tries": 0
-  }
- ]
+ "retry": []
 }

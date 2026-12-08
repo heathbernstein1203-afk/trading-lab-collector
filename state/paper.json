@@ -11890,16 +11890,16 @@
    "last_seen": 0.975,
    "league": "NCAAMB",
    "limit": 0.98,
-   "payout": null,
+   "payout": 20.0,
    "placed": "2026-12-06T21:45:18.645717+00:00",
-   "pnl": null,
+   "pnl": 0.4,
    "price": 0.98,
    "qty": 20,
    "reason": "YES at 0.03: fading the longshot with a NO limit at 0.98",
-   "settled": null,
+   "settled": "2026-12-08T03:59:23.884720+00:00",
    "side": "no",
    "start": "2026-12-08T01:00:00+00:00",
-   "status": "open",
+   "status": "won",
    "strategy": "no-longshot",
    "team": "William & Mary",
    "ticker": "KXNCAAMBGAME-26DEC07WMMISS-WM"
@@ -12359,18 +12359,34 @@
    "strategy": "fav-maker",
    "team": "Nebraska",
    "ticker": "KXNCAAMBGAME-26DEC08NEBPSU-NEB"
+  },
+  {
+   "close": null,
+   "cost": 0.0,
+   "event": "KXNCAAMBGAME-26DEC08UTSASMU",
+   "fair": 0.9586,
+   "fee": 0.0,
+   "id": "202612080359-KXNCAAMBGAME-26DEC08UTSASMU-UTSA-no",
+   "last_seen": 0.95,
+   "league": "NCAAMB",
+   "limit": 0.95,
+   "payout": null,
+   "placed": "2026-12-08T03:59:23.884720+00:00",
+   "pnl": null,
+   "price": null,
+   "qty": 28,
+   "reason": "YES at 0.05: fading the longshot with a NO limit at 0.95",
+   "settled": null,
+   "side": "no",
+   "start": "2026-12-09T01:00:00+00:00",
+   "status": "pending",
+   "strategy": "no-longshot",
+   "team": "UTSA",
+   "ticker": "KXNCAAMBGAME-26DEC08UTSASMU-UTSA"
   }
  ],
- "cash": 871.07,
+ "cash": 891.07,
  "log": [
-  {
-   "cash": 946.15,
-   "equity": 1000.0,
-   "events": [],
-   "markets": 566,
-   "matched": 131,
-   "t": "2026-11-13T16:49:55.986597+00:00"
-  },
   {
    "cash": 926.35,
    "equity": 1000.0,
@@ -18104,6 +18120,21 @@
    "markets": 491,
    "matched": 34,
    "t": "2026-12-08T02:54:58.493923+00:00"
+  },
+  {
+   "cash": 891.07,
+   "equity": 908.59,
+   "events": [
+    "won KXNCAAMBGAME-26DEC07WMMISS-WM no pnl 0.4",
+    "new no-longshot KXNCAAMBGAME-26DEC08UTSASMU-UTSA no x28 @ 0.95",
+    "demo placed (retry 1) KXNCAAMBGAME-26DEC08HAMPWAKE-HAMP no x28 @ 97c",
+    "demo placed (retry 1) KXNCAAMBGAME-26DEC08FAIRPROV-FAIR no x28 @ 97c",
+    "demo placed (retry 1) KXNCAAMBGAME-26DEC08NEBPSU-NEB yes x17 @ 75c",
+    "demo placed KXNCAAMBGAME-26DEC08UTSASMU-UTSA no x28 @ 95c"
+   ],
+   "markets": 487,
+   "matched": 45,
+   "t": "2026-12-08T03:59:23.884720+00:00"
   }
  ],
  "peak": 1020.2900000000001
