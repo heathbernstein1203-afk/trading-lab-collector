@@ -12391,7 +12391,7 @@
    "fair": 0.8439,
    "fee": 0.0,
    "id": "202612080503-KXNCAAMBGAME-26DEC08USCUSD-USC-yes",
-   "last_seen": 0.845,
+   "last_seen": 0.835,
    "league": "NCAAMB",
    "limit": 0.84,
    "payout": null,
@@ -12410,67 +12410,55 @@
   },
   {
    "close": null,
-   "cost": 0.0,
+   "cost": 11.34,
    "event": "KXNCAAMBGAME-26DEC08LBSUSJSU",
    "fair": 0.8195,
    "fee": 0.0,
    "id": "202612080503-KXNCAAMBGAME-26DEC08LBSUSJSU-SJSU-yes",
-   "last_seen": 0.81,
+   "last_seen": 0.795,
    "league": "NCAAMB",
    "limit": 0.81,
    "payout": null,
    "placed": "2026-12-08T05:03:52.374684+00:00",
    "pnl": null,
-   "price": null,
+   "price": 0.81,
    "qty": 14,
    "reason": "Favorite, limit 0.81 (bid 0.81, ask 0.82), sportsbook 0.820",
    "settled": null,
    "side": "yes",
    "start": "2026-12-09T03:00:00+00:00",
-   "status": "pending",
+   "status": "open",
    "strategy": "fav-maker",
    "team": "San Jose St.",
    "ticker": "KXNCAAMBGAME-26DEC08LBSUSJSU-SJSU"
   },
   {
    "close": null,
-   "cost": 0.0,
+   "cost": 4.5,
    "event": "KXNCAAMBGAME-26DEC08UTRGVTXST",
    "fair": 0.902,
    "fee": 0.0,
    "id": "202612081102-KXNCAAMBGAME-26DEC08UTRGVTXST-TXST-yes",
-   "last_seen": 0.9,
+   "last_seen": 0.895,
    "league": "NCAAMB",
    "limit": 0.9,
    "payout": null,
    "placed": "2026-12-08T11:02:05.538680+00:00",
    "pnl": null,
-   "price": null,
+   "price": 0.9,
    "qty": 5,
    "reason": "Favorite, limit 0.90 (bid 0.89, ask 0.91), sportsbook 0.902",
    "settled": null,
    "side": "yes",
    "start": "2026-12-09T01:00:00+00:00",
-   "status": "pending",
+   "status": "open",
    "strategy": "fav-maker",
    "team": "Texas St.",
    "ticker": "KXNCAAMBGAME-26DEC08UTRGVTXST-TXST"
   }
  ],
- "cash": 865.58,
+ "cash": 849.74,
  "log": [
-  {
-   "cash": 870.15,
-   "equity": 1000.2,
-   "events": [
-    "cancelled KXNCAAMBGAME-26NOV13UNAMIA-UNA no (not filled before start)",
-    "new no-longshot KXNBAGAME-26NOV13MILORL-MIL no x20 @ 0.96",
-    "demo placed KXNBAGAME-26NOV13MILORL-MIL no x20 @ 96c"
-   ],
-   "markets": 1106,
-   "matched": 106,
-   "t": "2026-11-14T01:57:22.506285+00:00"
-  },
   {
    "cash": 870.15,
    "equity": 1000.2,
@@ -18204,6 +18192,17 @@
    "markets": 484,
    "matched": 46,
    "t": "2026-12-08T13:13:15.353830+00:00"
+  },
+  {
+   "cash": 849.74,
+   "equity": 915.07,
+   "events": [
+    "filled KXNCAAMBGAME-26DEC08LBSUSJSU-SJSU yes at 0.81",
+    "filled KXNCAAMBGAME-26DEC08UTRGVTXST-TXST yes at 0.9"
+   ],
+   "markets": 486,
+   "matched": 46,
+   "t": "2026-12-08T14:42:07.861724+00:00"
   }
  ],
  "peak": 1020.2900000000001
