@@ -89010,17 +89010,17 @@
    "last_seen": 0.64,
    "league": "",
    "mid": 0.635,
-   "payout": null,
+   "payout": 0.0,
    "placed": "2026-12-07T22:35:17.090530+00:00",
-   "pnl": null,
+   "pnl": -2.0,
    "price": 0.65,
    "qty": 3,
    "series": "KXT20MATCH",
-   "settled": null,
+   "settled": "2026-12-08T08:46:00.401624+00:00",
    "side": "yes",
    "spread": 0.03,
    "start": "2026-12-08T04:30:00+00:00",
-   "status": "open",
+   "status": "lost",
    "team": "Nepal A",
    "ticker": "KXT20MATCH-26DEC072230BAHNEPA-NEPA",
    "volume": 510
@@ -89051,7 +89051,7 @@
    "volume": 294
   },
   {
-   "close": null,
+   "close": 0.335,
    "cost": 1.8,
    "event": "KXT20MATCH-26DEC080230BHUMDV",
    "fair": null,
@@ -89082,7 +89082,7 @@
    "fair": null,
    "fee": 0.06,
    "id": "202612080359-KXT20MATCH-26DEC080300MTHNRL-NRL-yes",
-   "last_seen": 0.545,
+   "last_seen": 0.825,
    "league": "",
    "mid": 0.555,
    "payout": null,
@@ -89132,7 +89132,7 @@
    "fair": null,
    "fee": 0.08,
    "id": "202612080359-KXVALORANTGAME-26DEC080300SPEJL-JL-yes",
-   "last_seen": 0.325,
+   "last_seen": 0.32,
    "league": "",
    "mid": 0.34,
    "payout": null,
@@ -89157,7 +89157,7 @@
    "fair": null,
    "fee": 0.05,
    "id": "202612080503-KXVALORANTGAME-26DEC080500OASXE-XE-yes",
-   "last_seen": 0.61,
+   "last_seen": 0.6,
    "league": "",
    "mid": 0.645,
    "payout": null,
@@ -93478,8 +93478,8 @@
    "won": 13
   },
   "KXT20MATCH": {
-   "avg_clv": -0.0216,
-   "avg_price": 0.541,
+   "avg_clv": -0.0215,
+   "avg_price": 0.542,
    "buckets": {
     "10-20c": [
      9,
@@ -93502,7 +93502,7 @@
      18
     ],
     "60-70c": [
-     22,
+     23,
      15
     ],
     "70-80c": [
@@ -93518,12 +93518,12 @@
      9
     ]
    },
-   "clv_n": 163,
-   "n": 164,
-   "pnl": -17.32,
-   "roi": -0.058,
-   "staked": 299.32,
-   "win_rate": 0.537,
+   "clv_n": 164,
+   "n": 165,
+   "pnl": -19.32,
+   "roi": -0.064,
+   "staked": 301.32,
+   "win_rate": 0.533,
    "won": 88
   },
   "KXUCLGAME": {
@@ -93748,5 +93748,5 @@
    "won": 12
   }
  },
- "updated": "2026-12-08T07:13:15.237705+00:00"
+ "updated": "2026-12-08T08:46:00.401624+00:00"
 }
