@@ -12218,48 +12218,48 @@
   },
   {
    "close": null,
-   "cost": 0.0,
+   "cost": 26.6,
    "event": "KXUCLGAME-26DEC08BMUSLA",
    "fair": null,
    "fee": 0.0,
    "id": "202612071904-KXUCLGAME-26DEC08BMUSLA-SLA-no",
-   "last_seen": 0.95,
+   "last_seen": 0.945,
    "league": "",
    "limit": 0.95,
    "payout": null,
    "placed": "2026-12-07T19:04:19.948317+00:00",
    "pnl": null,
-   "price": null,
+   "price": 0.95,
    "qty": 28,
    "reason": "YES at 0.05: fading the longshot with a NO limit at 0.95",
    "settled": null,
    "side": "no",
    "start": "2026-12-08T20:00:00+00:00",
-   "status": "pending",
+   "status": "open",
    "strategy": "no-longshot",
    "team": "Slavia Prague",
    "ticker": "KXUCLGAME-26DEC08BMUSLA-SLA"
   },
   {
    "close": null,
-   "cost": 0.0,
+   "cost": 17.85,
    "event": "KXNCAAMBGAME-26DEC08ILLMINN",
    "fair": 0.8625,
    "fee": 0.0,
    "id": "202612072235-KXNCAAMBGAME-26DEC08ILLMINN-ILL-yes",
-   "last_seen": 0.85,
+   "last_seen": 0.845,
    "league": "NCAAMB",
    "limit": 0.85,
    "payout": null,
    "placed": "2026-12-07T22:35:17.090530+00:00",
    "pnl": null,
-   "price": null,
+   "price": 0.85,
    "qty": 21,
    "reason": "Favorite, limit 0.85 (bid 0.85, ask 0.86), sportsbook 0.863",
    "settled": null,
    "side": "yes",
    "start": "2026-12-09T00:00:00+00:00",
-   "status": "pending",
+   "status": "open",
    "strategy": "fav-maker",
    "team": "Illinois",
    "ticker": "KXNCAAMBGAME-26DEC08ILLMINN-ILL"
@@ -12433,16 +12433,8 @@
    "ticker": "KXNCAAMBGAME-26DEC08LBSUSJSU-SJSU"
   }
  ],
- "cash": 915.07,
+ "cash": 870.62,
  "log": [
-  {
-   "cash": 926.35,
-   "equity": 1000.0,
-   "events": [],
-   "markets": 924,
-   "matched": 132,
-   "t": "2026-11-13T18:47:37.979916+00:00"
-  },
   {
    "cash": 946.35,
    "equity": 1000.2,
@@ -18187,6 +18179,17 @@
    "markets": 483,
    "matched": 45,
    "t": "2026-12-08T05:03:52.374684+00:00"
+  },
+  {
+   "cash": 870.62,
+   "equity": 915.07,
+   "events": [
+    "filled KXUCLGAME-26DEC08BMUSLA-SLA no at 0.95",
+    "filled KXNCAAMBGAME-26DEC08ILLMINN-ILL yes at 0.85"
+   ],
+   "markets": 481,
+   "matched": 45,
+   "t": "2026-12-08T06:00:29.741173+00:00"
   }
  ],
  "peak": 1020.2900000000001

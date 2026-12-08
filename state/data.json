@@ -88960,17 +88960,17 @@
    "last_seen": 0.85,
    "league": "",
    "mid": 0.835,
-   "payout": null,
+   "payout": 2.0,
    "placed": "2026-12-07T21:33:03.325338+00:00",
-   "pnl": null,
+   "pnl": 0.28,
    "price": 0.85,
    "qty": 2,
    "series": "KXNCAAWBGAME",
-   "settled": null,
+   "settled": "2026-12-08T06:00:29.741173+00:00",
    "side": "yes",
    "spread": 0.03,
    "start": "2026-12-08T03:30:00+00:00",
-   "status": "open",
+   "status": "won",
    "team": "California",
    "ticker": "KXNCAAWBGAME-26DEC07CALLMU-CAL",
    "volume": 807
@@ -89057,7 +89057,7 @@
    "fair": null,
    "fee": 0.09,
    "id": "202612080254-KXT20MATCH-26DEC080230BHUMDV-MDV-yes",
-   "last_seen": 0.345,
+   "last_seen": 0.365,
    "league": "",
    "mid": 0.295,
    "payout": null,
@@ -89082,7 +89082,7 @@
    "fair": null,
    "fee": 0.06,
    "id": "202612080359-KXT20MATCH-26DEC080300MTHNRL-NRL-yes",
-   "last_seen": 0.575,
+   "last_seen": 0.555,
    "league": "",
    "mid": 0.555,
    "payout": null,
@@ -89107,7 +89107,7 @@
    "fair": null,
    "fee": 0.1,
    "id": "202612080359-KXVALORANTGAME-26DEC080100MMFCY-MM-yes",
-   "last_seen": 0.275,
+   "last_seen": 0.195,
    "league": "",
    "mid": 0.275,
    "payout": null,
@@ -89157,7 +89157,7 @@
    "fair": null,
    "fee": 0.05,
    "id": "202612080503-KXVALORANTGAME-26DEC080500OASXE-XE-yes",
-   "last_seen": 0.645,
+   "last_seen": 0.66,
    "league": "",
    "mid": 0.645,
    "payout": null,
@@ -89174,9 +89174,34 @@
    "team": "Xipto Esports",
    "ticker": "KXVALORANTGAME-26DEC080500OASXE-XE",
    "volume": 521
+  },
+  {
+   "close": null,
+   "cost": 1.77,
+   "event": "KXT20MATCH-26DEC080600DROLGI",
+   "fair": null,
+   "fee": 0.06,
+   "id": "202612080600-KXT20MATCH-26DEC080600DROLGI-DRO-yes",
+   "last_seen": 0.58,
+   "league": "",
+   "mid": 0.58,
+   "payout": null,
+   "placed": "2026-12-08T06:00:29.741173+00:00",
+   "pnl": null,
+   "price": 0.59,
+   "qty": 3,
+   "series": "KXT20MATCH",
+   "settled": null,
+   "side": "yes",
+   "spread": 0.02,
+   "start": "2026-12-08T12:00:00+00:00",
+   "status": "open",
+   "team": "Delhi Royals",
+   "ticker": "KXT20MATCH-26DEC080600DROLGI-DRO",
+   "volume": 485
   }
  ],
- "cash": 728.7,
+ "cash": 728.87,
  "seen_events": [
   "KXAHLGAME-26DEC012000CHIIOW",
   "KXAHLGAME-26DEC012000TEXMIL",
@@ -92286,6 +92311,7 @@
   "KXT20MATCH-26DEC072230BAHNEPA",
   "KXT20MATCH-26DEC080230BHUMDV",
   "KXT20MATCH-26DEC080300MTHNRL",
+  "KXT20MATCH-26DEC080600DROLGI",
   "KXT20MATCH-26NOV132230MUMHYD",
   "KXT20MATCH-26NOV140030APTPURA",
   "KXT20MATCH-26NOV140030BIHARSAU",
@@ -93220,7 +93246,7 @@
   },
   "KXNCAAWBGAME": {
    "avg_clv": -0.0117,
-   "avg_price": 0.643,
+   "avg_price": 0.644,
    "buckets": {
     "00-10c": [
      3,
@@ -93255,21 +93281,21 @@
      48
     ],
     "80-90c": [
-     82,
-     72
+     83,
+     73
     ],
     "90-100c": [
      289,
      274
     ]
    },
-   "clv_n": 898,
-   "n": 923,
-   "pnl": -219.28,
-   "roi": -0.128,
-   "staked": 1719.28,
-   "win_rate": 0.601,
-   "won": 555
+   "clv_n": 899,
+   "n": 924,
+   "pnl": -219.0,
+   "roi": -0.127,
+   "staked": 1721.0,
+   "win_rate": 0.602,
+   "won": 556
   },
   "KXNFLGAME": {
    "avg_clv": -0.0045,
@@ -93722,5 +93748,5 @@
    "won": 12
   }
  },
- "updated": "2026-12-08T05:03:52.374684+00:00"
+ "updated": "2026-12-08T06:00:29.741173+00:00"
 }
