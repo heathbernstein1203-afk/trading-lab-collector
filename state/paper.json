@@ -12463,18 +12463,6 @@
    "cash": 870.15,
    "equity": 1000.2,
    "events": [
-    "cancelled KXNBAGAME-26NOV13NYKIND-NYK yes (not filled before start)",
-    "new fav-maker KXNCAAFGAME-26NOV14NDSUHAW-NDSU yes x3 @ 0.71",
-    "demo placed KXNCAAFGAME-26NOV14NDSUHAW-NDSU yes x3 @ 71c"
-   ],
-   "markets": 1078,
-   "matched": 99,
-   "t": "2026-11-14T00:52:41.820429+00:00"
-  },
-  {
-   "cash": 870.15,
-   "equity": 1000.2,
-   "events": [
     "cancelled KXNCAAMBGAME-26NOV13UNAMIA-UNA no (not filled before start)",
     "new no-longshot KXNBAGAME-26NOV13MILORL-MIL no x20 @ 0.96",
     "demo placed KXNBAGAME-26NOV13MILORL-MIL no x20 @ 96c"
@@ -18208,6 +18196,14 @@
    "markets": 483,
    "matched": 46,
    "t": "2026-12-08T11:59:50.245924+00:00"
+  },
+  {
+   "cash": 865.58,
+   "equity": 915.07,
+   "events": [],
+   "markets": 484,
+   "matched": 46,
+   "t": "2026-12-08T13:13:15.353830+00:00"
   }
  ],
  "peak": 1020.2900000000001
