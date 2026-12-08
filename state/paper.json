@@ -11695,7 +11695,7 @@
    "fair": 0.7516,
    "fee": 0.0,
    "id": "202612061743-KXNFLGAME-26DEC07DALSEA-SEA-yes",
-   "last_seen": 0.695,
+   "last_seen": 0.705,
    "league": "NFL",
    "limit": 0.73,
    "payout": null,
@@ -11905,7 +11905,7 @@
    "ticker": "KXNCAAMBGAME-26DEC07WMMISS-WM"
   },
   {
-   "close": null,
+   "close": 0.975,
    "cost": 19.6,
    "event": "KXNCAAMBGAME-26DEC07AAMUMSST",
    "fair": null,
@@ -12055,7 +12055,7 @@
    "fair": 0.8055,
    "fee": 0.0,
    "id": "202612070220-KXNCAAMBGAME-26DEC07FGCULMU-LMU-yes",
-   "last_seen": 0.745,
+   "last_seen": 0.735,
    "league": "NCAAMB",
    "limit": 0.78,
    "payout": null,
@@ -12073,7 +12073,7 @@
    "ticker": "KXNCAAMBGAME-26DEC07FGCULMU-LMU"
   },
   {
-   "close": null,
+   "close": 0.835,
    "cost": 26.66,
    "event": "KXNCAAMBGAME-26DEC07ETAMLAM",
    "fair": 0.8882,
@@ -12139,7 +12139,7 @@
    "settled": null,
    "side": "yes",
    "start": "2026-12-08T00:00:00+00:00",
-   "status": "pending",
+   "status": "cancelled",
    "strategy": "fav-maker",
    "team": "Fordham",
    "ticker": "KXNCAAMBGAME-26DEC07FDUFOR-FOR"
@@ -12263,20 +12263,34 @@
    "strategy": "fav-maker",
    "team": "Illinois",
    "ticker": "KXNCAAMBGAME-26DEC08ILLMINN-ILL"
+  },
+  {
+   "close": null,
+   "cost": 0.0,
+   "event": "KXNCAAMBGAME-26DEC08HOUALA",
+   "fair": 0.849,
+   "fee": 0.0,
+   "id": "202612080022-KXNCAAMBGAME-26DEC08HOUALA-HOU-yes",
+   "last_seen": 0.82,
+   "league": "NCAAMB",
+   "limit": 0.82,
+   "payout": null,
+   "placed": "2026-12-08T00:22:11.939908+00:00",
+   "pnl": null,
+   "price": null,
+   "qty": 32,
+   "reason": "Favorite, limit 0.82 (bid 0.82, ask 0.83), sportsbook 0.849",
+   "settled": null,
+   "side": "yes",
+   "start": "2026-12-08T23:30:00+00:00",
+   "status": "pending",
+   "strategy": "fav-maker",
+   "team": "Houston",
+   "ticker": "KXNCAAMBGAME-26DEC08HOUALA-HOU"
   }
  ],
  "cash": 788.07,
  "log": [
-  {
-   "cash": 946.15,
-   "equity": 1000.0,
-   "events": [
-    "filled KXNBAGAME-26NOV13GSWSAS-SAS yes at 0.85"
-   ],
-   "markets": 564,
-   "matched": 116,
-   "t": "2026-11-13T13:43:29.744486+00:00"
-  },
   {
    "cash": 946.15,
    "equity": 1000.0,
@@ -17995,6 +18009,18 @@
    "markets": 421,
    "matched": 53,
    "t": "2026-12-07T23:31:25.644393+00:00"
+  },
+  {
+   "cash": 788.07,
+   "equity": 896.41,
+   "events": [
+    "cancelled KXNCAAMBGAME-26DEC07FDUFOR-FOR yes (not filled before start)",
+    "new fav-maker KXNCAAMBGAME-26DEC08HOUALA-HOU yes x32 @ 0.82",
+    "demo placed KXNCAAMBGAME-26DEC08HOUALA-HOU yes x32 @ 82c"
+   ],
+   "markets": 471,
+   "matched": 43,
+   "t": "2026-12-08T00:22:11.939908+00:00"
   }
  ],
  "peak": 1020.2900000000001
