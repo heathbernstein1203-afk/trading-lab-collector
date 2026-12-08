@@ -11698,16 +11698,16 @@
    "last_seen": 0.705,
    "league": "NFL",
    "limit": 0.73,
-   "payout": null,
+   "payout": 24.0,
    "placed": "2026-12-06T17:43:09.970993+00:00",
-   "pnl": null,
+   "pnl": 6.48,
    "price": 0.73,
    "qty": 24,
    "reason": "Favorite, limit 0.73 (bid 0.73, ask 0.74), sportsbook 0.752",
-   "settled": null,
+   "settled": "2026-12-08T05:03:52.374684+00:00",
    "side": "yes",
    "start": "2026-12-08T01:15:00+00:00",
-   "status": "open",
+   "status": "won",
    "strategy": "fav-maker",
    "team": "Seattle",
    "ticker": "KXNFLGAME-26DEC07DALSEA-SEA"
@@ -12383,20 +12383,58 @@
    "strategy": "no-longshot",
    "team": "UTSA",
    "ticker": "KXNCAAMBGAME-26DEC08UTSASMU-UTSA"
+  },
+  {
+   "close": null,
+   "cost": 0.0,
+   "event": "KXNCAAMBGAME-26DEC08USCUSD",
+   "fair": 0.8439,
+   "fee": 0.0,
+   "id": "202612080503-KXNCAAMBGAME-26DEC08USCUSD-USC-yes",
+   "last_seen": 0.84,
+   "league": "NCAAMB",
+   "limit": 0.84,
+   "payout": null,
+   "placed": "2026-12-08T05:03:52.374684+00:00",
+   "pnl": null,
+   "price": null,
+   "qty": 6,
+   "reason": "Favorite, limit 0.84 (bid 0.84, ask 0.85), sportsbook 0.844",
+   "settled": null,
+   "side": "yes",
+   "start": "2026-12-09T02:30:00+00:00",
+   "status": "pending",
+   "strategy": "fav-maker",
+   "team": "USC",
+   "ticker": "KXNCAAMBGAME-26DEC08USCUSD-USC"
+  },
+  {
+   "close": null,
+   "cost": 0.0,
+   "event": "KXNCAAMBGAME-26DEC08LBSUSJSU",
+   "fair": 0.8195,
+   "fee": 0.0,
+   "id": "202612080503-KXNCAAMBGAME-26DEC08LBSUSJSU-SJSU-yes",
+   "last_seen": 0.81,
+   "league": "NCAAMB",
+   "limit": 0.81,
+   "payout": null,
+   "placed": "2026-12-08T05:03:52.374684+00:00",
+   "pnl": null,
+   "price": null,
+   "qty": 14,
+   "reason": "Favorite, limit 0.81 (bid 0.81, ask 0.82), sportsbook 0.820",
+   "settled": null,
+   "side": "yes",
+   "start": "2026-12-09T03:00:00+00:00",
+   "status": "pending",
+   "strategy": "fav-maker",
+   "team": "San Jose St.",
+   "ticker": "KXNCAAMBGAME-26DEC08LBSUSJSU-SJSU"
   }
  ],
- "cash": 891.07,
+ "cash": 915.07,
  "log": [
-  {
-   "cash": 926.35,
-   "equity": 1000.0,
-   "events": [
-    "filled KXNCAAMBGAME-26NOV13VITGB-VIT no at 0.99"
-   ],
-   "markets": 566,
-   "matched": 131,
-   "t": "2026-11-13T17:47:28.953993+00:00"
-  },
   {
    "cash": 926.35,
    "equity": 1000.0,
@@ -18135,6 +18173,20 @@
    "markets": 487,
    "matched": 45,
    "t": "2026-12-08T03:59:23.884720+00:00"
+  },
+  {
+   "cash": 915.07,
+   "equity": 915.07,
+   "events": [
+    "won KXNFLGAME-26DEC07DALSEA-SEA yes pnl 6.48",
+    "new fav-maker KXNCAAMBGAME-26DEC08USCUSD-USC yes x6 @ 0.84",
+    "new fav-maker KXNCAAMBGAME-26DEC08LBSUSJSU-SJSU yes x14 @ 0.81",
+    "demo placed KXNCAAMBGAME-26DEC08USCUSD-USC yes x6 @ 84c",
+    "demo placed KXNCAAMBGAME-26DEC08LBSUSJSU-SJSU yes x14 @ 81c"
+   ],
+   "markets": 483,
+   "matched": 45,
+   "t": "2026-12-08T05:03:52.374684+00:00"
   }
  ],
  "peak": 1020.2900000000001
