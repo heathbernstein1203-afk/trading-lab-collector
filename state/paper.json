@@ -12226,16 +12226,16 @@
    "last_seen": 0.945,
    "league": "",
    "limit": 0.95,
-   "payout": null,
+   "payout": 0.0,
    "placed": "2026-12-07T19:04:19.948317+00:00",
-   "pnl": null,
+   "pnl": -26.6,
    "price": 0.95,
    "qty": 28,
    "reason": "YES at 0.05: fading the longshot with a NO limit at 0.95",
-   "settled": null,
+   "settled": "2026-12-08T21:54:36.202067+00:00",
    "side": "no",
    "start": "2026-12-08T20:00:00+00:00",
-   "status": "open",
+   "status": "lost",
    "strategy": "no-longshot",
    "team": "Slavia Prague",
    "ticker": "KXUCLGAME-26DEC08BMUSLA-SLA"
@@ -12247,7 +12247,7 @@
    "fair": 0.8625,
    "fee": 0.0,
    "id": "202612072235-KXNCAAMBGAME-26DEC08ILLMINN-ILL-yes",
-   "last_seen": 0.845,
+   "last_seen": 0.855,
    "league": "NCAAMB",
    "limit": 0.85,
    "payout": null,
@@ -12439,7 +12439,7 @@
    "fair": 0.902,
    "fee": 0.0,
    "id": "202612081102-KXNCAAMBGAME-26DEC08UTRGVTXST-TXST-yes",
-   "last_seen": 0.895,
+   "last_seen": 0.885,
    "league": "NCAAMB",
    "limit": 0.9,
    "payout": null,
@@ -12479,18 +12479,34 @@
    "strategy": "fav-maker",
    "team": "Duke",
    "ticker": "KXNCAAMBGAME-26DEC08UGADUKE-DUKE"
+  },
+  {
+   "close": null,
+   "cost": 0.0,
+   "event": "KXNCAAMBGAME-26DEC08BELUAB",
+   "fair": 0.7488,
+   "fee": 0.0,
+   "id": "202612082154-KXNCAAMBGAME-26DEC08BELUAB-UAB-yes",
+   "last_seen": 0.73,
+   "league": "NCAAMB",
+   "limit": 0.73,
+   "payout": null,
+   "placed": "2026-12-08T21:54:36.202067+00:00",
+   "pnl": null,
+   "price": null,
+   "qty": 21,
+   "reason": "Favorite, limit 0.73 (bid 0.73, ask 0.74), sportsbook 0.749",
+   "settled": null,
+   "side": "yes",
+   "start": "2026-12-09T00:00:00+00:00",
+   "status": "pending",
+   "strategy": "fav-maker",
+   "team": "UAB",
+   "ticker": "KXNCAAMBGAME-26DEC08BELUAB-UAB"
   }
  ],
  "cash": 849.74,
  "log": [
-  {
-   "cash": 923.96,
-   "equity": 983.18,
-   "events": [],
-   "markets": 946,
-   "matched": 131,
-   "t": "2026-11-14T08:45:47.107579+00:00"
-  },
   {
    "cash": 923.96,
    "equity": 983.18,
@@ -18198,6 +18214,18 @@
    "markets": 538,
    "matched": 54,
    "t": "2026-12-08T20:54:37.676717+00:00"
+  },
+  {
+   "cash": 849.74,
+   "equity": 888.47,
+   "events": [
+    "lost KXUCLGAME-26DEC08BMUSLA-SLA no pnl -26.6",
+    "new fav-maker KXNCAAMBGAME-26DEC08BELUAB-UAB yes x21 @ 0.73",
+    "demo placed KXNCAAMBGAME-26DEC08BELUAB-UAB yes x21 @ 73c"
+   ],
+   "markets": 526,
+   "matched": 54,
+   "t": "2026-12-08T21:54:36.202067+00:00"
   }
  ],
  "peak": 1020.2900000000001
