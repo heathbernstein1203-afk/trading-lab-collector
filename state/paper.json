@@ -11689,7 +11689,7 @@
    "ticker": "KXNFLGAME-26DEC06GBNO-GB"
   },
   {
-   "close": null,
+   "close": 0.705,
    "cost": 17.52,
    "event": "KXNFLGAME-26DEC07DALSEA",
    "fair": 0.7516,
@@ -11881,7 +11881,7 @@
    "ticker": "KXNCAAMBGAME-26DEC06LONGJMU-JMU"
   },
   {
-   "close": null,
+   "close": 0.975,
    "cost": 19.6,
    "event": "KXNCAAMBGAME-26DEC07WMMISS",
    "fair": null,
@@ -12049,7 +12049,7 @@
    "ticker": "KXNCAAWBGAME-26DEC07PVLAM-PV"
   },
   {
-   "close": null,
+   "close": 0.735,
    "cost": 24.96,
    "event": "KXNCAAMBGAME-26DEC07FGCULMU",
    "fair": 0.8055,
@@ -12291,14 +12291,6 @@
  ],
  "cash": 788.07,
  "log": [
-  {
-   "cash": 946.15,
-   "equity": 1000.0,
-   "events": [],
-   "markets": 566,
-   "matched": 116,
-   "t": "2026-11-13T14:49:50.085633+00:00"
-  },
   {
    "cash": 946.15,
    "equity": 1000.0,
@@ -18021,6 +18013,14 @@
    "markets": 471,
    "matched": 43,
    "t": "2026-12-08T00:22:11.939908+00:00"
+  },
+  {
+   "cash": 788.07,
+   "equity": 896.41,
+   "events": [],
+   "markets": 505,
+   "matched": 36,
+   "t": "2026-12-08T01:54:01.486660+00:00"
   }
  ],
  "peak": 1020.2900000000001
