@@ -12163,7 +12163,7 @@
    "settled": null,
    "side": "no",
    "start": "2026-12-08T17:45:00+00:00",
-   "status": "pending",
+   "status": "cancelled",
    "strategy": "no-longshot",
    "team": "Sabah Masazir",
    "ticker": "KXUCLGAME-26DEC08VILSBH-SBH"
@@ -12455,27 +12455,34 @@
    "strategy": "fav-maker",
    "team": "Texas St.",
    "ticker": "KXNCAAMBGAME-26DEC08UTRGVTXST-TXST"
+  },
+  {
+   "close": null,
+   "cost": 0.0,
+   "event": "KXNCAAMBGAME-26DEC08UGADUKE",
+   "fair": 0.8766,
+   "fee": 0.0,
+   "id": "202612081757-KXNCAAMBGAME-26DEC08UGADUKE-DUKE-yes",
+   "last_seen": 0.86,
+   "league": "NCAAMB",
+   "limit": 0.86,
+   "payout": null,
+   "placed": "2026-12-08T17:57:48.946171+00:00",
+   "pnl": null,
+   "price": null,
+   "qty": 31,
+   "reason": "Favorite, limit 0.86 (bid 0.86, ask 0.87), sportsbook 0.877",
+   "settled": null,
+   "side": "yes",
+   "start": "2026-12-09T02:00:00+00:00",
+   "status": "pending",
+   "strategy": "fav-maker",
+   "team": "Duke",
+   "ticker": "KXNCAAMBGAME-26DEC08UGADUKE-DUKE"
   }
  ],
  "cash": 849.74,
  "log": [
-  {
-   "cash": 922.15,
-   "equity": 996.18,
-   "events": [
-    "won KXNCAAMBGAME-26NOV13ULMASU-ULM no pnl 0.2",
-    "won KXNBAGAME-26NOV13UTAHOU-HOU yes pnl 2.88",
-    "lost KXNBAGAME-26NOV13ATLCHI-ATL yes pnl -7.1",
-    "new fav-maker KXNCAAFGAME-26NOV14DUKEMIA-MIA yes x31 @ 0.82",
-    "new fav-maker KXNCAAFGAME-26NOV14NWOSU-OSU yes x21 @ 0.82",
-    "new fav-maker KXNCAAFGAME-26NOV14WYOUTEP-WYO yes x4 @ 0.72",
-    "new fav-maker KXNBAGAME-26NOV14DENNOP-DEN yes x7 @ 0.83",
-    "demo placed KXNCAAFGAME-26NOV14DUKEMIA-MIA yes x30 @ 82c"
-   ],
-   "markets": 984,
-   "matched": 123,
-   "t": "2026-11-14T04:48:51.142682+00:00"
-  },
   {
    "cash": 946.15,
    "equity": 999.78,
@@ -18192,6 +18199,18 @@
    "markets": 500,
    "matched": 49,
    "t": "2026-12-08T17:06:45.792401+00:00"
+  },
+  {
+   "cash": 849.74,
+   "equity": 915.07,
+   "events": [
+    "cancelled KXUCLGAME-26DEC08VILSBH-SBH no (not filled before start)",
+    "new fav-maker KXNCAAMBGAME-26DEC08UGADUKE-DUKE yes x31 @ 0.86",
+    "demo placed KXNCAAMBGAME-26DEC08UGADUKE-DUKE yes x31 @ 86c"
+   ],
+   "markets": 530,
+   "matched": 49,
+   "t": "2026-12-08T17:57:48.946171+00:00"
   }
  ],
  "peak": 1020.2900000000001
