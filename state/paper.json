@@ -12223,7 +12223,7 @@
    "fair": null,
    "fee": 0.0,
    "id": "202612071904-KXUCLGAME-26DEC08BMUSLA-SLA-no",
-   "last_seen": 0.935,
+   "last_seen": 0.945,
    "league": "",
    "limit": 0.95,
    "payout": null,
@@ -12459,21 +12459,6 @@
  ],
  "cash": 849.74,
  "log": [
-  {
-   "cash": 870.15,
-   "equity": 1000.2,
-   "events": [
-    "cancelled KXNCAAMBGAME-26NOV13MRMKFLA-MRMK no (not filled before start)",
-    "cancelled KXNBAGAME-26NOV13MILORL-MIL no (not filled before start)",
-    "new fav-maker KXNCAAFGAME-26NOV14MIZZUGA-UGA yes x20 @ 0.86",
-    "new fav-maker KXNCAAFGAME-26NOV14CSUWSU-WSU yes x31 @ 0.74",
-    "demo placed KXNCAAFGAME-26NOV14MIZZUGA-UGA yes x20 @ 86c",
-    "demo placed KXNCAAFGAME-26NOV14CSUWSU-WSU yes x31 @ 74c"
-   ],
-   "markets": 1018,
-   "matched": 115,
-   "t": "2026-11-14T03:46:14.241200+00:00"
-  },
   {
    "cash": 922.15,
    "equity": 996.18,
@@ -18199,6 +18184,14 @@
    "markets": 500,
    "matched": 46,
    "t": "2026-12-08T16:00:03.712404+00:00"
+  },
+  {
+   "cash": 849.74,
+   "equity": 915.07,
+   "events": [],
+   "markets": 500,
+   "matched": 49,
+   "t": "2026-12-08T17:06:45.792401+00:00"
   }
  ],
  "peak": 1020.2900000000001
