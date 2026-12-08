@@ -12431,18 +12431,34 @@
    "strategy": "fav-maker",
    "team": "San Jose St.",
    "ticker": "KXNCAAMBGAME-26DEC08LBSUSJSU-SJSU"
+  },
+  {
+   "close": null,
+   "cost": 0.0,
+   "event": "KXNCAAMBGAME-26DEC08UTRGVTXST",
+   "fair": 0.902,
+   "fee": 0.0,
+   "id": "202612081102-KXNCAAMBGAME-26DEC08UTRGVTXST-TXST-yes",
+   "last_seen": 0.9,
+   "league": "NCAAMB",
+   "limit": 0.9,
+   "payout": null,
+   "placed": "2026-12-08T11:02:05.538680+00:00",
+   "pnl": null,
+   "price": null,
+   "qty": 5,
+   "reason": "Favorite, limit 0.90 (bid 0.89, ask 0.91), sportsbook 0.902",
+   "settled": null,
+   "side": "yes",
+   "start": "2026-12-09T01:00:00+00:00",
+   "status": "pending",
+   "strategy": "fav-maker",
+   "team": "Texas St.",
+   "ticker": "KXNCAAMBGAME-26DEC08UTRGVTXST-TXST"
   }
  ],
  "cash": 865.58,
  "log": [
-  {
-   "cash": 889.95,
-   "equity": 1000.2,
-   "events": [],
-   "markets": 1066,
-   "matched": 134,
-   "t": "2026-11-13T22:40:59.880287+00:00"
-  },
   {
    "cash": 870.15,
    "equity": 1000.2,
@@ -18183,6 +18199,17 @@
    "markets": 487,
    "matched": 46,
    "t": "2026-12-08T10:07:14.663348+00:00"
+  },
+  {
+   "cash": 865.58,
+   "equity": 915.07,
+   "events": [
+    "new fav-maker KXNCAAMBGAME-26DEC08UTRGVTXST-TXST yes x5 @ 0.9",
+    "demo placed KXNCAAMBGAME-26DEC08UTRGVTXST-TXST yes x5 @ 90c"
+   ],
+   "markets": 487,
+   "matched": 46,
+   "t": "2026-12-08T11:02:05.538680+00:00"
   }
  ],
  "peak": 1020.2900000000001

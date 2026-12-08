@@ -89151,7 +89151,7 @@
    "volume": 243
   },
   {
-   "close": null,
+   "close": 0.655,
    "cost": 1.98,
    "event": "KXVALORANTGAME-26DEC080500OASXE",
    "fair": null,
@@ -89182,7 +89182,7 @@
    "fair": null,
    "fee": 0.06,
    "id": "202612080600-KXT20MATCH-26DEC080600DROLGI-DRO-yes",
-   "last_seen": 0.55,
+   "last_seen": 0.585,
    "league": "",
    "mid": 0.58,
    "payout": null,
@@ -89282,7 +89282,7 @@
    "fair": null,
    "fee": 0.06,
    "id": "202612081007-KXT20MATCH-26DEC080930SWDUB-DUB-yes",
-   "last_seen": 0.55,
+   "last_seen": 0.535,
    "league": "",
    "mid": 0.55,
    "payout": null,
@@ -89299,9 +89299,34 @@
    "team": "Dubai Capitals",
    "ticker": "KXT20MATCH-26DEC080930SWDUB-DUB",
    "volume": 13872
+  },
+  {
+   "close": null,
+   "cost": 1.85,
+   "event": "KXLIIGAGAME-26DEC081130VAAHIF",
+   "fair": null,
+   "fee": 0.09,
+   "id": "202612081102-KXLIIGAGAME-26DEC081130VAAHIF-VAA-yes",
+   "last_seen": 0.355,
+   "league": "",
+   "mid": 0.355,
+   "payout": null,
+   "placed": "2026-12-08T11:02:05.538680+00:00",
+   "pnl": null,
+   "price": 0.37,
+   "qty": 5,
+   "series": "KXLIIGAGAME",
+   "settled": null,
+   "side": "yes",
+   "spread": 0.03,
+   "start": "2026-12-08T16:30:00+00:00",
+   "status": "open",
+   "team": "Vaasan Sport",
+   "ticker": "KXLIIGAGAME-26DEC081130VAAHIF-VAA",
+   "volume": 362
   }
  ],
- "cash": 721.71,
+ "cash": 719.77,
  "seen_events": [
   "KXAHLGAME-26DEC012000CHIIOW",
   "KXAHLGAME-26DEC012000TEXMIL",
@@ -89546,6 +89571,7 @@
   "KXLIIGAGAME-26DEC041230OULLUK",
   "KXLIIGAGAME-26DEC051000KIEKOO",
   "KXLIIGAGAME-26DEC051130JOKLAH",
+  "KXLIIGAGAME-26DEC081130VAAHIF",
   "KXLIIGAGAME-26NOV131130JOKTPS",
   "KXLIIGAGAME-26NOV131130JYPKOO",
   "KXLIIGAGAME-26NOV131130MIKHPK",
@@ -93852,5 +93878,5 @@
    "won": 12
   }
  },
- "updated": "2026-12-08T10:07:14.663348+00:00"
+ "updated": "2026-12-08T11:02:05.538680+00:00"
 }
