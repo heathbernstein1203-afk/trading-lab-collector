@@ -12386,24 +12386,24 @@
   },
   {
    "close": null,
-   "cost": 0.0,
+   "cost": 5.04,
    "event": "KXNCAAMBGAME-26DEC08USCUSD",
    "fair": 0.8439,
    "fee": 0.0,
    "id": "202612080503-KXNCAAMBGAME-26DEC08USCUSD-USC-yes",
-   "last_seen": 0.84,
+   "last_seen": 0.835,
    "league": "NCAAMB",
    "limit": 0.84,
    "payout": null,
    "placed": "2026-12-08T05:03:52.374684+00:00",
    "pnl": null,
-   "price": null,
+   "price": 0.84,
    "qty": 6,
    "reason": "Favorite, limit 0.84 (bid 0.84, ask 0.85), sportsbook 0.844",
    "settled": null,
    "side": "yes",
    "start": "2026-12-09T02:30:00+00:00",
-   "status": "pending",
+   "status": "open",
    "strategy": "fav-maker",
    "team": "USC",
    "ticker": "KXNCAAMBGAME-26DEC08USCUSD-USC"
@@ -12433,22 +12433,8 @@
    "ticker": "KXNCAAMBGAME-26DEC08LBSUSJSU-SJSU"
   }
  ],
- "cash": 870.62,
+ "cash": 865.58,
  "log": [
-  {
-   "cash": 946.35,
-   "equity": 1000.2,
-   "events": [
-    "won KXNCAAMBGAME-26NOV13VITGB-VIT no pnl 0.2",
-    "new fav-maker KXNCAAFGAME-26NOV14STANVT-VT yes x20 @ 0.86",
-    "new fav-maker KXNCAAFGAME-26NOV14BAYBYU-BYU yes x4 @ 0.72",
-    "demo FAILED KXNCAAFGAME-26NOV14STANVT-VT yes x20 @ 86c",
-    "demo FAILED KXNCAAFGAME-26NOV14BAYBYU-BYU yes x4 @ 72c"
-   ],
-   "markets": 964,
-   "matched": 132,
-   "t": "2026-11-13T19:51:11.248226+00:00"
-  },
   {
    "cash": 889.95,
    "equity": 1000.2,
@@ -18190,6 +18176,16 @@
    "markets": 481,
    "matched": 45,
    "t": "2026-12-08T06:00:29.741173+00:00"
+  },
+  {
+   "cash": 865.58,
+   "equity": 915.07,
+   "events": [
+    "filled KXNCAAMBGAME-26DEC08USCUSD-USC yes at 0.84"
+   ],
+   "markets": 481,
+   "matched": 45,
+   "t": "2026-12-08T07:13:15.237705+00:00"
   }
  ],
  "peak": 1020.2900000000001
