@@ -12811,7 +12811,7 @@
    "settled": null,
    "side": "yes",
    "start": "2026-12-09T19:00:00+00:00",
-   "status": "pending",
+   "status": "cancelled",
    "strategy": "fav-maker",
    "team": "Washington St.",
    "ticker": "KXNCAAMBGAME-26DEC09WSUWEB-WSU"
@@ -12887,26 +12887,34 @@
    "strategy": "no-longshot",
    "team": "IC Escaldes",
    "ticker": "KXUECLGAME-26DEC10GETESC-ESC"
+  },
+  {
+   "close": null,
+   "cost": 0.0,
+   "event": "KXNBAGAME-26DEC10HOULAC",
+   "fair": 0.7835,
+   "fee": 0.0,
+   "id": "202612092014-KXNBAGAME-26DEC10HOULAC-HOU-yes",
+   "last_seen": 0.78,
+   "league": "NBA",
+   "limit": 0.78,
+   "payout": null,
+   "placed": "2026-12-09T20:14:32.104181+00:00",
+   "pnl": null,
+   "price": null,
+   "qty": 4,
+   "reason": "Favorite, limit 0.78 (bid 0.78, ask 0.79), sportsbook 0.783",
+   "settled": null,
+   "side": "yes",
+   "start": "2026-12-11T03:30:00+00:00",
+   "status": "pending",
+   "strategy": "fav-maker",
+   "team": "Houston",
+   "ticker": "KXNBAGAME-26DEC10HOULAC-HOU"
   }
  ],
  "cash": 779.88,
  "log": [
-  {
-   "cash": 951.16,
-   "equity": 977.15,
-   "events": [
-    "cancelled KXNCAAMBGAME-26NOV14TOLDET-TOL yes (not filled before start)",
-    "cancelled KXNCAAFGAME-26NOV14FRESTXST-TXST yes (not filled before start)",
-    "won KXNCAAFGAME-26NOV14ALAVAN-ALA yes pnl 3.72",
-    "lost KXNCAAFGAME-26NOV14WISMD-WIS yes pnl -9.75",
-    "new fav-maker KXNCAAFGAME-26NOV14UNLVUNM-UNM yes x30 @ 0.88",
-    "new fav-maker KXNCAAFGAME-26NOV14SJSUAFA-AFA yes x14 @ 0.83",
-    "new fav-maker KXNCAAMBGAME-26NOV14CINDAY-CIN yes x3 @ 0.71"
-   ],
-   "markets": 782,
-   "matched": 96,
-   "t": "2026-11-14T21:12:45.273820+00:00"
-  },
   {
    "cash": 956.16,
    "equity": 978.35,
@@ -18653,6 +18661,17 @@
    "markets": 490,
    "matched": 56,
    "t": "2026-12-09T18:39:11.737112+00:00"
+  },
+  {
+   "cash": 779.88,
+   "equity": 897.42,
+   "events": [
+    "cancelled KXNCAAMBGAME-26DEC09WSUWEB-WSU yes (not filled before start)",
+    "new fav-maker KXNBAGAME-26DEC10HOULAC-HOU yes x4 @ 0.78"
+   ],
+   "markets": 480,
+   "matched": 55,
+   "t": "2026-12-09T20:14:32.104181+00:00"
   }
  ],
  "peak": 1020.2900000000001
