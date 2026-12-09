@@ -12938,43 +12938,55 @@
   },
   {
    "close": null,
-   "cost": 0.0,
+   "cost": 8.88,
    "event": "KXNBAGAME-26DEC10CHIORL",
    "fair": 0.7506,
    "fee": 0.0,
    "id": "202612092140-KXNBAGAME-26DEC10CHIORL-ORL-yes",
-   "last_seen": 0.74,
+   "last_seen": 0.735,
    "league": "NBA",
    "limit": 0.74,
    "payout": null,
    "placed": "2026-12-09T21:40:34.310360+00:00",
    "pnl": null,
-   "price": null,
+   "price": 0.74,
    "qty": 12,
    "reason": "Favorite, limit 0.74 (bid 0.74, ask 0.75), sportsbook 0.751",
    "settled": null,
    "side": "yes",
    "start": "2026-12-11T00:00:00+00:00",
-   "status": "pending",
+   "status": "open",
    "strategy": "fav-maker",
    "team": "Orlando",
    "ticker": "KXNBAGAME-26DEC10CHIORL-ORL"
+  },
+  {
+   "close": null,
+   "cost": 0.0,
+   "event": "KXNCAAMBGAME-26DEC09CITGT",
+   "fair": 0.9215,
+   "fee": 0.0,
+   "id": "202612092309-KXNCAAMBGAME-26DEC09CITGT-GT-yes",
+   "last_seen": 0.92,
+   "league": "NCAAMB",
+   "limit": 0.92,
+   "payout": null,
+   "placed": "2026-12-09T23:09:12.163899+00:00",
+   "pnl": null,
+   "price": null,
+   "qty": 4,
+   "reason": "Favorite, limit 0.92 (bid 0.92, ask 0.93), sportsbook 0.921",
+   "settled": null,
+   "side": "yes",
+   "start": "2026-12-10T00:00:00+00:00",
+   "status": "pending",
+   "strategy": "fav-maker",
+   "team": "Georgia Tech",
+   "ticker": "KXNCAAMBGAME-26DEC09CITGT-GT"
   }
  ],
- "cash": 779.88,
+ "cash": 771.0,
  "log": [
-  {
-   "cash": 956.16,
-   "equity": 978.35,
-   "events": [
-    "cancelled KXNCAAFGAME-26NOV14ORSTBSU-BSU yes (not filled before start)",
-    "new fav-maker KXNBAGAME-26NOV14DALCLE-DAL yes x3 @ 0.75",
-    "new no-longshot KXNBAGAME-26NOV15SASUTA-UTA no x22 @ 0.9"
-   ],
-   "markets": 682,
-   "matched": 83,
-   "t": "2026-11-14T23:07:37.281634+00:00"
-  },
   {
    "cash": 977.16,
    "equity": 982.97,
@@ -18721,6 +18733,17 @@
    "markets": 486,
    "matched": 60,
    "t": "2026-12-09T21:40:34.310360+00:00"
+  },
+  {
+   "cash": 771.0,
+   "equity": 897.42,
+   "events": [
+    "filled KXNBAGAME-26DEC10CHIORL-ORL yes at 0.74",
+    "new fav-maker KXNCAAMBGAME-26DEC09CITGT-GT yes x4 @ 0.92"
+   ],
+   "markets": 478,
+   "matched": 59,
+   "t": "2026-12-09T23:09:12.163899+00:00"
   }
  ],
  "peak": 1020.2900000000001
