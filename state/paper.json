@@ -12634,16 +12634,16 @@
    "last_seen": 0.92,
    "league": "",
    "limit": 0.94,
-   "payout": null,
+   "payout": 28.0,
    "placed": "2026-12-09T02:41:41.993015+00:00",
-   "pnl": null,
+   "pnl": 1.68,
    "price": 0.94,
    "qty": 28,
    "reason": "YES at 0.06: fading the longshot with a NO limit at 0.94",
-   "settled": null,
+   "settled": "2026-12-09T12:06:40.114168+00:00",
    "side": "no",
    "start": "2026-12-09T08:30:00+00:00",
-   "status": "open",
+   "status": "won",
    "strategy": "no-longshot",
    "team": "Maldives",
    "ticker": "KXT20MATCH-26DEC090230MDVNEPA-MDV"
@@ -12655,7 +12655,7 @@
    "fair": null,
    "fee": 0.0,
    "id": "202612090241-KXNCAAWBGAME-26DEC09ISUIOWA-ISU-no",
-   "last_seen": 0.935,
+   "last_seen": 0.925,
    "league": "",
    "limit": 0.92,
    "payout": null,
@@ -12863,23 +12863,34 @@
    "strategy": "fav-maker",
    "team": "Stephen F. Austin",
    "ticker": "KXNCAAMBGAME-26DEC09UTASFA-SFA"
+  },
+  {
+   "close": null,
+   "cost": 0.0,
+   "event": "KXUECLGAME-26DEC10GETESC",
+   "fair": null,
+   "fee": 0.0,
+   "id": "202612091206-KXUECLGAME-26DEC10GETESC-ESC-no",
+   "last_seen": 0.94,
+   "league": "",
+   "limit": 0.94,
+   "payout": null,
+   "placed": "2026-12-09T12:06:40.114168+00:00",
+   "pnl": null,
+   "price": null,
+   "qty": 28,
+   "reason": "YES at 0.06: fading the longshot with a NO limit at 0.94",
+   "settled": null,
+   "side": "no",
+   "start": "2026-12-10T17:45:00+00:00",
+   "status": "pending",
+   "strategy": "no-longshot",
+   "team": "IC Escaldes",
+   "ticker": "KXUECLGAME-26DEC10GETESC-ESC"
   }
  ],
- "cash": 816.55,
+ "cash": 844.55,
  "log": [
-  {
-   "cash": 920.16,
-   "equity": 983.18,
-   "events": [
-    "cancelled KXNCAAFGAME-26NOV14DUKEMIA-MIA yes (not filled before start)",
-    "cancelled KXNCAAFGAME-26NOV14NWOSU-OSU yes (not filled before start)",
-    "new fav-maker KXNFLGAME-26NOV15SEALV-SEA yes x20 @ 0.72",
-    "new fav-maker KXNFLGAME-26NOV15JACTEN-JAC yes x35 @ 0.83"
-   ],
-   "markets": 928,
-   "matched": 140,
-   "t": "2026-11-14T17:11:48.988675+00:00"
-  },
   {
    "cash": 920.16,
    "equity": 983.18,
@@ -18639,6 +18650,17 @@
    "markets": 493,
    "matched": 44,
    "t": "2026-12-09T10:22:53.607093+00:00"
+  },
+  {
+   "cash": 844.55,
+   "equity": 897.42,
+   "events": [
+    "won KXT20MATCH-26DEC090230MDVNEPA-MDV no pnl 1.68",
+    "new no-longshot KXUECLGAME-26DEC10GETESC-ESC no x28 @ 0.94"
+   ],
+   "markets": 492,
+   "matched": 44,
+   "t": "2026-12-09T12:06:40.114168+00:00"
   }
  ],
  "peak": 1020.2900000000001

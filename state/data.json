@@ -91260,17 +91260,17 @@
    "last_seen": 0.92,
    "league": "",
    "mid": 0.945,
-   "payout": null,
+   "payout": 2.0,
    "placed": "2026-12-09T02:41:41.993015+00:00",
-   "pnl": null,
+   "pnl": 0.09,
    "price": 0.95,
    "qty": 2,
    "series": "KXT20MATCH",
-   "settled": null,
+   "settled": "2026-12-09T12:06:40.114168+00:00",
    "side": "no",
    "spread": 0.01,
    "start": "2026-12-09T08:30:00+00:00",
-   "status": "open",
+   "status": "won",
    "team": "Maldives",
    "ticker": "KXT20MATCH-26DEC090230MDVNEPA-MDV",
    "volume": 2237
@@ -91285,17 +91285,17 @@
    "last_seen": 0.4,
    "league": "",
    "mid": 0.43,
-   "payout": null,
+   "payout": 0.0,
    "placed": "2026-12-09T04:26:47.396322+00:00",
-   "pnl": null,
+   "pnl": -1.83,
    "price": 0.44,
    "qty": 4,
    "series": "KXT20MATCH",
-   "settled": null,
+   "settled": "2026-12-09T12:06:40.114168+00:00",
    "side": "yes",
    "spread": 0.02,
    "start": "2026-12-09T09:00:00+00:00",
-   "status": "open",
+   "status": "lost",
    "team": "Eldoret Tigers",
    "ticker": "KXT20MATCH-26DEC090300ETIPTI-ETI",
    "volume": 180
@@ -91310,23 +91310,23 @@
    "last_seen": 0.32,
    "league": "",
    "mid": 0.43,
-   "payout": null,
+   "payout": 4.0,
    "placed": "2026-12-09T04:26:47.396322+00:00",
-   "pnl": null,
+   "pnl": 2.17,
    "price": 0.44,
    "qty": 4,
    "series": "KXVALORANTGAME",
-   "settled": null,
+   "settled": "2026-12-09T12:06:40.114168+00:00",
    "side": "yes",
    "spread": 0.02,
    "start": "2026-12-09T09:00:00+00:00",
-   "status": "open",
+   "status": "won",
    "team": "GODX",
    "ticker": "KXVALORANTGAME-26DEC090300GODTSBE-GOD",
    "volume": 6809
   },
   {
-   "close": null,
+   "close": 0.6,
    "cost": 1.83,
    "event": "KXT20MATCH-26DEC090600MTHHWA",
    "fair": null,
@@ -91351,7 +91351,7 @@
    "volume": 2285
   },
   {
-   "close": null,
+   "close": 0.745,
    "cost": 1.58,
    "event": "KXVALORANTGAME-26DEC090500SPEMM",
    "fair": null,
@@ -91407,7 +91407,7 @@
    "fair": null,
    "fee": 0.05,
    "id": "202612090834-KXATPMATCH-26DEC09SAKKUM-SAK-yes",
-   "last_seen": 0.63,
+   "last_seen": 0.625,
    "league": "",
    "mid": 0.63,
    "payout": null,
@@ -91426,7 +91426,7 @@
    "volume": 2590
   },
   {
-   "close": null,
+   "close": 0.12,
    "cost": 1.87,
    "event": "KXT20MATCH-26DEC090500UZBSIN",
    "fair": null,
@@ -91457,7 +91457,7 @@
    "fair": 0.4453,
    "fee": 0.07,
    "id": "202612091022-KXNCAAMBGAME-26DEC09MASSLSHU-SHU-yes",
-   "last_seen": 0.42,
+   "last_seen": 0.415,
    "league": "NCAAMB",
    "mid": 0.42,
    "payout": null,
@@ -91549,9 +91549,134 @@
    "team": "Abu Dhabi Knight Riders",
    "ticker": "KXT20MATCH-26DEC090930ADKRSW-ADKR",
    "volume": 11190
+  },
+  {
+   "close": null,
+   "cost": 1.53,
+   "event": "KXLIIGAGAME-26DEC091130HIFMIK",
+   "fair": null,
+   "fee": 0.06,
+   "id": "202612091206-KXLIIGAGAME-26DEC091130HIFMIK-MIK-yes",
+   "last_seen": 0.5,
+   "league": "",
+   "mid": 0.5,
+   "payout": null,
+   "placed": "2026-12-09T12:06:40.114168+00:00",
+   "pnl": null,
+   "price": 0.51,
+   "qty": 3,
+   "series": "KXLIIGAGAME",
+   "settled": null,
+   "side": "yes",
+   "spread": 0.02,
+   "start": "2026-12-09T16:30:00+00:00",
+   "status": "open",
+   "team": "Mikkelin Jukurit",
+   "ticker": "KXLIIGAGAME-26DEC091130HIFMIK-MIK",
+   "volume": 1513
+  },
+  {
+   "close": null,
+   "cost": 1.88,
+   "event": "KXLIIGAGAME-26DEC091130TPSKAL",
+   "fair": null,
+   "fee": 0.07,
+   "id": "202612091206-KXLIIGAGAME-26DEC091130TPSKAL-TPS-yes",
+   "last_seen": 0.46,
+   "league": "",
+   "mid": 0.46,
+   "payout": null,
+   "placed": "2026-12-09T12:06:40.114168+00:00",
+   "pnl": null,
+   "price": 0.47,
+   "qty": 4,
+   "series": "KXLIIGAGAME",
+   "settled": null,
+   "side": "yes",
+   "spread": 0.02,
+   "start": "2026-12-09T16:30:00+00:00",
+   "status": "open",
+   "team": "TPS Turku",
+   "ticker": "KXLIIGAGAME-26DEC091130TPSKAL-TPS",
+   "volume": 233
+  },
+  {
+   "close": null,
+   "cost": 1.98,
+   "event": "KXNCAAWBGAME-26DEC09SEMOARIZ",
+   "fair": null,
+   "fee": 0.01,
+   "id": "202612091206-KXNCAAWBGAME-26DEC09SEMOARIZ-SEMO-no",
+   "last_seen": 0.985,
+   "league": "",
+   "mid": 0.985,
+   "payout": null,
+   "placed": "2026-12-09T12:06:40.114168+00:00",
+   "pnl": null,
+   "price": 0.99,
+   "qty": 2,
+   "series": "KXNCAAWBGAME",
+   "settled": null,
+   "side": "no",
+   "spread": 0.01,
+   "start": "2026-12-09T18:00:00+00:00",
+   "status": "open",
+   "team": "Southeast Missouri St.",
+   "ticker": "KXNCAAWBGAME-26DEC09SEMOARIZ-SEMO",
+   "volume": 12543
+  },
+  {
+   "close": null,
+   "cost": 1.85,
+   "event": "KXUCLGAME-26DEC09RBBCOM",
+   "fair": null,
+   "fee": 0.09,
+   "id": "202612091206-KXUCLGAME-26DEC09RBBCOM-RBB-yes",
+   "last_seen": 0.365,
+   "league": "",
+   "mid": 0.365,
+   "payout": null,
+   "placed": "2026-12-09T12:06:40.114168+00:00",
+   "pnl": null,
+   "price": 0.37,
+   "qty": 5,
+   "series": "KXUCLGAME",
+   "settled": null,
+   "side": "yes",
+   "spread": 0.01,
+   "start": "2026-12-09T17:45:00+00:00",
+   "status": "open",
+   "team": "Real Betis",
+   "ticker": "KXUCLGAME-26DEC09RBBCOM-RBB",
+   "volume": 152444
+  },
+  {
+   "close": null,
+   "cost": 1.92,
+   "event": "KXUCLGAME-26DEC09SLOSHA",
+   "fair": null,
+   "fee": 0.11,
+   "id": "202612091206-KXUCLGAME-26DEC09SLOSHA-TIE-yes",
+   "last_seen": 0.235,
+   "league": "",
+   "mid": 0.235,
+   "payout": null,
+   "placed": "2026-12-09T12:06:40.114168+00:00",
+   "pnl": null,
+   "price": 0.24,
+   "qty": 8,
+   "series": "KXUCLGAME",
+   "settled": null,
+   "side": "yes",
+   "spread": 0.01,
+   "start": "2026-12-09T17:45:00+00:00",
+   "status": "open",
+   "team": "Tie",
+   "ticker": "KXUCLGAME-26DEC09SLOSHA-TIE",
+   "volume": 2508
   }
  ],
- "cash": 700.9,
+ "cash": 697.4,
  "seen_events": [
   "KXAHLGAME-26DEC012000CHIIOW",
   "KXAHLGAME-26DEC012000TEXMIL",
@@ -91803,6 +91928,8 @@
   "KXLIIGAGAME-26DEC081130LAHTAP",
   "KXLIIGAGAME-26DEC081130TPSJYP",
   "KXLIIGAGAME-26DEC081130VAAHIF",
+  "KXLIIGAGAME-26DEC091130HIFMIK",
+  "KXLIIGAGAME-26DEC091130TPSKAL",
   "KXLIIGAGAME-26NOV131130JOKTPS",
   "KXLIIGAGAME-26NOV131130JYPKOO",
   "KXLIIGAGAME-26NOV131130MIKHPK",
@@ -93743,6 +93870,7 @@
   "KXNCAAWBGAME-26DEC08WIUKSU",
   "KXNCAAWBGAME-26DEC09CLMBJOES",
   "KXNCAAWBGAME-26DEC09IUINBALL",
+  "KXNCAAWBGAME-26DEC09SEMOARIZ",
   "KXNCAAWBGAME-26NOV13AMCCTXST",
   "KXNCAAWBGAME-26NOV13AUBTTU",
   "KXNCAAWBGAME-26NOV13CANCOR",
@@ -94886,6 +95014,8 @@
   "KXUCLGAME-26DEC08ROMSPO",
   "KXUCLGAME-26DEC08VIKFEY",
   "KXUCLGAME-26DEC08VILSBH",
+  "KXUCLGAME-26DEC09RBBCOM",
+  "KXUCLGAME-26DEC09SLOSHA",
   "KXUCLGAME-26NOV24ARSBVB",
   "KXUCLGAME-26NOV24BOGASK",
   "KXUCLGAME-26NOV24COMAEK",
@@ -95922,8 +96052,8 @@
    "won": 13
   },
   "KXT20MATCH": {
-   "avg_clv": -0.0194,
-   "avg_price": 0.539,
+   "avg_clv": -0.0196,
+   "avg_price": 0.54,
    "buckets": {
     "10-20c": [
      10,
@@ -95938,7 +96068,7 @@
      3
     ],
     "40-50c": [
-     44,
+     45,
      23
     ],
     "50-60c": [
@@ -95958,17 +96088,17 @@
      8
     ],
     "90-100c": [
-     9,
-     9
+     10,
+     10
     ]
    },
-   "clv_n": 170,
-   "n": 171,
-   "pnl": -20.34,
-   "roi": -0.065,
-   "staked": 312.34,
+   "clv_n": 172,
+   "n": 173,
+   "pnl": -22.08,
+   "roi": -0.07,
+   "staked": 316.08,
    "win_rate": 0.532,
-   "won": 91
+   "won": 92
   },
   "KXUCLGAME": {
    "avg_clv": -0.0031,
@@ -96098,7 +96228,7 @@
    "won": 15
   },
   "KXVALORANTGAME": {
-   "avg_clv": -0.0271,
+   "avg_clv": -0.0276,
    "avg_price": 0.534,
    "buckets": {
     "00-10c": [
@@ -96118,8 +96248,8 @@
      9
     ],
     "40-50c": [
-     38,
-     16
+     39,
+     17
     ],
     "50-60c": [
      30,
@@ -96142,13 +96272,13 @@
      6
     ]
    },
-   "clv_n": 213,
-   "n": 220,
-   "pnl": -17.82,
-   "roi": -0.044,
-   "staked": 400.82,
-   "win_rate": 0.545,
-   "won": 120
+   "clv_n": 214,
+   "n": 221,
+   "pnl": -15.65,
+   "roi": -0.039,
+   "staked": 402.65,
+   "win_rate": 0.548,
+   "won": 121
   },
   "KXWTAMATCH": {
    "avg_clv": -0.0091,
@@ -96192,5 +96322,5 @@
    "won": 12
   }
  },
- "updated": "2026-12-09T10:22:53.607093+00:00"
+ "updated": "2026-12-09T12:06:40.114168+00:00"
 }
