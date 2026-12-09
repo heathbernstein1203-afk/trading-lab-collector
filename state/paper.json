@@ -12655,7 +12655,7 @@
    "fair": null,
    "fee": 0.0,
    "id": "202612090241-KXNCAAWBGAME-26DEC09ISUIOWA-ISU-no",
-   "last_seen": 0.935,
+   "last_seen": 0.945,
    "league": "",
    "limit": 0.92,
    "payout": null,
@@ -12746,24 +12746,24 @@
   },
   {
    "close": null,
-   "cost": 0.0,
+   "cost": 17.85,
    "event": "KXNCAAMBGAME-26DEC09CAMPDAV",
    "fair": 0.8625,
    "fee": 0.0,
    "id": "202612090426-KXNCAAMBGAME-26DEC09CAMPDAV-DAV-yes",
-   "last_seen": 0.85,
+   "last_seen": 0.845,
    "league": "NCAAMB",
    "limit": 0.85,
    "payout": null,
    "placed": "2026-12-09T04:26:47.396322+00:00",
    "pnl": null,
-   "price": null,
+   "price": 0.85,
    "qty": 21,
    "reason": "Favorite, limit 0.85 (bid 0.85, ask 0.86), sportsbook 0.863",
    "settled": null,
    "side": "yes",
    "start": "2026-12-10T00:30:00+00:00",
-   "status": "pending",
+   "status": "open",
    "strategy": "fav-maker",
    "team": "Davidson",
    "ticker": "KXNCAAMBGAME-26DEC09CAMPDAV-DAV"
@@ -12842,24 +12842,24 @@
   },
   {
    "close": null,
-   "cost": 0.0,
+   "cost": 20.72,
    "event": "KXNCAAMBGAME-26DEC09UTASFA",
    "fair": 0.7644,
    "fee": 0.0,
    "id": "202612090834-KXNCAAMBGAME-26DEC09UTASFA-SFA-yes",
-   "last_seen": 0.74,
+   "last_seen": 0.735,
    "league": "NCAAMB",
    "limit": 0.74,
    "payout": null,
    "placed": "2026-12-09T08:34:27.644526+00:00",
    "pnl": null,
-   "price": null,
+   "price": 0.74,
    "qty": 28,
    "reason": "Favorite, limit 0.74 (bid 0.74, ask 0.75), sportsbook 0.764",
    "settled": null,
    "side": "yes",
    "start": "2026-12-10T00:30:00+00:00",
-   "status": "pending",
+   "status": "open",
    "strategy": "fav-maker",
    "team": "Stephen F. Austin",
    "ticker": "KXNCAAMBGAME-26DEC09UTASFA-SFA"
@@ -12889,16 +12889,8 @@
    "ticker": "KXUECLGAME-26DEC10GETESC-ESC"
   }
  ],
- "cash": 818.45,
+ "cash": 779.88,
  "log": [
-  {
-   "cash": 920.16,
-   "equity": 983.18,
-   "events": [],
-   "markets": 916,
-   "matched": 127,
-   "t": "2026-11-14T18:43:43.249460+00:00"
-  },
   {
    "cash": 920.16,
    "equity": 983.18,
@@ -18659,6 +18651,17 @@
    "markets": 494,
    "matched": 44,
    "t": "2026-12-09T13:37:21.679800+00:00"
+  },
+  {
+   "cash": 779.88,
+   "equity": 897.42,
+   "events": [
+    "filled KXNCAAMBGAME-26DEC09CAMPDAV-DAV yes at 0.85",
+    "filled KXNCAAMBGAME-26DEC09UTASFA-SFA yes at 0.74"
+   ],
+   "markets": 489,
+   "matched": 44,
+   "t": "2026-12-09T15:35:54.909153+00:00"
   }
  ],
  "peak": 1020.2900000000001
