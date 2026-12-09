@@ -12894,14 +12894,6 @@
   {
    "cash": 920.16,
    "equity": 983.18,
-   "events": [],
-   "markets": 904,
-   "matched": 117,
-   "t": "2026-11-14T19:38:54.758080+00:00"
-  },
-  {
-   "cash": 920.16,
-   "equity": 983.18,
    "events": [
     "cancelled KXNCAAFGAME-26NOV14BCND-BC no (not filled before start)",
     "cancelled KXNCAAFGAME-26NOV14USCIND-IND yes (not filled before start)",
@@ -18662,6 +18654,14 @@
    "markets": 489,
    "matched": 44,
    "t": "2026-12-09T15:35:54.909153+00:00"
+  },
+  {
+   "cash": 779.88,
+   "equity": 897.42,
+   "events": [],
+   "markets": 491,
+   "matched": 54,
+   "t": "2026-12-09T17:09:51.925224+00:00"
   }
  ],
  "peak": 1020.2900000000001
