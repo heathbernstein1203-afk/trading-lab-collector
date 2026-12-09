@@ -12625,7 +12625,7 @@
    "ticker": "KXNCAAMBGAME-26DEC08QUCCSU-CSU"
   },
   {
-   "close": null,
+   "close": 0.92,
    "cost": 26.32,
    "event": "KXT20MATCH-26DEC090230MDVNEPA",
    "fair": null,
@@ -12655,7 +12655,7 @@
    "fair": null,
    "fee": 0.0,
    "id": "202612090241-KXNCAAWBGAME-26DEC09ISUIOWA-ISU-no",
-   "last_seen": 0.915,
+   "last_seen": 0.94,
    "league": "",
    "limit": 0.92,
    "payout": null,
@@ -12839,18 +12839,34 @@
    "strategy": "fav-maker",
    "team": "Sam Houston",
    "ticker": "KXNCAAMBGAME-26DEC09SHSUDEN-SHSU"
+  },
+  {
+   "close": null,
+   "cost": 0.0,
+   "event": "KXNCAAMBGAME-26DEC09UTASFA",
+   "fair": 0.7644,
+   "fee": 0.0,
+   "id": "202612090834-KXNCAAMBGAME-26DEC09UTASFA-SFA-yes",
+   "last_seen": 0.74,
+   "league": "NCAAMB",
+   "limit": 0.74,
+   "payout": null,
+   "placed": "2026-12-09T08:34:27.644526+00:00",
+   "pnl": null,
+   "price": null,
+   "qty": 28,
+   "reason": "Favorite, limit 0.74 (bid 0.74, ask 0.75), sportsbook 0.764",
+   "settled": null,
+   "side": "yes",
+   "start": "2026-12-10T00:30:00+00:00",
+   "status": "pending",
+   "strategy": "fav-maker",
+   "team": "Stephen F. Austin",
+   "ticker": "KXNCAAMBGAME-26DEC09UTASFA-SFA"
   }
  ],
  "cash": 842.74,
  "log": [
-  {
-   "cash": 920.16,
-   "equity": 983.18,
-   "events": [],
-   "markets": 932,
-   "matched": 136,
-   "t": "2026-11-14T15:13:42.218124+00:00"
-  },
   {
    "cash": 920.16,
    "equity": 983.18,
@@ -18611,6 +18627,16 @@
    "markets": 499,
    "matched": 38,
    "t": "2026-12-09T06:09:12.237919+00:00"
+  },
+  {
+   "cash": 842.74,
+   "equity": 895.74,
+   "events": [
+    "new fav-maker KXNCAAMBGAME-26DEC09UTASFA-SFA yes x28 @ 0.74"
+   ],
+   "markets": 497,
+   "matched": 43,
+   "t": "2026-12-09T08:34:27.644526+00:00"
   }
  ],
  "peak": 1020.2900000000001
