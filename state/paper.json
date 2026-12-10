@@ -13276,17 +13276,6 @@
  "cash": 869.61,
  "log": [
   {
-   "cash": 913.2,
-   "equity": 980.84,
-   "events": [
-    "filled KXNCAAMBGAME-26NOV14IDSTSEA-IDST no at 0.94",
-    "lost KXNCAAMBGAME-26NOV14UVUNEV-NEV yes pnl -3.32"
-   ],
-   "markets": 522,
-   "matched": 52,
-   "t": "2026-11-15T05:50:26.557374+00:00"
-  },
-  {
    "cash": 902.8,
    "equity": 981.96,
    "events": [
@@ -19036,6 +19025,17 @@
    "markets": 406,
    "matched": 37,
    "t": "2026-12-10T10:44:35.645415+00:00"
+  },
+  {
+   "cash": 869.61,
+   "equity": 884.88,
+   "events": [
+    "demo placed (retry 1) KXNCAAWBGAME-26DEC10MIZZILL-MIZZ no x27 @ 97c",
+    "demo placed (retry 1) KXNCAAMBGAME-26DEC10BRYFOR-FOR yes x14 @ 89c"
+   ],
+   "markets": 400,
+   "matched": 38,
+   "t": "2026-12-10T12:31:53.488782+00:00"
   }
  ],
  "peak": 1020.2900000000001
