@@ -12874,16 +12874,16 @@
    "last_seen": 0.935,
    "league": "",
    "limit": 0.94,
-   "payout": null,
+   "payout": 28.0,
    "placed": "2026-12-09T12:06:40.114168+00:00",
-   "pnl": null,
+   "pnl": 1.68,
    "price": 0.94,
    "qty": 28,
    "reason": "YES at 0.06: fading the longshot with a NO limit at 0.94",
-   "settled": null,
+   "settled": "2026-12-10T20:51:02.233486+00:00",
    "side": "no",
    "start": "2026-12-10T17:45:00+00:00",
-   "status": "open",
+   "status": "won",
    "strategy": "no-longshot",
    "team": "IC Escaldes",
    "ticker": "KXUECLGAME-26DEC10GETESC-ESC"
@@ -12943,7 +12943,7 @@
    "fair": 0.7506,
    "fee": 0.0,
    "id": "202612092140-KXNBAGAME-26DEC10CHIORL-ORL-yes",
-   "last_seen": 0.745,
+   "last_seen": 0.735,
    "league": "NBA",
    "limit": 0.74,
    "payout": null,
@@ -13367,18 +13367,34 @@
    "strategy": "fav-maker",
    "team": "McNeese",
    "ticker": "KXNCAAMBGAME-26DEC10USMMCNS-MCNS"
+  },
+  {
+   "close": null,
+   "cost": 0.0,
+   "event": "KXNCAAMBGAME-26DEC10UNCAUST",
+   "fair": 0.8555,
+   "fee": 0.0,
+   "id": "202612102051-KXNCAAMBGAME-26DEC10UNCAUST-UST-yes",
+   "last_seen": 0.83,
+   "league": "NCAAMB",
+   "limit": 0.83,
+   "payout": null,
+   "placed": "2026-12-10T20:51:02.233486+00:00",
+   "pnl": null,
+   "price": null,
+   "qty": 32,
+   "reason": "Favorite, limit 0.83 (bid 0.83, ask 0.84), sportsbook 0.856",
+   "settled": null,
+   "side": "yes",
+   "start": "2026-12-11T01:00:00+00:00",
+   "status": "pending",
+   "strategy": "fav-maker",
+   "team": "St. Thomas",
+   "ticker": "KXNCAAMBGAME-26DEC10UNCAUST-UST"
   }
  ],
- "cash": 843.29,
+ "cash": 871.29,
  "log": [
-  {
-   "cash": 911.81,
-   "equity": 990.89,
-   "events": [],
-   "markets": 514,
-   "matched": 59,
-   "t": "2026-11-15T10:40:01.006081+00:00"
-  },
   {
    "cash": 911.81,
    "equity": 990.89,
@@ -19128,6 +19144,18 @@
    "markets": 546,
    "matched": 45,
    "t": "2026-12-10T19:20:02.245758+00:00"
+  },
+  {
+   "cash": 871.29,
+   "equity": 886.56,
+   "events": [
+    "won KXUECLGAME-26DEC10GETESC-ESC no pnl 1.68",
+    "new fav-maker KXNCAAMBGAME-26DEC10UNCAUST-UST yes x32 @ 0.83",
+    "demo placed KXNCAAMBGAME-26DEC10UNCAUST-UST yes x20 @ 83c"
+   ],
+   "markets": 590,
+   "matched": 45,
+   "t": "2026-12-10T20:51:02.233486+00:00"
   }
  ],
  "peak": 1020.2900000000001
