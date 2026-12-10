@@ -13039,7 +13039,7 @@
    "fair": 0.7189,
    "fee": 0.0,
    "id": "202612100228-KXNBAGAME-26DEC10TORMIL-TOR-yes",
-   "last_seen": 0.705,
+   "last_seen": 0.715,
    "league": "NBA",
    "limit": 0.71,
    "payout": null,
@@ -13271,23 +13271,34 @@
    "strategy": "fav-maker",
    "team": "Fordham",
    "ticker": "KXNCAAMBGAME-26DEC10BRYFOR-FOR"
+  },
+  {
+   "close": null,
+   "cost": 0.0,
+   "event": "KXNCAAMBGAME-26DEC10NICHRICE",
+   "fair": 0.8622,
+   "fee": 0.0,
+   "id": "202612101429-KXNCAAMBGAME-26DEC10NICHRICE-RICE-yes",
+   "last_seen": 0.86,
+   "league": "NCAAMB",
+   "limit": 0.86,
+   "payout": null,
+   "placed": "2026-12-10T14:29:46.842057+00:00",
+   "pnl": null,
+   "price": null,
+   "qty": 4,
+   "reason": "Favorite, limit 0.86 (bid 0.86, ask 0.87), sportsbook 0.862",
+   "settled": null,
+   "side": "yes",
+   "start": "2026-12-11T01:00:00+00:00",
+   "status": "pending",
+   "strategy": "fav-maker",
+   "team": "Rice",
+   "ticker": "KXNCAAMBGAME-26DEC10NICHRICE-RICE"
   }
  ],
  "cash": 869.61,
  "log": [
-  {
-   "cash": 902.8,
-   "equity": 981.96,
-   "events": [
-    "filled KXNFLGAME-26NOV15SEALV-SEA yes at 0.72",
-    "won KXNCAAFGAME-26NOV14WYOUTEP-WYO yes pnl 1.12",
-    "new fav-maker KXNBAGAME-26NOV15INDPHI-PHI yes x7 @ 0.72",
-    "demo FAILED KXNBAGAME-26NOV15INDPHI-PHI yes x7 @ 72c"
-   ],
-   "markets": 514,
-   "matched": 54,
-   "t": "2026-11-15T06:56:50.349205+00:00"
-  },
   {
    "cash": 911.81,
    "equity": 990.89,
@@ -19036,6 +19047,17 @@
    "markets": 400,
    "matched": 38,
    "t": "2026-12-10T12:31:53.488782+00:00"
+  },
+  {
+   "cash": 869.61,
+   "equity": 884.88,
+   "events": [
+    "new fav-maker KXNCAAMBGAME-26DEC10NICHRICE-RICE yes x4 @ 0.86",
+    "demo placed KXNCAAMBGAME-26DEC10NICHRICE-RICE yes x4 @ 86c"
+   ],
+   "markets": 408,
+   "matched": 40,
+   "t": "2026-12-10T14:29:46.842057+00:00"
   }
  ],
  "peak": 1020.2900000000001
