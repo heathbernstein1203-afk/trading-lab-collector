@@ -13226,24 +13226,24 @@
   },
   {
    "close": null,
-   "cost": 0.0,
+   "cost": 26.19,
    "event": "KXNCAAWBGAME-26DEC10MIZZILL",
    "fair": null,
    "fee": 0.0,
    "id": "202612101044-KXNCAAWBGAME-26DEC10MIZZILL-MIZZ-no",
-   "last_seen": 0.97,
+   "last_seen": 0.965,
    "league": "",
    "limit": 0.97,
    "payout": null,
    "placed": "2026-12-10T10:44:35.645415+00:00",
    "pnl": null,
-   "price": null,
+   "price": 0.97,
    "qty": 27,
    "reason": "YES at 0.04: fading the longshot with a NO limit at 0.97",
    "settled": null,
    "side": "no",
    "start": "2026-12-11T01:00:00+00:00",
-   "status": "pending",
+   "status": "open",
    "strategy": "no-longshot",
    "team": "Missouri",
    "ticker": "KXNCAAWBGAME-26DEC10MIZZILL-MIZZ"
@@ -13391,18 +13391,34 @@
    "strategy": "fav-maker",
    "team": "St. Thomas",
    "ticker": "KXNCAAMBGAME-26DEC10UNCAUST-UST"
+  },
+  {
+   "close": null,
+   "cost": 0.0,
+   "event": "KXNCAAMBGAME-26DEC11WICHKSU",
+   "fair": 0.7517,
+   "fee": 0.0,
+   "id": "202612102216-KXNCAAMBGAME-26DEC11WICHKSU-WICH-yes",
+   "last_seen": 0.74,
+   "league": "NCAAMB",
+   "limit": 0.74,
+   "payout": null,
+   "placed": "2026-12-10T22:16:00.641991+00:00",
+   "pnl": null,
+   "price": null,
+   "qty": 13,
+   "reason": "Favorite, limit 0.74 (bid 0.73, ask 0.75), sportsbook 0.752",
+   "settled": null,
+   "side": "yes",
+   "start": "2026-12-12T01:30:00+00:00",
+   "status": "pending",
+   "strategy": "fav-maker",
+   "team": "Wichita St.",
+   "ticker": "KXNCAAMBGAME-26DEC11WICHKSU-WICH"
   }
  ],
- "cash": 871.29,
+ "cash": 845.1,
  "log": [
-  {
-   "cash": 911.81,
-   "equity": 990.89,
-   "events": [],
-   "markets": 508,
-   "matched": 59,
-   "t": "2026-11-15T11:36:17.509108+00:00"
-  },
   {
    "cash": 911.81,
    "equity": 990.89,
@@ -19156,6 +19172,17 @@
    "markets": 590,
    "matched": 45,
    "t": "2026-12-10T20:51:02.233486+00:00"
+  },
+  {
+   "cash": 845.1,
+   "equity": 886.56,
+   "events": [
+    "filled KXNCAAWBGAME-26DEC10MIZZILL-MIZZ no at 0.97",
+    "new fav-maker KXNCAAMBGAME-26DEC11WICHKSU-WICH yes x13 @ 0.74"
+   ],
+   "markets": 614,
+   "matched": 49,
+   "t": "2026-12-10T22:16:00.641991+00:00"
   }
  ],
  "peak": 1020.2900000000001
