@@ -12865,7 +12865,7 @@
    "ticker": "KXNCAAMBGAME-26DEC09UTASFA-SFA"
   },
   {
-   "close": null,
+   "close": 0.935,
    "cost": 26.32,
    "event": "KXUECLGAME-26DEC10GETESC",
    "fair": null,
@@ -12943,7 +12943,7 @@
    "fair": 0.7506,
    "fee": 0.0,
    "id": "202612092140-KXNBAGAME-26DEC10CHIORL-ORL-yes",
-   "last_seen": 0.725,
+   "last_seen": 0.745,
    "league": "NBA",
    "limit": 0.74,
    "payout": null,
@@ -13123,7 +13123,7 @@
    "settled": null,
    "side": "no",
    "start": "2026-12-10T17:45:00+00:00",
-   "status": "pending",
+   "status": "cancelled",
    "strategy": "no-longshot",
    "team": "Lincoln Red Imps",
    "ticker": "KXUECLGAME-26DEC10LINFCM-LIN"
@@ -13343,21 +13343,34 @@
    "strategy": "fav-maker",
    "team": "Carolina",
    "ticker": "KXNHLGAME-26DEC11NYICAR-CAR"
+  },
+  {
+   "close": null,
+   "cost": 0.0,
+   "event": "KXNCAAMBGAME-26DEC10USMMCNS",
+   "fair": 0.8702,
+   "fee": 0.0,
+   "id": "202612101802-KXNCAAMBGAME-26DEC10USMMCNS-MCNS-yes",
+   "last_seen": 0.86,
+   "league": "NCAAMB",
+   "limit": 0.86,
+   "payout": null,
+   "placed": "2026-12-10T18:02:43.816685+00:00",
+   "pnl": null,
+   "price": null,
+   "qty": 18,
+   "reason": "Favorite, limit 0.86 (bid 0.86, ask 0.87), sportsbook 0.870",
+   "settled": null,
+   "side": "yes",
+   "start": "2026-12-11T00:30:00+00:00",
+   "status": "pending",
+   "strategy": "fav-maker",
+   "team": "McNeese",
+   "ticker": "KXNCAAMBGAME-26DEC10USMMCNS-MCNS"
   }
  ],
  "cash": 843.29,
  "log": [
-  {
-   "cash": 911.81,
-   "equity": 990.89,
-   "events": [
-    "new fav-maker KXNCAAMBGAME-26NOV15WMUUSI-WMU yes x12 @ 0.73",
-    "demo FAILED KXNCAAMBGAME-26NOV15WMUUSI-WMU yes x12 @ 73c"
-   ],
-   "markets": 500,
-   "matched": 54,
-   "t": "2026-11-15T08:47:46.424212+00:00"
-  },
   {
    "cash": 911.81,
    "equity": 990.89,
@@ -19106,6 +19119,18 @@
    "markets": 431,
    "matched": 43,
    "t": "2026-12-10T16:10:07.389665+00:00"
+  },
+  {
+   "cash": 843.29,
+   "equity": 884.88,
+   "events": [
+    "cancelled KXUECLGAME-26DEC10LINFCM-LIN no (not filled before start)",
+    "new fav-maker KXNCAAMBGAME-26DEC10USMMCNS-MCNS yes x18 @ 0.86",
+    "demo placed KXNCAAMBGAME-26DEC10USMMCNS-MCNS yes x18 @ 86c"
+   ],
+   "markets": 484,
+   "matched": 44,
+   "t": "2026-12-10T18:02:43.816685+00:00"
   }
  ],
  "peak": 1020.2900000000001
