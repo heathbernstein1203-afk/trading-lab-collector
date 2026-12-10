@@ -29,8 +29,8 @@
   "2026-12-09": 299.91,
   "2026-12-10": 203.14
  },
- "last_balance": 2516.14,
- "last_check": "2026-12-10T08:45:58.662078+00:00",
+ "last_balance": 2582.83,
+ "last_check": "2026-12-10T10:44:35.645415+00:00",
  "orders": [
   {
    "bet": "202611131951-KXNCAAFGAME-26NOV14STANVT-VT-yes",
@@ -2060,7 +2060,80 @@
    "resp": "01a25f22-6b88-753a-b624-a13ff2ae9f1d",
    "retry": 1,
    "t": "2026-12-10T08:45:58.662078+00:00"
+  },
+  {
+   "bet": "202612101044-KXNCAAWBGAME-26DEC10MIZZILL-MIZZ-no",
+   "ok": false,
+   "price": 0.97,
+   "qty": 27,
+   "resp": "{\"error\":{\"code\":\"Trading_is_not_currently_allowed_in_Washington_on_markets_in_Sports,_Elections,_Politics,_Culture,_Tech_and_Science,_and_Mentions.\",\"message\":\"Trading is not currently allowed in Washington on markets in Sports, Elections, Politics, Culture, Tech and Science, and Mentions.\"}}",
+   "retry": 0,
+   "t": "2026-12-10T10:44:35.645415+00:00"
+  },
+  {
+   "bet": "202612101044-KXNCAAMBGAME-26DEC10BRYFOR-FOR-yes",
+   "ok": false,
+   "price": 0.89,
+   "qty": 14,
+   "resp": "{\"error\":{\"code\":\"Trading_is_not_currently_allowed_in_Washington_on_markets_in_Sports,_Elections,_Politics,_Culture,_Tech_and_Science,_and_Mentions.\",\"message\":\"Trading is not currently allowed in Washington on markets in Sports, Elections, Politics, Culture, Tech and Science, and Mentions.\"}}",
+   "retry": 0,
+   "t": "2026-12-10T10:44:35.645415+00:00"
   }
  ],
- "retry": []
+ "retry": [
+  {
+   "bet": {
+    "close": null,
+    "cost": 0.0,
+    "event": "KXNCAAWBGAME-26DEC10MIZZILL",
+    "fair": null,
+    "fee": 0.0,
+    "id": "202612101044-KXNCAAWBGAME-26DEC10MIZZILL-MIZZ-no",
+    "last_seen": 0.97,
+    "league": "",
+    "limit": 0.97,
+    "payout": null,
+    "placed": "2026-12-10T10:44:35.645415+00:00",
+    "pnl": null,
+    "price": null,
+    "qty": 27,
+    "reason": "YES at 0.04: fading the longshot with a NO limit at 0.97",
+    "settled": null,
+    "side": "no",
+    "start": "2026-12-11T01:00:00+00:00",
+    "status": "pending",
+    "strategy": "no-longshot",
+    "team": "Missouri",
+    "ticker": "KXNCAAWBGAME-26DEC10MIZZILL-MIZZ"
+   },
+   "tries": 0
+  },
+  {
+   "bet": {
+    "close": null,
+    "cost": 0.0,
+    "event": "KXNCAAMBGAME-26DEC10BRYFOR",
+    "fair": 0.8964,
+    "fee": 0.0,
+    "id": "202612101044-KXNCAAMBGAME-26DEC10BRYFOR-FOR-yes",
+    "last_seen": 0.89,
+    "league": "NCAAMB",
+    "limit": 0.89,
+    "payout": null,
+    "placed": "2026-12-10T10:44:35.645415+00:00",
+    "pnl": null,
+    "price": null,
+    "qty": 14,
+    "reason": "Favorite, limit 0.89 (bid 0.88, ask 0.90), sportsbook 0.896",
+    "settled": null,
+    "side": "yes",
+    "start": "2026-12-11T00:00:00+00:00",
+    "status": "pending",
+    "strategy": "fav-maker",
+    "team": "Fordham",
+    "ticker": "KXNCAAMBGAME-26DEC10BRYFOR-FOR"
+   },
+   "tries": 0
+  }
+ ]
 }

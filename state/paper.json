@@ -13147,7 +13147,7 @@
    "settled": null,
    "side": "no",
    "start": "2026-12-10T10:00:00+00:00",
-   "status": "pending",
+   "status": "cancelled",
    "strategy": "no-longshot",
    "team": "Trace Esports",
    "ticker": "KXVALORANTGAME-26DEC100400TELEV-TE"
@@ -13223,18 +13223,58 @@
    "strategy": "fav-maker",
    "team": "Austin Peay",
    "ticker": "KXNCAAMBGAME-26DEC10AFAPEAY-PEAY"
+  },
+  {
+   "close": null,
+   "cost": 0.0,
+   "event": "KXNCAAWBGAME-26DEC10MIZZILL",
+   "fair": null,
+   "fee": 0.0,
+   "id": "202612101044-KXNCAAWBGAME-26DEC10MIZZILL-MIZZ-no",
+   "last_seen": 0.97,
+   "league": "",
+   "limit": 0.97,
+   "payout": null,
+   "placed": "2026-12-10T10:44:35.645415+00:00",
+   "pnl": null,
+   "price": null,
+   "qty": 27,
+   "reason": "YES at 0.04: fading the longshot with a NO limit at 0.97",
+   "settled": null,
+   "side": "no",
+   "start": "2026-12-11T01:00:00+00:00",
+   "status": "pending",
+   "strategy": "no-longshot",
+   "team": "Missouri",
+   "ticker": "KXNCAAWBGAME-26DEC10MIZZILL-MIZZ"
+  },
+  {
+   "close": null,
+   "cost": 0.0,
+   "event": "KXNCAAMBGAME-26DEC10BRYFOR",
+   "fair": 0.8964,
+   "fee": 0.0,
+   "id": "202612101044-KXNCAAMBGAME-26DEC10BRYFOR-FOR-yes",
+   "last_seen": 0.89,
+   "league": "NCAAMB",
+   "limit": 0.89,
+   "payout": null,
+   "placed": "2026-12-10T10:44:35.645415+00:00",
+   "pnl": null,
+   "price": null,
+   "qty": 14,
+   "reason": "Favorite, limit 0.89 (bid 0.88, ask 0.90), sportsbook 0.896",
+   "settled": null,
+   "side": "yes",
+   "start": "2026-12-11T00:00:00+00:00",
+   "status": "pending",
+   "strategy": "fav-maker",
+   "team": "Fordham",
+   "ticker": "KXNCAAMBGAME-26DEC10BRYFOR-FOR"
   }
  ],
  "cash": 869.61,
  "log": [
-  {
-   "cash": 932.94,
-   "equity": 984.16,
-   "events": [],
-   "markets": 540,
-   "matched": 52,
-   "t": "2026-11-15T04:51:37.710104+00:00"
-  },
   {
    "cash": 913.2,
    "equity": 980.84,
@@ -18982,6 +19022,20 @@
    "markets": 408,
    "matched": 37,
    "t": "2026-12-10T08:45:58.662078+00:00"
+  },
+  {
+   "cash": 869.61,
+   "equity": 884.88,
+   "events": [
+    "cancelled KXVALORANTGAME-26DEC100400TELEV-TE no (not filled before start)",
+    "new no-longshot KXNCAAWBGAME-26DEC10MIZZILL-MIZZ no x27 @ 0.97",
+    "new fav-maker KXNCAAMBGAME-26DEC10BRYFOR-FOR yes x14 @ 0.89",
+    "demo FAILED KXNCAAWBGAME-26DEC10MIZZILL-MIZZ no x27 @ 97c - geo-blocked, will retry",
+    "demo FAILED KXNCAAMBGAME-26DEC10BRYFOR-FOR yes x14 @ 89c - geo-blocked, will retry"
+   ],
+   "markets": 406,
+   "matched": 37,
+   "t": "2026-12-10T10:44:35.645415+00:00"
   }
  ],
  "peak": 1020.2900000000001
