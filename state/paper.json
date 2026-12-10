@@ -12649,7 +12649,7 @@
    "ticker": "KXT20MATCH-26DEC090230MDVNEPA-MDV"
   },
   {
-   "close": null,
+   "close": 0.955,
    "cost": 26.68,
    "event": "KXNCAAWBGAME-26DEC09ISUIOWA",
    "fair": null,
@@ -12673,7 +12673,7 @@
    "ticker": "KXNCAAWBGAME-26DEC09ISUIOWA-ISU"
   },
   {
-   "close": null,
+   "close": 0.885,
    "cost": 26.1,
    "event": "KXNCAAMBGAME-26DEC09CBUUTAH",
    "fair": 0.9128,
@@ -12787,7 +12787,7 @@
    "settled": null,
    "side": "yes",
    "start": "2026-12-10T02:00:00+00:00",
-   "status": "pending",
+   "status": "cancelled",
    "strategy": "fav-maker",
    "team": "Boston College",
    "ticker": "KXNCAAMBGAME-26DEC09NEBC-BC"
@@ -13031,36 +13031,34 @@
    "strategy": "fav-maker",
    "team": "Nevada",
    "ticker": "KXNCAAMBGAME-26DEC09LMUNEV-NEV"
+  },
+  {
+   "close": null,
+   "cost": 0.0,
+   "event": "KXNBAGAME-26DEC10TORMIL",
+   "fair": 0.7189,
+   "fee": 0.0,
+   "id": "202612100228-KXNBAGAME-26DEC10TORMIL-TOR-yes",
+   "last_seen": 0.71,
+   "league": "NBA",
+   "limit": 0.71,
+   "payout": null,
+   "placed": "2026-12-10T02:28:17.523922+00:00",
+   "pnl": null,
+   "price": null,
+   "qty": 9,
+   "reason": "Favorite, limit 0.71 (bid 0.71, ask 0.72), sportsbook 0.719",
+   "settled": null,
+   "side": "yes",
+   "start": "2026-12-11T01:00:00+00:00",
+   "status": "pending",
+   "strategy": "fav-maker",
+   "team": "Toronto",
+   "ticker": "KXNBAGAME-26DEC10TORMIL-TOR"
   }
  ],
  "cash": 771.0,
  "log": [
-  {
-   "cash": 971.71,
-   "equity": 982.97,
-   "events": [
-    "cancelled KXNCAAFGAME-26NOV14STANVT-VT yes (not filled before start)",
-    "filled KXNCAAFGAME-26NOV14NDSUHAW-NDSU yes at 0.71",
-    "cancelled KXNCAAFGAME-26NOV14SCARARK-SCAR yes (not filled before start)",
-    "cancelled KXNCAAFGAME-26NOV14PURIOWA-IOWA yes (not filled before start)",
-    "cancelled KXNCAAFGAME-26NOV14UNLVUNM-UNM yes (not filled before start)",
-    "cancelled KXNCAAMBGAME-26NOV14CINDAY-CIN yes (not filled before start)",
-    "cancelled KXNBAGAME-26NOV14DALCLE-DAL yes (not filled before start)",
-    "cancelled KXNCAAMBGAME-26NOV14BINGDUQ-BING no (not filled before start)",
-    "filled KXNCAAMBGAME-26NOV14UVUNEV-NEV yes at 0.83",
-    "new no-longshot KXNCAAMBGAME-26NOV15SCSTCOFC-SCST no x21 @ 0.95",
-    "new no-longshot KXNCAAMBGAME-26NOV15PEPPORE-PEPP no x21 @ 0.95",
-    "new fav-maker KXNHLGAME-26NOV15VANVGK-VGK yes x13 @ 0.78",
-    "new fav-maker KXNCAAMBGAME-26NOV15LOUMEM-LOU yes x18 @ 0.77",
-    "demo FAILED KXNCAAMBGAME-26NOV15SCSTCOFC-SCST no x21 @ 95c",
-    "demo FAILED KXNCAAMBGAME-26NOV15PEPPORE-PEPP no x21 @ 95c",
-    "demo FAILED KXNHLGAME-26NOV15VANVGK-VGK yes x13 @ 78c",
-    "demo FAILED KXNCAAMBGAME-26NOV15LOUMEM-LOU yes x18 @ 77c"
-   ],
-   "markets": 652,
-   "matched": 47,
-   "t": "2026-11-15T00:59:38.020533+00:00"
-  },
   {
    "cash": 948.88,
    "equity": 982.97,
@@ -18790,6 +18788,18 @@
    "markets": 504,
    "matched": 42,
    "t": "2026-12-10T00:37:16.933075+00:00"
+  },
+  {
+   "cash": 771.0,
+   "equity": 897.42,
+   "events": [
+    "cancelled KXNCAAMBGAME-26DEC09NEBC-BC yes (not filled before start)",
+    "new fav-maker KXNBAGAME-26DEC10TORMIL-TOR yes x9 @ 0.71",
+    "demo placed KXNBAGAME-26DEC10TORMIL-TOR yes x9 @ 71c"
+   ],
+   "markets": 476,
+   "matched": 41,
+   "t": "2026-12-10T02:28:17.523922+00:00"
   }
  ],
  "peak": 1020.2900000000001
