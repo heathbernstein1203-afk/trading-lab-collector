@@ -13399,7 +13399,7 @@
    "fair": 0.7517,
    "fee": 0.0,
    "id": "202612102216-KXNCAAMBGAME-26DEC11WICHKSU-WICH-yes",
-   "last_seen": 0.715,
+   "last_seen": 0.725,
    "league": "NCAAMB",
    "limit": 0.74,
    "payout": null,
@@ -13519,7 +13519,7 @@
    "fair": null,
    "fee": 0.0,
    "id": "202612110512-KXNCAAMBGAME-26DEC12GTFLA-GT-no",
-   "last_seen": 0.965,
+   "last_seen": 0.975,
    "league": "NCAAMB",
    "limit": 0.97,
    "payout": null,
@@ -13735,7 +13735,7 @@
    "fair": 0.7214,
    "fee": 0.0,
    "id": "202612111759-KXNCAAMBGAME-26DEC12OKSTOKLA-OKST-yes",
-   "last_seen": 0.725,
+   "last_seen": 0.72,
    "league": "NCAAMB",
    "limit": 0.72,
    "payout": null,
@@ -13755,24 +13755,6 @@
  ],
  "cash": 824.24,
  "log": [
-  {
-   "cash": 931.91,
-   "equity": 1005.2,
-   "events": [
-    "cancelled KXNCAAMBGAME-26NOV15SYRSJU-SJU yes (not filled before start)",
-    "won KXNFLGAME-26NOV15SEALV-SEA yes pnl 5.6",
-    "won KXNCAAMBGAME-26NOV15WMUUSI-WMU yes pnl 3.24",
-    "new no-longshot KXNCAAMBGAME-26NOV16JACUGA-JAC no x20 @ 0.97",
-    "new fav-maker KXNCAAMBGAME-26NOV16MONTKSU-KSU yes x32 @ 0.91",
-    "new fav-maker KXNCAAMBGAME-26NOV16TARLDRKE-DRKE yes x14 @ 0.83",
-    "demo placed KXNCAAMBGAME-26NOV16JACUGA-JAC no x20 @ 97c",
-    "demo placed KXNCAAMBGAME-26NOV16MONTKSU-KSU yes x32 @ 91c",
-    "demo placed KXNCAAMBGAME-26NOV16TARLDRKE-DRKE yes x14 @ 83c"
-   ],
-   "markets": 426,
-   "matched": 31,
-   "t": "2026-11-16T00:16:47.797311+00:00"
-  },
   {
    "cash": 921.47,
    "equity": 1009.0,
@@ -19542,6 +19524,14 @@
    "markets": 867,
    "matched": 50,
    "t": "2026-12-11T20:46:18.487190+00:00"
+  },
+  {
+   "cash": 824.24,
+   "equity": 890.81,
+   "events": [],
+   "markets": 919,
+   "matched": 52,
+   "t": "2026-12-11T22:03:02.262469+00:00"
   }
  ],
  "peak": 1020.2900000000001
