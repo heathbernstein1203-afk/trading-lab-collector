@@ -13399,7 +13399,7 @@
    "fair": 0.7517,
    "fee": 0.0,
    "id": "202612102216-KXNCAAMBGAME-26DEC11WICHKSU-WICH-yes",
-   "last_seen": 0.725,
+   "last_seen": 0.715,
    "league": "NCAAMB",
    "limit": 0.74,
    "payout": null,
@@ -13418,24 +13418,24 @@
   },
   {
    "close": null,
-   "cost": 0.0,
+   "cost": 26.39,
    "event": "KXSAUDIPLGAME-26DEC11QADFAT",
    "fair": null,
    "fee": 0.0,
    "id": "202612110127-KXSAUDIPLGAME-26DEC11QADFAT-FAT-no",
-   "last_seen": 0.91,
+   "last_seen": 0.905,
    "league": "",
    "limit": 0.91,
    "payout": null,
    "placed": "2026-12-11T01:27:33.842902+00:00",
    "pnl": null,
-   "price": null,
+   "price": 0.91,
    "qty": 29,
    "reason": "YES at 0.09: fading the longshot with a NO limit at 0.91",
    "settled": null,
    "side": "no",
    "start": "2026-12-11T11:40:00+00:00",
-   "status": "pending",
+   "status": "open",
    "strategy": "no-longshot",
    "team": "Al-Fateh",
    "ticker": "KXSAUDIPLGAME-26DEC11QADFAT-FAT"
@@ -13514,24 +13514,24 @@
   },
   {
    "close": null,
-   "cost": 0.0,
+   "cost": 26.19,
    "event": "KXNCAAMBGAME-26DEC12GTFLA",
    "fair": null,
    "fee": 0.0,
    "id": "202612110512-KXNCAAMBGAME-26DEC12GTFLA-GT-no",
-   "last_seen": 0.97,
+   "last_seen": 0.965,
    "league": "NCAAMB",
    "limit": 0.97,
    "payout": null,
    "placed": "2026-12-11T05:12:09.925253+00:00",
    "pnl": null,
-   "price": null,
+   "price": 0.97,
    "qty": 27,
    "reason": "YES at 0.03: fading the longshot with a NO limit at 0.97",
    "settled": null,
    "side": "no",
    "start": "2026-12-12T17:00:00+00:00",
-   "status": "pending",
+   "status": "open",
    "strategy": "no-longshot",
    "team": "Georgia Tech",
    "ticker": "KXNCAAMBGAME-26DEC12GTFLA-GT"
@@ -13657,16 +13657,8 @@
    "ticker": "KXNCAAMBGAME-26DEC11SCSTNKU-NKU"
   }
  ],
- "cash": 850.58,
+ "cash": 798.0,
  "log": [
-  {
-   "cash": 908.01,
-   "equity": 990.89,
-   "events": [],
-   "markets": 528,
-   "matched": 59,
-   "t": "2026-11-15T17:12:20.031324+00:00"
-  },
   {
    "cash": 889.11,
    "equity": 990.89,
@@ -19463,6 +19455,17 @@
    "markets": 668,
    "matched": 21,
    "t": "2026-12-11T07:10:50.981470+00:00"
+  },
+  {
+   "cash": 798.0,
+   "equity": 886.24,
+   "events": [
+    "filled KXSAUDIPLGAME-26DEC11QADFAT-FAT no at 0.91",
+    "filled KXNCAAMBGAME-26DEC12GTFLA-GT no at 0.97"
+   ],
+   "markets": 672,
+   "matched": 21,
+   "t": "2026-12-11T09:25:31.813918+00:00"
   }
  ],
  "peak": 1020.2900000000001

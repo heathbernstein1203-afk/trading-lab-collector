@@ -96376,7 +96376,7 @@
    "volume": 172
   },
   {
-   "close": null,
+   "close": 0.29,
    "cost": 1.75,
    "event": "KXT20MATCH-26DEC110230BHUTHA",
    "fair": null,
@@ -96401,7 +96401,7 @@
    "volume": 567
   },
   {
-   "close": null,
+   "close": 0.395,
    "cost": 1.76,
    "event": "KXVALORANTGAME-26DEC110300FCYXE",
    "fair": null,
@@ -96457,7 +96457,7 @@
    "fair": null,
    "fee": 0.11,
    "id": "202612110512-KXVALORANTGAME-26DEC110400VITAG-AG-yes",
-   "last_seen": 0.22,
+   "last_seen": 0.095,
    "league": "",
    "mid": 0.215,
    "payout": null,
@@ -96482,7 +96482,7 @@
    "fair": null,
    "fee": 0.02,
    "id": "202612110710-KXSAUDIPLGAME-26DEC11QADFAT-FAT-no",
-   "last_seen": 0.915,
+   "last_seen": 0.905,
    "league": "",
    "mid": 0.915,
    "payout": null,
@@ -96501,7 +96501,7 @@
    "volume": 28983
   },
   {
-   "close": null,
+   "close": 0.36,
    "cost": 1.9,
    "event": "KXT20MATCH-26DEC110200PAMBANKTNYA",
    "fair": null,
@@ -96526,7 +96526,7 @@
    "volume": 1638
   },
   {
-   "close": null,
+   "close": 0.58,
    "cost": 1.77,
    "event": "KXT20MATCH-26DEC110300MTHETI",
    "fair": null,
@@ -96557,7 +96557,7 @@
    "fair": null,
    "fee": 0.05,
    "id": "202612110710-KXVALORANTGAME-26DEC110500SPEGOD-SPE-yes",
-   "last_seen": 0.615,
+   "last_seen": 0.62,
    "league": "",
    "mid": 0.615,
    "payout": null,
@@ -96574,9 +96574,34 @@
    "team": "Sharper Esport",
    "ticker": "KXVALORANTGAME-26DEC110500SPEGOD-SPE",
    "volume": 290
+  },
+  {
+   "close": null,
+   "cost": 1.86,
+   "event": "KXSAUDIPLGAME-26DEC11AKHHIL",
+   "fair": null,
+   "fee": 0.01,
+   "id": "202612110925-KXSAUDIPLGAME-26DEC11AKHHIL-AKH-no",
+   "last_seen": 0.925,
+   "league": "",
+   "mid": 0.925,
+   "payout": null,
+   "placed": "2026-12-11T09:25:31.813918+00:00",
+   "pnl": null,
+   "price": 0.93,
+   "qty": 2,
+   "series": "KXSAUDIPLGAME",
+   "settled": null,
+   "side": "no",
+   "spread": 0.01,
+   "start": "2026-12-11T14:50:00+00:00",
+   "status": "open",
+   "team": "Al-Kholood",
+   "ticker": "KXSAUDIPLGAME-26DEC11AKHHIL-AKH",
+   "volume": 18045
   }
  ],
- "cash": 637.34,
+ "cash": 635.47,
  "seen_events": [
   "KXAHLGAME-26DEC012000CHIIOW",
   "KXAHLGAME-26DEC012000TEXMIL",
@@ -99826,6 +99851,7 @@
   "KXSAUDIPLGAME-26DEC10ABHRIY",
   "KXSAUDIPLGAME-26DEC10DIRFAY",
   "KXSAUDIPLGAME-26DEC10FAIKHA",
+  "KXSAUDIPLGAME-26DEC11AKHHIL",
   "KXSAUDIPLGAME-26DEC11QADFAT",
   "KXSAUDIPLGAME-26NOV20AASALN",
   "KXSAUDIPLGAME-26NOV26FAIDIR",
@@ -101422,5 +101448,5 @@
    "won": 12
   }
  },
- "updated": "2026-12-11T07:10:50.981470+00:00"
+ "updated": "2026-12-11T09:25:31.813918+00:00"
 }
