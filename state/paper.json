@@ -13399,7 +13399,7 @@
    "fair": 0.7517,
    "fee": 0.0,
    "id": "202612102216-KXNCAAMBGAME-26DEC11WICHKSU-WICH-yes",
-   "last_seen": 0.72,
+   "last_seen": 0.715,
    "league": "NCAAMB",
    "limit": 0.74,
    "payout": null,
@@ -13417,7 +13417,7 @@
    "ticker": "KXNCAAMBGAME-26DEC11WICHKSU-WICH"
   },
   {
-   "close": null,
+   "close": 0.905,
    "cost": 26.39,
    "event": "KXSAUDIPLGAME-26DEC11QADFAT",
    "fair": null,
@@ -13519,7 +13519,7 @@
    "fair": null,
    "fee": 0.0,
    "id": "202612110512-KXNCAAMBGAME-26DEC12GTFLA-GT-no",
-   "last_seen": 0.965,
+   "last_seen": 0.97,
    "league": "NCAAMB",
    "limit": 0.97,
    "payout": null,
@@ -13591,7 +13591,7 @@
    "fair": 0.8626,
    "fee": 0.0,
    "id": "202612110512-KXNCAAMBGAME-26DEC11UNIUCI-UCI-yes",
-   "last_seen": 0.855,
+   "last_seen": 0.86,
    "league": "NCAAMB",
    "limit": 0.86,
    "payout": null,
@@ -13659,16 +13659,6 @@
  ],
  "cash": 794.56,
  "log": [
-  {
-   "cash": 869.31,
-   "equity": 990.89,
-   "events": [
-    "filled KXNBAGAME-26NOV15SASUTA-UTA no at 0.9"
-   ],
-   "markets": 524,
-   "matched": 42,
-   "t": "2026-11-15T18:44:04.751763+00:00"
-  },
   {
    "cash": 860.31,
    "equity": 990.89,
@@ -19456,6 +19446,14 @@
    "markets": 664,
    "matched": 21,
    "t": "2026-12-11T11:08:57.769870+00:00"
+  },
+  {
+   "cash": 794.56,
+   "equity": 886.24,
+   "events": [],
+   "markets": 667,
+   "matched": 21,
+   "t": "2026-12-11T12:57:13.864689+00:00"
   }
  ],
  "peak": 1020.2900000000001
