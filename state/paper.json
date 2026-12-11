@@ -13399,7 +13399,7 @@
    "fair": 0.7517,
    "fee": 0.0,
    "id": "202612102216-KXNCAAMBGAME-26DEC11WICHKSU-WICH-yes",
-   "last_seen": 0.715,
+   "last_seen": 0.695,
    "league": "NCAAMB",
    "limit": 0.74,
    "payout": null,
@@ -13441,7 +13441,7 @@
    "ticker": "KXSAUDIPLGAME-26DEC11QADFAT-FAT"
   },
   {
-   "close": null,
+   "close": 0.925,
    "cost": 26.04,
    "event": "KXSAUDIPLGAME-26DEC11AKHHIL",
    "fair": null,
@@ -13658,24 +13658,24 @@
   },
   {
    "close": null,
-   "cost": 0.0,
+   "cost": 26.6,
    "event": "KXNCAAWBGAME-26DEC12TXAMNEB",
    "fair": null,
    "fee": 0.0,
    "id": "202612111447-KXNCAAWBGAME-26DEC12TXAMNEB-TXAM-no",
-   "last_seen": 0.95,
+   "last_seen": 0.93,
    "league": "",
    "limit": 0.95,
    "payout": null,
    "placed": "2026-12-11T14:47:58.506921+00:00",
    "pnl": null,
-   "price": null,
+   "price": 0.95,
    "qty": 28,
    "reason": "YES at 0.06: fading the longshot with a NO limit at 0.95",
    "settled": null,
    "side": "no",
    "start": "2026-12-12T17:00:00+00:00",
-   "status": "pending",
+   "status": "open",
    "strategy": "no-longshot",
    "team": "Texas A&M",
    "ticker": "KXNCAAWBGAME-26DEC12TXAMNEB-TXAM"
@@ -13705,19 +13705,8 @@
    "ticker": "KXNCAAMBGAME-26DEC11ARMYCLMB-CLMB"
   }
  ],
- "cash": 823.56,
+ "cash": 796.96,
  "log": [
-  {
-   "cash": 867.31,
-   "equity": 992.85,
-   "events": [
-    "won KXNBAGAME-26NOV15INDPHI-PHI yes pnl 1.96",
-    "new fav-maker KXNCAAMBGAME-26NOV15CPMTST-MTST yes x8 @ 0.72"
-   ],
-   "markets": 472,
-   "matched": 32,
-   "t": "2026-11-15T20:36:01.553485+00:00"
-  },
   {
    "cash": 873.91,
    "equity": 993.9,
@@ -19506,6 +19495,16 @@
    "markets": 683,
    "matched": 25,
    "t": "2026-12-11T14:47:58.506921+00:00"
+  },
+  {
+   "cash": 796.96,
+   "equity": 888.85,
+   "events": [
+    "filled KXNCAAWBGAME-26DEC12TXAMNEB-TXAM no at 0.95"
+   ],
+   "markets": 695,
+   "matched": 37,
+   "t": "2026-12-11T16:31:42.510376+00:00"
   }
  ],
  "peak": 1020.2900000000001
