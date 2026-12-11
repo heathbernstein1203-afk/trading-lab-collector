@@ -13579,7 +13579,7 @@
    "settled": null,
    "side": "no",
    "start": "2026-12-11T23:00:00+00:00",
-   "status": "pending",
+   "status": "cancelled",
    "strategy": "no-longshot",
    "team": "Coppin St.",
    "ticker": "KXNCAAWBGAME-26DEC11MONMCOPP-COPP"
@@ -13663,7 +13663,7 @@
    "fair": null,
    "fee": 0.0,
    "id": "202612111447-KXNCAAWBGAME-26DEC12TXAMNEB-TXAM-no",
-   "last_seen": 0.955,
+   "last_seen": 0.945,
    "league": "",
    "limit": 0.95,
    "payout": null,
@@ -13735,7 +13735,7 @@
    "fair": 0.7214,
    "fee": 0.0,
    "id": "202612111759-KXNCAAMBGAME-26DEC12OKSTOKLA-OKST-yes",
-   "last_seen": 0.72,
+   "last_seen": 0.725,
    "league": "NCAAMB",
    "limit": 0.72,
    "payout": null,
@@ -13751,28 +13751,34 @@
    "strategy": "fav-maker",
    "team": "Oklahoma St.",
    "ticker": "KXNCAAMBGAME-26DEC12OKSTOKLA-OKST"
+  },
+  {
+   "close": null,
+   "cost": 0.0,
+   "event": "KXNCAAMBGAME-26DEC11PVUSD",
+   "fair": 0.9647,
+   "fee": 0.0,
+   "id": "202612112305-KXNCAAMBGAME-26DEC11PVUSD-PV-no",
+   "last_seen": 0.95,
+   "league": "NCAAMB",
+   "limit": 0.95,
+   "payout": null,
+   "placed": "2026-12-11T23:05:02.752321+00:00",
+   "pnl": null,
+   "price": null,
+   "qty": 28,
+   "reason": "YES at 0.05: fading the longshot with a NO limit at 0.95",
+   "settled": null,
+   "side": "no",
+   "start": "2026-12-12T02:30:00+00:00",
+   "status": "pending",
+   "strategy": "no-longshot",
+   "team": "Prairie View A&M",
+   "ticker": "KXNCAAMBGAME-26DEC11PVUSD-PV"
   }
  ],
  "cash": 824.24,
  "log": [
-  {
-   "cash": 921.47,
-   "equity": 1009.0,
-   "events": [
-    "cancelled KXNBAGAME-26NOV15ATLMIL-ATL yes (not filled before start)",
-    "filled KXNCAAMBGAME-26NOV15ALSTSJSU-SJSU yes at 0.88",
-    "filled KXNCAAMBGAME-26NOV16JACUGA-JAC no at 0.97",
-    "won KXNBAGAME-26NOV15SASUTA-UTA no pnl 2.2",
-    "won KXNCAAMBGAME-26NOV15CANBUFF-BUFF yes pnl 1.6",
-    "new fav-maker KXNCAAMBGAME-26NOV16RICHVT-VT yes x33 @ 0.89",
-    "new fav-maker KXNCAAMBGAME-26NOV16WKUTLSA-TLSA yes x27 @ 0.71",
-    "demo placed KXNCAAMBGAME-26NOV16RICHVT-VT yes x33 @ 89c",
-    "demo placed KXNCAAMBGAME-26NOV16WKUTLSA-TLSA yes x14 @ 71c"
-   ],
-   "markets": 494,
-   "matched": 28,
-   "t": "2026-11-16T01:57:34.926530+00:00"
-  },
   {
    "cash": 933.47,
    "equity": 1012.0,
@@ -19532,6 +19538,18 @@
    "markets": 919,
    "matched": 52,
    "t": "2026-12-11T22:03:02.262469+00:00"
+  },
+  {
+   "cash": 824.24,
+   "equity": 890.81,
+   "events": [
+    "cancelled KXNCAAWBGAME-26DEC11MONMCOPP-COPP no (not filled before start)",
+    "new no-longshot KXNCAAMBGAME-26DEC11PVUSD-PV no x28 @ 0.95",
+    "demo placed KXNCAAMBGAME-26DEC11PVUSD-PV no x26 @ 95c"
+   ],
+   "markets": 931,
+   "matched": 78,
+   "t": "2026-12-11T23:05:02.752321+00:00"
   }
  ],
  "peak": 1020.2900000000001
