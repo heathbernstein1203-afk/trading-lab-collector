@@ -13399,7 +13399,7 @@
    "fair": 0.7517,
    "fee": 0.0,
    "id": "202612102216-KXNCAAMBGAME-26DEC11WICHKSU-WICH-yes",
-   "last_seen": 0.715,
+   "last_seen": 0.72,
    "league": "NCAAMB",
    "limit": 0.74,
    "payout": null,
@@ -13586,24 +13586,24 @@
   },
   {
    "close": null,
-   "cost": 0.0,
+   "cost": 3.44,
    "event": "KXNCAAMBGAME-26DEC11UNIUCI",
    "fair": 0.8626,
    "fee": 0.0,
    "id": "202612110512-KXNCAAMBGAME-26DEC11UNIUCI-UCI-yes",
-   "last_seen": 0.86,
+   "last_seen": 0.855,
    "league": "NCAAMB",
    "limit": 0.86,
    "payout": null,
    "placed": "2026-12-11T05:12:09.925253+00:00",
    "pnl": null,
-   "price": null,
+   "price": 0.86,
    "qty": 4,
    "reason": "Favorite, limit 0.86 (bid 0.85, ask 0.87), sportsbook 0.863",
    "settled": null,
    "side": "yes",
    "start": "2026-12-12T03:00:00+00:00",
-   "status": "pending",
+   "status": "open",
    "strategy": "fav-maker",
    "team": "UC Irvine",
    "ticker": "KXNCAAMBGAME-26DEC11UNIUCI-UCI"
@@ -13657,28 +13657,8 @@
    "ticker": "KXNCAAMBGAME-26DEC11SCSTNKU-NKU"
   }
  ],
- "cash": 798.0,
+ "cash": 794.56,
  "log": [
-  {
-   "cash": 889.11,
-   "equity": 990.89,
-   "events": [
-    "cancelled KXNFLGAME-26NOV15BUFNYJ-BUF yes (not filled before start)",
-    "cancelled KXNFLGAME-26NOV15JACTEN-JAC yes (not filled before start)",
-    "cancelled KXNCAAMBGAME-26NOV15BSUNEB-NEB yes (not filled before start)",
-    "filled KXNHLGAME-26NOV15VANVGK-VGK yes at 0.78",
-    "cancelled KXNCAAMBGAME-26NOV15LOUMEM-LOU yes (not filled before start)",
-    "filled KXNCAAMBGAME-26NOV15WMUUSI-WMU yes at 0.73",
-    "new fav-maker KXNBAGAME-26NOV15DALBOS-BOS yes x21 @ 0.86",
-    "new fav-maker KXNBAGAME-26NOV15ATLMIL-ATL yes x35 @ 0.72",
-    "new fav-maker KXNBAGAME-26NOV15HOUWAS-HOU yes x12 @ 0.75",
-    "new fav-maker KXNHLGAME-26NOV16VANUTA-UTA yes x8 @ 0.75",
-    "demo placed KXNBAGAME-26NOV15DALBOS-BOS yes x21 @ 86c"
-   ],
-   "markets": 524,
-   "matched": 45,
-   "t": "2026-11-15T18:05:12.418882+00:00"
-  },
   {
    "cash": 869.31,
    "equity": 990.89,
@@ -19466,6 +19446,16 @@
    "markets": 672,
    "matched": 21,
    "t": "2026-12-11T09:25:31.813918+00:00"
+  },
+  {
+   "cash": 794.56,
+   "equity": 886.24,
+   "events": [
+    "filled KXNCAAMBGAME-26DEC11UNIUCI-UCI yes at 0.86"
+   ],
+   "markets": 664,
+   "matched": 21,
+   "t": "2026-12-11T11:08:57.769870+00:00"
   }
  ],
  "peak": 1020.2900000000001
