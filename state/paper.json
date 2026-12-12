@@ -13738,16 +13738,16 @@
    "last_seen": 0.715,
    "league": "NCAAMB",
    "limit": 0.72,
-   "payout": null,
+   "payout": 0.0,
    "placed": "2026-12-11T17:59:18.998141+00:00",
-   "pnl": null,
+   "pnl": -0.72,
    "price": 0.72,
    "qty": 1,
    "reason": "Favorite, limit 0.72 (bid 0.71, ask 0.73), sportsbook 0.721",
-   "settled": null,
+   "settled": "2026-12-12T22:59:24.060219+00:00",
    "side": "yes",
    "start": "2026-12-12T19:30:00+00:00",
-   "status": "open",
+   "status": "lost",
    "strategy": "fav-maker",
    "team": "Oklahoma St.",
    "ticker": "KXNCAAMBGAME-26DEC12OKSTOKLA-OKST"
@@ -13777,7 +13777,7 @@
    "ticker": "KXNCAAMBGAME-26DEC11PVUSD-PV"
   },
   {
-   "close": null,
+   "close": 0.745,
    "cost": 12.16,
    "event": "KXNBAGAME-26DEC12MILMEM",
    "fair": 0.7738,
@@ -14235,32 +14235,6 @@
  ],
  "cash": 821.21,
  "log": [
-  {
-   "cash": 897.93,
-   "equity": 967.96,
-   "events": [
-    "won KXNCAAMBGAME-26NOV16CITCLEM-CIT no pnl 0.6",
-    "won KXNCAAMBGAME-26NOV16JACUGA-JAC no pnl 0.6",
-    "lost KXNCAAMBGAME-26NOV16TARLDRKE-DRKE yes pnl -11.62",
-    "won KXNCAAMBGAME-26NOV16WKUTLSA-TLSA yes pnl 7.83",
-    "lost KXNBAGAME-26NOV16ORLBOS-BOS yes pnl -7.7",
-    "won KXNBAGAME-26NOV16CHICLE-CLE yes pnl 2.31",
-    "lost KXNCAAMBGAME-26NOV16EKYKENT-KENT yes pnl -29.88",
-    "new fav-maker KXNBAGAME-26NOV17CHALAL-LAL yes x35 @ 0.75",
-    "new no-longshot KXNCAAMBGAME-26NOV17FLAND-ND no x21 @ 0.92",
-    "new no-longshot KXNCAAMBGAME-26NOV17HOURUTG-RUTG no x21 @ 0.93",
-    "new no-longshot KXNCAAMBGAME-26NOV17KUUNLV-UNLV no x21 @ 0.94",
-    "new no-longshot KXNCAAMBGAME-26NOV17ODUUVA-ODU no x20 @ 0.97",
-    "demo FAILED KXNBAGAME-26NOV17CHALAL-LAL yes x35 @ 75c - geo-blocked, will retry",
-    "demo FAILED KXNCAAMBGAME-26NOV17FLAND-ND no x21 @ 92c - geo-blocked, will retry",
-    "demo FAILED KXNCAAMBGAME-26NOV17HOURUTG-RUTG no x21 @ 93c - geo-blocked, will retry",
-    "demo FAILED KXNCAAMBGAME-26NOV17KUUNLV-UNLV no x21 @ 94c - geo-blocked, will retry",
-    "demo FAILED KXNCAAMBGAME-26NOV17ODUUVA-ODU no x20 @ 97c - geo-blocked, will retry"
-   ],
-   "markets": 678,
-   "matched": 39,
-   "t": "2026-11-17T02:50:33.616102+00:00"
-  },
   {
    "cash": 878.83,
    "equity": 970.82,
@@ -20036,6 +20010,16 @@
    "markets": 680,
    "matched": 64,
    "t": "2026-12-12T21:41:03.792830+00:00"
+  },
+  {
+   "cash": 821.21,
+   "equity": 886.03,
+   "events": [
+    "lost KXNCAAMBGAME-26DEC12OKSTOKLA-OKST yes pnl -0.72"
+   ],
+   "markets": 623,
+   "matched": 59,
+   "t": "2026-12-12T22:59:24.060219+00:00"
   }
  ],
  "peak": 1020.2900000000001
