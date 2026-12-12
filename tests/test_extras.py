@@ -61,6 +61,7 @@ def fake(url, tries=3, headers=None):
 col.get_json = fake
 cfg = json.load(open(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "config.json")))
 cfg["parlays"]["csv_sample_pct"] = 100
+cfg["wild"]["stake"] = cfg["parlays"]["stake"] = 1  # test the logic at $1 stakes, whatever the live config says
 skip = set(col.KALSHI_SERIES)
 ev = extras.run(now, cfg, skip)
 print(ev)
