@@ -13783,7 +13783,7 @@
    "fair": 0.7738,
    "fee": 0.0,
    "id": "202612120004-KXNBAGAME-26DEC12MILMEM-MEM-yes",
-   "last_seen": 0.755,
+   "last_seen": 0.745,
    "league": "NBA",
    "limit": 0.76,
    "payout": null,
@@ -13945,7 +13945,7 @@
    "ticker": "KXSERIEAGAME-26DEC13INTTOR-TOR"
   },
   {
-   "close": null,
+   "close": 0.815,
    "cost": 26.56,
    "event": "KXNCAAMBGAME-26DEC12CLEMTCU",
    "fair": 0.8535,
@@ -14235,22 +14235,6 @@
  ],
  "cash": 821.21,
  "log": [
-  {
-   "cash": 819.93,
-   "equity": 1005.82,
-   "events": [
-    "cancelled KXNCAAMBGAME-26NOV16MONTKSU-KSU yes (not filled before start)",
-    "filled KXNCAAMBGAME-26NOV16ETAMORST-ETAM no at 0.93",
-    "new fav-maker KXNBAGAME-26NOV17DETSAS-SAS yes x13 @ 0.75",
-    "new no-longshot KXNCAAMBGAME-26NOV16TXSOUCSD-TXSO no x21 @ 0.95",
-    "demo placed (retry 1) KXNCAAMBGAME-26NOV16ETAMORST-ETAM no x21 @ 93c",
-    "demo placed KXNBAGAME-26NOV17DETSAS-SAS yes x13 @ 75c",
-    "demo placed KXNCAAMBGAME-26NOV16TXSOUCSD-TXSO no x21 @ 95c"
-   ],
-   "markets": 676,
-   "matched": 42,
-   "t": "2026-11-17T01:49:37.432199+00:00"
-  },
   {
    "cash": 897.93,
    "equity": 967.96,
@@ -20044,6 +20028,14 @@
    "markets": 779,
    "matched": 80,
    "t": "2026-12-12T20:20:22.707053+00:00"
+  },
+  {
+   "cash": 821.21,
+   "equity": 886.75,
+   "events": [],
+   "markets": 680,
+   "matched": 64,
+   "t": "2026-12-12T21:41:03.792830+00:00"
   }
  ],
  "peak": 1020.2900000000001
