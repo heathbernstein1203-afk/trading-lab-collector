@@ -31,8 +31,8 @@
   "2026-12-11": 299.12,
   "2026-12-12": 44.39
  },
- "last_balance": 2480.32,
- "last_check": "2026-12-12T00:04:53.528311+00:00",
+ "last_balance": 2512.55,
+ "last_check": "2026-12-12T01:32:04.094829+00:00",
  "orders": [
   {
    "bet": "202611131951-KXNCAAFGAME-26NOV14STANVT-VT-yes",
@@ -2305,7 +2305,80 @@
    "resp": "01a26792-1a70-73e1-824e-37f22f7a4cf5",
    "retry": 0,
    "t": "2026-12-12T00:04:53.528311+00:00"
+  },
+  {
+   "bet": "202612120132-KXLALIGAGAME-26DEC13ATMVCF-VCF-no",
+   "ok": false,
+   "price": 0.9,
+   "qty": 29,
+   "resp": "{\"error\":{\"code\":\"Trading_is_not_currently_allowed_in_Washington_on_markets_in_Sports,_Elections,_Politics,_Culture,_Tech_and_Science,_and_Mentions.\",\"message\":\"Trading is not currently allowed in Washington on markets in Sports, Elections, Politics, Culture, Tech and Science, and Mentions.\"}}",
+   "retry": 0,
+   "t": "2026-12-12T01:32:04.094829+00:00"
+  },
+  {
+   "bet": "202612120132-KXNCAAMBGAME-26DEC12MOSUTARL-TARL-yes",
+   "ok": false,
+   "price": 0.76,
+   "qty": 6,
+   "resp": "{\"error\":{\"code\":\"Trading_is_not_currently_allowed_in_Washington_on_markets_in_Sports,_Elections,_Politics,_Culture,_Tech_and_Science,_and_Mentions.\",\"message\":\"Trading is not currently allowed in Washington on markets in Sports, Elections, Politics, Culture, Tech and Science, and Mentions.\"}}",
+   "retry": 0,
+   "t": "2026-12-12T01:32:04.094829+00:00"
   }
  ],
- "retry": []
+ "retry": [
+  {
+   "bet": {
+    "close": null,
+    "cost": 0.0,
+    "event": "KXLALIGAGAME-26DEC13ATMVCF",
+    "fair": null,
+    "fee": 0.0,
+    "id": "202612120132-KXLALIGAGAME-26DEC13ATMVCF-VCF-no",
+    "last_seen": 0.9,
+    "league": "",
+    "limit": 0.9,
+    "payout": null,
+    "placed": "2026-12-12T01:32:04.094829+00:00",
+    "pnl": null,
+    "price": null,
+    "qty": 29,
+    "reason": "YES at 0.10: fading the longshot with a NO limit at 0.90",
+    "settled": null,
+    "side": "no",
+    "start": "2026-12-13T13:00:00+00:00",
+    "status": "pending",
+    "strategy": "no-longshot",
+    "team": "Valencia",
+    "ticker": "KXLALIGAGAME-26DEC13ATMVCF-VCF"
+   },
+   "tries": 0
+  },
+  {
+   "bet": {
+    "close": null,
+    "cost": 0.0,
+    "event": "KXNCAAMBGAME-26DEC12MOSUTARL",
+    "fair": 0.7654,
+    "fee": 0.0,
+    "id": "202612120132-KXNCAAMBGAME-26DEC12MOSUTARL-TARL-yes",
+    "last_seen": 0.76,
+    "league": "NCAAMB",
+    "limit": 0.76,
+    "payout": null,
+    "placed": "2026-12-12T01:32:04.094829+00:00",
+    "pnl": null,
+    "price": null,
+    "qty": 6,
+    "reason": "Favorite, limit 0.76 (bid 0.75, ask 0.77), sportsbook 0.765",
+    "settled": null,
+    "side": "yes",
+    "start": "2026-12-12T18:00:00+00:00",
+    "status": "pending",
+    "strategy": "fav-maker",
+    "team": "Tarleton St.",
+    "ticker": "KXNCAAMBGAME-26DEC12MOSUTARL-TARL"
+   },
+   "tries": 0
+  }
+ ]
 }
