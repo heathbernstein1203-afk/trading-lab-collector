@@ -13513,7 +13513,7 @@
    "ticker": "KXNCAAMBGAME-26DEC11NCCUDRKE-NCCU"
   },
   {
-   "close": null,
+   "close": 0.975,
    "cost": 26.19,
    "event": "KXNCAAMBGAME-26DEC12GTFLA",
    "fair": null,
@@ -13615,7 +13615,7 @@
    "fair": null,
    "fee": 0.0,
    "id": "202612110710-KXLALIGAGAME-26DEC12MCFBAR-MCF-no",
-   "last_seen": 0.945,
+   "last_seen": 0.955,
    "league": "",
    "limit": 0.95,
    "payout": null,
@@ -13657,7 +13657,7 @@
    "ticker": "KXNCAAMBGAME-26DEC11SCSTNKU-NKU"
   },
   {
-   "close": null,
+   "close": 0.955,
    "cost": 26.6,
    "event": "KXNCAAWBGAME-26DEC12TXAMNEB",
    "fair": null,
@@ -13915,7 +13915,7 @@
    "settled": null,
    "side": "yes",
    "start": "2026-12-12T17:00:00+00:00",
-   "status": "pending",
+   "status": "cancelled",
    "strategy": "fav-maker",
    "team": "Indiana",
    "ticker": "KXNCAAMBGAME-26DEC12UCFIND-IND"
@@ -14015,18 +14015,58 @@
    "strategy": "fav-maker",
    "team": "VCU",
    "ticker": "KXNCAAMBGAME-26DEC12VCUFAU-VCU"
+  },
+  {
+   "close": null,
+   "cost": 0.0,
+   "event": "KXNFLGAME-26DEC13CHIMIA",
+   "fair": 0.9278,
+   "fee": 0.0,
+   "id": "202612121702-KXNFLGAME-26DEC13CHIMIA-MIA-no",
+   "last_seen": 0.92,
+   "league": "NFL",
+   "limit": 0.92,
+   "payout": null,
+   "placed": "2026-12-12T17:02:43.053877+00:00",
+   "pnl": null,
+   "price": null,
+   "qty": 28,
+   "reason": "YES at 0.08: fading the longshot with a NO limit at 0.92",
+   "settled": null,
+   "side": "no",
+   "start": "2026-12-13T18:00:00+00:00",
+   "status": "pending",
+   "strategy": "no-longshot",
+   "team": "Miami",
+   "ticker": "KXNFLGAME-26DEC13CHIMIA-MIA"
+  },
+  {
+   "close": null,
+   "cost": 0.0,
+   "event": "KXNCAAMBGAME-26DEC12FSUTXAM",
+   "fair": 0.7025,
+   "fee": 0.0,
+   "id": "202612121702-KXNCAAMBGAME-26DEC12FSUTXAM-TXAM-yes",
+   "last_seen": 0.7,
+   "league": "NCAAMB",
+   "limit": 0.7,
+   "payout": null,
+   "placed": "2026-12-12T17:02:43.053877+00:00",
+   "pnl": null,
+   "price": null,
+   "qty": 2,
+   "reason": "Favorite, limit 0.70 (bid 0.70, ask 0.71), sportsbook 0.703",
+   "settled": null,
+   "side": "yes",
+   "start": "2026-12-12T20:00:00+00:00",
+   "status": "pending",
+   "strategy": "fav-maker",
+   "team": "Texas A&M",
+   "ticker": "KXNCAAMBGAME-26DEC12FSUTXAM-TXAM"
   }
  ],
  "cash": 745.37,
  "log": [
-  {
-   "cash": 858.63,
-   "equity": 1005.82,
-   "events": [],
-   "markets": 500,
-   "matched": 50,
-   "t": "2026-11-16T21:21:37.783275+00:00"
-  },
   {
    "cash": 839.46,
    "equity": 1005.82,
@@ -19801,6 +19841,20 @@
    "markets": 854,
    "matched": 120,
    "t": "2026-12-12T15:59:56.766848+00:00"
+  },
+  {
+   "cash": 745.37,
+   "equity": 881.75,
+   "events": [
+    "cancelled KXNCAAMBGAME-26DEC12UCFIND-IND yes (not filled before start)",
+    "new no-longshot KXNFLGAME-26DEC13CHIMIA-MIA no x28 @ 0.92",
+    "new fav-maker KXNCAAMBGAME-26DEC12FSUTXAM-TXAM yes x2 @ 0.7",
+    "demo placed KXNFLGAME-26DEC13CHIMIA-MIA no x28 @ 92c",
+    "demo placed KXNCAAMBGAME-26DEC12FSUTXAM-TXAM yes x2 @ 70c"
+   ],
+   "markets": 842,
+   "matched": 121,
+   "t": "2026-12-12T17:02:43.053877+00:00"
   }
  ],
  "peak": 1020.2900000000001
