@@ -13609,7 +13609,7 @@
    "ticker": "KXNCAAMBGAME-26DEC11UNIUCI-UCI"
   },
   {
-   "close": null,
+   "close": 0.955,
    "cost": 25.65,
    "event": "KXLALIGAGAME-26DEC12MCFBAR",
    "fair": null,
@@ -14063,20 +14063,34 @@
    "strategy": "fav-maker",
    "team": "Texas A&M",
    "ticker": "KXNCAAMBGAME-26DEC12FSUTXAM-TXAM"
+  },
+  {
+   "close": null,
+   "cost": 0.0,
+   "event": "KXNCAAMBGAME-26DEC12UABWKU",
+   "fair": 0.7539,
+   "fee": 0.0,
+   "id": "202612121759-KXNCAAMBGAME-26DEC12UABWKU-WKU-yes",
+   "last_seen": 0.75,
+   "league": "NCAAMB",
+   "limit": 0.75,
+   "payout": null,
+   "placed": "2026-12-12T17:59:29.952525+00:00",
+   "pnl": null,
+   "price": null,
+   "qty": 4,
+   "reason": "Favorite, limit 0.75 (bid 0.75, ask 0.76), sportsbook 0.754",
+   "settled": null,
+   "side": "yes",
+   "start": "2026-12-13T00:00:00+00:00",
+   "status": "pending",
+   "strategy": "fav-maker",
+   "team": "Western Kentucky",
+   "ticker": "KXNCAAMBGAME-26DEC12UABWKU-WKU"
   }
  ],
  "cash": 745.37,
  "log": [
-  {
-   "cash": 839.46,
-   "equity": 1005.82,
-   "events": [
-    "filled KXNCAAMBGAME-26NOV16WKUTLSA-TLSA yes at 0.71"
-   ],
-   "markets": 508,
-   "matched": 50,
-   "t": "2026-11-16T22:20:11.579669+00:00"
-  },
   {
    "cash": 839.46,
    "equity": 1005.82,
@@ -19855,6 +19869,17 @@
    "markets": 842,
    "matched": 121,
    "t": "2026-12-12T17:02:43.053877+00:00"
+  },
+  {
+   "cash": 745.37,
+   "equity": 881.75,
+   "events": [
+    "new fav-maker KXNCAAMBGAME-26DEC12UABWKU-WKU yes x4 @ 0.75",
+    "demo placed KXNCAAMBGAME-26DEC12UABWKU-WKU yes x4 @ 75c"
+   ],
+   "markets": 833,
+   "matched": 118,
+   "t": "2026-12-12T17:59:29.952525+00:00"
   }
  ],
  "peak": 1020.2900000000001
