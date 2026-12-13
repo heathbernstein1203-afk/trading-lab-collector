@@ -13849,7 +13849,7 @@
    "ticker": "KXNCAAMBGAME-26DEC12BUTPROV-PROV"
   },
   {
-   "close": null,
+   "close": 0.895,
    "cost": 26.1,
    "event": "KXLALIGAGAME-26DEC13ATMVCF",
    "fair": null,
@@ -14383,7 +14383,7 @@
    "fair": 0.7716,
    "fee": 0.0,
    "id": "202612130135-KXNBAGAME-26DEC13BOSBKN-BOS-yes",
-   "last_seen": 0.725,
+   "last_seen": 0.745,
    "league": "NBA",
    "limit": 0.75,
    "payout": null,
@@ -14423,18 +14423,34 @@
    "strategy": "fav-maker",
    "team": "Houston",
    "ticker": "KXNBAGAME-26DEC13HOUCHI-HOU"
+  },
+  {
+   "close": null,
+   "cost": 0.0,
+   "event": "KXNFLGAME-26DEC14PITJAC",
+   "fair": 0.734,
+   "fee": 0.0,
+   "id": "202612131358-KXNFLGAME-26DEC14PITJAC-JAC-yes",
+   "last_seen": 0.72,
+   "league": "NFL",
+   "limit": 0.72,
+   "payout": null,
+   "placed": "2026-12-13T13:58:46.764666+00:00",
+   "pnl": null,
+   "price": null,
+   "qty": 15,
+   "reason": "Favorite, limit 0.72 (bid 0.72, ask 0.73), sportsbook 0.734",
+   "settled": null,
+   "side": "yes",
+   "start": "2026-12-15T01:15:00+00:00",
+   "status": "pending",
+   "strategy": "fav-maker",
+   "team": "Jacksonville",
+   "ticker": "KXNFLGAME-26DEC14PITJAC-JAC"
   }
  ],
  "cash": 823.78,
  "log": [
-  {
-   "cash": 882.52,
-   "equity": 956.33,
-   "events": [],
-   "markets": 636,
-   "matched": 69,
-   "t": "2026-11-17T12:58:14.815470+00:00"
-  },
   {
    "cash": 854.14,
    "equity": 956.33,
@@ -20215,6 +20231,17 @@
    "markets": 471,
    "matched": 46,
    "t": "2026-12-13T12:35:14.651990+00:00"
+  },
+  {
+   "cash": 823.78,
+   "equity": 895.31,
+   "events": [
+    "new fav-maker KXNFLGAME-26DEC14PITJAC-JAC yes x15 @ 0.72",
+    "demo placed KXNFLGAME-26DEC14PITJAC-JAC yes x15 @ 72c"
+   ],
+   "markets": 466,
+   "matched": 47,
+   "t": "2026-12-13T13:58:46.764666+00:00"
   }
  ],
  "peak": 1020.2900000000001
