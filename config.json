@@ -1,6 +1,11 @@
 {
   "on": true,
   "note": "Paper money only. Claude's daily review may tune these numbers. Demo copies go to demo.kalshi.co only.",
+  "self_restart": {
+    "on": true,
+    "wait_minutes": 25,
+    "note": "After each GitHub run, wait this many minutes, then start the next run (backup for GitHub's schedule, which skipped runs for ~7 hours on Dec 13)."
+  },
   "bankroll_start": 1000,
   "kelly_fraction": 0.25,
   "max_bet_pct": 0.03,

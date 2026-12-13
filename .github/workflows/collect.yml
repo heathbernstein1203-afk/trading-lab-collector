@@ -36,3 +36,26 @@ jobs:
           git diff --cached --quiet || git commit -m "run $(date -u +%Y-%m-%dT%H:%MZ)"
           git pull --rebase --quiet
           git push --quiet
+
+  # Backup for GitHub's schedule, which sometimes skips runs for hours (Dec 13: none from
+  # 13:58 to 20:50 UTC). After each run, wait a while, then start the next run ourselves.
+  # The concurrency group above keeps at most one run going and one waiting, so these
+  # restarts and the schedule can never pile up. Turn off with config.json self_restart.on.
+  next:
+    needs: run
+    if: always() && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 70
+    permissions:
+      contents: read
+      actions: write
+    steps:
+      - uses: actions/checkout@v4
+      - name: Wait, then start the next run
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          read ON WAIT < <(python3 -c "import json; c=json.load(open('config.json')).get('self_restart', {}); print(int(bool(c.get('on', False))), max(5, min(55, int(c.get('wait_minutes', 25)))))")
+          if [ "$ON" != "1" ]; then echo "self_restart is off in config.json"; exit 0; fi
+          echo "waiting $WAIT minutes"; sleep $((WAIT * 60))
+          gh api -X POST "repos/${{ github.repository }}/actions/workflows/collect.yml/dispatches" -f ref=main
