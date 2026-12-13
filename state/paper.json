@@ -14323,7 +14323,7 @@
    "settled": null,
    "side": "yes",
    "start": "2026-12-13T02:00:00+00:00",
-   "status": "pending",
+   "status": "cancelled",
    "strategy": "fav-maker",
    "team": "Colorado",
    "ticker": "KXNCAAMBGAME-26DEC12CARKCOLO-COLO"
@@ -14378,24 +14378,24 @@
   },
   {
    "close": null,
-   "cost": 0.0,
+   "cost": 18.75,
    "event": "KXNBAGAME-26DEC13BOSBKN",
    "fair": 0.7716,
    "fee": 0.0,
    "id": "202612130135-KXNBAGAME-26DEC13BOSBKN-BOS-yes",
-   "last_seen": 0.75,
+   "last_seen": 0.745,
    "league": "NBA",
    "limit": 0.75,
    "payout": null,
    "placed": "2026-12-13T01:35:01.723851+00:00",
    "pnl": null,
-   "price": null,
+   "price": 0.75,
    "qty": 25,
    "reason": "Favorite, limit 0.75 (bid 0.75, ask 0.76), sportsbook 0.772",
    "settled": null,
    "side": "yes",
    "start": "2026-12-13T20:00:00+00:00",
-   "status": "pending",
+   "status": "open",
    "strategy": "fav-maker",
    "team": "Boston",
    "ticker": "KXNBAGAME-26DEC13BOSBKN-BOS"
@@ -14425,18 +14425,8 @@
    "ticker": "KXNBAGAME-26DEC13HOUCHI-HOU"
   }
  ],
- "cash": 842.53,
+ "cash": 823.78,
  "log": [
-  {
-   "cash": 880.72,
-   "equity": 954.44,
-   "events": [
-    "lost KXNHLGAME-26NOV16VANUTA-UTA yes pnl -6.0"
-   ],
-   "markets": 648,
-   "matched": 69,
-   "t": "2026-11-17T05:56:36.635041+00:00"
-  },
   {
    "cash": 880.72,
    "equity": 954.44,
@@ -20217,6 +20207,17 @@
    "markets": 585,
    "matched": 49,
    "t": "2026-12-13T01:35:01.723851+00:00"
+  },
+  {
+   "cash": 823.78,
+   "equity": 895.31,
+   "events": [
+    "cancelled KXNCAAMBGAME-26DEC12CARKCOLO-COLO yes (not filled before start)",
+    "filled KXNBAGAME-26DEC13BOSBKN-BOS yes at 0.75"
+   ],
+   "markets": 544,
+   "matched": 37,
+   "t": "2026-12-13T03:20:24.431541+00:00"
   }
  ],
  "peak": 1020.2900000000001
