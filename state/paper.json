@@ -14371,7 +14371,7 @@
    "settled": null,
    "side": "yes",
    "start": "2026-12-13T04:59:00+00:00",
-   "status": "pending",
+   "status": "cancelled",
    "strategy": "fav-maker",
    "team": "Hawai'i",
    "ticker": "KXNCAAMBGAME-26DEC13SELAHAW-HAW"
@@ -14427,14 +14427,6 @@
  ],
  "cash": 823.78,
  "log": [
-  {
-   "cash": 880.72,
-   "equity": 954.44,
-   "events": [],
-   "markets": 646,
-   "matched": 69,
-   "t": "2026-11-17T07:08:57.449536+00:00"
-  },
   {
    "cash": 882.52,
    "equity": 956.33,
@@ -20218,6 +20210,16 @@
    "markets": 544,
    "matched": 37,
    "t": "2026-12-13T03:20:24.431541+00:00"
+  },
+  {
+   "cash": 823.78,
+   "equity": 895.31,
+   "events": [
+    "cancelled KXNCAAMBGAME-26DEC13SELAHAW-HAW yes (not filled before start)"
+   ],
+   "markets": 487,
+   "matched": 46,
+   "t": "2026-12-13T05:40:13.183075+00:00"
   }
  ],
  "peak": 1020.2900000000001
