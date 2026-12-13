@@ -14386,16 +14386,16 @@
    "last_seen": 0.735,
    "league": "NBA",
    "limit": 0.75,
-   "payout": null,
+   "payout": 25.0,
    "placed": "2026-12-13T01:35:01.723851+00:00",
-   "pnl": null,
+   "pnl": 6.25,
    "price": 0.75,
    "qty": 25,
    "reason": "Favorite, limit 0.75 (bid 0.75, ask 0.76), sportsbook 0.772",
-   "settled": null,
+   "settled": "2026-12-13T22:40:29.369380+00:00",
    "side": "yes",
    "start": "2026-12-13T20:00:00+00:00",
-   "status": "open",
+   "status": "won",
    "strategy": "fav-maker",
    "team": "Boston",
    "ticker": "KXNBAGAME-26DEC13BOSBKN-BOS"
@@ -14455,7 +14455,7 @@
    "fair": 0.7201,
    "fee": 0.0,
    "id": "202612131752-KXNBAGAME-26DEC13LACSAS-SAS-yes",
-   "last_seen": 0.685,
+   "last_seen": 0.695,
    "league": "NBA",
    "limit": 0.71,
    "payout": null,
@@ -14617,22 +14617,8 @@
    "ticker": "KXNCAAMBGAME-26DEC13LMCFAIR-FAIR"
   }
  ],
- "cash": 880.05,
+ "cash": 905.05,
  "log": [
-  {
-   "cash": 851.2,
-   "equity": 960.95,
-   "events": [
-    "cancelled KXNCAAMBGAME-26NOV17HOURUTG-RUTG no (not filled before start)",
-    "won KXNCAAMBGAME-26NOV17MURRHOF-MURR yes pnl 4.62",
-    "new line-edge KXNCAAMBGAME-26NOV18CONNARIZ-CONN no x56 @ 0.51",
-    "new no-longshot KXNCAAMBGAME-26NOV17NORFGT-NORF no x20 @ 0.96",
-    "demo placed KXNCAAMBGAME-26NOV18CONNARIZ-CONN no x1 @ 51c"
-   ],
-   "markets": 640,
-   "matched": 75,
-   "t": "2026-11-17T19:35:48.394582+00:00"
-  },
   {
    "cash": 851.2,
    "equity": 960.95,
@@ -20437,6 +20423,16 @@
    "markets": 276,
    "matched": 15,
    "t": "2026-12-13T22:13:32.098386+00:00"
+  },
+  {
+   "cash": 905.05,
+   "equity": 912.86,
+   "events": [
+    "won KXNBAGAME-26DEC13BOSBKN-BOS yes pnl 6.25"
+   ],
+   "markets": 266,
+   "matched": 22,
+   "t": "2026-12-13T22:40:29.369380+00:00"
   }
  ],
  "peak": 1020.2900000000001
