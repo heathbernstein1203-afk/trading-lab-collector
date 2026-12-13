@@ -14035,7 +14035,7 @@
    "settled": null,
    "side": "no",
    "start": "2026-12-13T18:00:00+00:00",
-   "status": "pending",
+   "status": "cancelled",
    "strategy": "no-longshot",
    "team": "Miami",
    "ticker": "KXNFLGAME-26DEC13CHIMIA-MIA"
@@ -14089,7 +14089,7 @@
    "ticker": "KXNCAAMBGAME-26DEC12UABWKU-WKU"
   },
   {
-   "close": null,
+   "close": 0.805,
    "cost": 25.92,
    "event": "KXNFLGAME-26DEC13TENDET",
    "fair": 0.8441,
@@ -14179,7 +14179,7 @@
    "settled": null,
    "side": "no",
    "start": "2026-12-13T20:00:00+00:00",
-   "status": "pending",
+   "status": "cancelled",
    "strategy": "no-longshot",
    "team": "Osasuna",
    "ticker": "KXLALIGAGAME-26DEC13RMAOSA-OSA"
@@ -14251,7 +14251,7 @@
    "settled": null,
    "side": "yes",
    "start": "2026-12-13T18:00:00+00:00",
-   "status": "pending",
+   "status": "cancelled",
    "strategy": "fav-maker",
    "team": "Carolina",
    "ticker": "KXNFLGAME-26DEC13NOCAR-CAR"
@@ -14299,7 +14299,7 @@
    "settled": null,
    "side": "yes",
    "start": "2026-12-13T18:00:00+00:00",
-   "status": "pending",
+   "status": "cancelled",
    "strategy": "fav-maker",
    "team": "Carolina",
    "ticker": "KXNHLGAME-26DEC13BOSCAR-CAR"
@@ -14377,7 +14377,7 @@
    "ticker": "KXNCAAMBGAME-26DEC13SELAHAW-HAW"
   },
   {
-   "close": null,
+   "close": 0.735,
    "cost": 18.75,
    "event": "KXNBAGAME-26DEC13BOSBKN",
    "fair": 0.7716,
@@ -14491,7 +14491,7 @@
    "settled": null,
    "side": "yes",
    "start": "2026-12-13T19:00:00+00:00",
-   "status": "pending",
+   "status": "cancelled",
    "strategy": "fav-maker",
    "team": "Texas Tech",
    "ticker": "KXNCAAMBGAME-26DEC13USCTTU-TTU"
@@ -14543,20 +14543,82 @@
    "strategy": "fav-maker",
    "team": "Illinois St.",
    "ticker": "KXNCAAMBGAME-26DEC13NDSUILST-ILST"
+  },
+  {
+   "close": null,
+   "cost": 0.0,
+   "event": "KXNCAAWBGAME-26DEC13NAVYUVA",
+   "fair": null,
+   "fee": 0.0,
+   "id": "202612132050-KXNCAAWBGAME-26DEC13NAVYUVA-NAVY-no",
+   "last_seen": 0.95,
+   "league": "",
+   "limit": 0.95,
+   "payout": null,
+   "placed": "2026-12-13T20:50:47.008752+00:00",
+   "pnl": null,
+   "price": null,
+   "qty": 28,
+   "reason": "YES at 0.05: fading the longshot with a NO limit at 0.95",
+   "settled": null,
+   "side": "no",
+   "start": "2026-12-13T23:00:00+00:00",
+   "status": "pending",
+   "strategy": "no-longshot",
+   "team": "Navy",
+   "ticker": "KXNCAAWBGAME-26DEC13NAVYUVA-NAVY"
+  },
+  {
+   "close": null,
+   "cost": 0.0,
+   "event": "KXNCAAMBGAME-26DEC14UNCOSTAN",
+   "fair": null,
+   "fee": 0.0,
+   "id": "202612132050-KXNCAAMBGAME-26DEC14UNCOSTAN-UNCO-no",
+   "last_seen": 0.96,
+   "league": "NCAAMB",
+   "limit": 0.96,
+   "payout": null,
+   "placed": "2026-12-13T20:50:47.008752+00:00",
+   "pnl": null,
+   "price": null,
+   "qty": 28,
+   "reason": "YES at 0.05: fading the longshot with a NO limit at 0.96",
+   "settled": null,
+   "side": "no",
+   "start": "2026-12-15T03:00:00+00:00",
+   "status": "pending",
+   "strategy": "no-longshot",
+   "team": "Northern Colorado",
+   "ticker": "KXNCAAMBGAME-26DEC14UNCOSTAN-UNCO"
+  },
+  {
+   "close": null,
+   "cost": 0.0,
+   "event": "KXNCAAMBGAME-26DEC13LMCFAIR",
+   "fair": 0.7173,
+   "fee": 0.0,
+   "id": "202612132050-KXNCAAMBGAME-26DEC13LMCFAIR-FAIR-yes",
+   "last_seen": 0.71,
+   "league": "NCAAMB",
+   "limit": 0.71,
+   "payout": null,
+   "placed": "2026-12-13T20:50:47.008752+00:00",
+   "pnl": null,
+   "price": null,
+   "qty": 7,
+   "reason": "Favorite, limit 0.71 (bid 0.71, ask 0.72), sportsbook 0.717",
+   "settled": null,
+   "side": "yes",
+   "start": "2026-12-13T22:00:00+00:00",
+   "status": "pending",
+   "strategy": "fav-maker",
+   "team": "Fairfield",
+   "ticker": "KXNCAAMBGAME-26DEC13LMCFAIR-FAIR"
   }
  ],
  "cash": 855.86,
  "log": [
-  {
-   "cash": 847.74,
-   "equity": 956.33,
-   "events": [
-    "filled KXNCAAFGAME-26NOV17BALLOHIO-OHIO yes at 0.8"
-   ],
-   "markets": 648,
-   "matched": 69,
-   "t": "2026-11-17T15:23:54.385094+00:00"
-  },
   {
    "cash": 847.74,
    "equity": 956.33,
@@ -20348,6 +20410,26 @@
    "markets": 464,
    "matched": 50,
    "t": "2026-12-13T17:52:46.102588+00:00"
+  },
+  {
+   "cash": 855.86,
+   "equity": 900.53,
+   "events": [
+    "cancelled KXNFLGAME-26DEC13CHIMIA-MIA no (not filled before start)",
+    "cancelled KXLALIGAGAME-26DEC13RMAOSA-OSA no (not filled before start)",
+    "cancelled KXNFLGAME-26DEC13NOCAR-CAR yes (not filled before start)",
+    "cancelled KXNHLGAME-26DEC13BOSCAR-CAR yes (not filled before start)",
+    "cancelled KXNCAAMBGAME-26DEC13USCTTU-TTU yes (not filled before start)",
+    "new no-longshot KXNCAAWBGAME-26DEC13NAVYUVA-NAVY no x28 @ 0.95",
+    "new no-longshot KXNCAAMBGAME-26DEC14UNCOSTAN-UNCO no x28 @ 0.96",
+    "new fav-maker KXNCAAMBGAME-26DEC13LMCFAIR-FAIR yes x7 @ 0.71",
+    "demo placed KXNCAAWBGAME-26DEC13NAVYUVA-NAVY no x28 @ 95c",
+    "demo placed KXNCAAMBGAME-26DEC14UNCOSTAN-UNCO no x28 @ 96c",
+    "demo placed KXNCAAMBGAME-26DEC13LMCFAIR-FAIR yes x7 @ 71c"
+   ],
+   "markets": 380,
+   "matched": 29,
+   "t": "2026-12-13T20:50:47.008752+00:00"
   }
  ],
  "peak": 1020.2900000000001
