@@ -13786,16 +13786,16 @@
    "last_seen": 0.745,
    "league": "NBA",
    "limit": 0.76,
-   "payout": null,
+   "payout": 16.0,
    "placed": "2026-12-12T00:04:53.528311+00:00",
-   "pnl": null,
+   "pnl": 3.84,
    "price": 0.76,
    "qty": 16,
    "reason": "Favorite, limit 0.76 (bid 0.76, ask 0.77), sportsbook 0.774",
-   "settled": null,
+   "settled": "2026-12-13T01:35:01.723851+00:00",
    "side": "yes",
    "start": "2026-12-12T22:00:00+00:00",
-   "status": "open",
+   "status": "won",
    "strategy": "fav-maker",
    "team": "Memphis",
    "ticker": "KXNBAGAME-26DEC12MILMEM-MEM"
@@ -14083,7 +14083,7 @@
    "settled": null,
    "side": "yes",
    "start": "2026-12-13T00:00:00+00:00",
-   "status": "pending",
+   "status": "cancelled",
    "strategy": "fav-maker",
    "team": "Western Kentucky",
    "ticker": "KXNCAAMBGAME-26DEC12UABWKU-WKU"
@@ -14275,7 +14275,7 @@
    "settled": null,
    "side": "no",
    "start": "2026-12-13T00:30:00+00:00",
-   "status": "pending",
+   "status": "cancelled",
    "strategy": "no-longshot",
    "team": "Canisius",
    "ticker": "KXNCAAMBGAME-26DEC12CANDUQ-CAN"
@@ -14375,24 +14375,58 @@
    "strategy": "fav-maker",
    "team": "Hawai'i",
    "ticker": "KXNCAAMBGAME-26DEC13SELAHAW-HAW"
+  },
+  {
+   "close": null,
+   "cost": 0.0,
+   "event": "KXNBAGAME-26DEC13BOSBKN",
+   "fair": 0.7716,
+   "fee": 0.0,
+   "id": "202612130135-KXNBAGAME-26DEC13BOSBKN-BOS-yes",
+   "last_seen": 0.75,
+   "league": "NBA",
+   "limit": 0.75,
+   "payout": null,
+   "placed": "2026-12-13T01:35:01.723851+00:00",
+   "pnl": null,
+   "price": null,
+   "qty": 25,
+   "reason": "Favorite, limit 0.75 (bid 0.75, ask 0.76), sportsbook 0.772",
+   "settled": null,
+   "side": "yes",
+   "start": "2026-12-13T20:00:00+00:00",
+   "status": "pending",
+   "strategy": "fav-maker",
+   "team": "Boston",
+   "ticker": "KXNBAGAME-26DEC13BOSBKN-BOS"
+  },
+  {
+   "close": null,
+   "cost": 0.0,
+   "event": "KXNBAGAME-26DEC13HOUCHI",
+   "fair": 0.8036,
+   "fee": 0.0,
+   "id": "202612130135-KXNBAGAME-26DEC13HOUCHI-HOU-yes",
+   "last_seen": 0.78,
+   "league": "NBA",
+   "limit": 0.78,
+   "payout": null,
+   "placed": "2026-12-13T01:35:01.723851+00:00",
+   "pnl": null,
+   "price": null,
+   "qty": 30,
+   "reason": "Favorite, limit 0.78 (bid 0.78, ask 0.79), sportsbook 0.804",
+   "settled": null,
+   "side": "yes",
+   "start": "2026-12-13T23:00:00+00:00",
+   "status": "pending",
+   "strategy": "fav-maker",
+   "team": "Houston",
+   "ticker": "KXNBAGAME-26DEC13HOUCHI-HOU"
   }
  ],
- "cash": 826.53,
+ "cash": 842.53,
  "log": [
-  {
-   "cash": 880.72,
-   "equity": 960.44,
-   "events": [
-    "filled KXVALORANTGAME-26NOV170100ATQIA-QIA no at 0.91",
-    "lost KXNBAGAME-26NOV16PHXDEN-DEN yes pnl -11.85",
-    "won KXNCAAMBGAME-26NOV16ETAMORST-ETAM no pnl 1.47",
-    "new no-longshot KXNCAAMBGAME-26NOV17LIPPUR-LIP no x20 @ 0.96",
-    "new fav-maker KXNCAAMBGAME-26NOV17MURRHOF-MURR yes x33 @ 0.86"
-   ],
-   "markets": 658,
-   "matched": 67,
-   "t": "2026-11-17T04:55:29.116068+00:00"
-  },
   {
    "cash": 880.72,
    "equity": 954.44,
@@ -20167,6 +20201,22 @@
    "markets": 573,
    "matched": 54,
    "t": "2026-12-12T23:58:41.612636+00:00"
+  },
+  {
+   "cash": 842.53,
+   "equity": 895.31,
+   "events": [
+    "cancelled KXNCAAMBGAME-26DEC12UABWKU-WKU yes (not filled before start)",
+    "cancelled KXNCAAMBGAME-26DEC12CANDUQ-CAN no (not filled before start)",
+    "won KXNBAGAME-26DEC12MILMEM-MEM yes pnl 3.84",
+    "new fav-maker KXNBAGAME-26DEC13BOSBKN-BOS yes x25 @ 0.75",
+    "new fav-maker KXNBAGAME-26DEC13HOUCHI-HOU yes x30 @ 0.78",
+    "demo placed KXNBAGAME-26DEC13BOSBKN-BOS yes x25 @ 75c",
+    "demo placed KXNBAGAME-26DEC13HOUCHI-HOU yes x30 @ 78c"
+   ],
+   "markets": 585,
+   "matched": 49,
+   "t": "2026-12-13T01:35:01.723851+00:00"
   }
  ],
  "peak": 1020.2900000000001
