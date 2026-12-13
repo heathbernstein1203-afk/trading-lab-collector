@@ -14098,16 +14098,16 @@
    "last_seen": 0.805,
    "league": "NFL",
    "limit": 0.81,
-   "payout": null,
+   "payout": 32.0,
    "placed": "2026-12-12T19:02:12.831401+00:00",
-   "pnl": null,
+   "pnl": 6.08,
    "price": 0.81,
    "qty": 32,
    "reason": "Favorite, limit 0.81 (bid 0.81, ask 0.82), sportsbook 0.844",
-   "settled": null,
+   "settled": "2026-12-13T21:19:35.349639+00:00",
    "side": "yes",
    "start": "2026-12-13T18:00:00+00:00",
-   "status": "open",
+   "status": "won",
    "strategy": "fav-maker",
    "team": "Detroit",
    "ticker": "KXNFLGAME-26DEC13TENDET-DET"
@@ -14617,16 +14617,8 @@
    "ticker": "KXNCAAMBGAME-26DEC13LMCFAIR-FAIR"
   }
  ],
- "cash": 855.86,
+ "cash": 887.86,
  "log": [
-  {
-   "cash": 847.74,
-   "equity": 956.33,
-   "events": [],
-   "markets": 658,
-   "matched": 70,
-   "t": "2026-11-17T16:30:30.353925+00:00"
-  },
   {
    "cash": 847.74,
    "equity": 956.33,
@@ -20430,6 +20422,16 @@
    "markets": 380,
    "matched": 29,
    "t": "2026-12-13T20:50:47.008752+00:00"
+  },
+  {
+   "cash": 887.86,
+   "equity": 906.61,
+   "events": [
+    "won KXNFLGAME-26DEC13TENDET-DET yes pnl 6.08"
+   ],
+   "markets": 323,
+   "matched": 24,
+   "t": "2026-12-13T21:19:35.349639+00:00"
   }
  ],
  "peak": 1020.2900000000001
