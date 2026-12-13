@@ -28,3 +28,11 @@ def test_config_self_restart():
     sr = cfg["self_restart"]
     assert isinstance(sr["on"], bool)
     assert 5 <= sr["wait_minutes"] <= 55
+
+
+def test_run_job_checks_out_latest_main():
+    # a queued run must start from the newest saved state, or its push conflicts (Dec 13)
+    wf = load_wf()
+    co = wf["jobs"]["run"]["steps"][0]
+    assert co["uses"].startswith("actions/checkout")
+    assert co["with"]["ref"] == "main"
