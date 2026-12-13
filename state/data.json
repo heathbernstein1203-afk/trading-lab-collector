@@ -105176,7 +105176,7 @@
    "volume": 55127
   },
   {
-   "close": null,
+   "close": 0.215,
    "cost": 2.99,
    "event": "KXNBAGAME-26DEC13HOUCHI",
    "fair": 0.1991,
@@ -105385,17 +105385,17 @@
    "last_seen": 0.845,
    "league": "NCAAMB",
    "mid": 0.845,
-   "payout": null,
+   "payout": 0.0,
    "placed": "2026-12-13T17:52:46.102588+00:00",
-   "pnl": null,
+   "pnl": -2.58,
    "price": 0.85,
    "qty": 3,
    "series": "KXNCAAMBGAME",
-   "settled": null,
+   "settled": "2026-12-13T23:07:32.679625+00:00",
    "side": "yes",
    "spread": 0.01,
    "start": "2026-12-13T20:30:00+00:00",
-   "status": "open",
+   "status": "lost",
    "team": "Houston",
    "ticker": "KXNCAAMBGAME-26DEC13LSUHOU-HOU",
    "volume": 6414
@@ -105726,7 +105726,7 @@
    "volume": 123
   },
   {
-   "close": null,
+   "close": 0.975,
    "cost": 2.88,
    "event": "KXNCAAWBGAME-26DEC13NAVYUVA",
    "fair": null,
@@ -105751,7 +105751,7 @@
    "volume": 1156
   },
   {
-   "close": null,
+   "close": 0.495,
    "cost": 2.82,
    "event": "KXNCAAWBGAME-26DEC13NCSTUNC",
    "fair": null,
@@ -105860,17 +105860,17 @@
    "last_seen": 0.455,
    "league": "",
    "mid": 0.45,
-   "payout": null,
+   "payout": 0.0,
    "placed": "2026-12-13T17:52:46.102588+00:00",
-   "pnl": null,
+   "pnl": -2.87,
    "price": 0.46,
    "qty": 6,
    "series": "KXNCAAWBGAME",
-   "settled": null,
+   "settled": "2026-12-13T23:07:32.679625+00:00",
    "side": "yes",
    "spread": 0.02,
    "start": "2026-12-13T21:00:00+00:00",
-   "status": "open",
+   "status": "lost",
    "team": "South Dakota St.",
    "ticker": "KXNCAAWBGAME-26DEC13SDSTMTST-SDST",
    "volume": 492
@@ -105985,17 +105985,17 @@
    "last_seen": 0.27,
    "league": "",
    "mid": 0.275,
-   "payout": null,
+   "payout": 0.0,
    "placed": "2026-12-13T17:52:46.102588+00:00",
-   "pnl": null,
+   "pnl": -2.95,
    "price": 0.28,
    "qty": 10,
    "series": "KXNCAAWBGAME",
-   "settled": null,
+   "settled": "2026-12-13T23:07:32.679625+00:00",
    "side": "yes",
    "spread": 0.01,
    "start": "2026-12-13T21:00:00+00:00",
-   "status": "open",
+   "status": "lost",
    "team": "UC Santa Barbara",
    "ticker": "KXNCAAWBGAME-26DEC13UCSBUNLV-UCSB",
    "volume": 105
@@ -106126,7 +106126,7 @@
    "volume": 164016
   },
   {
-   "close": null,
+   "close": 0.545,
    "cost": 2.75,
    "event": "KXNHLGAME-26DEC13CBJNYR",
    "fair": 0.5547,
@@ -106157,7 +106157,7 @@
    "fair": 0.2799,
    "fee": 0.15,
    "id": "202612132050-KXNBAGAME-26DEC13LACSAS-LAC-yes",
-   "last_seen": 0.315,
+   "last_seen": 0.305,
    "league": "NBA",
    "mid": 0.29,
    "payout": null,
@@ -106357,7 +106357,7 @@
    "fair": null,
    "fee": 0.04,
    "id": "202612132050-KXT20MATCH-26DEC132030CAMIDN-IDN-yes",
-   "last_seen": 0.815,
+   "last_seen": 0.82,
    "league": "",
    "mid": 0.805,
    "payout": null,
@@ -111127,7 +111127,7 @@
      80
     ],
     "80-90c": [
-     108,
+     109,
      87
     ],
     "90-100c": [
@@ -111135,12 +111135,12 @@
      266
     ]
    },
-   "clv_n": 1255,
-   "n": 1256,
-   "pnl": -19.43,
-   "roi": -0.008,
-   "staked": 2324.43,
-   "win_rate": 0.618,
+   "clv_n": 1256,
+   "n": 1257,
+   "pnl": -22.01,
+   "roi": -0.009,
+   "staked": 2327.01,
+   "win_rate": 0.617,
    "won": 776
   },
   "KXNCAAWBGAME": {
@@ -111156,7 +111156,7 @@
      12
     ],
     "20-30c": [
-     90,
+     91,
      22
     ],
     "30-40c": [
@@ -111164,7 +111164,7 @@
      34
     ],
     "40-50c": [
-     81,
+     82,
      27
     ],
     "50-60c": [
@@ -111188,12 +111188,12 @@
      309
     ]
    },
-   "clv_n": 1039,
-   "n": 1064,
-   "pnl": -220.68,
-   "roi": -0.11,
-   "staked": 2011.68,
-   "win_rate": 0.606,
+   "clv_n": 1041,
+   "n": 1066,
+   "pnl": -226.5,
+   "roi": -0.112,
+   "staked": 2017.5,
+   "win_rate": 0.605,
    "won": 645
   },
   "KXNFLGAME": {
@@ -111651,5 +111651,5 @@
    "won": 12
   }
  },
- "updated": "2026-12-13T22:40:29.369380+00:00"
+ "updated": "2026-12-13T23:07:32.679625+00:00"
 }

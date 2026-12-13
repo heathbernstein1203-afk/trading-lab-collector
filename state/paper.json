@@ -14419,7 +14419,7 @@
    "settled": null,
    "side": "yes",
    "start": "2026-12-13T23:00:00+00:00",
-   "status": "pending",
+   "status": "cancelled",
    "strategy": "fav-maker",
    "team": "Houston",
    "ticker": "KXNBAGAME-26DEC13HOUCHI-HOU"
@@ -14563,7 +14563,7 @@
    "settled": null,
    "side": "no",
    "start": "2026-12-13T23:00:00+00:00",
-   "status": "pending",
+   "status": "cancelled",
    "strategy": "no-longshot",
    "team": "Navy",
    "ticker": "KXNCAAWBGAME-26DEC13NAVYUVA-NAVY"
@@ -14619,14 +14619,6 @@
  ],
  "cash": 905.05,
  "log": [
-  {
-   "cash": 851.2,
-   "equity": 960.95,
-   "events": [],
-   "markets": 640,
-   "matched": 75,
-   "t": "2026-11-17T20:25:18.783579+00:00"
-  },
   {
    "cash": 831.88,
    "equity": 960.95,
@@ -20433,6 +20425,17 @@
    "markets": 266,
    "matched": 22,
    "t": "2026-12-13T22:40:29.369380+00:00"
+  },
+  {
+   "cash": 905.05,
+   "equity": 912.86,
+   "events": [
+    "cancelled KXNBAGAME-26DEC13HOUCHI-HOU yes (not filled before start)",
+    "cancelled KXNCAAWBGAME-26DEC13NAVYUVA-NAVY no (not filled before start)"
+   ],
+   "markets": 256,
+   "matched": 22,
+   "t": "2026-12-13T23:07:32.679625+00:00"
   }
  ],
  "peak": 1020.2900000000001
