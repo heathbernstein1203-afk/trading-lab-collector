@@ -14203,7 +14203,7 @@
    "settled": null,
    "side": "yes",
    "start": "2026-12-13T21:25:00+00:00",
-   "status": "pending",
+   "status": "cancelled",
    "strategy": "fav-maker",
    "team": "Seattle",
    "ticker": "KXNFLGAME-26DEC13NYGSEA-SEA"
@@ -14450,24 +14450,24 @@
   },
   {
    "close": null,
-   "cost": 0.0,
+   "cost": 7.81,
    "event": "KXNBAGAME-26DEC13LACSAS",
    "fair": 0.7201,
    "fee": 0.0,
    "id": "202612131752-KXNBAGAME-26DEC13LACSAS-SAS-yes",
-   "last_seen": 0.71,
+   "last_seen": 0.685,
    "league": "NBA",
    "limit": 0.71,
    "payout": null,
    "placed": "2026-12-13T17:52:46.102588+00:00",
    "pnl": null,
-   "price": null,
+   "price": 0.71,
    "qty": 11,
    "reason": "Favorite, limit 0.71 (bid 0.70, ask 0.72), sportsbook 0.720",
    "settled": null,
    "side": "yes",
    "start": "2026-12-14T00:00:00+00:00",
-   "status": "pending",
+   "status": "open",
    "strategy": "fav-maker",
    "team": "San Antonio",
    "ticker": "KXNBAGAME-26DEC13LACSAS-SAS"
@@ -14617,18 +14617,8 @@
    "ticker": "KXNCAAMBGAME-26DEC13LMCFAIR-FAIR"
   }
  ],
- "cash": 887.86,
+ "cash": 880.05,
  "log": [
-  {
-   "cash": 847.74,
-   "equity": 956.33,
-   "events": [
-    "new fav-maker KXNCAAMBGAME-26NOV17FORMAN-FOR yes x4 @ 0.86"
-   ],
-   "markets": 658,
-   "matched": 75,
-   "t": "2026-11-17T17:32:09.576592+00:00"
-  },
   {
    "cash": 847.74,
    "equity": 956.33,
@@ -20432,6 +20422,17 @@
    "markets": 323,
    "matched": 24,
    "t": "2026-12-13T21:19:35.349639+00:00"
+  },
+  {
+   "cash": 880.05,
+   "equity": 906.61,
+   "events": [
+    "cancelled KXNFLGAME-26DEC13NYGSEA-SEA yes (not filled before start)",
+    "filled KXNBAGAME-26DEC13LACSAS-SAS yes at 0.71"
+   ],
+   "markets": 307,
+   "matched": 21,
+   "t": "2026-12-13T21:46:28.193937+00:00"
   }
  ],
  "peak": 1020.2900000000001
