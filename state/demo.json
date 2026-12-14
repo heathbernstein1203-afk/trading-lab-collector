@@ -34,7 +34,7 @@
   "2026-12-14": 27.16
  },
  "last_balance": 2498.24,
- "last_check": "2026-12-14T03:10:20.722307+00:00",
+ "last_check": "2026-12-14T03:37:12.552743+00:00",
  "orders": [
   {
    "bet": "202611131951-KXNCAAFGAME-26NOV14STANVT-VT-yes",
@@ -2577,7 +2577,44 @@
    "resp": "01a271f4-5e10-7ce6-a5d2-20361daf42b7",
    "retry": 0,
    "t": "2026-12-14T00:28:25.882044+00:00"
+  },
+  {
+   "bet": "202612140337-KXNBAGAME-26DEC14WASBOS-BOS-yes",
+   "ok": false,
+   "price": 0.8,
+   "qty": 28,
+   "resp": "{\"error\":{\"code\":\"Trading_is_not_currently_allowed_in_Washington_on_markets_in_Sports,_Elections,_Politics,_Culture,_Tech_and_Science,_and_Mentions.\",\"message\":\"Trading is not currently allowed in Washington on markets in Sports, Elections, Politics, Culture, Tech and Science, and Mentions.\"}}",
+   "retry": 0,
+   "t": "2026-12-14T03:37:12.552743+00:00"
   }
  ],
- "retry": []
+ "retry": [
+  {
+   "bet": {
+    "close": null,
+    "cost": 0.0,
+    "event": "KXNBAGAME-26DEC14WASBOS",
+    "fair": 0.8196,
+    "fee": 0.0,
+    "id": "202612140337-KXNBAGAME-26DEC14WASBOS-BOS-yes",
+    "last_seen": 0.8,
+    "league": "NBA",
+    "limit": 0.8,
+    "payout": null,
+    "placed": "2026-12-14T03:37:12.552743+00:00",
+    "pnl": null,
+    "price": null,
+    "qty": 28,
+    "reason": "Favorite, limit 0.80 (bid 0.80, ask 0.81), sportsbook 0.820",
+    "settled": null,
+    "side": "yes",
+    "start": "2026-12-15T00:30:00+00:00",
+    "status": "pending",
+    "strategy": "fav-maker",
+    "team": "Boston",
+    "ticker": "KXNBAGAME-26DEC14WASBOS-BOS"
+   },
+   "tries": 0
+  }
+ ]
 }

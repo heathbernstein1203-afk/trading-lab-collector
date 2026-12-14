@@ -14639,22 +14639,34 @@
    "strategy": "no-longshot",
    "team": "Winthrop",
    "ticker": "KXNCAAMBGAME-26DEC14WINWYO-WIN"
+  },
+  {
+   "close": null,
+   "cost": 0.0,
+   "event": "KXNBAGAME-26DEC14WASBOS",
+   "fair": 0.8196,
+   "fee": 0.0,
+   "id": "202612140337-KXNBAGAME-26DEC14WASBOS-BOS-yes",
+   "last_seen": 0.8,
+   "league": "NBA",
+   "limit": 0.8,
+   "payout": null,
+   "placed": "2026-12-14T03:37:12.552743+00:00",
+   "pnl": null,
+   "price": null,
+   "qty": 28,
+   "reason": "Favorite, limit 0.80 (bid 0.80, ask 0.81), sportsbook 0.820",
+   "settled": null,
+   "side": "yes",
+   "start": "2026-12-15T00:30:00+00:00",
+   "status": "pending",
+   "strategy": "fav-maker",
+   "team": "Boston",
+   "ticker": "KXNBAGAME-26DEC14WASBOS-BOS"
   }
  ],
  "cash": 888.89,
  "log": [
-  {
-   "cash": 878.7,
-   "equity": 972.63,
-   "events": [
-    "won KXNBAGAME-26NOV17CHALAL-LAL yes pnl 8.75",
-    "new fav-maker KXNBAGAME-26NOV18UTALAL-LAL yes x36 @ 0.8",
-    "new fav-maker KXNBAGAME-26NOV18DETNOP-DET yes x10 @ 0.71"
-   ],
-   "markets": 628,
-   "matched": 65,
-   "t": "2026-11-18T07:08:46.051946+00:00"
-  },
   {
    "cash": 849.9,
    "equity": 972.63,
@@ -20415,6 +20427,17 @@
    "markets": 318,
    "matched": 20,
    "t": "2026-12-14T03:10:20.722307+00:00"
+  },
+  {
+   "cash": 888.89,
+   "equity": 916.05,
+   "events": [
+    "new fav-maker KXNBAGAME-26DEC14WASBOS-BOS yes x28 @ 0.8",
+    "demo FAILED KXNBAGAME-26DEC14WASBOS-BOS yes x28 @ 80c - geo-blocked, will retry"
+   ],
+   "markets": 318,
+   "matched": 23,
+   "t": "2026-12-14T03:37:12.552743+00:00"
   }
  ],
  "peak": 1020.2900000000001
