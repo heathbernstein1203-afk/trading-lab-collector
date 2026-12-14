@@ -14807,25 +14807,34 @@
    "strategy": "fav-maker",
    "team": "Los Angeles L",
    "ticker": "KXNBAGAME-26DEC14NOPLAL-LAL"
+  },
+  {
+   "close": null,
+   "cost": 0.0,
+   "event": "KXNCAAMBGAME-26DEC15STONOSU",
+   "fair": null,
+   "fee": 0.0,
+   "id": "202612141116-KXNCAAMBGAME-26DEC15STONOSU-STON-no",
+   "last_seen": 0.93,
+   "league": "NCAAMB",
+   "limit": 0.93,
+   "payout": null,
+   "placed": "2026-12-14T11:16:40.027554+00:00",
+   "pnl": null,
+   "price": null,
+   "qty": 29,
+   "reason": "YES at 0.08: fading the longshot with a NO limit at 0.93",
+   "settled": null,
+   "side": "no",
+   "start": "2026-12-15T23:00:00+00:00",
+   "status": "pending",
+   "strategy": "no-longshot",
+   "team": "Stony Brook",
+   "ticker": "KXNCAAMBGAME-26DEC15STONOSU-STON"
   }
  ],
  "cash": 855.69,
  "log": [
-  {
-   "cash": 837.9,
-   "equity": 974.28,
-   "events": [
-    "won KXNCAAMBGAME-26NOV18NAVYGTWN-NAVY no pnl 0.6",
-    "won KXNCAAMBGAME-26NOV18IUINPSU-IUIN no pnl 1.05",
-    "new no-longshot KXNCAAMBGAME-26NOV18PORTCOLO-PORT no x22 @ 0.9",
-    "new fav-maker KXNCAAMBGAME-26NOV18UNLVAUB-AUB yes x28 @ 0.78",
-    "demo placed KXNCAAMBGAME-26NOV18PORTCOLO-PORT no x22 @ 90c",
-    "demo placed KXNCAAMBGAME-26NOV18UNLVAUB-AUB yes x28 @ 78c"
-   ],
-   "markets": 724,
-   "matched": 40,
-   "t": "2026-11-19T01:48:59.374586+00:00"
-  },
   {
    "cash": 847.9,
    "equity": 977.18,
@@ -20584,6 +20593,17 @@
    "markets": 306,
    "matched": 29,
    "t": "2026-12-14T10:49:39.874263+00:00"
+  },
+  {
+   "cash": 855.69,
+   "equity": 916.05,
+   "events": [
+    "new no-longshot KXNCAAMBGAME-26DEC15STONOSU-STON no x29 @ 0.93",
+    "demo placed KXNCAAMBGAME-26DEC15STONOSU-STON no x29 @ 93c"
+   ],
+   "markets": 306,
+   "matched": 29,
+   "t": "2026-12-14T11:16:40.027554+00:00"
   }
  ],
  "peak": 1020.2900000000001

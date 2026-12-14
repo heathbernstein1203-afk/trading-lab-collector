@@ -96437,15 +96437,15 @@
    "mid": 0.125,
    "payout": null,
    "placed": "2026-12-11T05:12:09.925253+00:00",
-   "pnl": null,
+   "pnl": 0.0,
    "price": 0.14,
    "qty": 14,
    "series": "KXT20MATCH",
-   "settled": null,
+   "settled": "2026-12-14T11:16:40.027554+00:00",
    "side": "yes",
    "spread": 0.03,
    "start": "2026-12-11T11:00:00+00:00",
-   "status": "open",
+   "status": "void",
    "team": "Uzbekistan",
    "ticker": "KXT20MATCH-26DEC110500UZBSIN-UZB",
    "volume": 110
@@ -106499,9 +106499,34 @@
    "team": "Sacred Heart",
    "ticker": "KXNCAAMBGAME-26DEC14QUCSHU-SHU",
    "volume": 7766
+  },
+  {
+   "close": null,
+   "cost": 2.7,
+   "event": "KXNCAAWBGAME-26DEC14OHIOSIU",
+   "fair": null,
+   "fee": 0.09,
+   "id": "202612141116-KXNCAAWBGAME-26DEC14OHIOSIU-SIU-yes",
+   "last_seen": 0.53,
+   "league": "",
+   "mid": 0.53,
+   "payout": null,
+   "placed": "2026-12-14T11:16:40.027554+00:00",
+   "pnl": null,
+   "price": 0.54,
+   "qty": 5,
+   "series": "KXNCAAWBGAME",
+   "settled": null,
+   "side": "yes",
+   "spread": 0.02,
+   "start": "2026-12-14T17:00:00+00:00",
+   "status": "open",
+   "team": "Southern Illinois",
+   "ticker": "KXNCAAWBGAME-26DEC14OHIOSIU-SIU",
+   "volume": 2348
   }
  ],
- "cash": 1213.6,
+ "cash": 1212.89,
  "refills": [
   {
    "added": 635.09,
@@ -109119,6 +109144,7 @@
   "KXNCAAWBGAME-26DEC13UNHVCU",
   "KXNCAAWBGAME-26DEC13USTDET",
   "KXNCAAWBGAME-26DEC13WSUUSD",
+  "KXNCAAWBGAME-26DEC14OHIOSIU",
   "KXNCAAWBGAME-26NOV13AMCCTXST",
   "KXNCAAWBGAME-26NOV13AUBTTU",
   "KXNCAAWBGAME-26NOV13CANCOR",
@@ -111755,5 +111781,5 @@
    "won": 12
   }
  },
- "updated": "2026-12-14T10:49:39.874263+00:00"
+ "updated": "2026-12-14T11:16:40.027554+00:00"
 }
