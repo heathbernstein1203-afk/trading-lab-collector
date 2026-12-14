@@ -106449,9 +106449,34 @@
    "team": "Auscon Melbourne United",
    "ticker": "KXT20MATCH-26DEC140030WSTFALAMLBUTD-AMLBUTD",
    "volume": 121
+  },
+  {
+   "close": null,
+   "cost": 2.65,
+   "event": "KXT20MATCH-26DEC140930DUBADKR",
+   "fair": null,
+   "fee": 0.09,
+   "id": "202612140955-KXT20MATCH-26DEC140930DUBADKR-ADKR-yes",
+   "last_seen": 0.52,
+   "league": "",
+   "mid": 0.52,
+   "payout": null,
+   "placed": "2026-12-14T09:55:31.692862+00:00",
+   "pnl": null,
+   "price": 0.53,
+   "qty": 5,
+   "series": "KXT20MATCH",
+   "settled": null,
+   "side": "yes",
+   "spread": 0.02,
+   "start": "2026-12-14T15:30:00+00:00",
+   "status": "open",
+   "team": "Abu Dhabi Knight Riders",
+   "ticker": "KXT20MATCH-26DEC140930DUBADKR-ADKR",
+   "volume": 3739
   }
  ],
- "cash": 1219.36,
+ "cash": 1216.62,
  "refills": [
   {
    "added": 635.09,
@@ -110169,6 +110194,7 @@
   "KXT20MATCH-26DEC132030CAMIDN",
   "KXT20MATCH-26DEC140030MLBWLVKERTGR",
   "KXT20MATCH-26DEC140030WSTFALAMLBUTD",
+  "KXT20MATCH-26DEC140930DUBADKR",
   "KXT20MATCH-26NOV132230MUMHYD",
   "KXT20MATCH-26NOV140030APTPURA",
   "KXT20MATCH-26NOV140030BIHARSAU",
@@ -111703,5 +111729,5 @@
    "won": 12
   }
  },
- "updated": "2026-12-14T09:28:31.320990+00:00"
+ "updated": "2026-12-14T09:55:31.692862+00:00"
 }
