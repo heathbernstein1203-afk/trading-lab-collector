@@ -14860,19 +14860,6 @@
  "cash": 801.28,
  "log": [
   {
-   "cash": 864.29,
-   "equity": 979.01,
-   "events": [
-    "cancelled KXNFLGAME-26NOV19INDHOU-HOU yes (not filled before start)",
-    "cancelled KXNBAGAME-26NOV19PORMIL-POR yes (not filled before start)",
-    "new fav-maker KXNBAGAME-26NOV20SACLAL-LAL yes x33 @ 0.87",
-    "demo placed KXNBAGAME-26NOV20SACLAL-LAL yes x33 @ 87c"
-   ],
-   "markets": 1117,
-   "matched": 101,
-   "t": "2026-11-20T01:45:25.464202+00:00"
-  },
-  {
    "cash": 859.58,
    "equity": 981.75,
    "events": [
@@ -20574,6 +20561,14 @@
    "markets": 326,
    "matched": 28,
    "t": "2026-12-14T20:46:25.013118+00:00"
+  },
+  {
+   "cash": 801.28,
+   "equity": 916.05,
+   "events": [],
+   "markets": 328,
+   "matched": 28,
+   "t": "2026-12-14T21:13:24.432959+00:00"
   }
  ],
  "peak": 1020.2900000000001
