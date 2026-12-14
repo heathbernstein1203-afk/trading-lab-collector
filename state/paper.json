@@ -14783,18 +14783,34 @@
    "strategy": "fav-maker",
    "team": "Tennessee-Martin",
    "ticker": "KXNCAAMBGAME-26DEC14NWSTUTM-UTM"
+  },
+  {
+   "close": null,
+   "cost": 0.0,
+   "event": "KXNBAGAME-26DEC14NOPLAL",
+   "fair": 0.7096,
+   "fee": 0.0,
+   "id": "202612140807-KXNBAGAME-26DEC14NOPLAL-LAL-yes",
+   "last_seen": 0.7,
+   "league": "NBA",
+   "limit": 0.7,
+   "payout": null,
+   "placed": "2026-12-14T08:07:22.265318+00:00",
+   "pnl": null,
+   "price": null,
+   "qty": 10,
+   "reason": "Favorite, limit 0.70 (bid 0.70, ask 0.71), sportsbook 0.710",
+   "settled": null,
+   "side": "yes",
+   "start": "2026-12-15T03:00:00+00:00",
+   "status": "pending",
+   "strategy": "fav-maker",
+   "team": "Los Angeles L",
+   "ticker": "KXNBAGAME-26DEC14NOPLAL-LAL"
   }
  ],
  "cash": 855.69,
  "log": [
-  {
-   "cash": 796.9,
-   "equity": 972.63,
-   "events": [],
-   "markets": 605,
-   "matched": 85,
-   "t": "2026-11-18T18:18:31.815635+00:00"
-  },
   {
    "cash": 796.9,
    "equity": 972.63,
@@ -20566,6 +20582,17 @@
    "markets": 308,
    "matched": 29,
    "t": "2026-12-14T07:40:22.009292+00:00"
+  },
+  {
+   "cash": 855.69,
+   "equity": 916.05,
+   "events": [
+    "new fav-maker KXNBAGAME-26DEC14NOPLAL-LAL yes x10 @ 0.7",
+    "demo placed KXNBAGAME-26DEC14NOPLAL-LAL yes x10 @ 70c"
+   ],
+   "markets": 308,
+   "matched": 29,
+   "t": "2026-12-14T08:07:22.265318+00:00"
   }
  ],
  "peak": 1020.2900000000001
