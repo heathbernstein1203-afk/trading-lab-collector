@@ -106501,7 +106501,7 @@
    "volume": 7766
   },
   {
-   "close": null,
+   "close": 0.56,
    "cost": 2.7,
    "event": "KXNCAAWBGAME-26DEC14OHIOSIU",
    "fair": null,
@@ -106557,7 +106557,7 @@
    "fair": 0.3834,
    "fee": 0.14,
    "id": "202612141304-KXNHLGAME-26DEC14BUFOTT-BUF-yes",
-   "last_seen": 0.365,
+   "last_seen": 0.395,
    "league": "NHL",
    "mid": 0.365,
    "payout": null,
@@ -106649,9 +106649,59 @@
    "team": "Tie",
    "ticker": "KXLALIGAGAME-26DEC14ESPRCC-TIE",
    "volume": 24009
+  },
+  {
+   "close": null,
+   "cost": 2.76,
+   "event": "KXNCAAWBGAME-26DEC14CLEVAKR",
+   "fair": null,
+   "fee": 0.06,
+   "id": "202612141709-KXNCAAWBGAME-26DEC14CLEVAKR-AKR-yes",
+   "last_seen": 0.685,
+   "league": "",
+   "mid": 0.685,
+   "payout": null,
+   "placed": "2026-12-14T17:09:19.690654+00:00",
+   "pnl": null,
+   "price": 0.69,
+   "qty": 4,
+   "series": "KXNCAAWBGAME",
+   "settled": null,
+   "side": "yes",
+   "spread": 0.01,
+   "start": "2026-12-14T23:00:00+00:00",
+   "status": "open",
+   "team": "Akron",
+   "ticker": "KXNCAAWBGAME-26DEC14CLEVAKR-AKR",
+   "volume": 470
+  },
+  {
+   "close": null,
+   "cost": 2.97,
+   "event": "KXNCAAWBGAME-26DEC14COOKFLA",
+   "fair": null,
+   "fee": 0.01,
+   "id": "202612141709-KXNCAAWBGAME-26DEC14COOKFLA-FLA-yes",
+   "last_seen": 0.985,
+   "league": "",
+   "mid": 0.985,
+   "payout": null,
+   "placed": "2026-12-14T17:09:19.690654+00:00",
+   "pnl": null,
+   "price": 0.99,
+   "qty": 3,
+   "series": "KXNCAAWBGAME",
+   "settled": null,
+   "side": "yes",
+   "spread": 0.01,
+   "start": "2026-12-14T23:00:00+00:00",
+   "status": "open",
+   "team": "Florida",
+   "ticker": "KXNCAAWBGAME-26DEC14COOKFLA-FLA",
+   "volume": 8183
   }
  ],
- "cash": 1197.52,
+ "cash": 1191.72,
  "refills": [
   {
    "added": 635.09,
@@ -109271,6 +109321,8 @@
   "KXNCAAWBGAME-26DEC13UNHVCU",
   "KXNCAAWBGAME-26DEC13USTDET",
   "KXNCAAWBGAME-26DEC13WSUUSD",
+  "KXNCAAWBGAME-26DEC14CLEVAKR",
+  "KXNCAAWBGAME-26DEC14COOKFLA",
   "KXNCAAWBGAME-26DEC14OHIOSIU",
   "KXNCAAWBGAME-26NOV13AMCCTXST",
   "KXNCAAWBGAME-26NOV13AUBTTU",
@@ -111911,5 +111963,5 @@
    "won": 12
   }
  },
- "updated": "2026-12-14T16:42:05.664940+00:00"
+ "updated": "2026-12-14T17:09:19.690654+00:00"
 }
