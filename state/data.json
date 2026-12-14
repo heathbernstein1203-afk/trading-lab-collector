@@ -106435,23 +106435,23 @@
    "last_seen": 0.705,
    "league": "",
    "mid": 0.595,
-   "payout": null,
+   "payout": 4.0,
    "placed": "2026-12-14T05:52:11.457058+00:00",
-   "pnl": null,
+   "pnl": 1.37,
    "price": 0.64,
    "qty": 4,
    "series": "KXT20MATCH",
-   "settled": null,
+   "settled": "2026-12-14T08:34:23.570419+00:00",
    "side": "yes",
    "spread": 0.09,
    "start": "2026-12-14T06:30:00+00:00",
-   "status": "open",
+   "status": "won",
    "team": "Auscon Melbourne United",
    "ticker": "KXT20MATCH-26DEC140030WSTFALAMLBUTD-AMLBUTD",
    "volume": 121
   }
  ],
- "cash": 1212.36,
+ "cash": 1216.36,
  "refills": [
   {
    "added": 635.09,
@@ -111429,7 +111429,7 @@
    "won": 15
   },
   "KXT20MATCH": {
-   "avg_clv": -0.0188,
+   "avg_clv": -0.0183,
    "avg_price": 0.542,
    "buckets": {
     "10-20c": [
@@ -111449,8 +111449,8 @@
      26
     ],
     "50-60c": [
-     40,
-     23
+     41,
+     24
     ],
     "60-70c": [
      27,
@@ -111469,13 +111469,13 @@
      12
     ]
    },
-   "clv_n": 202,
-   "n": 204,
-   "pnl": -32.18,
-   "roi": -0.085,
-   "staked": 380.18,
-   "win_rate": 0.529,
-   "won": 108
+   "clv_n": 203,
+   "n": 205,
+   "pnl": -30.81,
+   "roi": -0.08,
+   "staked": 382.81,
+   "win_rate": 0.532,
+   "won": 109
   },
   "KXUCLGAME": {
    "avg_clv": -0.005,
@@ -111703,5 +111703,5 @@
    "won": 12
   }
  },
- "updated": "2026-12-14T08:07:22.265318+00:00"
+ "updated": "2026-12-14T08:34:23.570419+00:00"
 }
