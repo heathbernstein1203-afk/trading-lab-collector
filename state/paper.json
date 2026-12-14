@@ -14836,20 +14836,6 @@
  "cash": 855.69,
  "log": [
   {
-   "cash": 889.59,
-   "equity": 1008.65,
-   "events": [
-    "filled KXNBAGAME-26NOV19LACSAS-LAC no at 0.9",
-    "filled KXNCAAMBGAME-26NOV19UTUWASH-UTU no at 0.95",
-    "won KXNCAAMBGAME-26NOV18CONNARIZ-CONN no pnl 26.46",
-    "new fav-maker KXNBAGAME-26NOV19GSWMEM-MEM yes x5 @ 0.75",
-    "new fav-maker KXNBAGAME-26NOV19PORMIL-POR yes x2 @ 0.77"
-   ],
-   "markets": 566,
-   "matched": 32,
-   "t": "2026-11-19T04:59:40.806032+00:00"
-  },
-  {
    "cash": 866.04,
    "equity": 979.85,
    "events": [
@@ -20582,6 +20568,14 @@
    "markets": 306,
    "matched": 29,
    "t": "2026-12-14T12:10:43.836911+00:00"
+  },
+  {
+   "cash": 855.69,
+   "equity": 916.05,
+   "events": [],
+   "markets": 306,
+   "matched": 29,
+   "t": "2026-12-14T12:37:38.926056+00:00"
   }
  ],
  "peak": 1020.2900000000001
