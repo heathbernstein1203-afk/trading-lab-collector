@@ -106185,17 +106185,17 @@
    "last_seen": 0.365,
    "league": "NBA",
    "mid": 0.385,
-   "payout": null,
+   "payout": 0.0,
    "placed": "2026-12-13T20:50:47.008752+00:00",
-   "pnl": null,
+   "pnl": -2.85,
    "price": 0.39,
    "qty": 7,
    "series": "KXNBAGAME",
-   "settled": null,
+   "settled": "2026-12-14T04:58:11.734178+00:00",
    "side": "yes",
    "spread": 0.01,
    "start": "2026-12-14T02:00:00+00:00",
-   "status": "open",
+   "status": "lost",
    "team": "Sacramento",
    "ticker": "KXNBAGAME-26DEC13NOPSAC-SAC",
    "volume": 15571
@@ -106285,17 +106285,17 @@
    "last_seen": 0.425,
    "league": "NFL",
    "mid": 0.425,
-   "payout": null,
+   "payout": 0.0,
    "placed": "2026-12-13T20:50:47.008752+00:00",
-   "pnl": null,
+   "pnl": -2.69,
    "price": 0.43,
    "qty": 6,
    "series": "KXNFLGAME",
-   "settled": null,
+   "settled": "2026-12-14T04:58:11.734178+00:00",
    "side": "yes",
    "spread": 0.01,
    "start": "2026-12-14T01:20:00+00:00",
-   "status": "open",
+   "status": "lost",
    "team": "Green Bay",
    "ticker": "KXNFLGAME-26DEC13BUFGB-GB",
    "volume": 307779
@@ -111023,8 +111023,8 @@
    "won": 11
   },
   "KXNBAGAME": {
-   "avg_clv": -0.0028,
-   "avg_price": 0.517,
+   "avg_clv": -0.003,
+   "avg_price": 0.516,
    "buckets": {
     "10-20c": [
      11,
@@ -111035,7 +111035,7 @@
      9
     ],
     "30-40c": [
-     29,
+     30,
      9
     ],
     "40-50c": [
@@ -111063,12 +111063,12 @@
      3
     ]
    },
-   "clv_n": 195,
-   "n": 195,
-   "pnl": 14.51,
-   "roi": 0.04,
-   "staked": 361.49,
-   "win_rate": 0.508,
+   "clv_n": 196,
+   "n": 196,
+   "pnl": 11.66,
+   "roi": 0.032,
+   "staked": 364.34,
+   "win_rate": 0.505,
    "won": 99
   },
   "KXNCAAFGAME": {
@@ -111224,7 +111224,7 @@
   },
   "KXNFLGAME": {
    "avg_clv": -0.0041,
-   "avg_price": 0.553,
+   "avg_price": 0.551,
    "buckets": {
     "10-20c": [
      2,
@@ -111239,7 +111239,7 @@
      6
     ],
     "40-50c": [
-     3,
+     4,
      2
     ],
     "50-60c": [
@@ -111263,12 +111263,12 @@
      4
     ]
    },
-   "clv_n": 69,
-   "n": 69,
-   "pnl": -14.72,
-   "roi": -0.108,
-   "staked": 135.72,
-   "win_rate": 0.522,
+   "clv_n": 70,
+   "n": 70,
+   "pnl": -17.41,
+   "roi": -0.126,
+   "staked": 138.41,
+   "win_rate": 0.514,
    "won": 36
   },
   "KXNHLGAME": {
@@ -111677,5 +111677,5 @@
    "won": 12
   }
  },
- "updated": "2026-12-14T04:31:18.158387+00:00"
+ "updated": "2026-12-14T04:58:11.734178+00:00"
 }
