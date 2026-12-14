@@ -106310,17 +106310,17 @@
    "last_seen": 0.555,
    "league": "NHL",
    "mid": 0.555,
-   "payout": null,
+   "payout": 0.0,
    "placed": "2026-12-13T20:50:47.008752+00:00",
-   "pnl": null,
+   "pnl": -2.89,
    "price": 0.56,
    "qty": 5,
    "series": "KXNHLGAME",
-   "settled": null,
+   "settled": "2026-12-14T02:43:20.432772+00:00",
    "side": "yes",
    "spread": 0.01,
    "start": "2026-12-14T00:00:00+00:00",
-   "status": "open",
+   "status": "lost",
    "team": "Toronto",
    "ticker": "KXNHLGAME-26DEC13ANATOR-TOR",
    "volume": 12075
@@ -106351,7 +106351,7 @@
    "volume": 4970
   },
   {
-   "close": null,
+   "close": 0.75,
    "cost": 2.43,
    "event": "KXT20MATCH-26DEC132030CAMIDN",
    "fair": null,
@@ -111262,7 +111262,7 @@
      27
     ],
     "50-60c": [
-     77,
+     78,
      52
     ],
     "60-70c": [
@@ -111274,12 +111274,12 @@
      4
     ]
    },
-   "clv_n": 219,
-   "n": 219,
-   "pnl": 14.03,
-   "roi": 0.035,
-   "staked": 396.97,
-   "win_rate": 0.548,
+   "clv_n": 220,
+   "n": 220,
+   "pnl": 11.14,
+   "roi": 0.028,
+   "staked": 399.86,
+   "win_rate": 0.545,
    "won": 120
   },
   "KXSAUDIPLGAME": {
@@ -111651,5 +111651,5 @@
    "won": 12
   }
  },
- "updated": "2026-12-14T02:16:17.844357+00:00"
+ "updated": "2026-12-14T02:43:20.432772+00:00"
 }

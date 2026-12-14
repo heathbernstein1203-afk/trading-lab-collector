@@ -14644,18 +14644,6 @@
  "cash": 877.89,
  "log": [
   {
-   "cash": 824.83,
-   "equity": 962.62,
-   "events": [
-    "cancelled KXNCAAMBGAME-26NOV17MTSTGONZ-MTST no (not filled before start)",
-    "filled KXNCAAMBGAME-26NOV18IUINPSU-IUIN no at 0.95",
-    "new no-longshot KXNCAAMBGAME-26NOV18CORSYR-COR no x20 @ 0.97"
-   ],
-   "markets": 646,
-   "matched": 54,
-   "t": "2026-11-18T04:56:58.336982+00:00"
-  },
-  {
    "cash": 843.7,
    "equity": 963.88,
    "events": [
@@ -20422,6 +20410,14 @@
    "markets": 322,
    "matched": 19,
    "t": "2026-12-14T02:16:17.844357+00:00"
+  },
+  {
+   "cash": 877.89,
+   "equity": 912.86,
+   "events": [],
+   "markets": 320,
+   "matched": 19,
+   "t": "2026-12-14T02:43:20.432772+00:00"
   }
  ],
  "peak": 1020.2900000000001
