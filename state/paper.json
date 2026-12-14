@@ -14615,23 +14615,34 @@
    "strategy": "fav-maker",
    "team": "Fairfield",
    "ticker": "KXNCAAMBGAME-26DEC13LMCFAIR-FAIR"
+  },
+  {
+   "close": null,
+   "cost": 0.0,
+   "event": "KXNCAAMBGAME-26DEC14WINWYO",
+   "fair": 0.9658,
+   "fee": 0.0,
+   "id": "202612140028-KXNCAAMBGAME-26DEC14WINWYO-WIN-no",
+   "last_seen": 0.97,
+   "league": "NCAAMB",
+   "limit": 0.97,
+   "payout": null,
+   "placed": "2026-12-14T00:28:25.882044+00:00",
+   "pnl": null,
+   "price": null,
+   "qty": 28,
+   "reason": "YES at 0.04: fading the longshot with a NO limit at 0.97",
+   "settled": null,
+   "side": "no",
+   "start": "2026-12-15T01:30:00+00:00",
+   "status": "pending",
+   "strategy": "no-longshot",
+   "team": "Winthrop",
+   "ticker": "KXNCAAMBGAME-26DEC14WINWYO-WIN"
   }
  ],
  "cash": 905.05,
  "log": [
-  {
-   "cash": 812.14,
-   "equity": 960.95,
-   "events": [
-    "cancelled KXNCAAFGAME-26NOV17EMUWMU-WMU yes (not filled before start)",
-    "filled KXNCAAMBGAME-26NOV17KUUNLV-UNLV no at 0.94",
-    "new fav-maker KXNCAAMBGAME-26NOV17UCISTAN-STAN yes x2 @ 0.73",
-    "new fav-maker KXNCAAMBGAME-26NOV17BRYMASS-MASS yes x14 @ 0.83"
-   ],
-   "markets": 646,
-   "matched": 70,
-   "t": "2026-11-17T23:23:17.264793+00:00"
-  },
   {
    "cash": 833.14,
    "equity": 962.63,
@@ -20434,6 +20445,17 @@
    "markets": 272,
    "matched": 21,
    "t": "2026-12-14T00:01:22.508909+00:00"
+  },
+  {
+   "cash": 905.05,
+   "equity": 912.86,
+   "events": [
+    "new no-longshot KXNCAAMBGAME-26DEC14WINWYO-WIN no x28 @ 0.97",
+    "demo placed KXNCAAMBGAME-26DEC14WINWYO-WIN no x28 @ 97c"
+   ],
+   "markets": 266,
+   "matched": 20,
+   "t": "2026-12-14T00:28:25.882044+00:00"
   }
  ],
  "peak": 1020.2900000000001
