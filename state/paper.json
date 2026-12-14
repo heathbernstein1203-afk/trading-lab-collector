@@ -14836,23 +14836,6 @@
  "cash": 855.69,
  "log": [
   {
-   "cash": 847.9,
-   "equity": 977.18,
-   "events": [
-    "cancelled KXNCAAMBGAME-26NOV18COOKCREI-COOK no (not filled before start)",
-    "cancelled KXNCAAMBGAME-26NOV18UCRVUSD-USD yes (not filled before start)",
-    "cancelled KXNCAAMBGAME-26NOV18PORTCOLO-PORT no (not filled before start)",
-    "won KXNCAAMBGAME-26NOV18HOWDUQ-DUQ yes pnl 2.9",
-    "new no-longshot KXNCAAMBGAME-26NOV18IDHONEV-IDHO no x21 @ 0.94",
-    "new no-longshot KXNBAGAME-26NOV19LACSAS-LAC no x22 @ 0.9",
-    "new fav-maker KXNCAAMBGAME-26NOV18ULLSF-SF yes x16 @ 0.84",
-    "demo placed KXNCAAMBGAME-26NOV18IDHONEV-IDHO no x14 @ 94c"
-   ],
-   "markets": 636,
-   "matched": 37,
-   "t": "2026-11-19T02:48:39.918603+00:00"
-  },
-  {
    "cash": 873.34,
    "equity": 982.19,
    "events": [
@@ -20604,6 +20587,14 @@
    "markets": 306,
    "matched": 29,
    "t": "2026-12-14T11:16:40.027554+00:00"
+  },
+  {
+   "cash": 855.69,
+   "equity": 916.05,
+   "events": [],
+   "markets": 306,
+   "matched": 29,
+   "t": "2026-12-14T11:43:37.468831+00:00"
   }
  ],
  "peak": 1020.2900000000001
