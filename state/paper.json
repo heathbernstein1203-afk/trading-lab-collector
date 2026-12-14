@@ -14711,18 +14711,34 @@
    "strategy": "no-longshot",
    "team": "Bethune-Cookman",
    "ticker": "KXNCAAWBGAME-26DEC14COOKFLA-COOK"
+  },
+  {
+   "close": null,
+   "cost": 0.0,
+   "event": "KXNBAGAME-26DEC14MILDAL",
+   "fair": 0.7126,
+   "fee": 0.0,
+   "id": "202612140431-KXNBAGAME-26DEC14MILDAL-DAL-yes",
+   "last_seen": 0.71,
+   "league": "NBA",
+   "limit": 0.71,
+   "payout": null,
+   "placed": "2026-12-14T04:31:18.158387+00:00",
+   "pnl": null,
+   "price": null,
+   "qty": 2,
+   "reason": "Favorite, limit 0.71 (bid 0.70, ask 0.72), sportsbook 0.713",
+   "settled": null,
+   "side": "yes",
+   "start": "2026-12-15T01:00:00+00:00",
+   "status": "pending",
+   "strategy": "fav-maker",
+   "team": "Dallas",
+   "ticker": "KXNBAGAME-26DEC14MILDAL-DAL"
   }
  ],
  "cash": 888.89,
  "log": [
-  {
-   "cash": 849.9,
-   "equity": 972.63,
-   "events": [],
-   "markets": 614,
-   "matched": 65,
-   "t": "2026-11-18T09:57:44.250904+00:00"
-  },
   {
    "cash": 849.9,
    "equity": 972.63,
@@ -20490,6 +20506,17 @@
    "markets": 318,
    "matched": 24,
    "t": "2026-12-14T04:04:12.629050+00:00"
+  },
+  {
+   "cash": 888.89,
+   "equity": 916.05,
+   "events": [
+    "new fav-maker KXNBAGAME-26DEC14MILDAL-DAL yes x2 @ 0.71",
+    "demo placed KXNBAGAME-26DEC14MILDAL-DAL yes x2 @ 71c"
+   ],
+   "markets": 316,
+   "matched": 24,
+   "t": "2026-12-14T04:31:18.158387+00:00"
   }
  ],
  "peak": 1020.2900000000001
