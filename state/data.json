@@ -106360,17 +106360,17 @@
    "last_seen": 0.75,
    "league": "",
    "mid": 0.805,
-   "payout": null,
+   "payout": 3.0,
    "placed": "2026-12-13T20:50:47.008752+00:00",
-   "pnl": null,
+   "pnl": 0.53,
    "price": 0.81,
    "qty": 3,
    "series": "KXT20MATCH",
-   "settled": null,
+   "settled": "2026-12-14T09:28:31.320990+00:00",
    "side": "yes",
    "spread": 0.01,
    "start": "2026-12-14T02:30:00+00:00",
-   "status": "open",
+   "status": "won",
    "team": "Indonesia",
    "ticker": "KXT20MATCH-26DEC132030CAMIDN-IDN",
    "volume": 597
@@ -106451,7 +106451,7 @@
    "volume": 121
   }
  ],
- "cash": 1216.36,
+ "cash": 1219.36,
  "refills": [
   {
    "added": 635.09,
@@ -111429,8 +111429,8 @@
    "won": 15
   },
   "KXT20MATCH": {
-   "avg_clv": -0.0183,
-   "avg_price": 0.542,
+   "avg_clv": -0.0186,
+   "avg_price": 0.543,
    "buckets": {
     "10-20c": [
      11,
@@ -111461,21 +111461,21 @@
      9
     ],
     "80-90c": [
-     11,
-     10
+     12,
+     11
     ],
     "90-100c": [
      12,
      12
     ]
    },
-   "clv_n": 203,
-   "n": 205,
-   "pnl": -30.81,
-   "roi": -0.08,
-   "staked": 382.81,
-   "win_rate": 0.532,
-   "won": 109
+   "clv_n": 204,
+   "n": 206,
+   "pnl": -30.28,
+   "roi": -0.079,
+   "staked": 385.28,
+   "win_rate": 0.534,
+   "won": 110
   },
   "KXUCLGAME": {
    "avg_clv": -0.005,
@@ -111703,5 +111703,5 @@
    "won": 12
   }
  },
- "updated": "2026-12-14T09:01:19.733080+00:00"
+ "updated": "2026-12-14T09:28:31.320990+00:00"
 }
