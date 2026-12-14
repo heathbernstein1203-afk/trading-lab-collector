@@ -14458,16 +14458,16 @@
    "last_seen": 0.795,
    "league": "NBA",
    "limit": 0.71,
-   "payout": null,
+   "payout": 11.0,
    "placed": "2026-12-13T17:52:46.102588+00:00",
-   "pnl": null,
+   "pnl": 3.19,
    "price": 0.71,
    "qty": 11,
    "reason": "Favorite, limit 0.71 (bid 0.70, ask 0.72), sportsbook 0.720",
-   "settled": null,
+   "settled": "2026-12-14T03:10:20.722307+00:00",
    "side": "yes",
    "start": "2026-12-14T00:00:00+00:00",
-   "status": "open",
+   "status": "won",
    "strategy": "fav-maker",
    "team": "San Antonio",
    "ticker": "KXNBAGAME-26DEC13LACSAS-SAS"
@@ -14641,21 +14641,8 @@
    "ticker": "KXNCAAMBGAME-26DEC14WINWYO-WIN"
   }
  ],
- "cash": 877.89,
+ "cash": 888.89,
  "log": [
-  {
-   "cash": 843.7,
-   "equity": 963.88,
-   "events": [
-    "filled KXNBAGAME-26NOV18ATLOKC-OKC yes at 0.71",
-    "won KXNCAAMBGAME-26NOV17KUUNLV-UNLV no pnl 1.26",
-    "new no-longshot KXNCAAMBGAME-26NOV18COOKCREI-COOK no x20 @ 0.97",
-    "new fav-maker KXNCAAMBGAME-26NOV18HOWDUQ-DUQ yes x10 @ 0.71"
-   ],
-   "markets": 634,
-   "matched": 54,
-   "t": "2026-11-18T05:58:36.283187+00:00"
-  },
   {
    "cash": 878.7,
    "equity": 972.63,
@@ -20418,6 +20405,16 @@
    "markets": 320,
    "matched": 19,
    "t": "2026-12-14T02:43:20.432772+00:00"
+  },
+  {
+   "cash": 888.89,
+   "equity": 916.05,
+   "events": [
+    "won KXNBAGAME-26DEC13LACSAS-SAS yes pnl 3.19"
+   ],
+   "markets": 318,
+   "matched": 20,
+   "t": "2026-12-14T03:10:20.722307+00:00"
   }
  ],
  "peak": 1020.2900000000001
