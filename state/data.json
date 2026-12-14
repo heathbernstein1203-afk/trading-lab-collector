@@ -106335,17 +106335,17 @@
    "last_seen": 0.555,
    "league": "NHL",
    "mid": 0.535,
-   "payout": null,
+   "payout": 5.0,
    "placed": "2026-12-13T20:50:47.008752+00:00",
-   "pnl": null,
+   "pnl": 2.21,
    "price": 0.54,
    "qty": 5,
    "series": "KXNHLGAME",
-   "settled": null,
+   "settled": "2026-12-14T04:04:12.629050+00:00",
    "side": "yes",
    "spread": 0.01,
    "start": "2026-12-14T01:00:00+00:00",
-   "status": "open",
+   "status": "won",
    "team": "Tampa Bay",
    "ticker": "KXNHLGAME-26DEC13TBSTL-TB",
    "volume": 4970
@@ -106407,7 +106407,7 @@
    "fair": null,
    "fee": 0.07,
    "id": "202612140310-KXT20MATCH-26DEC140030MLBWLVKERTGR-KERTGR-yes",
-   "last_seen": 0.765,
+   "last_seen": 0.995,
    "league": "",
    "mid": 0.6,
    "payout": null,
@@ -106426,7 +106426,7 @@
    "volume": 258
   }
  ],
- "cash": 1205.99,
+ "cash": 1210.99,
  "refills": [
   {
    "added": 635.09,
@@ -111272,7 +111272,7 @@
    "won": 36
   },
   "KXNHLGAME": {
-   "avg_clv": -0.005,
+   "avg_clv": -0.0049,
    "avg_price": 0.505,
    "buckets": {
     "20-30c": [
@@ -111288,8 +111288,8 @@
      27
     ],
     "50-60c": [
-     78,
-     52
+     79,
+     53
     ],
     "60-70c": [
      31,
@@ -111300,13 +111300,13 @@
      4
     ]
    },
-   "clv_n": 220,
-   "n": 220,
-   "pnl": 11.14,
-   "roi": 0.028,
-   "staked": 399.86,
-   "win_rate": 0.545,
-   "won": 120
+   "clv_n": 221,
+   "n": 221,
+   "pnl": 13.35,
+   "roi": 0.033,
+   "staked": 402.65,
+   "win_rate": 0.548,
+   "won": 121
   },
   "KXSAUDIPLGAME": {
    "avg_clv": 0.0008,
@@ -111677,5 +111677,5 @@
    "won": 12
   }
  },
- "updated": "2026-12-14T03:37:12.552743+00:00"
+ "updated": "2026-12-14T04:04:12.629050+00:00"
 }

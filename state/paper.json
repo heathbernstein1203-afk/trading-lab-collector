@@ -14663,20 +14663,58 @@
    "strategy": "fav-maker",
    "team": "Boston",
    "ticker": "KXNBAGAME-26DEC14WASBOS-BOS"
+  },
+  {
+   "close": null,
+   "cost": 0.0,
+   "event": "KXNBAGAME-26DEC14MIACHI",
+   "fair": 0.7329,
+   "fee": 0.0,
+   "id": "202612140404-KXNBAGAME-26DEC14MIACHI-MIA-yes",
+   "last_seen": 0.71,
+   "league": "NBA",
+   "limit": 0.71,
+   "payout": null,
+   "placed": "2026-12-14T04:04:12.629050+00:00",
+   "pnl": null,
+   "price": null,
+   "qty": 25,
+   "reason": "Favorite, limit 0.71 (bid 0.71, ask 0.72), sportsbook 0.733",
+   "settled": null,
+   "side": "yes",
+   "start": "2026-12-15T01:00:00+00:00",
+   "status": "pending",
+   "strategy": "fav-maker",
+   "team": "Miami",
+   "ticker": "KXNBAGAME-26DEC14MIACHI-MIA"
+  },
+  {
+   "close": null,
+   "cost": 0.0,
+   "event": "KXNCAAWBGAME-26DEC14COOKFLA",
+   "fair": null,
+   "fee": 0.0,
+   "id": "202612140404-KXNCAAWBGAME-26DEC14COOKFLA-COOK-no",
+   "last_seen": 0.98,
+   "league": "",
+   "limit": 0.98,
+   "payout": null,
+   "placed": "2026-12-14T04:04:12.629050+00:00",
+   "pnl": null,
+   "price": null,
+   "qty": 28,
+   "reason": "YES at 0.03: fading the longshot with a NO limit at 0.98",
+   "settled": null,
+   "side": "no",
+   "start": "2026-12-14T23:00:00+00:00",
+   "status": "pending",
+   "strategy": "no-longshot",
+   "team": "Bethune-Cookman",
+   "ticker": "KXNCAAWBGAME-26DEC14COOKFLA-COOK"
   }
  ],
  "cash": 888.89,
  "log": [
-  {
-   "cash": 849.9,
-   "equity": 972.63,
-   "events": [
-    "filled KXNBAGAME-26NOV18UTALAL-LAL yes at 0.8"
-   ],
-   "markets": 620,
-   "matched": 65,
-   "t": "2026-11-18T08:38:27.350036+00:00"
-  },
   {
    "cash": 849.9,
    "equity": 972.63,
@@ -20438,6 +20476,20 @@
    "markets": 318,
    "matched": 23,
    "t": "2026-12-14T03:37:12.552743+00:00"
+  },
+  {
+   "cash": 888.89,
+   "equity": 916.05,
+   "events": [
+    "new fav-maker KXNBAGAME-26DEC14MIACHI-MIA yes x25 @ 0.71",
+    "new no-longshot KXNCAAWBGAME-26DEC14COOKFLA-COOK no x28 @ 0.98",
+    "demo placed (retry 1) KXNBAGAME-26DEC14WASBOS-BOS yes x28 @ 80c",
+    "demo placed KXNBAGAME-26DEC14MIACHI-MIA yes x25 @ 71c",
+    "demo placed KXNCAAWBGAME-26DEC14COOKFLA-COOK no x28 @ 98c"
+   ],
+   "markets": 318,
+   "matched": 24,
+   "t": "2026-12-14T04:04:12.629050+00:00"
   }
  ],
  "peak": 1020.2900000000001
