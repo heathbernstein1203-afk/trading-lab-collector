@@ -14647,7 +14647,7 @@
    "fair": 0.8196,
    "fee": 0.0,
    "id": "202612140337-KXNBAGAME-26DEC14WASBOS-BOS-yes",
-   "last_seen": 0.795,
+   "last_seen": 0.785,
    "league": "NBA",
    "limit": 0.8,
    "payout": null,
@@ -14787,16 +14787,6 @@
  ],
  "cash": 855.69,
  "log": [
-  {
-   "cash": 796.9,
-   "equity": 972.63,
-   "events": [
-    "filled KXNBAGAME-26NOV18DETNOP-DET yes at 0.71"
-   ],
-   "markets": 592,
-   "matched": 82,
-   "t": "2026-11-18T16:31:26.820465+00:00"
-  },
   {
    "cash": 796.9,
    "equity": 972.63,
@@ -20568,6 +20558,14 @@
    "markets": 308,
    "matched": 29,
    "t": "2026-12-14T06:46:17.380299+00:00"
+  },
+  {
+   "cash": 855.69,
+   "equity": 916.05,
+   "events": [],
+   "markets": 308,
+   "matched": 29,
+   "t": "2026-12-14T07:13:11.936424+00:00"
   }
  ],
  "peak": 1020.2900000000001
