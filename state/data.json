@@ -106424,9 +106424,34 @@
    "team": "Kerala Tigers",
    "ticker": "KXT20MATCH-26DEC140030MLBWLVKERTGR-KERTGR",
    "volume": 258
+  },
+  {
+   "close": null,
+   "cost": 2.56,
+   "event": "KXT20MATCH-26DEC140030WSTFALAMLBUTD",
+   "fair": null,
+   "fee": 0.07,
+   "id": "202612140552-KXT20MATCH-26DEC140030WSTFALAMLBUTD-AMLBUTD-yes",
+   "last_seen": 0.595,
+   "league": "",
+   "mid": 0.595,
+   "payout": null,
+   "placed": "2026-12-14T05:52:11.457058+00:00",
+   "pnl": null,
+   "price": 0.64,
+   "qty": 4,
+   "series": "KXT20MATCH",
+   "settled": null,
+   "side": "yes",
+   "spread": 0.09,
+   "start": "2026-12-14T06:30:00+00:00",
+   "status": "open",
+   "team": "Auscon Melbourne United",
+   "ticker": "KXT20MATCH-26DEC140030WSTFALAMLBUTD-AMLBUTD",
+   "volume": 121
   }
  ],
- "cash": 1210.99,
+ "cash": 1208.36,
  "refills": [
   {
    "added": 635.09,
@@ -110143,6 +110168,7 @@
   "KXT20MATCH-26DEC131100BANSA",
   "KXT20MATCH-26DEC132030CAMIDN",
   "KXT20MATCH-26DEC140030MLBWLVKERTGR",
+  "KXT20MATCH-26DEC140030WSTFALAMLBUTD",
   "KXT20MATCH-26NOV132230MUMHYD",
   "KXT20MATCH-26NOV140030APTPURA",
   "KXT20MATCH-26NOV140030BIHARSAU",
@@ -111677,5 +111703,5 @@
    "won": 12
   }
  },
- "updated": "2026-12-14T05:25:16.494126+00:00"
+ "updated": "2026-12-14T05:52:11.457058+00:00"
 }
