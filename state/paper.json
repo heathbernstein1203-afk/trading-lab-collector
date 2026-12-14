@@ -14426,24 +14426,24 @@
   },
   {
    "close": null,
-   "cost": 0.0,
+   "cost": 10.8,
    "event": "KXNFLGAME-26DEC14PITJAC",
    "fair": 0.734,
    "fee": 0.0,
    "id": "202612131358-KXNFLGAME-26DEC14PITJAC-JAC-yes",
-   "last_seen": 0.72,
+   "last_seen": 0.715,
    "league": "NFL",
    "limit": 0.72,
    "payout": null,
    "placed": "2026-12-13T13:58:46.764666+00:00",
    "pnl": null,
-   "price": null,
+   "price": 0.72,
    "qty": 15,
    "reason": "Favorite, limit 0.72 (bid 0.72, ask 0.73), sportsbook 0.734",
    "settled": null,
    "side": "yes",
    "start": "2026-12-15T01:15:00+00:00",
-   "status": "pending",
+   "status": "open",
    "strategy": "fav-maker",
    "team": "Jacksonville",
    "ticker": "KXNFLGAME-26DEC14PITJAC-JAC"
@@ -14647,7 +14647,7 @@
    "fair": 0.8196,
    "fee": 0.0,
    "id": "202612140337-KXNBAGAME-26DEC14WASBOS-BOS-yes",
-   "last_seen": 0.79,
+   "last_seen": 0.785,
    "league": "NBA",
    "limit": 0.8,
    "payout": null,
@@ -14735,20 +14735,34 @@
    "strategy": "fav-maker",
    "team": "Dallas",
    "ticker": "KXNBAGAME-26DEC14MILDAL-DAL"
+  },
+  {
+   "close": null,
+   "cost": 0.0,
+   "event": "KXNBAGAME-26DEC14BKNDET",
+   "fair": 0.7564,
+   "fee": 0.0,
+   "id": "202612140525-KXNBAGAME-26DEC14BKNDET-DET-yes",
+   "last_seen": 0.73,
+   "league": "NBA",
+   "limit": 0.73,
+   "payout": null,
+   "placed": "2026-12-14T05:25:16.494126+00:00",
+   "pnl": null,
+   "price": null,
+   "qty": 30,
+   "reason": "Favorite, limit 0.73 (bid 0.73, ask 0.74), sportsbook 0.756",
+   "settled": null,
+   "side": "yes",
+   "start": "2026-12-15T00:00:00+00:00",
+   "status": "pending",
+   "strategy": "fav-maker",
+   "team": "Detroit",
+   "ticker": "KXNBAGAME-26DEC14BKNDET-DET"
   }
  ],
- "cash": 866.49,
+ "cash": 855.69,
  "log": [
-  {
-   "cash": 830.5,
-   "equity": 972.63,
-   "events": [
-    "filled KXNCAAMBGAME-26NOV18NAVYGTWN-NAVY no at 0.97"
-   ],
-   "markets": 618,
-   "matched": 69,
-   "t": "2026-11-18T11:56:01.586388+00:00"
-  },
   {
    "cash": 830.5,
    "equity": 972.63,
@@ -20519,6 +20533,18 @@
    "markets": 312,
    "matched": 26,
    "t": "2026-12-14T04:58:11.734178+00:00"
+  },
+  {
+   "cash": 855.69,
+   "equity": 916.05,
+   "events": [
+    "filled KXNFLGAME-26DEC14PITJAC-JAC yes at 0.72",
+    "new fav-maker KXNBAGAME-26DEC14BKNDET-DET yes x30 @ 0.73",
+    "demo placed KXNBAGAME-26DEC14BKNDET-DET yes x30 @ 73c"
+   ],
+   "markets": 312,
+   "matched": 28,
+   "t": "2026-12-14T05:25:16.494126+00:00"
   }
  ],
  "peak": 1020.2900000000001
