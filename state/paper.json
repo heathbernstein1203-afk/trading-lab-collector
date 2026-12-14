@@ -14623,7 +14623,7 @@
    "fair": 0.9658,
    "fee": 0.0,
    "id": "202612140028-KXNCAAMBGAME-26DEC14WINWYO-WIN-no",
-   "last_seen": 0.97,
+   "last_seen": 0.965,
    "league": "NCAAMB",
    "limit": 0.97,
    "payout": null,
@@ -14643,22 +14643,6 @@
  ],
  "cash": 877.89,
  "log": [
-  {
-   "cash": 844.78,
-   "equity": 962.62,
-   "events": [
-    "cancelled KXNCAAMBGAME-26NOV17UCISTAN-STAN yes (not filled before start)",
-    "filled KXNBAGAME-26NOV18MILMIA-MIA yes at 0.86",
-    "cancelled KXNCAAMBGAME-26NOV17SEACBU-SEA yes (not filled before start)",
-    "won KXNCAAFGAME-26NOV17BALLOHIO-OHIO yes pnl 1.6",
-    "won KXNCAAFGAME-26NOV17MOHKENT-MOH yes pnl 1.44",
-    "new no-longshot KXNCAAMBGAME-26NOV18IUINPSU-IUIN no x21 @ 0.95",
-    "new fav-maker KXNCAAMBGAME-26NOV18ELONSCAR-SCAR yes x31 @ 0.91"
-   ],
-   "markets": 658,
-   "matched": 55,
-   "t": "2026-11-18T03:52:13.857957+00:00"
-  },
   {
    "cash": 824.83,
    "equity": 962.62,
@@ -20430,6 +20414,14 @@
    "markets": 306,
    "matched": 19,
    "t": "2026-12-14T01:49:22.340246+00:00"
+  },
+  {
+   "cash": 877.89,
+   "equity": 912.86,
+   "events": [],
+   "markets": 322,
+   "matched": 19,
+   "t": "2026-12-14T02:16:17.844357+00:00"
   }
  ],
  "peak": 1020.2900000000001

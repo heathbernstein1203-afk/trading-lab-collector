@@ -106176,7 +106176,7 @@
    "volume": 51460
   },
   {
-   "close": null,
+   "close": 0.365,
    "cost": 2.73,
    "event": "KXNBAGAME-26DEC13NOPSAC",
    "fair": 0.3768,
@@ -106210,17 +106210,17 @@
    "last_seen": 0.375,
    "league": "NCAAMB",
    "mid": 0.375,
-   "payout": null,
+   "payout": 0.0,
    "placed": "2026-12-13T20:50:47.008752+00:00",
-   "pnl": null,
+   "pnl": -2.78,
    "price": 0.38,
    "qty": 7,
    "series": "KXNCAAMBGAME",
-   "settled": null,
+   "settled": "2026-12-14T02:16:17.844357+00:00",
    "side": "yes",
    "spread": 0.01,
    "start": "2026-12-14T00:00:00+00:00",
-   "status": "open",
+   "status": "lost",
    "team": "Loyola Marymount",
    "ticker": "KXNCAAMBGAME-26DEC13LMUMCNS-LMU",
    "volume": 751
@@ -106357,7 +106357,7 @@
    "fair": null,
    "fee": 0.04,
    "id": "202612132050-KXT20MATCH-26DEC132030CAMIDN-IDN-yes",
-   "last_seen": 0.805,
+   "last_seen": 0.75,
    "league": "",
    "mid": 0.805,
    "payout": null,
@@ -106376,7 +106376,7 @@
    "volume": 597
   },
   {
-   "close": null,
+   "close": 0.335,
    "cost": 3.0,
    "event": "KXVALORANTGAME-26DEC132000G2FNC",
    "fair": null,
@@ -111107,7 +111107,7 @@
      21
     ],
     "30-40c": [
-     137,
+     138,
      50
     ],
     "40-50c": [
@@ -111135,11 +111135,11 @@
      267
     ]
    },
-   "clv_n": 1266,
-   "n": 1267,
-   "pnl": -19.7,
-   "roi": -0.008,
-   "staked": 2354.7,
+   "clv_n": 1267,
+   "n": 1268,
+   "pnl": -22.48,
+   "roi": -0.01,
+   "staked": 2357.48,
    "win_rate": 0.618,
    "won": 783
   },
@@ -111651,5 +111651,5 @@
    "won": 12
   }
  },
- "updated": "2026-12-14T01:49:22.340246+00:00"
+ "updated": "2026-12-14T02:16:17.844357+00:00"
 }
