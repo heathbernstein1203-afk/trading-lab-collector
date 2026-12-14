@@ -14690,24 +14690,24 @@
   },
   {
    "close": null,
-   "cost": 0.0,
+   "cost": 27.44,
    "event": "KXNCAAWBGAME-26DEC14COOKFLA",
    "fair": null,
    "fee": 0.0,
    "id": "202612140404-KXNCAAWBGAME-26DEC14COOKFLA-COOK-no",
-   "last_seen": 0.98,
+   "last_seen": 0.975,
    "league": "",
    "limit": 0.98,
    "payout": null,
    "placed": "2026-12-14T04:04:12.629050+00:00",
    "pnl": null,
-   "price": null,
+   "price": 0.98,
    "qty": 28,
    "reason": "YES at 0.03: fading the longshot with a NO limit at 0.98",
    "settled": null,
    "side": "no",
    "start": "2026-12-14T23:00:00+00:00",
-   "status": "pending",
+   "status": "open",
    "strategy": "no-longshot",
    "team": "Bethune-Cookman",
    "ticker": "KXNCAAWBGAME-26DEC14COOKFLA-COOK"
@@ -14857,19 +14857,8 @@
    "ticker": "KXNCAAMBGAME-26DEC15MTUAUB-MTU"
   }
  ],
- "cash": 855.69,
+ "cash": 828.25,
  "log": [
-  {
-   "cash": 866.04,
-   "equity": 979.85,
-   "events": [
-    "new fav-maker KXNCAAFGAME-26NOV20CLEMDUKE-DUKE yes x14 @ 0.82",
-    "new fav-maker KXNCAAMBGAME-26NOV19RMUTOL-TOL yes x2 @ 0.73"
-   ],
-   "markets": 542,
-   "matched": 50,
-   "t": "2026-11-19T13:06:39.000595+00:00"
-  },
   {
    "cash": 866.04,
    "equity": 979.85,
@@ -20593,6 +20582,16 @@
    "markets": 310,
    "matched": 29,
    "t": "2026-12-14T15:20:27.330053+00:00"
+  },
+  {
+   "cash": 828.25,
+   "equity": 916.05,
+   "events": [
+    "filled KXNCAAWBGAME-26DEC14COOKFLA-COOK no at 0.98"
+   ],
+   "markets": 312,
+   "matched": 29,
+   "t": "2026-12-14T15:47:30.509435+00:00"
   }
  ],
  "peak": 1020.2900000000001
