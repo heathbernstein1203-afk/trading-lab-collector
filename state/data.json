@@ -106410,17 +106410,17 @@
    "last_seen": 0.995,
    "league": "",
    "mid": 0.6,
-   "payout": null,
+   "payout": 4.0,
    "placed": "2026-12-14T03:10:20.722307+00:00",
-   "pnl": null,
+   "pnl": 1.33,
    "price": 0.65,
    "qty": 4,
    "series": "KXT20MATCH",
-   "settled": null,
+   "settled": "2026-12-14T06:19:17.666209+00:00",
    "side": "yes",
    "spread": 0.1,
    "start": "2026-12-14T06:30:00+00:00",
-   "status": "open",
+   "status": "won",
    "team": "Kerala Tigers",
    "ticker": "KXT20MATCH-26DEC140030MLBWLVKERTGR-KERTGR",
    "volume": 258
@@ -106432,7 +106432,7 @@
    "fair": null,
    "fee": 0.07,
    "id": "202612140552-KXT20MATCH-26DEC140030WSTFALAMLBUTD-AMLBUTD-yes",
-   "last_seen": 0.595,
+   "last_seen": 0.705,
    "league": "",
    "mid": 0.595,
    "payout": null,
@@ -106451,7 +106451,7 @@
    "volume": 121
   }
  ],
- "cash": 1208.36,
+ "cash": 1212.36,
  "refills": [
   {
    "added": 635.09,
@@ -111430,7 +111430,7 @@
   },
   "KXT20MATCH": {
    "avg_clv": -0.0188,
-   "avg_price": 0.541,
+   "avg_price": 0.542,
    "buckets": {
     "10-20c": [
      11,
@@ -111453,8 +111453,8 @@
      23
     ],
     "60-70c": [
-     26,
-     16
+     27,
+     17
     ],
     "70-80c": [
      12,
@@ -111470,12 +111470,12 @@
     ]
    },
    "clv_n": 202,
-   "n": 203,
-   "pnl": -33.51,
-   "roi": -0.089,
-   "staked": 377.51,
-   "win_rate": 0.527,
-   "won": 107
+   "n": 204,
+   "pnl": -32.18,
+   "roi": -0.085,
+   "staked": 380.18,
+   "win_rate": 0.529,
+   "won": 108
   },
   "KXUCLGAME": {
    "avg_clv": -0.005,
@@ -111703,5 +111703,5 @@
    "won": 12
   }
  },
- "updated": "2026-12-14T05:52:11.457058+00:00"
+ "updated": "2026-12-14T06:19:17.666209+00:00"
 }
