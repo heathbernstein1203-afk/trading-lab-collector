@@ -14831,23 +14831,34 @@
    "strategy": "no-longshot",
    "team": "Stony Brook",
    "ticker": "KXNCAAMBGAME-26DEC15STONOSU-STON"
+  },
+  {
+   "close": null,
+   "cost": 0.0,
+   "event": "KXNCAAMBGAME-26DEC15MTUAUB",
+   "fair": null,
+   "fee": 0.0,
+   "id": "202612141304-KXNCAAMBGAME-26DEC15MTUAUB-MTU-no",
+   "last_seen": 0.96,
+   "league": "NCAAMB",
+   "limit": 0.96,
+   "payout": null,
+   "placed": "2026-12-14T13:04:52.437846+00:00",
+   "pnl": null,
+   "price": null,
+   "qty": 28,
+   "reason": "YES at 0.05: fading the longshot with a NO limit at 0.96",
+   "settled": null,
+   "side": "no",
+   "start": "2026-12-16T01:00:00+00:00",
+   "status": "pending",
+   "strategy": "no-longshot",
+   "team": "Middle Tennessee",
+   "ticker": "KXNCAAMBGAME-26DEC15MTUAUB-MTU"
   }
  ],
  "cash": 855.69,
  "log": [
-  {
-   "cash": 866.04,
-   "equity": 979.85,
-   "events": [
-    "filled KXNCAAMBGAME-26NOV19MTSTHP-MTST no at 0.9",
-    "filled KXNBAGAME-26NOV19GSWMEM-MEM yes at 0.75",
-    "lost KXNBAGAME-26NOV18UTALAL-LAL yes pnl -28.8",
-    "new fav-maker KXNHLGAME-26NOV19MTLCAR-CAR yes x10 @ 0.7"
-   ],
-   "markets": 546,
-   "matched": 31,
-   "t": "2026-11-19T05:58:53.892176+00:00"
-  },
   {
    "cash": 866.04,
    "equity": 979.85,
@@ -20576,6 +20587,17 @@
    "markets": 306,
    "matched": 29,
    "t": "2026-12-14T12:37:38.926056+00:00"
+  },
+  {
+   "cash": 855.69,
+   "equity": 916.05,
+   "events": [
+    "new no-longshot KXNCAAMBGAME-26DEC15MTUAUB-MTU no x28 @ 0.96",
+    "demo placed KXNCAAMBGAME-26DEC15MTUAUB-MTU no x28 @ 96c"
+   ],
+   "markets": 306,
+   "matched": 29,
+   "t": "2026-12-14T13:04:52.437846+00:00"
   }
  ],
  "peak": 1020.2900000000001
