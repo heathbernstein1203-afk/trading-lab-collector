@@ -14689,7 +14689,7 @@
    "ticker": "KXNBAGAME-26DEC14MIACHI-MIA"
   },
   {
-   "close": null,
+   "close": 0.975,
    "cost": 27.44,
    "event": "KXNCAAWBGAME-26DEC14COOKFLA",
    "fair": null,
@@ -14859,18 +14859,6 @@
  ],
  "cash": 801.28,
  "log": [
-  {
-   "cash": 953.47,
-   "equity": 1020.29,
-   "events": [
-    "filled KXNBAGAME-26NOV20TORDET-DET yes at 0.72",
-    "new fav-maker KXNBAGAME-26NOV20INDCLE-CLE yes x2 @ 0.71",
-    "new fav-maker KXNCAAMBGAME-26NOV20BELLEKY-EKY yes x9 @ 0.75"
-   ],
-   "markets": 1005,
-   "matched": 106,
-   "t": "2026-11-20T05:58:33.831518+00:00"
-  },
   {
    "cash": 953.47,
    "equity": 1020.29,
@@ -20546,6 +20534,14 @@
    "markets": 319,
    "matched": 34,
    "t": "2026-12-14T22:34:50.948259+00:00"
+  },
+  {
+   "cash": 801.28,
+   "equity": 916.05,
+   "events": [],
+   "markets": 345,
+   "matched": 34,
+   "t": "2026-12-14T23:02:00.350267+00:00"
   }
  ],
  "peak": 1020.2900000000001
