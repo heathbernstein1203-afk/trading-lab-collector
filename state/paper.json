@@ -14644,18 +14644,6 @@
  "cash": 877.89,
  "log": [
   {
-   "cash": 853.14,
-   "equity": 959.58,
-   "events": [
-    "cancelled KXNCAAMBGAME-26NOV17ODUUVA-ODU no (not filled before start)",
-    "lost KXNCAAMBGAME-26NOV17ILLDUKE-DUKE yes pnl -3.85",
-    "new no-longshot KXNCAAMBGAME-26NOV18MOREOHIO-MORE no x21 @ 0.92"
-   ],
-   "markets": 705,
-   "matched": 34,
-   "t": "2026-11-18T02:47:56.477606+00:00"
-  },
-  {
    "cash": 844.78,
    "equity": 962.62,
    "events": [
@@ -20434,6 +20422,14 @@
    "markets": 304,
    "matched": 20,
    "t": "2026-12-14T01:22:22.418328+00:00"
+  },
+  {
+   "cash": 877.89,
+   "equity": 912.86,
+   "events": [],
+   "markets": 306,
+   "matched": 19,
+   "t": "2026-12-14T01:49:22.340246+00:00"
   }
  ],
  "peak": 1020.2900000000001
