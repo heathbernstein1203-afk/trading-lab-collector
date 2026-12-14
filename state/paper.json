@@ -14431,7 +14431,7 @@
    "fair": 0.734,
    "fee": 0.0,
    "id": "202612131358-KXNFLGAME-26DEC14PITJAC-JAC-yes",
-   "last_seen": 0.715,
+   "last_seen": 0.705,
    "league": "NFL",
    "limit": 0.72,
    "payout": null,
@@ -14647,7 +14647,7 @@
    "fair": 0.8196,
    "fee": 0.0,
    "id": "202612140337-KXNBAGAME-26DEC14WASBOS-BOS-yes",
-   "last_seen": 0.785,
+   "last_seen": 0.775,
    "league": "NBA",
    "limit": 0.8,
    "payout": null,
@@ -14859,14 +14859,6 @@
  ],
  "cash": 855.69,
  "log": [
-  {
-   "cash": 866.04,
-   "equity": 979.85,
-   "events": [],
-   "markets": 550,
-   "matched": 42,
-   "t": "2026-11-19T09:59:18.845981+00:00"
-  },
   {
    "cash": 866.04,
    "equity": 979.85,
@@ -20595,6 +20587,14 @@
    "markets": 306,
    "matched": 29,
    "t": "2026-12-14T13:59:11.738614+00:00"
+  },
+  {
+   "cash": 855.69,
+   "equity": 916.05,
+   "events": [],
+   "markets": 306,
+   "matched": 29,
+   "t": "2026-12-14T14:26:13.560552+00:00"
   }
  ],
  "peak": 1020.2900000000001
