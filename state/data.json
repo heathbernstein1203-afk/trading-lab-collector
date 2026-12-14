@@ -105260,17 +105260,17 @@
    "last_seen": 0.455,
    "league": "NCAAMB",
    "mid": 0.475,
-   "payout": null,
+   "payout": 6.0,
    "placed": "2026-12-13T17:52:46.102588+00:00",
-   "pnl": null,
+   "pnl": 3.01,
    "price": 0.48,
    "qty": 6,
    "series": "KXNCAAMBGAME",
-   "settled": null,
+   "settled": "2026-12-14T00:01:22.508909+00:00",
    "side": "yes",
    "spread": 0.01,
    "start": "2026-12-13T22:00:00+00:00",
-   "status": "open",
+   "status": "won",
    "team": "Loyola Maryland",
    "ticker": "KXNCAAMBGAME-26DEC13CCSULMD-LMD",
    "volume": 720
@@ -105335,17 +105335,17 @@
    "last_seen": 0.495,
    "league": "NCAAMB",
    "mid": 0.495,
-   "payout": null,
+   "payout": 6.0,
    "placed": "2026-12-13T17:52:46.102588+00:00",
-   "pnl": null,
+   "pnl": 2.89,
    "price": 0.5,
    "qty": 6,
    "series": "KXNCAAMBGAME",
-   "settled": null,
+   "settled": "2026-12-14T00:01:22.508909+00:00",
    "side": "yes",
    "spread": 0.01,
    "start": "2026-12-13T21:00:00+00:00",
-   "status": "open",
+   "status": "won",
    "team": "Eastern Kentucky",
    "ticker": "KXNCAAMBGAME-26DEC13LIPEKY-EKY",
    "volume": 2655
@@ -105360,17 +105360,17 @@
    "last_seen": 0.715,
    "league": "NCAAMB",
    "mid": 0.725,
-   "payout": null,
+   "payout": 4.0,
    "placed": "2026-12-13T17:52:46.102588+00:00",
-   "pnl": null,
+   "pnl": 1.02,
    "price": 0.73,
    "qty": 4,
    "series": "KXNCAAMBGAME",
-   "settled": null,
+   "settled": "2026-12-14T00:01:22.508909+00:00",
    "side": "yes",
    "spread": 0.01,
    "start": "2026-12-13T22:00:00+00:00",
-   "status": "open",
+   "status": "won",
    "team": "Fairfield",
    "ticker": "KXNCAAMBGAME-26DEC13LMCFAIR-FAIR",
    "volume": 164
@@ -105410,17 +105410,17 @@
    "last_seen": 0.895,
    "league": "NCAAMB",
    "mid": 0.895,
-   "payout": null,
+   "payout": 3.0,
    "placed": "2026-12-13T17:52:46.102588+00:00",
-   "pnl": null,
+   "pnl": 0.28,
    "price": 0.9,
    "qty": 3,
    "series": "KXNCAAMBGAME",
-   "settled": null,
+   "settled": "2026-12-14T00:01:22.508909+00:00",
    "side": "yes",
    "spread": 0.01,
    "start": "2026-12-13T22:00:00+00:00",
-   "status": "open",
+   "status": "won",
    "team": "Illinois St.",
    "ticker": "KXNCAAMBGAME-26DEC13NDSUILST-ILST",
    "volume": 279
@@ -106151,7 +106151,7 @@
    "volume": 20538
   },
   {
-   "close": null,
+   "close": 0.205,
    "cost": 3.0,
    "event": "KXNBAGAME-26DEC13LACSAS",
    "fair": 0.2799,
@@ -106182,7 +106182,7 @@
    "fair": 0.3768,
    "fee": 0.12,
    "id": "202612132050-KXNBAGAME-26DEC13NOPSAC-SAC-yes",
-   "last_seen": 0.375,
+   "last_seen": 0.37,
    "league": "NBA",
    "mid": 0.385,
    "payout": null,
@@ -106201,7 +106201,7 @@
    "volume": 15571
   },
   {
-   "close": null,
+   "close": 0.375,
    "cost": 2.66,
    "event": "KXNCAAMBGAME-26DEC13LMUMCNS",
    "fair": 0.371,
@@ -106301,7 +106301,7 @@
    "volume": 307779
   },
   {
-   "close": null,
+   "close": 0.555,
    "cost": 2.8,
    "event": "KXNHLGAME-26DEC13ANATOR",
    "fair": 0.5547,
@@ -106332,7 +106332,7 @@
    "fair": 0.5346,
    "fee": 0.09,
    "id": "202612132050-KXNHLGAME-26DEC13TBSTL-TB-yes",
-   "last_seen": 0.535,
+   "last_seen": 0.525,
    "league": "NHL",
    "mid": 0.535,
    "payout": null,
@@ -106357,7 +106357,7 @@
    "fair": null,
    "fee": 0.04,
    "id": "202612132050-KXT20MATCH-26DEC132030CAMIDN-IDN-yes",
-   "last_seen": 0.805,
+   "last_seen": 0.775,
    "league": "",
    "mid": 0.805,
    "payout": null,
@@ -106401,7 +106401,7 @@
    "volume": 6909
   }
  ],
- "cash": 1123.66,
+ "cash": 1142.66,
  "refills": [
   {
    "added": 635.09,
@@ -111111,8 +111111,8 @@
      50
     ],
     "40-50c": [
-     148,
-     79
+     150,
+     81
     ],
     "50-60c": [
      190,
@@ -111123,25 +111123,25 @@
      81
     ],
     "70-80c": [
-     108,
-     80
+     109,
+     81
     ],
     "80-90c": [
-     109,
-     87
+     110,
+     88
     ],
     "90-100c": [
      271,
      266
     ]
    },
-   "clv_n": 1259,
-   "n": 1260,
-   "pnl": -25.62,
-   "roi": -0.011,
-   "staked": 2334.62,
-   "win_rate": 0.617,
-   "won": 777
+   "clv_n": 1263,
+   "n": 1264,
+   "pnl": -18.42,
+   "roi": -0.008,
+   "staked": 2346.42,
+   "win_rate": 0.618,
+   "won": 781
   },
   "KXNCAAWBGAME": {
    "avg_clv": -0.0109,
@@ -111651,5 +111651,5 @@
    "won": 12
   }
  },
- "updated": "2026-12-13T23:34:29.005433+00:00"
+ "updated": "2026-12-14T00:01:22.508909+00:00"
 }
