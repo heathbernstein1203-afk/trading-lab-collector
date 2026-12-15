@@ -15055,24 +15055,6 @@
    "cash": 874.73,
    "equity": 1020.29,
    "events": [
-    "cancelled KXNCAAMBGAME-26NOV20OAKPUR-OAK no (not filled before start)",
-    "filled KXNBAGAME-26NOV20NOPOKC-OKC yes at 0.81",
-    "cancelled KXNCAAMBGAME-26NOV20CMUPITT-CMU no (not filled before start)",
-    "filled KXNCAAFGAME-26NOV21TNTCMSST-TNTC no at 0.94",
-    "filled KXNCAAFGAME-26NOV21UGASCAR-UGA yes at 0.86",
-    "new no-longshot KXNCAAFGAME-26NOV21SMUND-SMU no x21 @ 0.91",
-    "new no-longshot KXNCAAFGAME-26NOV21ARKTEX-ARK no x21 @ 0.91",
-    "demo placed KXNCAAFGAME-26NOV21SMUND-SMU no x21 @ 91c",
-    "demo placed KXNCAAFGAME-26NOV21ARKTEX-ARK no x21 @ 91c"
-   ],
-   "markets": 1195,
-   "matched": 131,
-   "t": "2026-11-21T00:18:12.539756+00:00"
-  },
-  {
-   "cash": 874.73,
-   "equity": 1020.29,
-   "events": [
     "cancelled KXNCAAFGAME-26NOV20BGSUTOL-TOL yes (not filled before start)",
     "cancelled KXNCAAFGAME-26NOV20OREMSU-ORE yes (not filled before start)",
     "cancelled KXNCAAFGAME-26NOV20UTEPAFA-UTEP no (not filled before start)",
@@ -20741,6 +20723,14 @@
    "markets": 471,
    "matched": 27,
    "t": "2026-12-15T06:14:39.520550+00:00"
+  },
+  {
+   "cash": 900.28,
+   "equity": 927.25,
+   "events": [],
+   "markets": 475,
+   "matched": 27,
+   "t": "2026-12-15T06:41:31.282553+00:00"
   }
  ],
  "peak": 1020.2900000000001
