@@ -107776,7 +107776,7 @@
    "volume": 359
   },
   {
-   "close": null,
+   "close": 0.355,
    "cost": 2.96,
    "event": "KXLIIGAGAME-26DEC151130HPKTAM",
    "fair": null,
@@ -107851,7 +107851,7 @@
    "volume": 856
   },
   {
-   "close": null,
+   "close": 0.56,
    "cost": 2.85,
    "event": "KXLIIGAGAME-26DEC151130KALKOO",
    "fair": null,
@@ -107924,9 +107924,34 @@
    "team": "North Alabama",
    "ticker": "KXNCAAMBGAME-26DEC15UNAMORE-UNA",
    "volume": 4749
+  },
+  {
+   "close": null,
+   "cost": 2.96,
+   "event": "KXNCAAFGAME-26DEC15KENNTLSA",
+   "fair": 0.3607,
+   "fee": 0.14,
+   "id": "202612151635-KXNCAAFGAME-26DEC15KENNTLSA-KENN-yes",
+   "last_seen": 0.365,
+   "league": "CFB",
+   "mid": 0.365,
+   "payout": null,
+   "placed": "2026-12-15T16:35:25.624574+00:00",
+   "pnl": null,
+   "price": 0.37,
+   "qty": 8,
+   "series": "KXNCAAFGAME",
+   "settled": null,
+   "side": "yes",
+   "spread": 0.01,
+   "start": "2026-12-15T22:30:00+00:00",
+   "status": "open",
+   "team": "Kennesaw St.",
+   "ticker": "KXNCAAFGAME-26DEC15KENNTLSA-KENN",
+   "volume": 74700
   }
  ],
- "cash": 1243.87,
+ "cash": 1240.77,
  "refills": [
   {
    "added": 635.09,
@@ -108543,6 +108568,7 @@
   "KXNCAAFGAME-26DEC12PVSCST",
   "KXNCAAFGAME-26DEC12SDAKTARL",
   "KXNCAAFGAME-26DEC12YSUSDST",
+  "KXNCAAFGAME-26DEC15KENNTLSA",
   "KXNCAAFGAME-26NOV13FSUPITT",
   "KXNCAAFGAME-26NOV13HOUCOLO",
   "KXNCAAFGAME-26NOV13ILLUCLA",
@@ -113237,5 +113263,5 @@
    "won": 12
   }
  },
- "updated": "2026-12-15T16:08:13.349778+00:00"
+ "updated": "2026-12-15T16:35:25.624574+00:00"
 }

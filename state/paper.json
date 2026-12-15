@@ -15076,17 +15076,6 @@
  "cash": 900.28,
  "log": [
   {
-   "cash": 897.95,
-   "equity": 974.52,
-   "events": [
-    "cancelled KXNCAAFGAME-26NOV21WSUTXST-TXST yes (not filled before start)",
-    "new fav-maker KXNCAAMBGAME-26NOV21BRADPAC-PAC yes x4 @ 0.78"
-   ],
-   "markets": 720,
-   "matched": 70,
-   "t": "2026-11-21T23:12:27.274326+00:00"
-  },
-  {
    "cash": 918.95,
    "equity": 973.29,
    "events": [
@@ -20682,6 +20671,14 @@
    "markets": 504,
    "matched": 41,
    "t": "2026-12-15T16:08:13.349778+00:00"
+  },
+  {
+   "cash": 900.28,
+   "equity": 927.25,
+   "events": [],
+   "markets": 514,
+   "matched": 46,
+   "t": "2026-12-15T16:35:25.624574+00:00"
   }
  ],
  "peak": 1020.2900000000001
