@@ -15076,18 +15076,6 @@
  "cash": 900.28,
  "log": [
   {
-   "cash": 935.51,
-   "equity": 983.95,
-   "events": [
-    "filled KXNCAAMBGAME-26NOV22EVANMEM-EVAN no at 0.97",
-    "won KXNCAAFGAME-26NOV21USUORST-ORST yes pnl 3.24",
-    "new fav-maker KXNCAAMBGAME-26NOV22UTMUVU-UVU yes x18 @ 0.75"
-   ],
-   "markets": 610,
-   "matched": 56,
-   "t": "2026-11-22T08:10:40.072238+00:00"
-  },
-  {
    "cash": 910.87,
    "equity": 983.95,
    "events": [
@@ -20636,6 +20624,14 @@
    "markets": 501,
    "matched": 46,
    "t": "2026-12-15T19:44:57.679964+00:00"
+  },
+  {
+   "cash": 900.28,
+   "equity": 927.25,
+   "events": [],
+   "markets": 557,
+   "matched": 46,
+   "t": "2026-12-15T20:11:54.471313+00:00"
   }
  ],
  "peak": 1020.2900000000001
