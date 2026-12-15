@@ -14434,16 +14434,16 @@
    "last_seen": 0.695,
    "league": "NFL",
    "limit": 0.72,
-   "payout": null,
+   "payout": 15.0,
    "placed": "2026-12-13T13:58:46.764666+00:00",
-   "pnl": null,
+   "pnl": 4.2,
    "price": 0.72,
    "qty": 15,
    "reason": "Favorite, limit 0.72 (bid 0.72, ask 0.73), sportsbook 0.734",
-   "settled": null,
+   "settled": "2026-12-15T04:26:20.876087+00:00",
    "side": "yes",
    "start": "2026-12-15T01:15:00+00:00",
-   "status": "open",
+   "status": "won",
    "strategy": "fav-maker",
    "team": "Jacksonville",
    "ticker": "KXNFLGAME-26DEC14PITJAC-JAC"
@@ -15049,19 +15049,8 @@
    "ticker": "KXNCAAMBGAME-26DEC15NKUETSU-ETSU"
   }
  ],
- "cash": 885.28,
+ "cash": 900.28,
  "log": [
-  {
-   "cash": 929.24,
-   "equity": 1020.29,
-   "events": [
-    "cancelled KXBUNDESLIGAGAME-26NOV20BMUKOE-KOE no (not filled before start)",
-    "new fav-maker KXNCAAFGAME-26NOV21UGASCAR-UGA yes x21 @ 0.86"
-   ],
-   "markets": 1093,
-   "matched": 124,
-   "t": "2026-11-20T19:33:40.404481+00:00"
-  },
   {
    "cash": 929.24,
    "equity": 1020.29,
@@ -20747,6 +20736,16 @@
    "markets": 499,
    "matched": 27,
    "t": "2026-12-15T03:59:13.866780+00:00"
+  },
+  {
+   "cash": 900.28,
+   "equity": 927.25,
+   "events": [
+    "won KXNFLGAME-26DEC14PITJAC-JAC yes pnl 4.2"
+   ],
+   "markets": 491,
+   "matched": 27,
+   "t": "2026-12-15T04:26:20.876087+00:00"
   }
  ],
  "peak": 1020.2900000000001
