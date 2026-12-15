@@ -106710,17 +106710,17 @@
    "last_seen": 0.755,
    "league": "NBA",
    "mid": 0.76,
-   "payout": null,
+   "payout": 0.0,
    "placed": "2026-12-14T18:03:51.665225+00:00",
-   "pnl": null,
+   "pnl": -2.35,
    "price": 0.77,
    "qty": 3,
    "series": "KXNBAGAME",
-   "settled": null,
+   "settled": "2026-12-15T03:05:19.756443+00:00",
    "side": "yes",
    "spread": 0.02,
    "start": "2026-12-15T00:00:00+00:00",
-   "status": "open",
+   "status": "lost",
    "team": "Detroit",
    "ticker": "KXNBAGAME-26DEC14BKNDET-DET",
    "volume": 33713
@@ -106910,17 +106910,17 @@
    "last_seen": 0.535,
    "league": "NHL",
    "mid": 0.525,
-   "payout": null,
+   "payout": 0.0,
    "placed": "2026-12-14T18:03:51.665225+00:00",
-   "pnl": null,
+   "pnl": -2.74,
    "price": 0.53,
    "qty": 5,
    "series": "KXNHLGAME",
-   "settled": null,
+   "settled": "2026-12-15T03:05:19.756443+00:00",
    "side": "yes",
    "spread": 0.01,
    "start": "2026-12-15T00:00:00+00:00",
-   "status": "open",
+   "status": "lost",
    "team": "Florida",
    "ticker": "KXNHLGAME-26DEC14FLAPHI-FLA",
    "volume": 42998
@@ -106935,17 +106935,17 @@
    "last_seen": 0.715,
    "league": "NBA",
    "mid": 0.725,
-   "payout": null,
+   "payout": 4.0,
    "placed": "2026-12-14T18:30:55.430806+00:00",
-   "pnl": null,
+   "pnl": 1.02,
    "price": 0.73,
    "qty": 4,
    "series": "KXNBAGAME",
-   "settled": null,
+   "settled": "2026-12-15T03:05:19.756443+00:00",
    "side": "yes",
    "spread": 0.01,
    "start": "2026-12-15T00:30:00+00:00",
-   "status": "open",
+   "status": "won",
    "team": "Boston",
    "ticker": "KXNBAGAME-26DEC14WASBOS-BOS",
    "volume": 81134
@@ -107401,7 +107401,7 @@
    "volume": 379
   },
   {
-   "close": null,
+   "close": 0.265,
    "cost": 2.9,
    "event": "KXNBAGAME-26DEC14NOPLAL",
    "fair": 0.2811,
@@ -107426,7 +107426,7 @@
    "volume": 59220
   },
   {
-   "close": null,
+   "close": 0.515,
    "cost": 2.6,
    "event": "KXNCAAMBGAME-26DEC14ASUORST",
    "fair": 0.4954,
@@ -107451,7 +107451,7 @@
    "volume": 40496
   },
   {
-   "close": null,
+   "close": 0.975,
    "cost": 2.94,
    "event": "KXNCAAMBGAME-26DEC14UNCOSTAN",
    "fair": 0.974,
@@ -107476,7 +107476,7 @@
    "volume": 4140
   },
   {
-   "close": null,
+   "close": 0.655,
    "cost": 2.64,
    "event": "KXNHLGAME-26DEC14VANSJ",
    "fair": 0.6677,
@@ -107576,7 +107576,7 @@
    "volume": 285
   },
   {
-   "close": null,
+   "close": 0.5,
    "cost": 2.75,
    "event": "KXT20MATCH-26DEC142100MLBWLVWSTFAL",
    "fair": null,
@@ -107626,7 +107626,7 @@
    "volume": 486
   }
  ],
- "cash": 1204.03,
+ "cash": 1208.03,
  "refills": [
   {
    "added": 635.09,
@@ -112271,8 +112271,8 @@
    "won": 11
   },
   "KXNBAGAME": {
-   "avg_clv": -0.0029,
-   "avg_price": 0.516,
+   "avg_clv": -0.0031,
+   "avg_price": 0.518,
    "buckets": {
     "10-20c": [
      11,
@@ -112299,8 +112299,8 @@
      10
     ],
     "70-80c": [
-     28,
-     17
+     30,
+     18
     ],
     "80-90c": [
      14,
@@ -112311,13 +112311,13 @@
      3
     ]
    },
-   "clv_n": 198,
-   "n": 198,
-   "pnl": 11.23,
-   "roi": 0.03,
-   "staked": 369.77,
+   "clv_n": 200,
+   "n": 200,
+   "pnl": 9.9,
+   "roi": 0.026,
+   "staked": 375.1,
    "win_rate": 0.505,
-   "won": 100
+   "won": 101
   },
   "KXNCAAFGAME": {
    "avg_clv": -0.0056,
@@ -112520,7 +112520,7 @@
    "won": 36
   },
   "KXNHLGAME": {
-   "avg_clv": -0.0047,
+   "avg_clv": -0.0046,
    "avg_price": 0.505,
    "buckets": {
     "20-30c": [
@@ -112536,7 +112536,7 @@
      27
     ],
     "50-60c": [
-     79,
+     80,
      53
     ],
     "60-70c": [
@@ -112548,12 +112548,12 @@
      4
     ]
    },
-   "clv_n": 222,
-   "n": 222,
-   "pnl": 18.25,
-   "roi": 0.045,
-   "staked": 405.75,
-   "win_rate": 0.55,
+   "clv_n": 223,
+   "n": 223,
+   "pnl": 15.51,
+   "roi": 0.038,
+   "staked": 408.49,
+   "win_rate": 0.547,
    "won": 122
   },
   "KXSAUDIPLGAME": {
@@ -112925,5 +112925,5 @@
    "won": 12
   }
  },
- "updated": "2026-12-15T02:38:21.628785+00:00"
+ "updated": "2026-12-15T03:05:19.756443+00:00"
 }
