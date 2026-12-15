@@ -15076,23 +15076,6 @@
  "cash": 900.28,
  "log": [
   {
-   "cash": 924.95,
-   "equity": 974.73,
-   "events": [
-    "cancelled KXNBAGAME-26NOV21NOPSAS-NOP no (not filled before start)",
-    "cancelled KXNCAAMBGAME-26NOV21PRETNTC-TNTC yes (not filled before start)",
-    "cancelled KXNCAAFGAME-26NOV21PITTLOU-LOU yes (not filled before start)",
-    "won KXNCAAFGAME-26NOV21GASOTROY-GASO yes pnl 1.44",
-    "new no-longshot KXNCAAFGAME-26NOV21SDSUBSU-SDSU no x21 @ 0.91",
-    "new fav-maker KXNCAAMBGAME-26NOV22PORTCBU-PORT yes x22 @ 0.8",
-    "demo placed KXNCAAFGAME-26NOV21SDSUBSU-SDSU no x21 @ 91c",
-    "demo placed KXNCAAMBGAME-26NOV22PORTCBU-PORT yes x15 @ 80c"
-   ],
-   "markets": 730,
-   "matched": 61,
-   "t": "2026-11-22T01:45:22.654475+00:00"
-  },
-  {
    "cash": 929.95,
    "equity": 975.88,
    "events": [
@@ -20664,6 +20647,14 @@
    "markets": 515,
    "matched": 46,
    "t": "2026-12-15T17:02:26.817402+00:00"
+  },
+  {
+   "cash": 900.28,
+   "equity": 927.25,
+   "events": [],
+   "markets": 515,
+   "matched": 46,
+   "t": "2026-12-15T17:29:35.022505+00:00"
   }
  ],
  "peak": 1020.2900000000001
