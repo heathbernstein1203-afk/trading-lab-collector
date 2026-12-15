@@ -107535,17 +107535,17 @@
    "last_seen": 0.405,
    "league": "",
    "mid": 0.285,
-   "payout": null,
+   "payout": 10.0,
    "placed": "2026-12-14T22:34:50.948259+00:00",
-   "pnl": null,
+   "pnl": 6.95,
    "price": 0.29,
    "qty": 10,
    "series": "KXT20MATCH",
-   "settled": null,
+   "settled": "2026-12-15T07:08:28.836797+00:00",
    "side": "yes",
    "spread": 0.01,
    "start": "2026-12-15T04:30:00+00:00",
-   "status": "open",
+   "status": "won",
    "team": "Maldives",
    "ticker": "KXT20MATCH-26DEC142230MDVBHU-MDV",
    "volume": 622
@@ -107560,17 +107560,17 @@
    "last_seen": 0.645,
    "league": "",
    "mid": 0.515,
-   "payout": null,
+   "payout": 5.0,
    "placed": "2026-12-15T01:44:22.959769+00:00",
-   "pnl": null,
+   "pnl": 2.26,
    "price": 0.53,
    "qty": 5,
    "series": "KXT20MATCH",
-   "settled": null,
+   "settled": "2026-12-15T07:08:28.836797+00:00",
    "side": "yes",
    "spread": 0.03,
    "start": "2026-12-15T04:30:00+00:00",
-   "status": "open",
+   "status": "won",
    "team": "Thirupattur District",
    "ticker": "KXT20MATCH-26DEC142230THIRUPARIYAL-THIRUP",
    "volume": 285
@@ -107607,7 +107607,7 @@
    "fair": null,
    "fee": 0.19,
    "id": "202612150238-KXT20MATCH-26DEC150230BAHBHU-BHU-yes",
-   "last_seen": 0.07,
+   "last_seen": 0.105,
    "league": "",
    "mid": 0.11,
    "payout": null,
@@ -107657,7 +107657,7 @@
    "fair": null,
    "fee": 0.12,
    "id": "202612150359-KXT20MATCH-26DEC150230KARTNV-KAR-yes",
-   "last_seen": 0.365,
+   "last_seen": 0.35,
    "league": "",
    "mid": 0.38,
    "payout": null,
@@ -107676,7 +107676,7 @@
    "volume": 205
   }
  ],
- "cash": 1255.23,
+ "cash": 1270.23,
  "refills": [
   {
    "added": 635.09,
@@ -112703,16 +112703,16 @@
    "won": 16
   },
   "KXT20MATCH": {
-   "avg_clv": -0.0194,
-   "avg_price": 0.543,
+   "avg_clv": -0.0181,
+   "avg_price": 0.542,
    "buckets": {
     "10-20c": [
      11,
      1
     ],
     "20-30c": [
-     17,
-     5
+     18,
+     6
     ],
     "30-40c": [
      25,
@@ -112723,8 +112723,8 @@
      26
     ],
     "50-60c": [
-     43,
-     25
+     44,
+     26
     ],
     "60-70c": [
      27,
@@ -112743,13 +112743,13 @@
      12
     ]
    },
-   "clv_n": 207,
-   "n": 209,
-   "pnl": -33.79,
-   "roi": -0.086,
-   "staked": 393.79,
-   "win_rate": 0.531,
-   "won": 111
+   "clv_n": 209,
+   "n": 211,
+   "pnl": -24.58,
+   "roi": -0.062,
+   "staked": 399.58,
+   "win_rate": 0.536,
+   "won": 113
   },
   "KXUCLGAME": {
    "avg_clv": -0.005,
@@ -112977,5 +112977,5 @@
    "won": 12
   }
  },
- "updated": "2026-12-15T06:41:31.282553+00:00"
+ "updated": "2026-12-15T07:08:28.836797+00:00"
 }
