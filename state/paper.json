@@ -15052,24 +15052,6 @@
  "cash": 900.28,
  "log": [
   {
-   "cash": 874.73,
-   "equity": 1013.54,
-   "events": [
-    "cancelled KXNCAAFGAME-26NOV20UNMWYO-UNM yes (not filled before start)",
-    "cancelled KXNCAAMBGAME-26NOV20MURRWIS-WIS no (not filled before start)",
-    "lost KXNCAAMBGAME-26NOV20BELLEKY-EKY yes pnl -6.75",
-    "new fav-maker KXNCAAFGAME-26NOV21UTAHTCU-UTAH yes x21 @ 0.71",
-    "new fav-maker KXNCAAFGAME-26NOV21INDWASH-IND yes x13 @ 0.73",
-    "new fav-maker KXNHLGAME-26NOV21MINVAN-MIN yes x2 @ 0.73",
-    "demo FAILED KXNCAAFGAME-26NOV21UTAHTCU-UTAH yes x21 @ 71c - geo-blocked, will retry",
-    "demo FAILED KXNCAAFGAME-26NOV21INDWASH-IND yes x13 @ 73c - geo-blocked, will retry",
-    "demo FAILED KXNHLGAME-26NOV21MINVAN-MIN yes x2 @ 73c - geo-blocked, will retry"
-   ],
-   "markets": 1103,
-   "matched": 118,
-   "t": "2026-11-21T02:48:19.782996+00:00"
-  },
-  {
    "cash": 891.73,
    "equity": 978.86,
    "events": [
@@ -20721,6 +20703,14 @@
    "markets": 473,
    "matched": 27,
    "t": "2026-12-15T07:08:28.836797+00:00"
+  },
+  {
+   "cash": 900.28,
+   "equity": 927.25,
+   "events": [],
+   "markets": 473,
+   "matched": 27,
+   "t": "2026-12-15T07:35:21.982564+00:00"
   }
  ],
  "peak": 1020.2900000000001
