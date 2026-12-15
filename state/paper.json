@@ -15100,17 +15100,6 @@
  "cash": 873.12,
  "log": [
   {
-   "cash": 894.91,
-   "equity": 983.95,
-   "events": [
-    "cancelled KXLIGUE1GAME-26NOV22PARANG-ANG no (not filled before start)",
-    "new no-longshot KXNCAAMBGAME-26NOV22NJITBC-NJIT no x20 @ 0.96"
-   ],
-   "markets": 599,
-   "matched": 57,
-   "t": "2026-11-22T14:21:55.992683+00:00"
-  },
-  {
    "cash": 863.81,
    "equity": 983.95,
    "events": [
@@ -20656,6 +20645,14 @@
    "markets": 561,
    "matched": 48,
    "t": "2026-12-15T22:27:48.473451+00:00"
+  },
+  {
+   "cash": 873.12,
+   "equity": 927.25,
+   "events": [],
+   "markets": 557,
+   "matched": 47,
+   "t": "2026-12-15T22:54:50.642593+00:00"
   }
  ],
  "peak": 1020.2900000000001
