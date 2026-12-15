@@ -107701,7 +107701,7 @@
    "volume": 20850
   },
   {
-   "close": null,
+   "close": 0.58,
    "cost": 2.44,
    "event": "KXNCAAWBGAME-26DEC15CANWRST",
    "fair": null,
@@ -107726,7 +107726,7 @@
    "volume": 2387
   },
   {
-   "close": null,
+   "close": 0.22,
    "cost": 2.86,
    "event": "KXVALORANTGAME-26DEC151000BNEF",
    "fair": null,
@@ -107751,7 +107751,7 @@
    "volume": 251
   },
   {
-   "close": null,
+   "close": 0.075,
    "cost": 2.97,
    "event": "KXVALORANTGAME-26DEC151000PKYBBL",
    "fair": null,
@@ -107857,7 +107857,7 @@
    "fair": null,
    "fee": 0.09,
    "id": "202612151353-KXLIIGAGAME-26DEC151130KALKOO-KAL-yes",
-   "last_seen": 0.555,
+   "last_seen": 0.56,
    "league": "",
    "mid": 0.56,
    "payout": null,
@@ -107874,9 +107874,59 @@
    "team": "KalPa Kuopio",
    "ticker": "KXLIIGAGAME-26DEC151130KALKOO-KAL",
    "volume": 161
+  },
+  {
+   "close": null,
+   "cost": 2.92,
+   "event": "KXNCAAMBGAME-26DEC15SIEMONM",
+   "fair": 0.7292,
+   "fee": 0.06,
+   "id": "202612151608-KXNCAAMBGAME-26DEC15SIEMONM-SIE-yes",
+   "last_seen": 0.725,
+   "league": "NCAAMB",
+   "mid": 0.725,
+   "payout": null,
+   "placed": "2026-12-15T16:08:13.349778+00:00",
+   "pnl": null,
+   "price": 0.73,
+   "qty": 4,
+   "series": "KXNCAAMBGAME",
+   "settled": null,
+   "side": "yes",
+   "spread": 0.01,
+   "start": "2026-12-15T22:00:00+00:00",
+   "status": "open",
+   "team": "Siena",
+   "ticker": "KXNCAAMBGAME-26DEC15SIEMONM-SIE",
+   "volume": 55862
+  },
+  {
+   "close": null,
+   "cost": 3.0,
+   "event": "KXNCAAMBGAME-26DEC15UNAMORE",
+   "fair": 0.4861,
+   "fee": 0.11,
+   "id": "202612151608-KXNCAAMBGAME-26DEC15UNAMORE-UNA-yes",
+   "last_seen": 0.495,
+   "league": "NCAAMB",
+   "mid": 0.495,
+   "payout": null,
+   "placed": "2026-12-15T16:08:13.349778+00:00",
+   "pnl": null,
+   "price": 0.5,
+   "qty": 6,
+   "series": "KXNCAAMBGAME",
+   "settled": null,
+   "side": "yes",
+   "spread": 0.01,
+   "start": "2026-12-15T22:00:00+00:00",
+   "status": "open",
+   "team": "North Alabama",
+   "ticker": "KXNCAAMBGAME-26DEC15UNAMORE-UNA",
+   "volume": 4749
   }
  ],
- "cash": 1249.96,
+ "cash": 1243.87,
  "refills": [
   {
    "added": 635.09,
@@ -109343,6 +109393,8 @@
   "KXNCAAMBGAME-26DEC14TOWSHOW",
   "KXNCAAMBGAME-26DEC14UNCOSTAN",
   "KXNCAAMBGAME-26DEC14WINWYO",
+  "KXNCAAMBGAME-26DEC15SIEMONM",
+  "KXNCAAMBGAME-26DEC15UNAMORE",
   "KXNCAAMBGAME-26NOV13ALCNTARL",
   "KXNCAAMBGAME-26NOV13AMCCFSU",
   "KXNCAAMBGAME-26NOV13APPCHAR",
@@ -113185,5 +113237,5 @@
    "won": 12
   }
  },
- "updated": "2026-12-15T15:41:13.750684+00:00"
+ "updated": "2026-12-15T16:08:13.349778+00:00"
 }
