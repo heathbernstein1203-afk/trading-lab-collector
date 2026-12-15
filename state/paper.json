@@ -14641,7 +14641,7 @@
    "ticker": "KXNCAAMBGAME-26DEC14WINWYO-WIN"
   },
   {
-   "close": null,
+   "close": 0.715,
    "cost": 22.4,
    "event": "KXNBAGAME-26DEC14WASBOS",
    "fair": 0.8196,
@@ -14883,14 +14883,6 @@
  ],
  "cash": 801.28,
  "log": [
-  {
-   "cash": 945.26,
-   "equity": 1020.29,
-   "events": [],
-   "markets": 979,
-   "matched": 111,
-   "t": "2026-11-20T10:57:02.072703+00:00"
-  },
   {
    "cash": 943.84,
    "equity": 1020.29,
@@ -20565,6 +20557,14 @@
    "markets": 447,
    "matched": 28,
    "t": "2026-12-15T00:23:14.090841+00:00"
+  },
+  {
+   "cash": 801.28,
+   "equity": 916.05,
+   "events": [],
+   "markets": 463,
+   "matched": 26,
+   "t": "2026-12-15T00:50:20.562797+00:00"
   }
  ],
  "peak": 1020.2900000000001
