@@ -107732,7 +107732,7 @@
    "fair": null,
    "fee": 0.16,
    "id": "202612151017-KXVALORANTGAME-26DEC151000BNEF-BN-yes",
-   "last_seen": 0.21,
+   "last_seen": 0.215,
    "league": "",
    "mid": 0.21,
    "payout": null,
@@ -107774,9 +107774,34 @@
    "team": "PEAKY",
    "ticker": "KXVALORANTGAME-26DEC151000PKYBBL-PKY",
    "volume": 359
+  },
+  {
+   "close": null,
+   "cost": 2.96,
+   "event": "KXLIIGAGAME-26DEC151130HPKTAM",
+   "fair": null,
+   "fee": 0.14,
+   "id": "202612151044-KXLIIGAGAME-26DEC151130HPKTAM-HPK-yes",
+   "last_seen": 0.36,
+   "league": "",
+   "mid": 0.36,
+   "payout": null,
+   "placed": "2026-12-15T10:44:07.661827+00:00",
+   "pnl": null,
+   "price": 0.37,
+   "qty": 8,
+   "series": "KXLIIGAGAME",
+   "settled": null,
+   "side": "yes",
+   "spread": 0.02,
+   "start": "2026-12-15T16:30:00+00:00",
+   "status": "open",
+   "team": "HPK Hameenlinna",
+   "ticker": "KXLIIGAGAME-26DEC151130HPKTAM-HPK",
+   "volume": 563
   }
  ],
- "cash": 1260.05,
+ "cash": 1256.95,
  "refills": [
   {
    "added": 635.09,
@@ -108111,6 +108136,7 @@
   "KXLIIGAGAME-26DEC121000JOKKAL",
   "KXLIIGAGAME-26DEC121000LUKKIE",
   "KXLIIGAGAME-26DEC121000TAPPOR",
+  "KXLIIGAGAME-26DEC151130HPKTAM",
   "KXLIIGAGAME-26NOV131130JOKTPS",
   "KXLIIGAGAME-26NOV131130JYPKOO",
   "KXLIIGAGAME-26NOV131130MIKHPK",
@@ -113081,5 +113107,5 @@
    "won": 12
   }
  },
- "updated": "2026-12-15T10:17:11.329807+00:00"
+ "updated": "2026-12-15T10:44:07.661827+00:00"
 }
