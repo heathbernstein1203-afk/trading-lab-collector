@@ -15047,26 +15047,34 @@
    "strategy": "fav-maker",
    "team": "East Tennessee St.",
    "ticker": "KXNCAAMBGAME-26DEC15NKUETSU-ETSU"
+  },
+  {
+   "close": null,
+   "cost": 0.0,
+   "event": "KXNCAAMBGAME-26DEC15UTRGVDAY",
+   "fair": 0.8889,
+   "fee": 0.0,
+   "id": "202612151514-KXNCAAMBGAME-26DEC15UTRGVDAY-DAY-yes",
+   "last_seen": 0.88,
+   "league": "NCAAMB",
+   "limit": 0.88,
+   "payout": null,
+   "placed": "2026-12-15T15:14:10.112289+00:00",
+   "pnl": null,
+   "price": null,
+   "qty": 19,
+   "reason": "Favorite, limit 0.88 (bid 0.88, ask 0.89), sportsbook 0.889",
+   "settled": null,
+   "side": "yes",
+   "start": "2026-12-16T00:00:00+00:00",
+   "status": "pending",
+   "strategy": "fav-maker",
+   "team": "Dayton",
+   "ticker": "KXNCAAMBGAME-26DEC15UTRGVDAY-DAY"
   }
  ],
  "cash": 900.28,
  "log": [
-  {
-   "cash": 867.95,
-   "equity": 971.67,
-   "events": [
-    "cancelled KXLALIGAGAME-26NOV21RMARCC-RCC no (not filled before start)",
-    "cancelled KXNCAAFGAME-26NOV21WAKEGT-GT no (not filled before start)",
-    "cancelled KXNCAAFGAME-26NOV21COLOCIN-COLO no (not filled before start)",
-    "new no-longshot KXNFLGAME-26NOV22MIABUF-MIA no x21 @ 0.91",
-    "new no-longshot KXNBAGAME-26NOV21NOPSAS-NOP no x21 @ 0.91",
-    "new no-longshot KXNFLGAME-26NOV22ARIKC-ARI no x21 @ 0.91",
-    "new fav-maker KXNFLGAME-26NOV22JACNYG-JAC yes x3 @ 0.7"
-   ],
-   "markets": 922,
-   "matched": 92,
-   "t": "2026-11-21T20:13:52.326231+00:00"
-  },
   {
    "cash": 874.95,
    "equity": 972.72,
@@ -20676,6 +20684,17 @@
    "markets": 476,
    "matched": 30,
    "t": "2026-12-15T14:47:06.323716+00:00"
+  },
+  {
+   "cash": 900.28,
+   "equity": 927.25,
+   "events": [
+    "new fav-maker KXNCAAMBGAME-26DEC15UTRGVDAY-DAY yes x19 @ 0.88",
+    "demo placed KXNCAAMBGAME-26DEC15UTRGVDAY-DAY yes x19 @ 88c"
+   ],
+   "markets": 476,
+   "matched": 30,
+   "t": "2026-12-15T15:14:10.112289+00:00"
   }
  ],
  "peak": 1020.2900000000001
