@@ -107682,7 +107682,7 @@
    "fair": null,
    "fee": 0.06,
    "id": "202612150856-KXSAUDIPLGAME-26DEC15HAZQAD-QAD-yes",
-   "last_seen": 0.695,
+   "last_seen": 0.685,
    "league": "",
    "mid": 0.725,
    "payout": null,
@@ -107707,7 +107707,7 @@
    "fair": null,
    "fee": 0.07,
    "id": "202612151017-KXNCAAWBGAME-26DEC15CANWRST-WRST-yes",
-   "last_seen": 0.62,
+   "last_seen": 0.625,
    "league": "",
    "mid": 0.6,
    "payout": null,
@@ -107732,7 +107732,7 @@
    "fair": null,
    "fee": 0.16,
    "id": "202612151017-KXVALORANTGAME-26DEC151000BNEF-BN-yes",
-   "last_seen": 0.21,
+   "last_seen": 0.22,
    "league": "",
    "mid": 0.21,
    "payout": null,
@@ -107782,7 +107782,7 @@
    "fair": null,
    "fee": 0.14,
    "id": "202612151044-KXLIIGAGAME-26DEC151130HPKTAM-HPK-yes",
-   "last_seen": 0.36,
+   "last_seen": 0.365,
    "league": "",
    "mid": 0.36,
    "payout": null,
@@ -107832,7 +107832,7 @@
    "fair": null,
    "fee": 0.03,
    "id": "202612151326-KXT20MATCH-26DEC150800MALGAMBI-GAMBI-yes",
-   "last_seen": 0.86,
+   "last_seen": 0.705,
    "league": "",
    "mid": 0.86,
    "payout": null,
@@ -107849,9 +107849,34 @@
    "team": "Gambia",
    "ticker": "KXT20MATCH-26DEC150800MALGAMBI-GAMBI",
    "volume": 856
+  },
+  {
+   "close": null,
+   "cost": 2.85,
+   "event": "KXLIIGAGAME-26DEC151130KALKOO",
+   "fair": null,
+   "fee": 0.09,
+   "id": "202612151353-KXLIIGAGAME-26DEC151130KALKOO-KAL-yes",
+   "last_seen": 0.56,
+   "league": "",
+   "mid": 0.56,
+   "payout": null,
+   "placed": "2026-12-15T13:53:11.557100+00:00",
+   "pnl": null,
+   "price": 0.57,
+   "qty": 5,
+   "series": "KXLIIGAGAME",
+   "settled": null,
+   "side": "yes",
+   "spread": 0.02,
+   "start": "2026-12-15T16:30:00+00:00",
+   "status": "open",
+   "team": "KalPa Kuopio",
+   "ticker": "KXLIIGAGAME-26DEC151130KALKOO-KAL",
+   "volume": 161
   }
  ],
- "cash": 1252.9,
+ "cash": 1249.96,
  "refills": [
   {
    "added": 635.09,
@@ -108187,6 +108212,7 @@
   "KXLIIGAGAME-26DEC121000LUKKIE",
   "KXLIIGAGAME-26DEC121000TAPPOR",
   "KXLIIGAGAME-26DEC151130HPKTAM",
+  "KXLIIGAGAME-26DEC151130KALKOO",
   "KXLIIGAGAME-26NOV131130JOKTPS",
   "KXLIIGAGAME-26NOV131130JYPKOO",
   "KXLIIGAGAME-26NOV131130MIKHPK",
@@ -113159,5 +113185,5 @@
    "won": 12
   }
  },
- "updated": "2026-12-15T13:26:05.798981+00:00"
+ "updated": "2026-12-15T13:53:11.557100+00:00"
 }
