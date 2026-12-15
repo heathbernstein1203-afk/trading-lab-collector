@@ -15055,16 +15055,6 @@
    "cash": 867.95,
    "equity": 971.67,
    "events": [
-    "filled KXNCAAMBGAME-26NOV21WEBBVMI-VMI yes at 0.77"
-   ],
-   "markets": 972,
-   "matched": 115,
-   "t": "2026-11-21T18:11:46.639697+00:00"
-  },
-  {
-   "cash": 867.95,
-   "equity": 971.67,
-   "events": [
     "cancelled KXNCAAFGAME-26NOV21CHSSUU-CHS no (not filled before start)",
     "new no-longshot KXNCAAFGAME-26NOV21COLOCIN-COLO no x22 @ 0.9"
    ],
@@ -20681,6 +20671,14 @@
    "markets": 469,
    "matched": 31,
    "t": "2026-12-15T13:53:11.557100+00:00"
+  },
+  {
+   "cash": 900.28,
+   "equity": 927.25,
+   "events": [],
+   "markets": 473,
+   "matched": 30,
+   "t": "2026-12-15T14:20:10.282406+00:00"
   }
  ],
  "peak": 1020.2900000000001
