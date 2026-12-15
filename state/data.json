@@ -108001,7 +108001,7 @@
    "volume": 978
   },
   {
-   "close": null,
+   "close": 0.425,
    "cost": 2.94,
    "event": "KXNCAAWBGAME-26DEC15CINXAV",
    "fair": null,
@@ -108026,7 +108026,7 @@
    "volume": 627
   },
   {
-   "close": null,
+   "close": 0.885,
    "cost": 2.58,
    "event": "KXNCAAWBGAME-26DEC15FAUUCF",
    "fair": null,
@@ -108051,7 +108051,7 @@
    "volume": 1775
   },
   {
-   "close": null,
+   "close": 0.14,
    "cost": 2.94,
    "event": "KXNCAAWBGAME-26DEC15UMESLAS",
    "fair": null,
@@ -108076,7 +108076,7 @@
    "volume": 238
   },
   {
-   "close": null,
+   "close": 0.865,
    "cost": 2.61,
    "event": "KXNCAAWBGAME-26DEC15UNCONEOM",
    "fair": null,
@@ -108107,7 +108107,7 @@
    "fair": 0.7719,
    "fee": 0.04,
    "id": "202612151823-KXNCAAMBGAME-26DEC15DELDUQ-DUQ-yes",
-   "last_seen": 0.775,
+   "last_seen": 0.765,
    "league": "NCAAMB",
    "mid": 0.775,
    "payout": null,
@@ -108407,7 +108407,7 @@
    "fair": null,
    "fee": 0.19,
    "id": "202612151823-KXNCAAWBGAME-26DEC15UICNIU-NIU-yes",
-   "last_seen": 0.115,
+   "last_seen": 0.12,
    "league": "",
    "mid": 0.115,
    "payout": null,
@@ -108432,7 +108432,7 @@
    "fair": null,
    "fee": 0.07,
    "id": "202612151823-KXNCAAWBGAME-26DEC15USTBGSU-UST-yes",
-   "last_seen": 0.665,
+   "last_seen": 0.67,
    "league": "",
    "mid": 0.66,
    "payout": null,
@@ -108482,7 +108482,7 @@
    "fair": 0.5883,
    "fee": 0.09,
    "id": "202612151823-KXNHLGAME-26DEC15CGYBUF-BUF-yes",
-   "last_seen": 0.555,
+   "last_seen": 0.565,
    "league": "NHL",
    "mid": 0.585,
    "payout": null,
@@ -108632,7 +108632,7 @@
    "fair": 0.4954,
    "fee": 0.11,
    "id": "202612151850-KXNHLGAME-26DEC15LADET-LA-yes",
-   "last_seen": 0.485,
+   "last_seen": 0.495,
    "league": "NHL",
    "mid": 0.485,
    "payout": null,
@@ -108657,7 +108657,7 @@
    "fair": 0.3399,
    "fee": 0.14,
    "id": "202612151917-KXNBAGAME-26DEC15SASCLE-CLE-yes",
-   "last_seen": 0.325,
+   "last_seen": 0.375,
    "league": "NBA",
    "mid": 0.325,
    "payout": null,
@@ -108882,7 +108882,7 @@
    "fair": 0.3323,
    "fee": 0.14,
    "id": "202612151917-KXNHLGAME-26DEC15SEANSH-SEA-yes",
-   "last_seen": 0.325,
+   "last_seen": 0.335,
    "league": "NHL",
    "mid": 0.325,
    "payout": null,
@@ -108907,7 +108907,7 @@
    "fair": 0.3607,
    "fee": 0.12,
    "id": "202612151917-KXNHLGAME-26DEC15TORMIN-TOR-yes",
-   "last_seen": 0.375,
+   "last_seen": 0.405,
    "league": "NHL",
    "mid": 0.385,
    "payout": null,
@@ -109207,7 +109207,7 @@
    "fair": 0.0895,
    "fee": 0.19,
    "id": "202612152106-KXNCAAMBGAME-26DEC15PEAYSEA-PEAY-yes",
-   "last_seen": 0.105,
+   "last_seen": 0.095,
    "league": "NCAAMB",
    "mid": 0.105,
    "payout": null,
@@ -109251,7 +109251,7 @@
    "volume": 94510
   },
   {
-   "close": null,
+   "close": 0.705,
    "cost": 2.6,
    "event": "KXT20MATCH-26DEC151730MELPIRAMLBUTD",
    "fair": null,
@@ -109276,7 +109276,7 @@
    "volume": 104
   },
   {
-   "close": null,
+   "close": 0.55,
    "cost": 2.75,
    "event": "KXAHLGAME-26DEC151835CHAWIL",
    "fair": null,
@@ -109332,7 +109332,7 @@
    "fair": null,
    "fee": 0.18,
    "id": "202612152254-KXT20MATCH-26DEC152230MDVBAH-MDV-yes",
-   "last_seen": 0.13,
+   "last_seen": 0.14,
    "league": "",
    "mid": 0.135,
    "payout": null,
@@ -109349,9 +109349,34 @@
    "team": "Maldives",
    "ticker": "KXT20MATCH-26DEC152230MDVBAH-MDV",
    "volume": 5232
+  },
+  {
+   "close": null,
+   "cost": 2.9,
+   "event": "KXAHLGAME-26DEC152100HAMHABB",
+   "fair": null,
+   "fee": 0.09,
+   "id": "202612152348-KXAHLGAME-26DEC152100HAMHABB-ABB-yes",
+   "last_seen": 0.565,
+   "league": "",
+   "mid": 0.565,
+   "payout": null,
+   "placed": "2026-12-15T23:48:40.518833+00:00",
+   "pnl": null,
+   "price": 0.58,
+   "qty": 5,
+   "series": "KXAHLGAME",
+   "settled": null,
+   "side": "yes",
+   "spread": 0.03,
+   "start": "2026-12-16T02:00:00+00:00",
+   "status": "open",
+   "team": "Abbotsford Canucks",
+   "ticker": "KXAHLGAME-26DEC152100HAMHABB-ABB",
+   "volume": 258
   }
  ],
- "cash": 1091.28,
+ "cash": 1088.29,
  "refills": [
   {
    "added": 635.09,
@@ -109407,6 +109432,7 @@
   "KXAHLGAME-26DEC122100SANONT",
   "KXAHLGAME-26DEC131705LEHWIL",
   "KXAHLGAME-26DEC151835CHAWIL",
+  "KXAHLGAME-26DEC152100HAMHABB",
   "KXAHLGAME-26DEC152105SANCOL",
   "KXAHLGAME-26NOV131900TORSYR",
   "KXAHLGAME-26NOV131900WILHER",
@@ -114719,5 +114745,5 @@
    "won": 12
   }
  },
- "updated": "2026-12-15T23:21:44.672490+00:00"
+ "updated": "2026-12-15T23:48:40.518833+00:00"
 }
