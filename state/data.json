@@ -107932,7 +107932,7 @@
    "fair": 0.3607,
    "fee": 0.14,
    "id": "202612151635-KXNCAAFGAME-26DEC15KENNTLSA-KENN-yes",
-   "last_seen": 0.365,
+   "last_seen": 0.375,
    "league": "CFB",
    "mid": 0.365,
    "payout": null,
@@ -108057,7 +108057,7 @@
    "fair": null,
    "fee": 0.18,
    "id": "202612151756-KXNCAAWBGAME-26DEC15UMESLAS-UMES-yes",
-   "last_seen": 0.135,
+   "last_seen": 0.14,
    "league": "",
    "mid": 0.135,
    "payout": null,
@@ -108207,7 +108207,7 @@
    "fair": 0.5389,
    "fee": 0.09,
    "id": "202612151823-KXNCAAMBGAME-26DEC15NCSTUNC-NCST-yes",
-   "last_seen": 0.54,
+   "last_seen": 0.545,
    "league": "NCAAMB",
    "mid": 0.535,
    "payout": null,
@@ -109199,9 +109199,34 @@
    "team": "Washington",
    "ticker": "KXNHLGAME-26DEC15WSHDAL-WSH",
    "volume": 4766
+  },
+  {
+   "close": null,
+   "cost": 2.97,
+   "event": "KXNCAAMBGAME-26DEC15PEAYSEA",
+   "fair": 0.0895,
+   "fee": 0.19,
+   "id": "202612152106-KXNCAAMBGAME-26DEC15PEAYSEA-PEAY-yes",
+   "last_seen": 0.105,
+   "league": "NCAAMB",
+   "mid": 0.105,
+   "payout": null,
+   "placed": "2026-12-15T21:06:11.534207+00:00",
+   "pnl": null,
+   "price": 0.11,
+   "qty": 27,
+   "series": "KXNCAAMBGAME",
+   "settled": null,
+   "side": "yes",
+   "spread": 0.01,
+   "start": "2026-12-16T03:00:00+00:00",
+   "status": "open",
+   "team": "Austin Peay",
+   "ticker": "KXNCAAMBGAME-26DEC15PEAYSEA-PEAY",
+   "volume": 5519
   }
  ],
- "cash": 1109.07,
+ "cash": 1105.91,
  "refills": [
   {
    "added": 635.09,
@@ -110686,6 +110711,7 @@
   "KXNCAAMBGAME-26DEC15NCSTUNC",
   "KXNCAAMBGAME-26DEC15NKUETSU",
   "KXNCAAMBGAME-26DEC15PACNMSU",
+  "KXNCAAMBGAME-26DEC15PEAYSEA",
   "KXNCAAMBGAME-26DEC15SHSUNEOM",
   "KXNCAAMBGAME-26DEC15SIEMONM",
   "KXNCAAMBGAME-26DEC15STONOSU",
@@ -114563,5 +114589,5 @@
    "won": 12
   }
  },
- "updated": "2026-12-15T20:39:00.978781+00:00"
+ "updated": "2026-12-15T21:06:11.534207+00:00"
 }
