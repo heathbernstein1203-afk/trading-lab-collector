@@ -15052,17 +15052,6 @@
  "cash": 900.28,
  "log": [
   {
-   "cash": 891.73,
-   "equity": 967.38,
-   "events": [
-    "lost KXNCAAFGAME-26NOV20CLEMDUKE-DUKE yes pnl -11.48",
-    "new fav-maker KXNBAGAME-26NOV21MILPHI-PHI yes x7 @ 0.85"
-   ],
-   "markets": 1049,
-   "matched": 126,
-   "t": "2026-11-21T04:52:51.642251+00:00"
-  },
-  {
    "cash": 918.78,
    "equity": 971.67,
    "events": [
@@ -20701,6 +20690,14 @@
    "markets": 473,
    "matched": 27,
    "t": "2026-12-15T08:02:14.247534+00:00"
+  },
+  {
+   "cash": 900.28,
+   "equity": 927.25,
+   "events": [],
+   "markets": 473,
+   "matched": 27,
+   "t": "2026-12-15T08:29:13.202174+00:00"
   }
  ],
  "peak": 1020.2900000000001
