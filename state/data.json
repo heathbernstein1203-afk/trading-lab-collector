@@ -107126,7 +107126,7 @@
    "volume": 2301220
   },
   {
-   "close": null,
+   "close": 0.485,
    "cost": 2.58,
    "event": "KXNBAGAME-26DEC14NYKHOU",
    "fair": 0.4187,
@@ -107151,7 +107151,7 @@
    "volume": 147108
   },
   {
-   "close": null,
+   "close": 0.975,
    "cost": 2.94,
    "event": "KXNCAAMBGAME-26DEC14WINWYO",
    "fair": 0.9699,
@@ -107207,7 +107207,7 @@
    "fair": 0.6218,
    "fee": 0.07,
    "id": "202612142019-KXNBAGAME-26DEC14MINUTA-MIN-yes",
-   "last_seen": 0.675,
+   "last_seen": 0.655,
    "league": "NBA",
    "mid": 0.615,
    "payout": null,
@@ -107549,9 +107549,34 @@
    "team": "Maldives",
    "ticker": "KXT20MATCH-26DEC142230MDVBHU-MDV",
    "volume": 622
+  },
+  {
+   "close": null,
+   "cost": 2.65,
+   "event": "KXT20MATCH-26DEC142230THIRUPARIYAL",
+   "fair": null,
+   "fee": 0.09,
+   "id": "202612150144-KXT20MATCH-26DEC142230THIRUPARIYAL-THIRUP-yes",
+   "last_seen": 0.515,
+   "league": "",
+   "mid": 0.515,
+   "payout": null,
+   "placed": "2026-12-15T01:44:22.959769+00:00",
+   "pnl": null,
+   "price": 0.53,
+   "qty": 5,
+   "series": "KXT20MATCH",
+   "settled": null,
+   "side": "yes",
+   "spread": 0.03,
+   "start": "2026-12-15T04:30:00+00:00",
+   "status": "open",
+   "team": "Thirupattur District",
+   "ticker": "KXT20MATCH-26DEC142230THIRUPARIYAL-THIRUP",
+   "volume": 285
   }
  ],
- "cash": 1168.79,
+ "cash": 1166.05,
  "refills": [
   {
    "added": 635.09,
@@ -111313,6 +111338,7 @@
   "KXT20MATCH-26DEC140930DUBADKR",
   "KXT20MATCH-26DEC141730MELPIRVICRYL",
   "KXT20MATCH-26DEC142230MDVBHU",
+  "KXT20MATCH-26DEC142230THIRUPARIYAL",
   "KXT20MATCH-26NOV132230MUMHYD",
   "KXT20MATCH-26NOV140030APTPURA",
   "KXT20MATCH-26NOV140030BIHARSAU",
@@ -112847,5 +112873,5 @@
    "won": 12
   }
  },
- "updated": "2026-12-15T01:17:17.869664+00:00"
+ "updated": "2026-12-15T01:44:22.959769+00:00"
 }

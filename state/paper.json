@@ -14617,7 +14617,7 @@
    "ticker": "KXNCAAMBGAME-26DEC13LMCFAIR-FAIR"
   },
   {
-   "close": null,
+   "close": 0.975,
    "cost": 27.16,
    "event": "KXNCAAMBGAME-26DEC14WINWYO",
    "fair": 0.9658,
@@ -14931,14 +14931,6 @@
  ],
  "cash": 829.28,
  "log": [
-  {
-   "cash": 943.84,
-   "equity": 1020.29,
-   "events": [],
-   "markets": 983,
-   "matched": 111,
-   "t": "2026-11-20T13:02:01.447800+00:00"
-  },
   {
    "cash": 943.84,
    "equity": 1020.29,
@@ -20619,6 +20611,14 @@
    "markets": 507,
    "matched": 35,
    "t": "2026-12-15T01:17:17.869664+00:00"
+  },
+  {
+   "cash": 829.28,
+   "equity": 916.61,
+   "events": [],
+   "markets": 517,
+   "matched": 33,
+   "t": "2026-12-15T01:44:22.959769+00:00"
   }
  ],
  "peak": 1020.2900000000001
