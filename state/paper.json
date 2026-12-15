@@ -14809,7 +14809,7 @@
    "ticker": "KXNBAGAME-26DEC14NOPLAL-LAL"
   },
   {
-   "close": null,
+   "close": 0.955,
    "cost": 26.97,
    "event": "KXNCAAMBGAME-26DEC15STONOSU",
    "fair": null,
@@ -15099,17 +15099,6 @@
  ],
  "cash": 873.12,
  "log": [
-  {
-   "cash": 863.81,
-   "equity": 983.95,
-   "events": [
-    "filled KXNCAAMBGAME-26NOV22PORTCBU-PORT yes at 0.8",
-    "filled KXNCAAMBGAME-26NOV22UTMUVU-UVU yes at 0.75"
-   ],
-   "markets": 588,
-   "matched": 57,
-   "t": "2026-11-22T15:17:28.013031+00:00"
-  },
   {
    "cash": 863.81,
    "equity": 983.95,
@@ -20653,6 +20642,14 @@
    "markets": 557,
    "matched": 47,
    "t": "2026-12-15T22:54:50.642593+00:00"
+  },
+  {
+   "cash": 873.12,
+   "equity": 927.25,
+   "events": [],
+   "markets": 573,
+   "matched": 46,
+   "t": "2026-12-15T23:21:44.672490+00:00"
   }
  ],
  "peak": 1020.2900000000001
