@@ -15006,20 +15006,6 @@
   {
    "cash": 929.24,
    "equity": 1020.29,
-   "events": [
-    "cancelled KXNCAAMBGAME-26NOV20GBFSU-GB no (not filled before start)",
-    "cancelled KXNCAAWBGAME-26NOV20ALCNTULN-ALCN no (not filled before start)",
-    "filled KXNCAAFGAME-26NOV21NCSTFSU-FSU yes at 0.78",
-    "new no-longshot KXNCAAFGAME-26NOV21TNTCMSST-TNTC no x21 @ 0.94",
-    "new no-longshot KXLALIGAGAME-26NOV21RMARCC-RCC no x21 @ 0.94"
-   ],
-   "markets": 1007,
-   "matched": 127,
-   "t": "2026-11-20T17:27:53.066766+00:00"
-  },
-  {
-   "cash": 929.24,
-   "equity": 1020.29,
    "events": [],
    "markets": 1056,
    "matched": 125,
@@ -20699,6 +20685,14 @@
    "markets": 511,
    "matched": 29,
    "t": "2026-12-15T03:05:19.756443+00:00"
+  },
+  {
+   "cash": 857.28,
+   "equity": 922.21,
+   "events": [],
+   "markets": 509,
+   "matched": 27,
+   "t": "2026-12-15T03:32:15.750905+00:00"
   }
  ],
  "peak": 1020.2900000000001
