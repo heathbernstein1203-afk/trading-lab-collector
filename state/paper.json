@@ -14947,7 +14947,7 @@
    "settled": null,
    "side": "yes",
    "start": "2026-12-15T22:00:00+00:00",
-   "status": "pending",
+   "status": "cancelled",
    "strategy": "fav-maker",
    "team": "Siena",
    "ticker": "KXNCAAMBGAME-26DEC15SIEMONM-SIE"
@@ -15071,18 +15071,34 @@
    "strategy": "fav-maker",
    "team": "Dayton",
    "ticker": "KXNCAAMBGAME-26DEC15UTRGVDAY-DAY"
+  },
+  {
+   "close": null,
+   "cost": 0.0,
+   "event": "KXNHLGAME-26DEC15CARCBJ",
+   "fair": 0.7088,
+   "fee": 0.0,
+   "id": "202612152200-KXNHLGAME-26DEC15CARCBJ-CAR-yes",
+   "last_seen": 0.7,
+   "league": "NHL",
+   "limit": 0.7,
+   "payout": null,
+   "placed": "2026-12-15T22:00:37.760422+00:00",
+   "pnl": null,
+   "price": null,
+   "qty": 9,
+   "reason": "Favorite, limit 0.70 (bid 0.70, ask 0.71), sportsbook 0.709",
+   "settled": null,
+   "side": "yes",
+   "start": "2026-12-16T00:00:00+00:00",
+   "status": "pending",
+   "strategy": "fav-maker",
+   "team": "Carolina",
+   "ticker": "KXNHLGAME-26DEC15CARCBJ-CAR"
   }
  ],
  "cash": 873.12,
  "log": [
-  {
-   "cash": 910.87,
-   "equity": 983.95,
-   "events": [],
-   "markets": 612,
-   "matched": 56,
-   "t": "2026-11-22T12:14:11.300598+00:00"
-  },
   {
    "cash": 894.91,
    "equity": 983.95,
@@ -20632,6 +20648,18 @@
    "markets": 559,
    "matched": 48,
    "t": "2026-12-15T21:33:16.668713+00:00"
+  },
+  {
+   "cash": 873.12,
+   "equity": 927.25,
+   "events": [
+    "cancelled KXNCAAMBGAME-26DEC15SIEMONM-SIE yes (not filled before start)",
+    "new fav-maker KXNHLGAME-26DEC15CARCBJ-CAR yes x9 @ 0.7",
+    "demo placed KXNHLGAME-26DEC15CARCBJ-CAR yes x9 @ 70c"
+   ],
+   "markets": 561,
+   "matched": 49,
+   "t": "2026-12-15T22:00:37.760422+00:00"
   }
  ],
  "peak": 1020.2900000000001
