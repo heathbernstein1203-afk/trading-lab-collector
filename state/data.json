@@ -107435,17 +107435,17 @@
    "last_seen": 0.515,
    "league": "NCAAMB",
    "mid": 0.51,
-   "payout": null,
+   "payout": 0.0,
    "placed": "2026-12-14T21:13:24.432959+00:00",
-   "pnl": null,
+   "pnl": -2.69,
    "price": 0.52,
    "qty": 5,
    "series": "KXNCAAMBGAME",
-   "settled": null,
+   "settled": "2026-12-15T05:20:33.684264+00:00",
    "side": "yes",
    "spread": 0.02,
    "start": "2026-12-15T03:00:00+00:00",
-   "status": "open",
+   "status": "lost",
    "team": "Arizona St.",
    "ticker": "KXNCAAMBGAME-26DEC14ASUORST-ASU",
    "volume": 40496
@@ -107460,17 +107460,17 @@
    "last_seen": 0.975,
    "league": "NCAAMB",
    "mid": 0.975,
-   "payout": null,
+   "payout": 3.0,
    "placed": "2026-12-14T21:13:24.432959+00:00",
-   "pnl": null,
+   "pnl": 0.05,
    "price": 0.98,
    "qty": 3,
    "series": "KXNCAAMBGAME",
-   "settled": null,
+   "settled": "2026-12-15T05:20:33.684264+00:00",
    "side": "yes",
    "spread": 0.01,
    "start": "2026-12-15T03:00:00+00:00",
-   "status": "open",
+   "status": "won",
    "team": "Stanford",
    "ticker": "KXNCAAMBGAME-26DEC14UNCOSTAN-STAN",
    "volume": 4140
@@ -107632,7 +107632,7 @@
    "fair": null,
    "fee": 0.11,
    "id": "202612150332-KXT20MATCH-26DEC150315SSBH-BH-yes",
-   "last_seen": 0.435,
+   "last_seen": 0.445,
    "league": "",
    "mid": 0.445,
    "payout": null,
@@ -107657,7 +107657,7 @@
    "fair": null,
    "fee": 0.12,
    "id": "202612150359-KXT20MATCH-26DEC150230KARTNV-KAR-yes",
-   "last_seen": 0.39,
+   "last_seen": 0.38,
    "league": "",
    "mid": 0.38,
    "payout": null,
@@ -107676,7 +107676,7 @@
    "volume": 205
   }
  ],
- "cash": 1248.23,
+ "cash": 1251.23,
  "refills": [
   {
    "added": 635.09,
@@ -112421,7 +112421,7 @@
    "won": 195
   },
   "KXNCAAMBGAME": {
-   "avg_clv": -0.0055,
+   "avg_clv": -0.0054,
    "avg_price": 0.617,
    "buckets": {
     "10-20c": [
@@ -112441,7 +112441,7 @@
      82
     ],
     "50-60c": [
-     192,
+     193,
      100
     ],
     "60-70c": [
@@ -112457,17 +112457,17 @@
      88
     ],
     "90-100c": [
-     273,
-     268
+     274,
+     269
     ]
    },
-   "clv_n": 1276,
-   "n": 1277,
-   "pnl": -15.35,
-   "roi": -0.006,
-   "staked": 2383.35,
+   "clv_n": 1278,
+   "n": 1279,
+   "pnl": -17.99,
+   "roi": -0.008,
+   "staked": 2388.99,
    "win_rate": 0.617,
-   "won": 788
+   "won": 789
   },
   "KXNCAAWBGAME": {
    "avg_clv": -0.0109,
@@ -112977,5 +112977,5 @@
    "won": 12
   }
  },
- "updated": "2026-12-15T04:53:33.093998+00:00"
+ "updated": "2026-12-15T05:20:33.684264+00:00"
 }
