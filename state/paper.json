@@ -14863,7 +14863,7 @@
    "fair": null,
    "fee": 0.0,
    "id": "202612150023-KXNCAAMBGAME-26DEC15MERUNM-MER-no",
-   "last_seen": 0.975,
+   "last_seen": 0.965,
    "league": "NCAAMB",
    "limit": 0.97,
    "payout": null,
@@ -15315,17 +15315,6 @@
  ],
  "cash": 887.18,
  "log": [
-  {
-   "cash": 896.81,
-   "equity": 987.91,
-   "events": [
-    "cancelled KXWTAMATCH-26NOV22GAUBON-BON no (not filled before start)",
-    "new no-longshot KXNCAAWBGAME-26NOV22HARVWYO-WYO no x20 @ 0.96"
-   ],
-   "markets": 588,
-   "matched": 40,
-   "t": "2026-11-22T20:18:47.058617+00:00"
-  },
   {
    "cash": 916.81,
    "equity": 988.51,
@@ -20886,6 +20875,14 @@
    "markets": 639,
    "matched": 52,
    "t": "2026-12-16T01:10:11.218450+00:00"
+  },
+  {
+   "cash": 887.18,
+   "equity": 929.28,
+   "events": [],
+   "markets": 637,
+   "matched": 53,
+   "t": "2026-12-16T01:37:04.029378+00:00"
   }
  ],
  "peak": 1020.2900000000001
