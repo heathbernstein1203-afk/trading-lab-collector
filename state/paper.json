@@ -16039,7 +16039,7 @@
    "fair": null,
    "fee": 0.23,
    "id": "202612161845-KXNCAAWBGAME-26DEC16RADCHAT-CHAT-no",
-   "last_seen": 0.32,
+   "last_seen": 0.305,
    "league": "",
    "limit": null,
    "payout": null,
@@ -16135,7 +16135,7 @@
    "fair": null,
    "fee": 0.21,
    "id": "202612161912-KXNCAAWBGAME-26DEC16UTSATXST-TXST-no",
-   "last_seen": 0.375,
+   "last_seen": 0.36,
    "league": "",
    "limit": null,
    "payout": null,
@@ -16299,19 +16299,6 @@
  ],
  "cash": 4978.86,
  "log": [
-  {
-   "cash": 874.15,
-   "equity": 946.79,
-   "events": [
-    "won KXUCLGAME-26NOV24MCINAP-NAP no pnl 2.2",
-    "won KXUCLGAME-26NOV24SLORBB-SLO no pnl 1.89",
-    "new no-longshot KXUCLGAME-26NOV25SBHBAR-SBH no x20 @ 0.96",
-    "new no-longshot KXUCLGAME-26NOV25ATMVIK-VIK no x20 @ 0.96"
-   ],
-   "markets": 740,
-   "matched": 91,
-   "t": "2026-11-24T21:54:33.880788+00:00"
-  },
   {
    "cash": 895.15,
    "equity": 945.8,
@@ -21817,6 +21804,14 @@
    "markets": 513,
    "matched": 64,
    "t": "2026-12-16T21:01:08.841522+00:00"
+  },
+  {
+   "cash": 4978.86,
+   "equity": 5145.18,
+   "events": [],
+   "markets": 515,
+   "matched": 64,
+   "t": "2026-12-16T21:28:22.091736+00:00"
   }
  ],
  "peak": 5145.18,
