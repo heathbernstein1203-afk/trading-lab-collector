@@ -32,10 +32,11 @@
   "2026-12-12": 299.6,
   "2026-12-13": 162.06,
   "2026-12-14": 190.92,
-  "2026-12-15": 181.26
+  "2026-12-15": 181.26,
+  "2026-12-16": 85.41
  },
- "last_balance": 2451.91,
- "last_check": "2026-12-15T23:48:40.518833+00:00",
+ "last_balance": 2366.5,
+ "last_check": "2026-12-16T00:15:58.460669+00:00",
  "orders": [
   {
    "bet": "202611131951-KXNCAAFGAME-26NOV14STANVT-VT-yes",
@@ -2758,6 +2759,51 @@
    "resp": "01a27bb9-c188-7365-be60-cd843a738c04",
    "retry": 0,
    "t": "2026-12-15T22:00:37.760422+00:00"
+  },
+  {
+   "bet": "202612160015-KXNBAGAME-26DEC16WASBOS-BOS-yes",
+   "ok": true,
+   "price": 0.83,
+   "qty": 18,
+   "resp": "01a27c35-b400-7b9e-8f5d-8597fdcdf46b",
+   "retry": 0,
+   "t": "2026-12-16T00:15:58.460669+00:00"
+  },
+  {
+   "bet": "202612160015-KXNCAAMBGAME-26DEC15SHSUNEOM-SHSU-yes",
+   "ok": true,
+   "price": 0.71,
+   "qty": 10,
+   "resp": "01a27c35-b400-73da-8371-f54e22faad01",
+   "retry": 0,
+   "t": "2026-12-16T00:15:58.460669+00:00"
+  },
+  {
+   "bet": "202612160015-KXNCAAWBGAME-26DEC16GASTCCAR-GAST-no",
+   "ok": true,
+   "price": 0.92,
+   "qty": 30,
+   "resp": "01a27c35-b400-77fe-a5b5-04ded103d26b",
+   "retry": 0,
+   "t": "2026-12-16T00:15:58.460669+00:00"
+  },
+  {
+   "bet": "202612160015-KXNCAAMBGAME-26DEC15ETAMCARK-CARK-yes",
+   "ok": true,
+   "price": 0.86,
+   "qty": 32,
+   "resp": "01a27c35-b400-77e1-8a0e-21ea2191814e",
+   "retry": 0,
+   "t": "2026-12-16T00:15:58.460669+00:00"
+  },
+  {
+   "bet": "202612160015-KXNCAAMBGAME-26DEC16UTMPSU-PSU-yes",
+   "ok": true,
+   "price": 0.75,
+   "qty": 11,
+   "resp": "01a27c35-b400-755e-a5a8-c8d0b382663d",
+   "retry": 0,
+   "t": "2026-12-16T00:15:58.460669+00:00"
   }
  ],
  "retry": []
