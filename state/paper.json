@@ -15295,7 +15295,7 @@
    "fair": null,
    "fee": 0.0,
    "id": "202612160110-KXNCAAWBGAME-26DEC16UNFTTU-UNF-no",
-   "last_seen": 0.96,
+   "last_seen": 0.975,
    "league": "",
    "limit": 0.97,
    "payout": null,
@@ -15411,19 +15411,6 @@
  ],
  "cash": 844.22,
  "log": [
-  {
-   "cash": 916.81,
-   "equity": 988.51,
-   "events": [
-    "new fav-maker KXNBAGAME-26NOV23BKNMIN-MIN yes x16 @ 0.83",
-    "new fav-maker KXNBAGAME-26NOV23MILTOR-TOR yes x5 @ 0.81",
-    "demo placed KXNBAGAME-26NOV23BKNMIN-MIN yes x16 @ 83c",
-    "demo placed KXNBAGAME-26NOV23MILTOR-TOR yes x5 @ 81c"
-   ],
-   "markets": 572,
-   "matched": 36,
-   "t": "2026-11-23T01:52:40.331654+00:00"
-  },
   {
    "cash": 916.81,
    "equity": 970.91,
@@ -20976,6 +20963,14 @@
    "markets": 555,
    "matched": 47,
    "t": "2026-12-16T03:25:22.365636+00:00"
+  },
+  {
+   "cash": 844.22,
+   "equity": 929.28,
+   "events": [],
+   "markets": 545,
+   "matched": 47,
+   "t": "2026-12-16T03:52:23.889151+00:00"
   }
  ],
  "peak": 1020.2900000000001
