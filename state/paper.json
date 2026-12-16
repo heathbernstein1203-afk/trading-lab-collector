@@ -15295,7 +15295,7 @@
    "fair": null,
    "fee": 0.0,
    "id": "202612160110-KXNCAAWBGAME-26DEC16UNFTTU-UNF-no",
-   "last_seen": 0.955,
+   "last_seen": 0.97,
    "league": "",
    "limit": 0.97,
    "payout": null,
@@ -15459,27 +15459,6 @@
  ],
  "cash": 788.88,
  "log": [
-  {
-   "cash": 914.46,
-   "equity": 977.61,
-   "events": [
-    "cancelled KXNBAGAME-26NOV23UTALAL-LAL yes (not filled before start)",
-    "cancelled KXNCAAMBGAME-26NOV23ALSTCAL-ALST no (not filled before start)",
-    "filled KXNBAGAME-26NOV24DALDEN-DEN yes at 0.74",
-    "filled KXNCAAMBGAME-26NOV24SDSUISU-ISU yes at 0.76",
-    "won KXNBAGAME-26NOV23BKNMIN-MIN yes pnl 2.72",
-    "lost KXNBAGAME-26NOV23MILTOR-TOR yes pnl -4.05",
-    "new fav-maker KXNBAGAME-26NOV24BOSWAS-BOS yes x35 @ 0.78",
-    "new no-longshot KXNCAAMBGAME-26NOV25GONZKSU-KSU no x21 @ 0.93",
-    "new no-longshot KXNCAAMBGAME-26NOV24CMUND-CMU no x21 @ 0.95",
-    "demo placed KXNBAGAME-26NOV24BOSWAS-BOS yes x35 @ 78c",
-    "demo placed KXNCAAMBGAME-26NOV25GONZKSU-KSU no x21 @ 93c",
-    "demo placed KXNCAAMBGAME-26NOV24CMUND-CMU no x3 @ 95c"
-   ],
-   "markets": 783,
-   "matched": 66,
-   "t": "2026-11-24T03:26:47.124038+00:00"
-  },
   {
    "cash": 875.13,
    "equity": 952.86,
@@ -20968,6 +20947,14 @@
    "markets": 502,
    "matched": 54,
    "t": "2026-12-16T13:19:38.883887+00:00"
+  },
+  {
+   "cash": 788.88,
+   "equity": 930.12,
+   "events": [],
+   "markets": 502,
+   "matched": 54,
+   "t": "2026-12-16T13:46:41.965456+00:00"
   }
  ],
  "peak": 1020.2900000000001
