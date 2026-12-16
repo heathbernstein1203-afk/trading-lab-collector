@@ -109501,7 +109501,7 @@
    "volume": 2713
   },
   {
-   "close": null,
+   "close": 0.095,
    "cost": 2.88,
    "event": "KXT20MATCH-26DEC160800MALGAMBI",
    "fair": null,
@@ -109532,7 +109532,7 @@
    "fair": null,
    "fee": 0.15,
    "id": "202612160849-KXSAUDIPLGAME-26DEC16FATAKH-TIE-yes",
-   "last_seen": 0.265,
+   "last_seen": 0.255,
    "league": "",
    "mid": 0.255,
    "payout": null,
@@ -109557,7 +109557,7 @@
    "fair": null,
    "fee": 0.12,
    "id": "202612160849-KXSAUDIPLGAME-26DEC16SHANEO-SHA-yes",
-   "last_seen": 0.405,
+   "last_seen": 0.435,
    "league": "",
    "mid": 0.415,
    "payout": null,
@@ -109582,7 +109582,7 @@
    "fair": null,
    "fee": 0.09,
    "id": "202612160943-KXT20MATCH-26DEC160930ADKRGUL-GUL-yes",
-   "last_seen": 0.505,
+   "last_seen": 0.555,
    "league": "",
    "mid": 0.515,
    "payout": null,
@@ -109632,7 +109632,7 @@
    "fair": null,
    "fee": 0.04,
    "id": "202612161010-KXNCAAWBGAME-26DEC16KENNSCUS-SCUS-yes",
-   "last_seen": 0.755,
+   "last_seen": 0.765,
    "league": "",
    "mid": 0.755,
    "payout": null,
@@ -109707,7 +109707,7 @@
    "fair": null,
    "fee": 0.12,
    "id": "202612161010-KXVALORANTGAME-26DEC161000FIREPCFIC-FIRE-yes",
-   "last_seen": 0.39,
+   "last_seen": 0.395,
    "league": "",
    "mid": 0.375,
    "payout": null,
@@ -109849,9 +109849,34 @@
    "team": "Lahti Pelicans",
    "ticker": "KXLIIGAGAME-26DEC161130LAHHIF-LAH",
    "volume": 509
+  },
+  {
+   "close": null,
+   "cost": 2.64,
+   "event": "KXLIIGAGAME-26DEC161130LUKJOK",
+   "fair": null,
+   "fee": 0.11,
+   "id": "202612161414-KXLIIGAGAME-26DEC161130LUKJOK-JOK-yes",
+   "last_seen": 0.425,
+   "league": "",
+   "mid": 0.425,
+   "payout": null,
+   "placed": "2026-12-16T14:14:07.425869+00:00",
+   "pnl": null,
+   "price": 0.44,
+   "qty": 6,
+   "series": "KXLIIGAGAME",
+   "settled": null,
+   "side": "yes",
+   "spread": 0.03,
+   "start": "2026-12-16T16:30:00+00:00",
+   "status": "open",
+   "team": "Jokerit Helsinki",
+   "ticker": "KXLIIGAGAME-26DEC161130LUKJOK-JOK",
+   "volume": 523
   }
  ],
- "cash": 1165.51,
+ "cash": 1162.76,
  "refills": [
   {
    "added": 635.09,
@@ -110192,6 +110217,7 @@
   "KXLIIGAGAME-26DEC151130HPKTAM",
   "KXLIIGAGAME-26DEC151130KALKOO",
   "KXLIIGAGAME-26DEC161130LAHHIF",
+  "KXLIIGAGAME-26DEC161130LUKJOK",
   "KXLIIGAGAME-26NOV131130JOKTPS",
   "KXLIIGAGAME-26NOV131130JYPKOO",
   "KXLIIGAGAME-26NOV131130MIKHPK",
@@ -115239,5 +115265,5 @@
    "won": 12
   }
  },
- "updated": "2026-12-16T13:46:41.965456+00:00"
+ "updated": "2026-12-16T14:14:07.425869+00:00"
 }
