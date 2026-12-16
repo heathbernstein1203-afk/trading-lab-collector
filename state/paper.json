@@ -15103,7 +15103,7 @@
    "fair": 0.8411,
    "fee": 0.0,
    "id": "202612160015-KXNBAGAME-26DEC16WASBOS-BOS-yes",
-   "last_seen": 0.83,
+   "last_seen": 0.835,
    "league": "NBA",
    "limit": 0.83,
    "payout": null,
@@ -15151,7 +15151,7 @@
    "fair": null,
    "fee": 0.0,
    "id": "202612160015-KXNCAAWBGAME-26DEC16GASTCCAR-GAST-no",
-   "last_seen": 0.92,
+   "last_seen": 0.925,
    "league": "",
    "limit": 0.92,
    "payout": null,
@@ -15367,7 +15367,7 @@
    "fair": 0.8043,
    "fee": 0.0,
    "id": "202612160204-KXNCAAMBGAME-26DEC16GASTJMU-JMU-yes",
-   "last_seen": 0.75,
+   "last_seen": 0.755,
    "league": "NCAAMB",
    "limit": 0.79,
    "payout": null,
@@ -15459,17 +15459,6 @@
  ],
  "cash": 788.88,
  "log": [
-  {
-   "cash": 924.55,
-   "equity": 966.81,
-   "events": [
-    "filled KXNCAAFGAME-26NOV24MOHWMU-WMU yes at 0.73",
-    "new fav-maker KXNCAAMBGAME-26NOV23ARSTSUU-ARST yes x2 @ 0.73"
-   ],
-   "markets": 574,
-   "matched": 50,
-   "t": "2026-11-23T14:40:08.313419+00:00"
-  },
   {
    "cash": 898.63,
    "equity": 966.81,
@@ -21010,6 +20999,14 @@
    "markets": 509,
    "matched": 53,
    "t": "2026-12-16T07:55:30.346529+00:00"
+  },
+  {
+   "cash": 788.88,
+   "equity": 930.12,
+   "events": [],
+   "markets": 509,
+   "matched": 53,
+   "t": "2026-12-16T08:22:28.608983+00:00"
   }
  ],
  "peak": 1020.2900000000001

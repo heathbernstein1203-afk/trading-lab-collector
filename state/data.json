@@ -109457,7 +109457,7 @@
    "fair": null,
    "fee": 0.17,
    "id": "202612160231-KXT20MATCH-26DEC160230BHUBAH-BHU-yes",
-   "last_seen": 0.065,
+   "last_seen": 0.025,
    "league": "",
    "mid": 0.16,
    "payout": null,
@@ -109499,9 +109499,34 @@
    "team": "Sydney Thunder",
    "ticker": "KXT20MATCH-26DEC160315ADSST-ST",
    "volume": 2713
+  },
+  {
+   "close": null,
+   "cost": 2.88,
+   "event": "KXT20MATCH-26DEC160800MALGAMBI",
+   "fair": null,
+   "fee": 0.14,
+   "id": "202612160822-KXT20MATCH-26DEC160800MALGAMBI-MAL-yes",
+   "last_seen": 0.315,
+   "league": "",
+   "mid": 0.315,
+   "payout": null,
+   "placed": "2026-12-16T08:22:28.608983+00:00",
+   "pnl": null,
+   "price": 0.32,
+   "qty": 9,
+   "series": "KXT20MATCH",
+   "settled": null,
+   "side": "yes",
+   "spread": 0.01,
+   "start": "2026-12-16T14:00:00+00:00",
+   "status": "open",
+   "team": "Mali",
+   "ticker": "KXT20MATCH-26DEC160800MALGAMBI-MAL",
+   "volume": 1543
   }
  ],
- "cash": 1198.06,
+ "cash": 1195.04,
  "refills": [
   {
    "added": 635.09,
@@ -113339,6 +113364,7 @@
   "KXT20MATCH-26DEC160100ROMSTAYSHGIA",
   "KXT20MATCH-26DEC160230BHUBAH",
   "KXT20MATCH-26DEC160315ADSST",
+  "KXT20MATCH-26DEC160800MALGAMBI",
   "KXT20MATCH-26NOV132230MUMHYD",
   "KXT20MATCH-26NOV140030APTPURA",
   "KXT20MATCH-26NOV140030BIHARSAU",
@@ -114875,5 +114901,5 @@
    "won": 12
   }
  },
- "updated": "2026-12-16T07:55:30.346529+00:00"
+ "updated": "2026-12-16T08:22:28.608983+00:00"
 }
