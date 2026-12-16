@@ -14866,16 +14866,16 @@
    "last_seen": 0.965,
    "league": "NCAAMB",
    "limit": 0.97,
-   "payout": null,
+   "payout": 28.0,
    "placed": "2026-12-15T00:23:14.090841+00:00",
-   "pnl": null,
+   "pnl": 0.84,
    "price": 0.97,
    "qty": 28,
    "reason": "YES at 0.03: fading the longshot with a NO limit at 0.97",
-   "settled": null,
+   "settled": "2026-12-16T04:19:24.251562+00:00",
    "side": "no",
    "start": "2026-12-16T02:00:00+00:00",
-   "status": "open",
+   "status": "won",
    "strategy": "no-longshot",
    "team": "Mercer",
    "ticker": "KXNCAAMBGAME-26DEC15MERUNM-MER"
@@ -15295,7 +15295,7 @@
    "fair": null,
    "fee": 0.0,
    "id": "202612160110-KXNCAAWBGAME-26DEC16UNFTTU-UNF-no",
-   "last_seen": 0.975,
+   "last_seen": 0.965,
    "league": "",
    "limit": 0.97,
    "payout": null,
@@ -15367,7 +15367,7 @@
    "fair": 0.8043,
    "fee": 0.0,
    "id": "202612160204-KXNCAAMBGAME-26DEC16GASTJMU-JMU-yes",
-   "last_seen": 0.765,
+   "last_seen": 0.76,
    "league": "NCAAMB",
    "limit": 0.79,
    "payout": null,
@@ -15407,24 +15407,34 @@
    "strategy": "fav-maker",
    "team": "Oklahoma City",
    "ticker": "KXNBAGAME-26DEC16SACOKC-OKC"
+  },
+  {
+   "close": null,
+   "cost": 0.0,
+   "event": "KXT20MATCH-26DEC152230MDVBAH",
+   "fair": null,
+   "fee": 0.0,
+   "id": "202612160419-KXT20MATCH-26DEC152230MDVBAH-MDV-no",
+   "last_seen": 0.93,
+   "league": "",
+   "limit": 0.93,
+   "payout": null,
+   "placed": "2026-12-16T04:19:24.251562+00:00",
+   "pnl": null,
+   "price": null,
+   "qty": 30,
+   "reason": "YES at 0.08: fading the longshot with a NO limit at 0.93",
+   "settled": null,
+   "side": "no",
+   "start": "2026-12-16T04:30:00+00:00",
+   "status": "pending",
+   "strategy": "no-longshot",
+   "team": "Maldives",
+   "ticker": "KXT20MATCH-26DEC152230MDVBAH-MDV"
   }
  ],
- "cash": 844.22,
+ "cash": 872.22,
  "log": [
-  {
-   "cash": 916.81,
-   "equity": 970.91,
-   "events": [
-    "lost KXNCAAMBGAME-26NOV22PORTCBU-PORT yes pnl -17.6",
-    "new fav-maker KXNBAGAME-26NOV23UTALAL-LAL yes x34 @ 0.85",
-    "new fav-maker KXNBAGAME-26NOV23CLECHI-CLE yes x33 @ 0.75",
-    "demo placed KXNBAGAME-26NOV23UTALAL-LAL yes x34 @ 85c",
-    "demo placed KXNBAGAME-26NOV23CLECHI-CLE yes x32 @ 75c"
-   ],
-   "markets": 562,
-   "matched": 38,
-   "t": "2026-11-23T02:54:36.591030+00:00"
-  },
   {
    "cash": 966.81,
    "equity": 982.77,
@@ -20971,6 +20981,18 @@
    "markets": 545,
    "matched": 47,
    "t": "2026-12-16T03:52:23.889151+00:00"
+  },
+  {
+   "cash": 872.22,
+   "equity": 930.12,
+   "events": [
+    "won KXNCAAMBGAME-26DEC15MERUNM-MER no pnl 0.84",
+    "new no-longshot KXT20MATCH-26DEC152230MDVBAH-MDV no x30 @ 0.93",
+    "demo placed KXT20MATCH-26DEC152230MDVBAH-MDV no x30 @ 93c"
+   ],
+   "markets": 529,
+   "matched": 51,
+   "t": "2026-12-16T04:19:24.251562+00:00"
   }
  ],
  "peak": 1020.2900000000001
