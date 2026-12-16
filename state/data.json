@@ -109185,17 +109185,17 @@
    "last_seen": 0.465,
    "league": "NHL",
    "mid": 0.465,
-   "payout": null,
+   "payout": 6.0,
    "placed": "2026-12-15T20:39:00.978781+00:00",
-   "pnl": null,
+   "pnl": 3.07,
    "price": 0.47,
    "qty": 6,
    "series": "KXNHLGAME",
-   "settled": null,
+   "settled": "2026-12-16T05:40:41.033848+00:00",
    "side": "yes",
    "spread": 0.01,
    "start": "2026-12-16T02:30:00+00:00",
-   "status": "open",
+   "status": "won",
    "team": "Washington",
    "ticker": "KXNHLGAME-26DEC15WSHDAL-WSH",
    "volume": 4766
@@ -109410,17 +109410,17 @@
    "last_seen": 0.52,
    "league": "",
    "mid": 0.535,
-   "payout": null,
+   "payout": 5.0,
    "placed": "2026-12-16T02:31:05.615112+00:00",
-   "pnl": null,
+   "pnl": 2.06,
    "price": 0.57,
    "qty": 5,
    "series": "KXT20MATCH",
-   "settled": null,
+   "settled": "2026-12-16T05:40:41.033848+00:00",
    "side": "yes",
    "spread": 0.07,
    "start": "2026-12-16T03:00:00+00:00",
-   "status": "open",
+   "status": "won",
    "team": "Melbourne Wolves",
    "ticker": "KXT20MATCH-26DEC152100MELTUSMLBWLV-MLBWLV",
    "volume": 1382
@@ -109501,7 +109501,7 @@
    "volume": 2713
   }
  ],
- "cash": 1184.06,
+ "cash": 1195.06,
  "refills": [
   {
    "added": 635.09,
@@ -114482,8 +114482,8 @@
      13
     ],
     "40-50c": [
-     65,
-     30
+     66,
+     31
     ],
     "50-60c": [
      84,
@@ -114498,13 +114498,13 @@
      4
     ]
    },
-   "clv_n": 236,
-   "n": 236,
-   "pnl": 19.64,
-   "roi": 0.044,
-   "staked": 446.36,
-   "win_rate": 0.547,
-   "won": 129
+   "clv_n": 237,
+   "n": 237,
+   "pnl": 22.71,
+   "roi": 0.051,
+   "staked": 449.29,
+   "win_rate": 0.549,
+   "won": 130
   },
   "KXSAUDIPLGAME": {
    "avg_clv": -0.0064,
@@ -114601,7 +114601,7 @@
    "won": 16
   },
   "KXT20MATCH": {
-   "avg_clv": -0.0175,
+   "avg_clv": -0.0177,
    "avg_price": 0.54,
    "buckets": {
     "10-20c": [
@@ -114621,8 +114621,8 @@
      26
     ],
     "50-60c": [
-     45,
-     26
+     46,
+     27
     ],
     "60-70c": [
      27,
@@ -114641,13 +114641,13 @@
      12
     ]
    },
-   "clv_n": 214,
-   "n": 216,
-   "pnl": -38.89,
-   "roi": -0.094,
-   "staked": 413.89,
-   "win_rate": 0.523,
-   "won": 113
+   "clv_n": 215,
+   "n": 217,
+   "pnl": -36.83,
+   "roi": -0.088,
+   "staked": 416.83,
+   "win_rate": 0.525,
+   "won": 114
   },
   "KXUCLGAME": {
    "avg_clv": -0.005,
@@ -114875,5 +114875,5 @@
    "won": 12
   }
  },
- "updated": "2026-12-16T05:13:42.688211+00:00"
+ "updated": "2026-12-16T05:40:41.033848+00:00"
 }
