@@ -15367,7 +15367,7 @@
    "fair": 0.8043,
    "fee": 0.0,
    "id": "202612160204-KXNCAAMBGAME-26DEC16GASTJMU-JMU-yes",
-   "last_seen": 0.76,
+   "last_seen": 0.755,
    "league": "NCAAMB",
    "limit": 0.79,
    "payout": null,
@@ -15427,28 +15427,38 @@
    "settled": null,
    "side": "no",
    "start": "2026-12-16T04:30:00+00:00",
-   "status": "pending",
+   "status": "cancelled",
    "strategy": "no-longshot",
    "team": "Maldives",
    "ticker": "KXT20MATCH-26DEC152230MDVBAH-MDV"
+  },
+  {
+   "close": null,
+   "cost": 0.0,
+   "event": "KXSAUDIPLGAME-26DEC16FAYALN",
+   "fair": null,
+   "fee": 0.0,
+   "id": "202612160446-KXSAUDIPLGAME-26DEC16FAYALN-FAY-no",
+   "last_seen": 0.9,
+   "league": "",
+   "limit": 0.9,
+   "payout": null,
+   "placed": "2026-12-16T04:46:42.159426+00:00",
+   "pnl": null,
+   "price": null,
+   "qty": 31,
+   "reason": "YES at 0.10: fading the longshot with a NO limit at 0.90",
+   "settled": null,
+   "side": "no",
+   "start": "2026-12-16T17:30:00+00:00",
+   "status": "pending",
+   "strategy": "no-longshot",
+   "team": "Al-Fayha",
+   "ticker": "KXSAUDIPLGAME-26DEC16FAYALN-FAY"
   }
  ],
  "cash": 872.22,
  "log": [
-  {
-   "cash": 966.81,
-   "equity": 982.77,
-   "events": [
-    "won KXNBAGAME-26NOV22INDNYK-NYK yes pnl 7.36",
-    "won KXNCAAMBGAME-26NOV22UTMUVU-UVU yes pnl 4.5",
-    "new no-longshot KXNCAAWBGAME-26NOV23MICHMIA-MIA no x21 @ 0.91",
-    "new fav-maker KXNCAAMBGAME-26NOV23TLSAORST-ORST yes x26 @ 0.71",
-    "new fav-maker KXNCAAMBGAME-26NOV23CARKUNF-CARK yes x15 @ 0.8"
-   ],
-   "markets": 554,
-   "matched": 45,
-   "t": "2026-11-23T03:58:56.289292+00:00"
-  },
   {
    "cash": 962.76,
    "equity": 966.81,
@@ -20993,6 +21003,18 @@
    "markets": 529,
    "matched": 51,
    "t": "2026-12-16T04:19:24.251562+00:00"
+  },
+  {
+   "cash": 872.22,
+   "equity": 930.12,
+   "events": [
+    "cancelled KXT20MATCH-26DEC152230MDVBAH-MDV no (not filled before start)",
+    "new no-longshot KXSAUDIPLGAME-26DEC16FAYALN-FAY no x31 @ 0.9",
+    "demo placed KXSAUDIPLGAME-26DEC16FAYALN-FAY no x31 @ 90c"
+   ],
+   "markets": 525,
+   "matched": 51,
+   "t": "2026-12-16T04:46:42.159426+00:00"
   }
  ],
  "peak": 1020.2900000000001
