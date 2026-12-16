@@ -15289,7 +15289,7 @@
    "ticker": "KXNCAAWBGAME-26DEC15MONTUTAH-MONT"
   },
   {
-   "close": null,
+   "close": 0.975,
    "cost": 27.16,
    "event": "KXNCAAWBGAME-26DEC16UNFTTU",
    "fair": null,
@@ -15433,7 +15433,7 @@
    "ticker": "KXT20MATCH-26DEC152230MDVBAH-MDV"
   },
   {
-   "close": null,
+   "close": 0.985,
    "cost": 27.9,
    "event": "KXSAUDIPLGAME-26DEC16FAYALN",
    "fair": null,
@@ -15459,14 +15459,6 @@
  ],
  "cash": 788.88,
  "log": [
-  {
-   "cash": 869.46,
-   "equity": 959.26,
-   "events": [],
-   "markets": 735,
-   "matched": 85,
-   "t": "2026-11-24T13:10:33.442435+00:00"
-  },
   {
    "cash": 869.46,
    "equity": 959.26,
@@ -20937,6 +20929,14 @@
    "markets": 512,
    "matched": 63,
    "t": "2026-12-16T17:23:56.543750+00:00"
+  },
+  {
+   "cash": 788.88,
+   "equity": 930.12,
+   "events": [],
+   "markets": 516,
+   "matched": 63,
+   "t": "2026-12-16T17:51:30.606551+00:00"
   }
  ],
  "peak": 1020.2900000000001
