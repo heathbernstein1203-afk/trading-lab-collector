@@ -15151,7 +15151,7 @@
    "fair": null,
    "fee": 0.0,
    "id": "202612160015-KXNCAAWBGAME-26DEC16GASTCCAR-GAST-no",
-   "last_seen": 0.92,
+   "last_seen": 0.925,
    "league": "",
    "limit": 0.92,
    "payout": null,
@@ -15459,17 +15459,6 @@
  ],
  "cash": 788.88,
  "log": [
-  {
-   "cash": 886.4,
-   "equity": 967.86,
-   "events": [
-    "won KXNCAAMBGAME-26NOV23IUSBEIU-IUSB no pnl 1.05",
-    "new no-longshot KXUCLGAME-26NOV24COMAEK-AEK no x21 @ 0.91"
-   ],
-   "markets": 707,
-   "matched": 50,
-   "t": "2026-11-23T20:49:13.307428+00:00"
-  },
   {
    "cash": 912.4,
    "equity": 975.4,
@@ -20999,6 +20988,14 @@
    "markets": 503,
    "matched": 54,
    "t": "2026-12-16T10:37:39.028344+00:00"
+  },
+  {
+   "cash": 788.88,
+   "equity": 930.12,
+   "events": [],
+   "markets": 501,
+   "matched": 54,
+   "t": "2026-12-16T11:04:42.779924+00:00"
   }
  ],
  "peak": 1020.2900000000001

@@ -109460,17 +109460,17 @@
    "last_seen": 0.025,
    "league": "",
    "mid": 0.16,
-   "payout": null,
+   "payout": 0.0,
    "placed": "2026-12-16T02:31:05.615112+00:00",
-   "pnl": null,
+   "pnl": -3.06,
    "price": 0.17,
    "qty": 17,
    "series": "KXT20MATCH",
-   "settled": null,
+   "settled": "2026-12-16T11:04:42.779924+00:00",
    "side": "yes",
    "spread": 0.02,
    "start": "2026-12-16T08:30:00+00:00",
-   "status": "open",
+   "status": "lost",
    "team": "Bhutan",
    "ticker": "KXT20MATCH-26DEC160230BHUBAH-BHU",
    "volume": 297
@@ -109557,7 +109557,7 @@
    "fair": null,
    "fee": 0.12,
    "id": "202612160849-KXSAUDIPLGAME-26DEC16SHANEO-SHA-yes",
-   "last_seen": 0.42,
+   "last_seen": 0.415,
    "league": "",
    "mid": 0.415,
    "payout": null,
@@ -109724,9 +109724,34 @@
    "team": "Fire Flux Esports",
    "ticker": "KXVALORANTGAME-26DEC161000FIREPCFIC-FIRE",
    "volume": 348
+  },
+  {
+   "close": null,
+   "cost": 2.94,
+   "event": "KXT20MATCH-26DEC160530MFHSTRMAJTIT",
+   "fair": null,
+   "fee": 0.01,
+   "id": "202612161104-KXT20MATCH-26DEC160530MFHSTRMAJTIT-MFHSTR-no",
+   "last_seen": 0.955,
+   "league": "",
+   "mid": 0.955,
+   "payout": null,
+   "placed": "2026-12-16T11:04:42.779924+00:00",
+   "pnl": null,
+   "price": 0.98,
+   "qty": 3,
+   "series": "KXT20MATCH",
+   "settled": null,
+   "side": "no",
+   "spread": 0.05,
+   "start": "2026-12-16T11:30:00+00:00",
+   "status": "open",
+   "team": "Mustafa Fragrance House Strikers",
+   "ticker": "KXT20MATCH-26DEC160530MFHSTRMAJTIT-MFHSTR",
+   "volume": 2479
   }
  ],
- "cash": 1179.46,
+ "cash": 1176.51,
  "refills": [
   {
    "added": 635.09,
@@ -113570,6 +113595,7 @@
   "KXT20MATCH-26DEC160100ROMSTAYSHGIA",
   "KXT20MATCH-26DEC160230BHUBAH",
   "KXT20MATCH-26DEC160315ADSST",
+  "KXT20MATCH-26DEC160530MFHSTRMAJTIT",
   "KXT20MATCH-26DEC160800MALGAMBI",
   "KXT20MATCH-26DEC160930ADKRGUL",
   "KXT20MATCH-26NOV132230MUMHYD",
@@ -114835,11 +114861,11 @@
    "won": 16
   },
   "KXT20MATCH": {
-   "avg_clv": -0.0179,
-   "avg_price": 0.538,
+   "avg_clv": -0.0184,
+   "avg_price": 0.536,
    "buckets": {
     "10-20c": [
-     13,
+     14,
      1
     ],
     "20-30c": [
@@ -114875,12 +114901,12 @@
      12
     ]
    },
-   "clv_n": 217,
-   "n": 219,
-   "pnl": -35.87,
-   "roi": -0.085,
-   "staked": 422.87,
-   "win_rate": 0.525,
+   "clv_n": 218,
+   "n": 220,
+   "pnl": -38.93,
+   "roi": -0.091,
+   "staked": 425.93,
+   "win_rate": 0.523,
    "won": 115
   },
   "KXUCLGAME": {
@@ -115109,5 +115135,5 @@
    "won": 12
   }
  },
- "updated": "2026-12-16T10:37:39.028344+00:00"
+ "updated": "2026-12-16T11:04:42.779924+00:00"
 }
