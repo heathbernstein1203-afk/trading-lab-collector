@@ -109160,17 +109160,17 @@
    "last_seen": 0.495,
    "league": "NHL",
    "mid": 0.495,
-   "payout": null,
+   "payout": 6.0,
    "placed": "2026-12-15T20:11:54.471313+00:00",
-   "pnl": null,
+   "pnl": 2.89,
    "price": 0.5,
    "qty": 6,
    "series": "KXNHLGAME",
-   "settled": null,
+   "settled": "2026-12-16T05:13:42.688211+00:00",
    "side": "yes",
    "spread": 0.01,
    "start": "2026-12-16T02:00:00+00:00",
-   "status": "open",
+   "status": "won",
    "team": "New York I",
    "ticker": "KXNHLGAME-26DEC15NYIUTA-NYI",
    "volume": 16112
@@ -109210,17 +109210,17 @@
    "last_seen": 0.095,
    "league": "NCAAMB",
    "mid": 0.105,
-   "payout": null,
+   "payout": 0.0,
    "placed": "2026-12-15T21:06:11.534207+00:00",
-   "pnl": null,
+   "pnl": -3.16,
    "price": 0.11,
    "qty": 27,
    "series": "KXNCAAMBGAME",
-   "settled": null,
+   "settled": "2026-12-16T05:13:42.688211+00:00",
    "side": "yes",
    "spread": 0.01,
    "start": "2026-12-16T03:00:00+00:00",
-   "status": "open",
+   "status": "lost",
    "team": "Austin Peay",
    "ticker": "KXNCAAMBGAME-26DEC15PEAYSEA-PEAY",
    "volume": 5519
@@ -109501,7 +109501,7 @@
    "volume": 2713
   }
  ],
- "cash": 1178.06,
+ "cash": 1184.06,
  "refills": [
   {
    "added": 635.09,
@@ -114323,7 +114323,7 @@
    "avg_price": 0.618,
    "buckets": {
     "10-20c": [
-     78,
+     79,
      15
     ],
     "20-30c": [
@@ -114359,11 +114359,11 @@
      278
     ]
    },
-   "clv_n": 1302,
-   "n": 1303,
-   "pnl": -34.26,
-   "roi": -0.014,
-   "staked": 2459.26,
+   "clv_n": 1303,
+   "n": 1304,
+   "pnl": -37.42,
+   "roi": -0.015,
+   "staked": 2462.42,
    "win_rate": 0.617,
    "won": 804
   },
@@ -114482,8 +114482,8 @@
      13
     ],
     "40-50c": [
-     64,
-     29
+     65,
+     30
     ],
     "50-60c": [
      84,
@@ -114498,13 +114498,13 @@
      4
     ]
    },
-   "clv_n": 235,
-   "n": 235,
-   "pnl": 16.75,
-   "roi": 0.038,
-   "staked": 443.25,
-   "win_rate": 0.545,
-   "won": 128
+   "clv_n": 236,
+   "n": 236,
+   "pnl": 19.64,
+   "roi": 0.044,
+   "staked": 446.36,
+   "win_rate": 0.547,
+   "won": 129
   },
   "KXSAUDIPLGAME": {
    "avg_clv": -0.0064,
@@ -114875,5 +114875,5 @@
    "won": 12
   }
  },
- "updated": "2026-12-16T04:46:42.159426+00:00"
+ "updated": "2026-12-16T05:13:42.688211+00:00"
 }
