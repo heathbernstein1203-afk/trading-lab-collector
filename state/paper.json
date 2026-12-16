@@ -15187,7 +15187,7 @@
    "settled": null,
    "side": "yes",
    "start": "2026-12-16T00:30:00+00:00",
-   "status": "pending",
+   "status": "cancelled",
    "strategy": "fav-maker",
    "team": "Central Arkansas",
    "ticker": "KXNCAAMBGAME-26DEC15ETAMCARK-CARK"
@@ -15215,26 +15215,34 @@
    "strategy": "fav-maker",
    "team": "Penn St.",
    "ticker": "KXNCAAMBGAME-26DEC16UTMPSU-PSU"
+  },
+  {
+   "close": null,
+   "cost": 0.0,
+   "event": "KXNCAAMBGAME-26DEC15PEAYSEA",
+   "fair": 0.9162,
+   "fee": 0.0,
+   "id": "202612160043-KXNCAAMBGAME-26DEC15PEAYSEA-PEAY-no",
+   "last_seen": 0.9,
+   "league": "NCAAMB",
+   "limit": 0.9,
+   "payout": null,
+   "placed": "2026-12-16T00:43:14.237340+00:00",
+   "pnl": null,
+   "price": null,
+   "qty": 30,
+   "reason": "YES at 0.10: fading the longshot with a NO limit at 0.90",
+   "settled": null,
+   "side": "no",
+   "start": "2026-12-16T03:00:00+00:00",
+   "status": "pending",
+   "strategy": "no-longshot",
+   "team": "Austin Peay",
+   "ticker": "KXNCAAMBGAME-26DEC15PEAYSEA-PEAY"
   }
  ],
  "cash": 873.12,
  "log": [
-  {
-   "cash": 863.81,
-   "equity": 983.95,
-   "events": [
-    "cancelled KXNFLGAME-26NOV22NOCHI-CHI yes (not filled before start)",
-    "cancelled KXNFLGAME-26NOV22MIABUF-MIA no (not filled before start)",
-    "cancelled KXNFLGAME-26NOV22ARIKC-ARI no (not filled before start)",
-    "cancelled KXNFLGAME-26NOV22TENDAL-DAL yes (not filled before start)",
-    "new no-longshot KXNCAAWBGAME-26NOV22WINSDSU-WIN no x20 @ 0.96",
-    "new fav-maker KXNCAAMBGAME-26NOV22UTAHMINN-MINN yes x36 @ 0.81",
-    "new fav-maker KXNCAAMBGAME-26NOV22UNCASAM-SAM yes x14 @ 0.82"
-   ],
-   "markets": 607,
-   "matched": 50,
-   "t": "2026-11-22T18:11:43.498684+00:00"
-  },
   {
    "cash": 896.81,
    "equity": 987.91,
@@ -20786,6 +20794,18 @@
    "markets": 605,
    "matched": 60,
    "t": "2026-12-16T00:15:58.460669+00:00"
+  },
+  {
+   "cash": 873.12,
+   "equity": 927.25,
+   "events": [
+    "cancelled KXNCAAMBGAME-26DEC15ETAMCARK-CARK yes (not filled before start)",
+    "new no-longshot KXNCAAMBGAME-26DEC15PEAYSEA-PEAY no x30 @ 0.9",
+    "demo FAILED KXNCAAMBGAME-26DEC15PEAYSEA-PEAY no x30 @ 90c"
+   ],
+   "markets": 615,
+   "matched": 60,
+   "t": "2026-12-16T00:43:14.237340+00:00"
   }
  ],
  "peak": 1020.2900000000001

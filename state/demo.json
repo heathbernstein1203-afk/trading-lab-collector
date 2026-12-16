@@ -35,8 +35,8 @@
   "2026-12-15": 181.26,
   "2026-12-16": 85.41
  },
- "last_balance": 2366.5,
- "last_check": "2026-12-16T00:15:58.460669+00:00",
+ "last_balance": 2409.27,
+ "last_check": "2026-12-16T00:43:14.237340+00:00",
  "orders": [
   {
    "bet": "202611131951-KXNCAAFGAME-26NOV14STANVT-VT-yes",
@@ -2804,6 +2804,15 @@
    "resp": "01a27c35-b400-755e-a5a8-c8d0b382663d",
    "retry": 0,
    "t": "2026-12-16T00:15:58.460669+00:00"
+  },
+  {
+   "bet": "202612160043-KXNCAAMBGAME-26DEC15PEAYSEA-PEAY-no",
+   "ok": false,
+   "price": 0.9,
+   "qty": 30,
+   "resp": "{\"error\":{\"code\":\"service_unavailable\",\"message\":\"service_unavailable\"}}",
+   "retry": 0,
+   "t": "2026-12-16T00:43:14.237340+00:00"
   }
  ],
  "retry": []
