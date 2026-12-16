@@ -14857,7 +14857,7 @@
    "ticker": "KXNCAAMBGAME-26DEC15MTUAUB-MTU"
   },
   {
-   "close": null,
+   "close": 0.965,
    "cost": 27.16,
    "event": "KXNCAAMBGAME-26DEC15MERUNM",
    "fair": null,
@@ -14899,7 +14899,7 @@
    "settled": null,
    "side": "yes",
    "start": "2026-12-16T02:00:00+00:00",
-   "status": "pending",
+   "status": "cancelled",
    "strategy": "fav-maker",
    "team": "North Texas",
    "ticker": "KXNCAAFGAME-26DEC15UNTBUFF-UNT"
@@ -14971,7 +14971,7 @@
    "settled": null,
    "side": "no",
    "start": "2026-12-16T02:00:00+00:00",
-   "status": "pending",
+   "status": "cancelled",
    "strategy": "no-longshot",
    "team": "Cal Poly",
    "ticker": "KXNCAAMBGAME-26DEC15CPCOLO-CP"
@@ -15139,7 +15139,7 @@
    "settled": null,
    "side": "yes",
    "start": "2026-12-16T01:45:00+00:00",
-   "status": "pending",
+   "status": "cancelled",
    "strategy": "fav-maker",
    "team": "Sam Houston",
    "ticker": "KXNCAAMBGAME-26DEC15SHSUNEOM-SHSU"
@@ -15283,7 +15283,7 @@
    "settled": null,
    "side": "no",
    "start": "2026-12-16T02:00:00+00:00",
-   "status": "pending",
+   "status": "cancelled",
    "strategy": "no-longshot",
    "team": "Montana",
    "ticker": "KXNCAAWBGAME-26DEC15MONTUTAH-MONT"
@@ -15311,24 +15311,82 @@
    "strategy": "no-longshot",
    "team": "North Florida",
    "ticker": "KXNCAAWBGAME-26DEC16UNFTTU-UNF"
+  },
+  {
+   "close": null,
+   "cost": 0.0,
+   "event": "KXNBAGAME-26DEC16MILHOU",
+   "fair": 0.8953,
+   "fee": 0.0,
+   "id": "202612160204-KXNBAGAME-26DEC16MILHOU-HOU-yes",
+   "last_seen": 0.87,
+   "league": "NBA",
+   "limit": 0.87,
+   "payout": null,
+   "placed": "2026-12-16T02:04:08.201474+00:00",
+   "pnl": null,
+   "price": null,
+   "qty": 32,
+   "reason": "Favorite, limit 0.87 (bid 0.87, ask 0.88), sportsbook 0.895",
+   "settled": null,
+   "side": "yes",
+   "start": "2026-12-17T01:30:00+00:00",
+   "status": "pending",
+   "strategy": "fav-maker",
+   "team": "Houston",
+   "ticker": "KXNBAGAME-26DEC16MILHOU-HOU"
+  },
+  {
+   "close": null,
+   "cost": 0.0,
+   "event": "KXNCAAMBGAME-26DEC16MEMTEX",
+   "fair": 0.9182,
+   "fee": 0.0,
+   "id": "202612160204-KXNCAAMBGAME-26DEC16MEMTEX-MEM-no",
+   "last_seen": 0.9,
+   "league": "NCAAMB",
+   "limit": 0.9,
+   "payout": null,
+   "placed": "2026-12-16T02:04:08.201474+00:00",
+   "pnl": null,
+   "price": null,
+   "qty": 30,
+   "reason": "YES at 0.10: fading the longshot with a NO limit at 0.90",
+   "settled": null,
+   "side": "no",
+   "start": "2026-12-17T02:00:00+00:00",
+   "status": "pending",
+   "strategy": "no-longshot",
+   "team": "Memphis",
+   "ticker": "KXNCAAMBGAME-26DEC16MEMTEX-MEM"
+  },
+  {
+   "close": null,
+   "cost": 0.0,
+   "event": "KXNCAAMBGAME-26DEC16GASTJMU",
+   "fair": 0.8043,
+   "fee": 0.0,
+   "id": "202612160204-KXNCAAMBGAME-26DEC16GASTJMU-JMU-yes",
+   "last_seen": 0.79,
+   "league": "NCAAMB",
+   "limit": 0.79,
+   "payout": null,
+   "placed": "2026-12-16T02:04:08.201474+00:00",
+   "pnl": null,
+   "price": null,
+   "qty": 20,
+   "reason": "Favorite, limit 0.79 (bid 0.78, ask 0.80), sportsbook 0.804",
+   "settled": null,
+   "side": "yes",
+   "start": "2026-12-17T00:00:00+00:00",
+   "status": "pending",
+   "strategy": "fav-maker",
+   "team": "James Madison",
+   "ticker": "KXNCAAMBGAME-26DEC16GASTJMU-JMU"
   }
  ],
  "cash": 887.18,
  "log": [
-  {
-   "cash": 916.81,
-   "equity": 988.51,
-   "events": [
-    "cancelled KXNCAAWBGAME-26NOV22WINSDSU-WIN no (not filled before start)",
-    "cancelled KXNCAAWBGAME-26NOV22HARVWYO-WYO no (not filled before start)",
-    "won KXNCAAMBGAME-26NOV22EVANMEM-EVAN no pnl 0.6",
-    "new fav-maker KXNCAAMBGAME-26NOV22UMESIUIN-IUIN yes x24 @ 0.83",
-    "new fav-maker KXNCAAMBGAME-26NOV23CSUARIZ-ARIZ yes x32 @ 0.92"
-   ],
-   "markets": 537,
-   "matched": 40,
-   "t": "2026-11-22T21:16:42.627405+00:00"
-  },
   {
    "cash": 916.81,
    "equity": 988.51,
@@ -20883,6 +20941,25 @@
    "markets": 637,
    "matched": 53,
    "t": "2026-12-16T01:37:04.029378+00:00"
+  },
+  {
+   "cash": 887.18,
+   "equity": 929.28,
+   "events": [
+    "cancelled KXNCAAFGAME-26DEC15UNTBUFF-UNT yes (not filled before start)",
+    "cancelled KXNCAAMBGAME-26DEC15CPCOLO-CP no (not filled before start)",
+    "cancelled KXNCAAMBGAME-26DEC15SHSUNEOM-SHSU yes (not filled before start)",
+    "cancelled KXNCAAWBGAME-26DEC15MONTUTAH-MONT no (not filled before start)",
+    "new fav-maker KXNBAGAME-26DEC16MILHOU-HOU yes x32 @ 0.87",
+    "new no-longshot KXNCAAMBGAME-26DEC16MEMTEX-MEM no x30 @ 0.9",
+    "new fav-maker KXNCAAMBGAME-26DEC16GASTJMU-JMU yes x20 @ 0.79",
+    "demo placed KXNBAGAME-26DEC16MILHOU-HOU yes x32 @ 87c",
+    "demo FAILED KXNCAAMBGAME-26DEC16MEMTEX-MEM no x30 @ 90c",
+    "demo placed KXNCAAMBGAME-26DEC16GASTJMU-JMU yes x20 @ 79c"
+   ],
+   "markets": 619,
+   "matched": 52,
+   "t": "2026-12-16T02:04:08.201474+00:00"
   }
  ],
  "peak": 1020.2900000000001
