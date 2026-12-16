@@ -15145,7 +15145,7 @@
    "ticker": "KXNCAAMBGAME-26DEC15SHSUNEOM-SHSU"
   },
   {
-   "close": null,
+   "close": 0.94,
    "cost": 27.6,
    "event": "KXNCAAWBGAME-26DEC16GASTCCAR",
    "fair": null,
@@ -15571,7 +15571,7 @@
    "settled": null,
    "side": "yes",
    "start": "2026-12-16T23:00:00+00:00",
-   "status": "pending",
+   "status": "cancelled",
    "strategy": "fav-maker",
    "team": "Columbia",
    "ticker": "KXNCAAMBGAME-26DEC16NORFCLMB-CLMB"
@@ -15763,7 +15763,7 @@
    "settled": null,
    "side": "no",
    "start": "2026-12-16T23:00:00+00:00",
-   "status": "pending",
+   "status": "cancelled",
    "strategy": "no-longshot",
    "team": "UMass Lowell",
    "ticker": "KXNCAAWBGAME-26DEC16MASSLMASS-MASSL"
@@ -16129,7 +16129,7 @@
    "ticker": "KXNCAAMBGAME-26DEC16SCSTCHAT-CHAT"
   },
   {
-   "close": null,
+   "close": 0.31,
    "cost": 4.8,
    "event": "KXNCAAWBGAME-26DEC16UTSATXST",
    "fair": null,
@@ -16183,7 +16183,7 @@
    "fair": null,
    "fee": 0.22,
    "id": "202612161912-KXNCAAWBGAME-26DEC16OHIOSLU-SLU-no",
-   "last_seen": 0.365,
+   "last_seen": 0.375,
    "league": "",
    "limit": null,
    "payout": null,
@@ -16267,7 +16267,7 @@
    "settled": null,
    "side": "no",
    "start": "2026-12-16T23:00:00+00:00",
-   "status": "pending",
+   "status": "cancelled",
    "strategy": "no-longshot",
    "team": "Presbyterian",
    "ticker": "KXNCAAWBGAME-26DEC16ELONPRE-PRE"
@@ -16347,23 +16347,6 @@
  ],
  "cash": 4860.06,
  "log": [
-  {
-   "cash": 870.9,
-   "equity": 947.0,
-   "events": [
-    "cancelled KXNCAAMBGAME-26NOV24UNCGUCSB-UNCG no (not filled before start)",
-    "cancelled KXNCAAWBGAME-26NOV24UABUVA-UAB no (not filled before start)",
-    "cancelled KXNCAAMBGAME-26NOV24HPDUQ-HP yes (not filled before start)",
-    "won KXNCAAMBGAME-26NOV24SDSUISU-ISU yes pnl 1.2",
-    "new no-longshot KXNCAAMBGAME-26NOV25EKYMOH-EKY no x22 @ 0.9",
-    "new fav-maker KXNCAAMBGAME-26NOV25UNICHAR-CHAR yes x22 @ 0.73",
-    "demo placed KXNCAAMBGAME-26NOV25EKYMOH-EKY no x7 @ 90c",
-    "demo placed KXNCAAMBGAME-26NOV25UNICHAR-CHAR yes x1 @ 73c"
-   ],
-   "markets": 638,
-   "matched": 51,
-   "t": "2026-11-25T02:21:09.652658+00:00"
-  },
   {
    "cash": 870.9,
    "equity": 947.0,
@@ -21836,6 +21819,18 @@
    "markets": 521,
    "matched": 64,
    "t": "2026-12-16T22:49:44.792594+00:00"
+  },
+  {
+   "cash": 4860.06,
+   "equity": 5145.18,
+   "events": [
+    "cancelled KXNCAAMBGAME-26DEC16NORFCLMB-CLMB yes (not filled before start)",
+    "cancelled KXNCAAWBGAME-26DEC16MASSLMASS-MASSL no (not filled before start)",
+    "cancelled KXNCAAWBGAME-26DEC16ELONPRE-PRE no (not filled before start)"
+   ],
+   "markets": 531,
+   "matched": 61,
+   "t": "2026-12-16T23:16:46.167306+00:00"
   }
  ],
  "peak": 5145.18,

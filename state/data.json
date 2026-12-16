@@ -109935,17 +109935,17 @@
    "last_seen": 0.71,
    "league": "",
    "mid": 0.66,
-   "payout": null,
+   "payout": 4.0,
    "placed": "2026-12-16T15:08:21.074179+00:00",
-   "pnl": null,
+   "pnl": 1.25,
    "price": 0.67,
    "qty": 4,
    "series": "KXVALORANTGAME",
-   "settled": null,
+   "settled": "2026-12-16T23:16:46.167306+00:00",
    "side": "yes",
    "spread": 0.02,
    "start": "2026-12-16T21:00:00+00:00",
-   "status": "open",
+   "status": "won",
    "team": "9z Team",
    "ticker": "KXVALORANTGAME-26DEC161500LEO9Z-9Z",
    "volume": 578
@@ -109976,7 +109976,7 @@
    "volume": 435
   },
   {
-   "close": null,
+   "close": 0.155,
    "cost": 2.88,
    "event": "KXNCAAMBGAME-26DEC16NORFCLMB",
    "fair": 0.1577,
@@ -110001,7 +110001,7 @@
    "volume": 1278
   },
   {
-   "close": null,
+   "close": 0.965,
    "cost": 2.91,
    "event": "KXNCAAWBGAME-26DEC16ELONPRE",
    "fair": null,
@@ -110026,7 +110026,7 @@
    "volume": 255
   },
   {
-   "close": null,
+   "close": 0.94,
    "cost": 2.76,
    "event": "KXNCAAWBGAME-26DEC16GASTCCAR",
    "fair": null,
@@ -110051,7 +110051,7 @@
    "volume": 16757
   },
   {
-   "close": null,
+   "close": 0.965,
    "cost": 2.91,
    "event": "KXNCAAWBGAME-26DEC16MASSLMASS",
    "fair": null,
@@ -110076,7 +110076,7 @@
    "volume": 3740
   },
   {
-   "close": null,
+   "close": 0.925,
    "cost": 2.79,
    "event": "KXNCAAWBGAME-26DEC16NCATNCCU",
    "fair": null,
@@ -110101,7 +110101,7 @@
    "volume": 118
   },
   {
-   "close": null,
+   "close": 0.105,
    "cost": 2.99,
    "event": "KXNCAAWBGAME-26DEC16PORTORE",
    "fair": null,
@@ -110126,7 +110126,7 @@
    "volume": 165
   },
   {
-   "close": null,
+   "close": 0.69,
    "cost": 2.9,
    "event": "KXNCAAWBGAME-26DEC16UTSATXST",
    "fair": null,
@@ -110157,7 +110157,7 @@
    "fair": 0.6254,
    "fee": 0.07,
    "id": "202612161751-KXNCAAMBGAME-26DEC16AKRBUFF-AKR-yes",
-   "last_seen": 0.635,
+   "last_seen": 0.625,
    "league": "NCAAMB",
    "mid": 0.625,
    "payout": null,
@@ -110282,7 +110282,7 @@
    "fair": null,
    "fee": 0.01,
    "id": "202612161751-KXNCAAWBGAME-26DEC16MOHOSU-MOH-no",
-   "last_seen": 0.975,
+   "last_seen": 0.97,
    "league": "",
    "mid": 0.975,
    "payout": null,
@@ -110332,7 +110332,7 @@
    "fair": 0.3782,
    "fee": 0.21,
    "id": "202612161818-KXNBAGAME-26DEC16GSWIND-GSW-yes",
-   "last_seen": 0.305,
+   "last_seen": 0.315,
    "league": "NBA",
    "mid": 0.395,
    "payout": null,
@@ -110357,7 +110357,7 @@
    "fair": 0.4032,
    "fee": 0.21,
    "id": "202612161818-KXNBAGAME-26DEC16LACCHA-LAC-yes",
-   "last_seen": 0.405,
+   "last_seen": 0.395,
    "league": "NBA",
    "mid": 0.405,
    "payout": null,
@@ -110882,7 +110882,7 @@
    "fair": null,
    "fee": 0.16,
    "id": "202612161818-KXNCAAWBGAME-26DEC16DUKEUCLA-UCLA-yes",
-   "last_seen": 0.535,
+   "last_seen": 0.525,
    "league": "",
    "mid": 0.535,
    "payout": null,
@@ -110957,7 +110957,7 @@
    "fair": null,
    "fee": 0.21,
    "id": "202612161818-KXT20MATCH-26DEC161730VICRYLMLBWLV-VICRYL-yes",
-   "last_seen": 0.315,
+   "last_seen": 0.215,
    "league": "",
    "mid": 0.355,
    "payout": null,
@@ -111032,7 +111032,7 @@
    "fair": 0.6065,
    "fee": 0.14,
    "id": "202612161845-KXNBAGAME-26DEC16SASTOR-TOR-yes",
-   "last_seen": 0.605,
+   "last_seen": 0.475,
    "league": "NBA",
    "mid": 0.585,
    "payout": null,
@@ -111482,7 +111482,7 @@
    "fair": null,
    "fee": 0.12,
    "id": "202612161912-KXNCAAWBGAME-26DEC16OHIOSLU-SLU-yes",
-   "last_seen": 0.635,
+   "last_seen": 0.625,
    "league": "",
    "mid": 0.63,
    "payout": null,
@@ -111501,7 +111501,7 @@
    "volume": 255
   },
   {
-   "close": null,
+   "close": 0.565,
    "cost": 4.56,
    "event": "KXNCAAWBGAME-26DEC16WKUHC",
    "fair": null,
@@ -111532,7 +111532,7 @@
    "fair": 0.8907,
    "fee": 0.04,
    "id": "202612161939-KXNBAGAME-26DEC16MILHOU-HOU-yes",
-   "last_seen": 0.875,
+   "last_seen": 0.885,
    "league": "NBA",
    "mid": 0.875,
    "payout": null,
@@ -111607,7 +111607,7 @@
    "fair": null,
    "fee": 0.18,
    "id": "202612162006-KXAHLGAME-26DEC162105SANCOL-COL-yes",
-   "last_seen": 0.5,
+   "last_seen": 0.495,
    "league": "",
    "mid": 0.465,
    "payout": null,
@@ -111907,7 +111907,7 @@
    "fair": 0.3135,
    "fee": 0.23,
    "id": "202612162101-KXNHLGAME-26DEC16SJVGK-SJ-yes",
-   "last_seen": 0.32,
+   "last_seen": 0.315,
    "league": "NHL",
    "mid": 0.315,
    "payout": null,
@@ -111951,7 +111951,7 @@
    "volume": 2718
   },
   {
-   "close": null,
+   "close": 0.985,
    "cost": 4.95,
    "event": "KXNCAAMBGAME-26DEC16UWGAUGA",
    "fair": 0.9881,
@@ -111976,7 +111976,7 @@
    "volume": 163998
   },
   {
-   "close": null,
+   "close": 0.835,
    "cost": 4.2,
    "event": "KXNCAAWBGAME-26DEC16ULMTROY",
    "fair": null,
@@ -112001,7 +112001,7 @@
    "volume": 185
   }
  ],
- "cash": 4692.81,
+ "cash": 4696.81,
  "refills": [
   {
    "added": 635.09,
@@ -117386,7 +117386,7 @@
    "won": 20
   },
   "KXVALORANTGAME": {
-   "avg_clv": -0.0292,
+   "avg_clv": -0.0289,
    "avg_price": 0.526,
    "buckets": {
     "00-10c": [
@@ -117414,8 +117414,8 @@
      22
     ],
     "60-70c": [
-     50,
-     35
+     51,
+     36
     ],
     "70-80c": [
      29,
@@ -117430,13 +117430,13 @@
      7
     ]
    },
-   "clv_n": 255,
-   "n": 262,
-   "pnl": -45.81,
-   "roi": -0.094,
-   "staked": 486.81,
-   "win_rate": 0.519,
-   "won": 136
+   "clv_n": 256,
+   "n": 263,
+   "pnl": -44.56,
+   "roi": -0.091,
+   "staked": 489.56,
+   "win_rate": 0.521,
+   "won": 137
   },
   "KXWTAMATCH": {
    "avg_clv": -0.0091,
@@ -117480,5 +117480,5 @@
    "won": 12
   }
  },
- "updated": "2026-12-16T22:49:44.792594+00:00"
+ "updated": "2026-12-16T23:16:46.167306+00:00"
 }
