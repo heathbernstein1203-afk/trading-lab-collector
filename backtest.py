@@ -162,6 +162,19 @@ def strategies(dates, S):
     add("spy-200day", ["SPY"], 200, lambda i: {"SPY": 1.0} if S["SPY"].c[i] > S["SPY"].sma(i, 200) else {},
         every, "Hold SPY above its 200-day average, otherwise T-bills (BIL) or cash.")
 
+    # same rule with a buffer: switch only when SPY is clearly through the average (fewer whipsaws)
+    def banded(band):
+        on = {"x": None}
+        def pick(i):
+            gap = S["SPY"].c[i] / S["SPY"].sma(i, 200) - 1
+            if on["x"] is None or abs(gap) > band:
+                on["x"] = gap > 0
+            return {"SPY": 1.0} if on["x"] else {}
+        return pick
+    for band in (0.01, 0.02):
+        add(f"spy-200day-band{band * 100:.0f}", ["SPY"], 200, banded(band), every,
+            f"spy-200day, but only switch when SPY is {band * 100:.0f}%+ through its average.")
+
     # core-low as in the playbook: half SPY-or-T-bills, quarter SCHD, quarter USMV
     def core(i):
         w = {"SCHD": 0.25, "USMV": 0.25}
@@ -215,7 +228,7 @@ def strategies(dates, S):
     res["dip-buy"] = dip_sim()
 
     # high-beta: top 3 by 1-month return above 50-day, weekly, with -12% stop
-    def hb_sim():
+    def hb_sim(band=0.0):
         st = first_index(dates, S, ["COIN", "HOOD", "RKLB", "SOFI"], 60)
         if st is None:
             return {"error": "not enough history"}
@@ -227,7 +240,8 @@ def strategies(dates, S):
                 if S[s].c[i] / held[s] - 1 <= -0.12:
                     eq *= 1 - COST * w.get(s, 0); w.pop(s, None); held.pop(s)
             if i in mondays or i == st:
-                c = [s for s in HIGH_BETA if S[s].ok(i, 51) and S[s].c[i] > S[s].sma(i, 50)]
+                c = [s for s in HIGH_BETA if S[s].ok(i, 51) and
+                     S[s].c[i] > S[s].sma(i, 50) * (1 - band if s in w else 1 + band)]
                 c.sort(key=lambda s: -S[s].ret(i, 21))
                 nw = {s: 1 / 3 for s in c[:3]}
                 eq *= 1 - COST * sum(abs(nw.get(s, 0) - w.get(s, 0)) for s in set(nw) | set(w))
@@ -238,9 +252,11 @@ def strategies(dates, S):
                 w = nw
             out.append(eq)
         spy = run_weights(dates, S, st, lambda i: {"SPY": 1.0}, lambda i: False)
-        return {"note": "Short history (most of these listed in 2020-21). Hindsight list.",
+        return {"note": "Short history (most of these listed in 2020-21). Hindsight list."
+                + (f" Buys only {band * 100:.0f}%+ above the 50-day, sells {band * 100:.0f}%+ below it." if band else ""),
                 "strategy": stats(dates, out, st), "spy_same_dates": stats(dates, spy, st)}
     res["high-beta"] = hb_sim()
+    res["high-beta-band2"] = hb_sim(0.02)
 
     add("tqqq-trend (playbook)", ["QQQ", "TQQQ"], 200,
         lambda i: {"TQQQ": 1.0} if S["QQQ"].c[i] > S["QQQ"].sma(i, 200) and S["QQQ"].vol(i) < 0.35 else {},

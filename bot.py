@@ -26,6 +26,7 @@ import collector as col
 import datapot
 import other
 import extras
+import live
 import backtest
 import refill
 
@@ -70,6 +71,11 @@ def parse_time(s):
 
 def taker_fee(qty, price):
     return math.ceil(0.07 * qty * price * (1 - price) * 100) / 100
+
+
+def maker_fee(qty, price):
+    """Kalshi charges resting limit orders a quarter of the taker rate on sports game series (fee schedule, 2026)."""
+    return math.ceil(round(0.0175 * qty * price * (1 - price) * 100, 6)) / 100
 
 
 def norm(s):
@@ -246,10 +252,16 @@ def manage_book(state, markets, now):
                 ask, _ = side_prices(m, b["side"])
                 if ask is not None and ask <= b["limit"]:
                     cost = round(b["qty"] * b["limit"], 2)
-                    if cost <= state["cash"]:
-                        state["cash"] = round(state["cash"] - cost, 2)
-                        b.update(status="open", price=b["limit"], cost=cost, fee=0.0)
+                    fee = maker_fee(b["qty"], b["limit"])  # charged from Dec 16 on; older fills stay fee-free
+                    if cost + fee <= state["cash"]:
+                        state["cash"] = round(state["cash"] - cost - fee, 2)
+                        b.update(status="open", price=b["limit"], cost=cost, fee=fee)
                         events.append(f"filled {b['ticker']} {b['side']} at {b['limit']}")
+        if b["status"] == "open" and b["strategy"] == "live-ingame":
+            # bought mid-game, so there is no closing price: keep the price at the next run instead
+            if m and b.get("after") is None and m["ask"] is not None and m["bid"] is not None:
+                b["after"] = round((m["ask"] + m["bid"]) / 2, 4)
+            continue
         if b["status"] == "open" and m and not started:
             ask, bid = side_prices(m, b["side"])
             mid = (ask + bid) / 2 if ask is not None and bid is not None else ask
@@ -369,6 +381,22 @@ def find_bets(state, cfg, markets, now):
                     b = place(state, cfg, m, "no", "no-longshot", limit, qty, None if fair is None else round(1 - fair, 4),
                               f"YES at {m['ask']:.2f}: fading the longshot with a NO limit at {limit:.2f}", now, limit=True)
                     new.append(b); held.add(m["event"])
+                    continue
+
+        # 4) wcbb-fade: NO on women's college basketball favorites at 60-80c (test added Dec 16)
+        st = S.get("wcbb-fade", {})
+        mid = (m["bid"] + m["ask"]) / 2
+        if st.get("on") and m["ticker"].startswith("KXNCAAWBGAME-") and st["lo"] <= mid <= st["hi"] \
+                and start <= now + dt.timedelta(hours=st.get("horizon_hours", 6)) \
+                and m["ask"] - m["bid"] <= 2 * st.get("max_over_mid", 0.02) + 1e-9 \
+                and sum(1 for b in state["bets"] if b["strategy"] == "wcbb-fade" and b["status"] == "open") < st.get("max_open", 10):
+            no_ask = round(1 - m["bid"], 4)
+            qty = int(min(st["stake"] * mult, cap) // no_ask)
+            if qty >= 1 and room(qty * no_ask):
+                b = place(state, cfg, m, "no", "wcbb-fade", no_ask, qty, None if fair is None else round(1 - fair, 4),
+                          f"Women's college favorite at {mid:.2f} (60-80c): testing whether these are overpriced", now)
+                if b:
+                    new.append(b); held.add(m["event"])
     return new
 
 
@@ -435,6 +463,7 @@ def demo_request(method, path, body=None):
     return last
 
 
+UNAVAILABLE = "service_unavailable"  # the demo exchange sometimes refuses orders for a while (5 lost on Dec 16)
 GEO_BLOCK = "not currently allowed in"  # Kalshi's state geo check; GitHub runner IPs sometimes look like Washington
 DEMO_MAX_RETRIES = 3
 
@@ -448,7 +477,8 @@ def demo_order(b, qty, price):
     yes_cents = cents if b["side"] == "yes" else 100 - cents
     body = {"ticker": b["ticker"], "side": "bid" if b["side"] == "yes" else "ask",
             "count": str(qty), "price": f"{yes_cents / 100:.2f}",
-            "time_in_force": "good_till_canceled", "self_trade_prevention_type": "taker_at_cross",
+            # a live in-game price is only good right now, so never leave that order resting
+            "time_in_force": "immediate_or_cancel" if b.get("strategy") == "live-ingame" else "good_till_canceled", "self_trade_prevention_type": "taker_at_cross",
             "client_order_id": str(uuid.uuid4())}
     start = parse_time(b["start"])
     if b["status"] == "pending" and start:
@@ -459,6 +489,11 @@ def demo_order(b, qty, price):
 
 def is_geo_block(r):
     return GEO_BLOCK in json.dumps(r) if isinstance(r, dict) else GEO_BLOCK in str(r)
+
+
+def is_retryable(r):
+    """Refused before it reached the book, so it is safe to send again next run."""
+    return is_geo_block(r) or UNAVAILABLE in (json.dumps(r) if isinstance(r, dict) else str(r))
 
 
 def demo_mirror(cfg, new_bets, now, state=None):
@@ -484,7 +519,7 @@ def demo_mirror(cfg, new_bets, now, state=None):
     if balance < d.get("min_balance", 20):
         out.append(f"demo balance ${balance:.2f} is under ${d.get('min_balance', 20)}: add mock funds")
 
-    # 1) earlier orders refused by the geo check: retry before the game starts, at most DEMO_MAX_RETRIES times
+    # 1) earlier orders refused by the geo check or while the demo was unavailable: retry before the game starts, at most DEMO_MAX_RETRIES times
     live = {x["id"]: x for x in (state or {}).get("bets", [])}
     queue, ds["retry"] = ds["retry"], []
     todo = []
@@ -516,14 +551,14 @@ def demo_mirror(cfg, new_bets, now, state=None):
         if ok:
             spent += qty * price
             balance -= qty * price
-        elif is_geo_block(r):
+        elif is_retryable(r):
             ds["retry"].append({"bet": b, "tries": tries})
         ds["orders"].append({"t": now.isoformat(), "bet": b["id"], "qty": qty, "price": price, "ok": ok,
                              "retry": tries,
                              "resp": redact(r.get("order_id") or (r.get("order") or {}).get("order_id") or r.get("detail") or r.get("error"))})
         tag = f" (retry {tries})" if tries else ""
         out.append(f"demo {'placed' if ok else 'FAILED'}{tag} {b['ticker']} {b['side']} x{qty} @ {cents}c"
-                   + (" - geo-blocked, will retry" if not ok and is_geo_block(r) and tries < DEMO_MAX_RETRIES else ""))
+                   + (" - refused, will retry" if not ok and is_retryable(r) and tries < DEMO_MAX_RETRIES else ""))
     ds["days"][day] = round(spent, 2)
     ds["last_balance"] = round(balance, 2)
     save(DEMO_STATE, ds)
@@ -547,6 +582,10 @@ def run(now, kalshi_rows, espn_rows):
     events = manage_book(state, markets, now)
     events += settle(state, now)
     new = find_bets(state, cfg, markets, now)
+    try:  # live in-game bets; a failure here never stops the main bot
+        new += live.find(sys.modules[__name__], state, cfg, markets, now)
+    except Exception as e:
+        print("live error:", type(e).__name__, e)
     events += [f"new {b['strategy']} {b['ticker']} {b['side']} x{b['qty']} @ {b['price'] or b['limit']}" for b in new]
     events += demo_mirror(cfg, new, now, state)
     eq = equity(state)

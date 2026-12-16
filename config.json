@@ -6,7 +6,7 @@
     "wait_minutes": 25,
     "note": "After each GitHub run, wait this many minutes, then start the next run (backup for GitHub's schedule, which skipped runs for ~7 hours on Dec 13)."
   },
-  "bankroll_start": 1000,
+  "bankroll_start": 5000,
   "kelly_fraction": 0.25,
   "max_bet_pct": 0.03,
   "max_open_pct": 0.25,
@@ -18,14 +18,14 @@
     "line-edge": {
       "on": true,
       "min_edge": 0.03,
-      "max_stake": 60
+      "max_stake": 150
     },
     "fav-maker": {
       "on": true,
       "lo": 0.7,
       "hi": 0.92,
       "min_margin": 0.0,
-      "max_stake": 60
+      "max_stake": 20
     },
     "no-longshot": {
       "on": true,
@@ -33,6 +33,25 @@
       "max_price": 0.1,
       "stake": 40,
       "min_volume": 1000
+    },
+    "live-ingame": {
+      "on": true,
+      "stake": 60,
+      "min_edge": 0.08,
+      "lo": 0.15,
+      "hi": 0.85,
+      "min_volume_24h": 10000,
+      "max_per_run": 5,
+      "max_per_day": 10
+    },
+    "wcbb-fade": {
+      "on": true,
+      "lo": 0.6,
+      "hi": 0.8,
+      "max_over_mid": 0.02,
+      "stake": 5,
+      "horizon_hours": 6,
+      "max_open": 10
     }
   },
   "demo": {
@@ -43,24 +62,24 @@
   },
   "data_pot": {
     "on": true,
-    "bankroll": 2000,
-    "stake": 3,
+    "bankroll": 5000,
+    "stake": 5,
     "min_hours": 0.25,
     "max_hours": 6,
-    "max_open": 600,
+    "max_open": 1000,
     "min_volume": 100,
-    "note": "Separate fake $1,000 pot: about $2 on one pseudo-random outcome of every Kalshi game starting in the next 6 hours, all sports. For data (calibration, fees, line movement), never copied to the demo."
+    "note": "Separate fake pot: about $5 on one pseudo-random outcome of every Kalshi game starting in the next 6 hours, all sports. For data (calibration, fees, line movement), never copied to the demo."
   },
   "other_markets": {
     "on": true,
     "bankroll": 1000,
-    "data_stake": 3,
+    "data_stake": 2,
     "max_open": 500,
     "min_volume": 100,
     "weather": {
       "on": true,
       "min_edge": 0.08,
-      "stake": 5,
+      "stake": 3,
       "sd_today": 2.0,
       "sd_tomorrow": 3.0,
       "max_per_day": 1,
@@ -77,7 +96,7 @@
   "wild": {
     "on": true,
     "bankroll": 2000,
-    "stake": 3,
+    "stake": 2,
     "max_open": 400,
     "min_volume": 200,
     "max_new_per_run": 20,

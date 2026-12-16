@@ -23,13 +23,14 @@ e1 = [erow("KC", "Kansas City", "ATL", "Atlanta", 0.616, 0.384), erow("NE", "New
       erow("JAX", "Jacksonville", "TEN", "Tennessee", 0.95, 0.05)]
 col.get_json = lambda url, tries=3: {"markets": []}
 cfg = json.load(open("config.json"))
+BANK = cfg["bankroll_start"]
 bot.run(now, k1, e1)
 st = json.load(open(d + "/paper.json"))
 strat = sorted((b["strategy"], b["status"], b["side"]) for b in st["bets"])
 print(strat)
 assert strat == [("fav-maker", "pending", "yes"), ("line-edge", "open", "yes"), ("no-longshot", "pending", "no")], strat
 le = [b for b in st["bets"] if b["strategy"] == "line-edge"][0]
-assert le["qty"] >= 1 and le["fee"] > 0 and abs(st["cash"] - (1000 - le["cost"] - le["fee"])) < 0.01
+assert le["qty"] >= 1 and le["fee"] > 0 and abs(st["cash"] - (BANK - le["cost"] - le["fee"])) < 0.01
 
 # run 2: DET ask hits 0.81 (fill), TEN yes bid rises to 0.06 -> NO ask 0.94 (fill); ATL drifts to 0.36
 k2 = [krow("KXNFLGAME-26NOV15KCATL-ATL", "E1", "Atlanta", "0.35", "0.37"), krow("KXNFLGAME-26NOV15KCATL-KC", "E1", "Kansas City", "0.63", "0.65"),
@@ -39,6 +40,8 @@ bot.run(now + dt.timedelta(hours=1), k2, e1)
 st = json.load(open(d + "/paper.json"))
 assert all(b["status"] == "open" for b in st["bets"]), [(b["strategy"], b["status"]) for b in st["bets"]]
 assert len(st["bets"]) == 3, "no double bets on same game"
+fm = [b for b in st["bets"] if b["strategy"] == "fav-maker"][0]
+assert fm["fee"] == bot.maker_fee(fm["qty"], fm["limit"]) > 0, "limit fills pay Kalshi's maker fee"
 
 # run 3: after start -> close recorded; settle: ATL yes wins, DET loses, TEN result no (NO wins)
 res = {"KXNFLGAME-26NOV15KCATL-ATL": "yes", "KXNFLGAME-26NOV15NEDET-DET": "no", "KXNFLGAME-26NOV15JACTEN-TEN": "no"}
@@ -50,7 +53,7 @@ for b in st["bets"]:
 assert {b["strategy"]: b["status"] for b in st["bets"]} == {"line-edge": "won", "fav-maker": "lost", "no-longshot": "won"}
 assert all(b["close"] is not None for b in st["bets"])
 eq = bot.equity(st)
-assert abs(eq - (1000 + sum(b["pnl"] for b in st["bets"]))) < 0.02, (eq, st["cash"])
+assert abs(eq - (BANK + sum(b["pnl"] for b in st["bets"]))) < 0.02, (eq, st["cash"])
 print("bot simulation passed; equity", round(eq, 2))
 
 # Nov 20 fix: 'Georgia' is a prefix of 'Georgia Tech'; codes must decide which side gets which price.
