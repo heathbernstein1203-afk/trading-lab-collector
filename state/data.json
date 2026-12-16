@@ -109532,7 +109532,7 @@
    "fair": null,
    "fee": 0.15,
    "id": "202612160849-KXSAUDIPLGAME-26DEC16FATAKH-TIE-yes",
-   "last_seen": 0.255,
+   "last_seen": 0.26,
    "league": "",
    "mid": 0.255,
    "payout": null,
@@ -109574,9 +109574,34 @@
    "team": "Al-Shabab",
    "ticker": "KXSAUDIPLGAME-26DEC16SHANEO-SHA",
    "volume": 3966
+  },
+  {
+   "close": null,
+   "cost": 2.6,
+   "event": "KXT20MATCH-26DEC160930ADKRGUL",
+   "fair": null,
+   "fee": 0.09,
+   "id": "202612160943-KXT20MATCH-26DEC160930ADKRGUL-GUL-yes",
+   "last_seen": 0.515,
+   "league": "",
+   "mid": 0.515,
+   "payout": null,
+   "placed": "2026-12-16T09:43:43.888671+00:00",
+   "pnl": null,
+   "price": 0.52,
+   "qty": 5,
+   "series": "KXT20MATCH",
+   "settled": null,
+   "side": "yes",
+   "spread": 0.01,
+   "start": "2026-12-16T15:30:00+00:00",
+   "status": "open",
+   "team": "Gulf Giants",
+   "ticker": "KXT20MATCH-26DEC160930ADKRGUL-GUL",
+   "volume": 2448
   }
  ],
- "cash": 1188.97,
+ "cash": 1186.28,
  "refills": [
   {
    "added": 635.09,
@@ -113417,6 +113442,7 @@
   "KXT20MATCH-26DEC160230BHUBAH",
   "KXT20MATCH-26DEC160315ADSST",
   "KXT20MATCH-26DEC160800MALGAMBI",
+  "KXT20MATCH-26DEC160930ADKRGUL",
   "KXT20MATCH-26NOV132230MUMHYD",
   "KXT20MATCH-26NOV140030APTPURA",
   "KXT20MATCH-26NOV140030BIHARSAU",
@@ -114953,5 +114979,5 @@
    "won": 12
   }
  },
- "updated": "2026-12-16T09:16:24.376392+00:00"
+ "updated": "2026-12-16T09:43:43.888671+00:00"
 }
