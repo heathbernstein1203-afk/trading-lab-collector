@@ -162,3 +162,14 @@ def test_backtest_bands_switch_less():
     res = backtest.run_all(px)["results"]
     for k in ("spy-200day", "spy-200day-band1", "spy-200day-band2", "high-beta", "high-beta-band2"):
         assert "strategy" in res[k], (k, res[k])
+
+
+def test_demo_budget_keeps_room_for_live_bets(monkeypatch, tmp_path):
+    monkeypatch.setattr(bot, "DEMO_STATE", str(tmp_path / "demo.json"))
+    monkeypatch.setenv("KALSHI_DEMO_KEY_ID", "x")
+    monkeypatch.setattr(bot, "demo_request", lambda m, p, b=None: {"balance": 200000} if m == "GET" else {"order_id": "ok"})
+    cfg = dict(CFG, demo=dict(CFG["demo"], daily_budget=300, reserve_live=120))
+    mk = lambda i, s: {"id": i, "ticker": i, "side": "yes", "strategy": s, "status": "open", "price": .5, "limit": None,
+                       "qty": 1000, "start": (NOW + dt.timedelta(hours=3)).isoformat()}
+    bot.demo_mirror(cfg, [mk("a", "no-longshot"), mk("b", "no-longshot"), mk("c", "live-ingame")], NOW, {"bets": []})
+    assert [(o["bet"], o["qty"]) for o in json.load(open(bot.DEMO_STATE))["orders"]] == [("a", 360), ("c", 240)]

@@ -543,7 +543,9 @@ def demo_mirror(cfg, new_bets, now, state=None):
     for b, tries in todo:
         price = b["limit"] if b["status"] == "pending" else b["price"]
         cents = int(round(price * 100)) if price else 0
-        dollars_left = min(d["daily_budget"] - spent, balance * d.get("max_pct_balance", 0.25))
+        # keep part of the day's budget for live bets: early limit orders used to spend all of it
+        held_back = 0 if b.get("strategy") in ("live-ingame", "line-edge") else d.get("reserve_live", 0)
+        dollars_left = min(d["daily_budget"] - held_back - spent, balance * d.get("max_pct_balance", 0.25))
         qty = min(b["qty"], int(dollars_left // price)) if price else 0
         if qty < 1 or not 1 <= cents <= 99:
             continue

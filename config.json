@@ -10,7 +10,7 @@
   "kelly_fraction": 0.25,
   "max_bet_pct": 0.03,
   "max_open_pct": 0.25,
-  "max_open_bets": 25,
+  "max_open_bets": 60,
   "drawdown_brake": 0.2,
   "min_volume": 100,
   "horizon_hours": 36,
@@ -57,6 +57,7 @@
   "demo": {
     "on": true,
     "daily_budget": 300,
+    "reserve_live": 120,
     "max_pct_balance": 0.25,
     "min_balance": 20
   },
