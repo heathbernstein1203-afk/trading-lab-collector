@@ -15151,7 +15151,7 @@
    "fair": null,
    "fee": 0.0,
    "id": "202612160015-KXNCAAWBGAME-26DEC16GASTCCAR-GAST-no",
-   "last_seen": 0.895,
+   "last_seen": 0.915,
    "league": "",
    "limit": 0.92,
    "payout": null,
@@ -15386,24 +15386,24 @@
   },
   {
    "close": null,
-   "cost": 0.0,
+   "cost": 27.84,
    "event": "KXNBAGAME-26DEC16SACOKC",
    "fair": 0.8953,
    "fee": 0.0,
    "id": "202612160325-KXNBAGAME-26DEC16SACOKC-OKC-yes",
-   "last_seen": 0.87,
+   "last_seen": 0.845,
    "league": "NBA",
    "limit": 0.87,
    "payout": null,
    "placed": "2026-12-16T03:25:22.365636+00:00",
    "pnl": null,
-   "price": null,
+   "price": 0.87,
    "qty": 32,
    "reason": "Favorite, limit 0.87 (bid 0.87, ask 0.88), sportsbook 0.895",
    "settled": null,
    "side": "yes",
    "start": "2026-12-17T01:00:00+00:00",
-   "status": "pending",
+   "status": "open",
    "strategy": "fav-maker",
    "team": "Oklahoma City",
    "ticker": "KXNBAGAME-26DEC16SACOKC-OKC"
@@ -15457,16 +15457,8 @@
    "ticker": "KXSAUDIPLGAME-26DEC16FAYALN-FAY"
   }
  ],
- "cash": 816.72,
+ "cash": 788.88,
  "log": [
-  {
-   "cash": 926.01,
-   "equity": 966.81,
-   "events": [],
-   "markets": 568,
-   "matched": 50,
-   "t": "2026-11-23T11:03:46.681068+00:00"
-  },
   {
    "cash": 926.01,
    "equity": 966.81,
@@ -21011,6 +21003,16 @@
    "markets": 513,
    "matched": 53,
    "t": "2026-12-16T06:34:41.182478+00:00"
+  },
+  {
+   "cash": 788.88,
+   "equity": 930.12,
+   "events": [
+    "filled KXNBAGAME-26DEC16SACOKC-OKC yes at 0.87"
+   ],
+   "markets": 509,
+   "matched": 53,
+   "t": "2026-12-16T07:01:39.845428+00:00"
   }
  ],
  "peak": 1020.2900000000001
