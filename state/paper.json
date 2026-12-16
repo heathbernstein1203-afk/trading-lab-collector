@@ -15367,7 +15367,7 @@
    "fair": 0.8043,
    "fee": 0.0,
    "id": "202612160204-KXNCAAMBGAME-26DEC16GASTJMU-JMU-yes",
-   "last_seen": 0.755,
+   "last_seen": 0.745,
    "league": "NCAAMB",
    "limit": 0.79,
    "payout": null,
@@ -15459,19 +15459,6 @@
  ],
  "cash": 788.88,
  "log": [
-  {
-   "cash": 905.13,
-   "equity": 959.26,
-   "events": [
-    "won KXNBAGAME-26NOV23SASSAC-SAS yes pnl 4.4",
-    "won KXNCAAMBGAME-26NOV23EWUUNLV-UNLV yes pnl 2.0",
-    "new no-longshot KXNCAAWBGAME-26NOV24UCLASJU-SJU no x21 @ 0.94",
-    "new fav-maker KXNCAAMBGAME-26NOV24MERFAU-FAU yes x19 @ 0.72"
-   ],
-   "markets": 761,
-   "matched": 78,
-   "t": "2026-11-24T05:34:09.121791+00:00"
-  },
   {
    "cash": 888.57,
    "equity": 959.26,
@@ -20946,6 +20933,14 @@
    "markets": 502,
    "matched": 54,
    "t": "2026-12-16T14:14:07.425869+00:00"
+  },
+  {
+   "cash": 788.88,
+   "equity": 930.12,
+   "events": [],
+   "markets": 500,
+   "matched": 54,
+   "t": "2026-12-16T14:41:12.307389+00:00"
   }
  ],
  "peak": 1020.2900000000001
