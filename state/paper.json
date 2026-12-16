@@ -15439,7 +15439,7 @@
    "fair": null,
    "fee": 0.0,
    "id": "202612160446-KXSAUDIPLGAME-26DEC16FAYALN-FAY-no",
-   "last_seen": 0.905,
+   "last_seen": 0.895,
    "league": "",
    "limit": 0.9,
    "payout": null,
@@ -15459,16 +15459,6 @@
  ],
  "cash": 788.88,
  "log": [
-  {
-   "cash": 911.52,
-   "equity": 975.94,
-   "events": [
-    "cancelled KXNHLGAME-26NOV23CGYOTT-OTT yes (not filled before start)"
-   ],
-   "markets": 778,
-   "matched": 60,
-   "t": "2026-11-24T00:59:55.494645+00:00"
-  },
   {
    "cash": 908.92,
    "equity": 978.94,
@@ -20983,6 +20973,14 @@
    "markets": 499,
    "matched": 54,
    "t": "2026-12-16T12:25:27.537325+00:00"
+  },
+  {
+   "cash": 788.88,
+   "equity": 930.12,
+   "events": [],
+   "markets": 499,
+   "matched": 54,
+   "t": "2026-12-16T12:52:45.517501+00:00"
   }
  ],
  "peak": 1020.2900000000001

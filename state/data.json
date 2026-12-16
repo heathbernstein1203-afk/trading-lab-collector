@@ -109507,7 +109507,7 @@
    "fair": null,
    "fee": 0.14,
    "id": "202612160822-KXT20MATCH-26DEC160800MALGAMBI-MAL-yes",
-   "last_seen": 0.315,
+   "last_seen": 0.3,
    "league": "",
    "mid": 0.315,
    "payout": null,
@@ -109607,7 +109607,7 @@
    "fair": null,
    "fee": 0.16,
    "id": "202612161010-KXNCAAWBGAME-26DEC16APPMRSH-APP-yes",
-   "last_seen": 0.215,
+   "last_seen": 0.225,
    "league": "",
    "mid": 0.215,
    "payout": null,
@@ -109632,7 +109632,7 @@
    "fair": null,
    "fee": 0.04,
    "id": "202612161010-KXNCAAWBGAME-26DEC16KENNSCUS-SCUS-yes",
-   "last_seen": 0.745,
+   "last_seen": 0.75,
    "league": "",
    "mid": 0.755,
    "payout": null,
@@ -109782,7 +109782,7 @@
    "fair": null,
    "fee": 0.02,
    "id": "202612161131-KXSAUDIPLGAME-26DEC16FAYALN-FAY-no",
-   "last_seen": 0.905,
+   "last_seen": 0.895,
    "league": "",
    "mid": 0.905,
    "payout": null,
@@ -109824,9 +109824,34 @@
    "team": "Northwestern",
    "ticker": "KXNCAAWBGAME-26DEC16NWLCHI-NW",
    "volume": 101
+  },
+  {
+   "close": null,
+   "cost": 2.58,
+   "event": "KXLIIGAGAME-26DEC161130LAHHIF",
+   "fair": null,
+   "fee": 0.11,
+   "id": "202612161252-KXLIIGAGAME-26DEC161130LAHHIF-LAH-yes",
+   "last_seen": 0.415,
+   "league": "",
+   "mid": 0.415,
+   "payout": null,
+   "placed": "2026-12-16T12:52:45.517501+00:00",
+   "pnl": null,
+   "price": 0.43,
+   "qty": 6,
+   "series": "KXLIIGAGAME",
+   "settled": null,
+   "side": "yes",
+   "spread": 0.03,
+   "start": "2026-12-16T16:30:00+00:00",
+   "status": "open",
+   "team": "Lahti Pelicans",
+   "ticker": "KXLIIGAGAME-26DEC161130LAHHIF-LAH",
+   "volume": 509
   }
  ],
- "cash": 1168.2,
+ "cash": 1165.51,
  "refills": [
   {
    "added": 635.09,
@@ -110166,6 +110191,7 @@
   "KXLIIGAGAME-26DEC121000TAPPOR",
   "KXLIIGAGAME-26DEC151130HPKTAM",
   "KXLIIGAGAME-26DEC151130KALKOO",
+  "KXLIIGAGAME-26DEC161130LAHHIF",
   "KXLIIGAGAME-26NOV131130JOKTPS",
   "KXLIIGAGAME-26NOV131130JYPKOO",
   "KXLIIGAGAME-26NOV131130MIKHPK",
@@ -115213,5 +115239,5 @@
    "won": 12
   }
  },
- "updated": "2026-12-16T12:25:27.537325+00:00"
+ "updated": "2026-12-16T12:52:45.517501+00:00"
 }
