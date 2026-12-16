@@ -15151,7 +15151,7 @@
    "fair": null,
    "fee": 0.0,
    "id": "202612160015-KXNCAAWBGAME-26DEC16GASTCCAR-GAST-no",
-   "last_seen": 0.935,
+   "last_seen": 0.94,
    "league": "",
    "limit": 0.92,
    "payout": null,
@@ -15391,7 +15391,7 @@
    "fair": 0.8953,
    "fee": 0.0,
    "id": "202612160325-KXNBAGAME-26DEC16SACOKC-OKC-yes",
-   "last_seen": 0.845,
+   "last_seen": 0.855,
    "league": "NBA",
    "limit": 0.87,
    "payout": null,
@@ -16135,7 +16135,7 @@
    "fair": null,
    "fee": 0.21,
    "id": "202612161912-KXNCAAWBGAME-26DEC16UTSATXST-TXST-no",
-   "last_seen": 0.32,
+   "last_seen": 0.31,
    "league": "",
    "limit": null,
    "payout": null,
@@ -16207,7 +16207,7 @@
    "fair": 0.7088,
    "fee": 0.11,
    "id": "202612161939-KXNHLGAME-26DEC16NYICOL-COL-yes",
-   "last_seen": 0.695,
+   "last_seen": 0.705,
    "league": "NHL",
    "limit": 0.7,
    "payout": null,
@@ -16319,36 +16319,34 @@
    "strategy": "no-longshot",
    "team": "Mjallby",
    "ticker": "KXUECLGAME-26DEC17ATAMJA-MJA"
+  },
+  {
+   "close": null,
+   "cost": 0.0,
+   "event": "KXUECLGAME-26DEC17BRAEGR",
+   "fair": null,
+   "fee": 0.0,
+   "id": "202612162249-KXUECLGAME-26DEC17BRAEGR-EGR-no",
+   "last_seen": 0.93,
+   "league": "",
+   "limit": 0.93,
+   "payout": null,
+   "placed": "2026-12-16T22:49:44.792594+00:00",
+   "pnl": null,
+   "price": null,
+   "qty": 43,
+   "reason": "YES at 0.07: fading the longshot with a NO limit at 0.93",
+   "settled": null,
+   "side": "no",
+   "start": "2026-12-17T20:00:00+00:00",
+   "status": "pending",
+   "strategy": "no-longshot",
+   "team": "Egnatia Rrogozhine",
+   "ticker": "KXUECLGAME-26DEC17BRAEGR-EGR"
   }
  ],
  "cash": 4860.06,
  "log": [
-  {
-   "cash": 865.9,
-   "equity": 945.8,
-   "events": [
-    "cancelled KXNBAGAME-26NOV24BOSWAS-BOS yes (not filled before start)",
-    "cancelled KXNCAAMBGAME-26NOV24CMUND-CMU no (not filled before start)",
-    "cancelled KXNCAAMBGAME-26NOV24BUCKCOR-COR yes (not filled before start)",
-    "cancelled KXNCAAMBGAME-26NOV24LIPAUB-LIP no (not filled before start)",
-    "cancelled KXNCAAMBGAME-26NOV24UNHHALL-UNH no (not filled before start)",
-    "cancelled KXNCAAMBGAME-26NOV24SAMGT-GT yes (not filled before start)",
-    "cancelled KXNCAAMBGAME-26NOV24HAMPODU-ODU yes (not filled before start)",
-    "new fav-maker KXNBAGAME-26NOV25PHXHOU-HOU yes x23 @ 0.77",
-    "new no-longshot KXNCAAMBGAME-26NOV24UNCGUCSB-UNCG no x21 @ 0.94",
-    "new no-longshot KXNCAAWBGAME-26NOV24UABUVA-UAB no x21 @ 0.95",
-    "new fav-maker KXNCAAMBGAME-26NOV24HPDUQ-HP yes x20 @ 0.82",
-    "new fav-maker KXNCAAMBGAME-26NOV25SCARUSC-USC yes x23 @ 0.83",
-    "demo placed KXNBAGAME-26NOV25PHXHOU-HOU yes x23 @ 77c",
-    "demo placed KXNCAAMBGAME-26NOV24UNCGUCSB-UNCG no x21 @ 94c",
-    "demo placed KXNCAAWBGAME-26NOV24UABUVA-UAB no x21 @ 95c",
-    "demo placed KXNCAAMBGAME-26NOV24HPDUQ-HP yes x20 @ 82c",
-    "demo placed KXNCAAMBGAME-26NOV25SCARUSC-USC yes x23 @ 83c"
-   ],
-   "markets": 712,
-   "matched": 61,
-   "t": "2026-11-25T01:04:23.393516+00:00"
-  },
   {
    "cash": 870.9,
    "equity": 947.0,
@@ -21828,6 +21826,16 @@
    "markets": 519,
    "matched": 64,
    "t": "2026-12-16T22:22:46.089139+00:00"
+  },
+  {
+   "cash": 4860.06,
+   "equity": 5145.18,
+   "events": [
+    "new no-longshot KXUECLGAME-26DEC17BRAEGR-EGR no x43 @ 0.93"
+   ],
+   "markets": 521,
+   "matched": 64,
+   "t": "2026-12-16T22:49:44.792594+00:00"
   }
  ],
  "peak": 5145.18,
