@@ -15367,7 +15367,7 @@
    "fair": 0.8043,
    "fee": 0.0,
    "id": "202612160204-KXNCAAMBGAME-26DEC16GASTJMU-JMU-yes",
-   "last_seen": 0.75,
+   "last_seen": 0.755,
    "league": "NCAAMB",
    "limit": 0.79,
    "payout": null,
@@ -15439,7 +15439,7 @@
    "fair": null,
    "fee": 0.0,
    "id": "202612160446-KXSAUDIPLGAME-26DEC16FAYALN-FAY-no",
-   "last_seen": 0.895,
+   "last_seen": 0.905,
    "league": "",
    "limit": 0.9,
    "payout": null,
@@ -15459,14 +15459,6 @@
  ],
  "cash": 816.72,
  "log": [
-  {
-   "cash": 926.01,
-   "equity": 966.81,
-   "events": [],
-   "markets": 566,
-   "matched": 50,
-   "t": "2026-11-23T09:52:41.869276+00:00"
-  },
   {
    "cash": 926.01,
    "equity": 966.81,
@@ -21011,6 +21003,14 @@
    "markets": 513,
    "matched": 52,
    "t": "2026-12-16T06:07:36.202478+00:00"
+  },
+  {
+   "cash": 816.72,
+   "equity": 930.12,
+   "events": [],
+   "markets": 513,
+   "matched": 53,
+   "t": "2026-12-16T06:34:41.182478+00:00"
   }
  ],
  "peak": 1020.2900000000001
