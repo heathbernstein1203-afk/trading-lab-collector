@@ -33,10 +33,10 @@
   "2026-12-13": 162.06,
   "2026-12-14": 190.92,
   "2026-12-15": 181.26,
-  "2026-12-16": 212.69
+  "2026-12-16": 299.99
  },
- "last_balance": 2431.76,
- "last_check": "2026-12-16T17:51:30.606551+00:00",
+ "last_balance": 2344.46,
+ "last_check": "2026-12-16T18:18:26.573684+00:00",
  "orders": [
   {
    "bet": "202611131951-KXNCAAFGAME-26NOV14STANVT-VT-yes",
@@ -2894,6 +2894,42 @@
    "resp": "01a27d2d-8d38-7866-a35b-5e32086f4e04",
    "retry": 0,
    "t": "2026-12-16T04:46:42.159426+00:00"
+  },
+  {
+   "bet": "202612161818-KXNFLGAME-26DEC17SFLAC-SF-yes",
+   "ok": false,
+   "price": 0.84,
+   "qty": 23,
+   "resp": "{\"error\":{\"code\":\"market_not_found\",\"message\":\"market not found\"}}",
+   "retry": 0,
+   "t": "2026-12-16T18:18:26.573684+00:00"
+  },
+  {
+   "bet": "202612161818-KXSAUDIPLGAME-26DEC17HILABH-ABH-no",
+   "ok": true,
+   "price": 0.97,
+   "qty": 41,
+   "resp": "01a28014-b350-7a27-8e88-ff8b425be721",
+   "retry": 0,
+   "t": "2026-12-16T18:18:26.573684+00:00"
+  },
+  {
+   "bet": "202612161818-KXUECLGAME-26DEC17ASMLIN-LIN-no",
+   "ok": true,
+   "price": 0.97,
+   "qty": 41,
+   "resp": "01a28014-b350-79b6-8008-ab05b5b53ec8",
+   "retry": 0,
+   "t": "2026-12-16T18:18:26.573684+00:00"
+  },
+  {
+   "bet": "202612161818-KXNCAAMBGAME-26DEC16SPCRUTG-SPC-no",
+   "ok": true,
+   "price": 0.97,
+   "qty": 8,
+   "resp": "01a28014-b350-7efa-88f9-2fb2ee5398fc",
+   "retry": 0,
+   "t": "2026-12-16T18:18:26.573684+00:00"
   }
  ],
  "retry": []
