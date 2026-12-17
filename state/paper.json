@@ -16791,7 +16791,7 @@
    "fair": null,
    "fee": 0.05,
    "id": "202612170630-KXT20MATCH-26DEC172130UZBTHA-UZB-no",
-   "last_seen": 0.92,
+   "last_seen": 0.875,
    "league": "",
    "limit": 0.93,
    "payout": null,
@@ -17055,7 +17055,7 @@
    "fair": null,
    "fee": 0.24,
    "id": "202612171720-KXNCAAWBGAME-26DEC17NICHHCU-NICH-no",
-   "last_seen": 0.29,
+   "last_seen": 0.295,
    "league": "",
    "limit": null,
    "payout": null,
@@ -17079,7 +17079,7 @@
    "fair": null,
    "fee": 0.23,
    "id": "202612171720-KXNCAAWBGAME-26DEC17NCSTFSU-NCST-no",
-   "last_seen": 0.34,
+   "last_seen": 0.335,
    "league": "",
    "limit": null,
    "payout": null,
@@ -17103,7 +17103,7 @@
    "fair": null,
    "fee": 0.25,
    "id": "202612171720-KXNCAAWBGAME-26DEC17ALSTSCST-ALST-no",
-   "last_seen": 0.26,
+   "last_seen": 0.255,
    "league": "",
    "limit": null,
    "payout": null,
@@ -17199,7 +17199,7 @@
    "fair": null,
    "fee": 0.27,
    "id": "202612171841-KXNCAAWBGAME-26DEC17MCNSETAM-ETAM-no",
-   "last_seen": 0.25,
+   "last_seen": 0.265,
    "league": "",
    "limit": null,
    "payout": null,
@@ -17223,7 +17223,7 @@
    "fair": null,
    "fee": 0.22,
    "id": "202612171841-KXNCAAWBGAME-26DEC17LAMUTRGV-LAM-no",
-   "last_seen": 0.34,
+   "last_seen": 0.335,
    "league": "",
    "limit": null,
    "payout": null,
@@ -17239,27 +17239,34 @@
    "strategy": "wcbb-fade",
    "team": "Lamar",
    "ticker": "KXNCAAWBGAME-26DEC17LAMUTRGV-LAM"
+  },
+  {
+   "close": null,
+   "cost": 4.8,
+   "event": "KXNCAAWBGAME-26DEC17DENUMKC",
+   "fair": null,
+   "fee": 0.24,
+   "id": "202612171908-KXNCAAWBGAME-26DEC17DENUMKC-UMKC-no",
+   "last_seen": 0.3,
+   "league": "",
+   "limit": null,
+   "payout": null,
+   "placed": "2026-12-17T19:08:57.859572+00:00",
+   "pnl": null,
+   "price": 0.3,
+   "qty": 16,
+   "reason": "Women's college favorite at 0.71 (60-80c): testing whether these are overpriced",
+   "settled": null,
+   "side": "no",
+   "start": "2026-12-18T01:00:00+00:00",
+   "status": "open",
+   "strategy": "wcbb-fade",
+   "team": "Kansas City",
+   "ticker": "KXNCAAWBGAME-26DEC17DENUMKC-UMKC"
   }
  ],
- "cash": 4760.06,
+ "cash": 4755.02,
  "log": [
-  {
-   "cash": 877.36,
-   "equity": 929.54,
-   "events": [
-    "cancelled KXNCAAMBGAME-26NOV26TTUORE-TTU yes (not filled before start)",
-    "filled KXNBAGAME-26NOV27BKNTOR-TOR yes at 0.74",
-    "won KXNCAAFGAME-26NOV26TCUTTU-TTU yes pnl 0.56",
-    "won KXNCAAMBGAME-26NOV26ALAKSU-KSU no pnl 2.2",
-    "new fav-maker KXNCAAMBGAME-26NOV26TTUORE-TTU yes x19 @ 0.82",
-    "new fav-maker KXNBAGAME-26NOV27ATLBOS-BOS yes x32 @ 0.77",
-    "demo placed KXNCAAMBGAME-26NOV26TTUORE-TTU yes x19 @ 82c",
-    "demo placed KXNBAGAME-26NOV27ATLBOS-BOS yes x32 @ 77c"
-   ],
-   "markets": 973,
-   "matched": 119,
-   "t": "2026-11-27T04:39:39.759773+00:00"
-  },
   {
    "cash": 913.36,
    "equity": 938.54,
@@ -22709,6 +22716,16 @@
    "markets": 577,
    "matched": 35,
    "t": "2026-12-17T18:41:53.058222+00:00"
+  },
+  {
+   "cash": 4755.02,
+   "equity": 4914.76,
+   "events": [
+    "new wcbb-fade KXNCAAWBGAME-26DEC17DENUMKC-UMKC no x16 @ 0.3"
+   ],
+   "markets": 645,
+   "matched": 35,
+   "t": "2026-12-17T19:08:57.859572+00:00"
   }
  ],
  "peak": 5145.18,
