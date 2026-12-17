@@ -16234,16 +16234,16 @@
    "last_seen": 0.315,
    "league": "",
    "limit": null,
-   "payout": null,
+   "payout": 0.0,
    "placed": "2026-12-16T20:06:30.750509+00:00",
-   "pnl": null,
+   "pnl": -5.19,
    "price": 0.33,
    "qty": 15,
    "reason": "Women's college favorite at 0.68 (60-80c): testing whether these are overpriced",
-   "settled": null,
+   "settled": "2026-12-17T04:14:58.776763+00:00",
    "side": "no",
    "start": "2026-12-17T02:00:00+00:00",
-   "status": "open",
+   "status": "lost",
    "strategy": "wcbb-fade",
    "team": "UNLV",
    "ticker": "KXNCAAWBGAME-26DEC16UNLVWSU-UNLV"
@@ -16379,16 +16379,16 @@
    "last_seen": 0.54,
    "league": "CFB",
    "limit": null,
-   "payout": null,
+   "payout": 111.0,
    "placed": "2026-12-17T00:38:11.145051+00:00",
-   "pnl": null,
+   "pnl": 49.12,
    "price": 0.54,
    "qty": 111,
    "reason": "Live USA @ FRES 0-0 (13:36 - 1st): ESPN 0.724 vs ask 0.54, edge 16.7c after fees",
-   "settled": null,
+   "settled": "2026-12-17T04:14:58.776763+00:00",
    "side": "yes",
    "start": "2026-12-17T00:30:00+00:00",
-   "status": "open",
+   "status": "won",
    "strategy": "live-ingame",
    "team": "Fresno St.",
    "ticker": "KXNCAAFGAME-26DEC16USAFRES-FRES"
@@ -16650,16 +16650,16 @@
    "last_seen": 0.74,
    "league": "NBA",
    "limit": null,
-   "payout": null,
+   "payout": 0.0,
    "placed": "2026-12-17T03:21:07.809016+00:00",
-   "pnl": null,
+   "pnl": -61.04,
    "price": 0.74,
    "qty": 81,
    "reason": "Live NY @ NO 103-109 (4:07 - 4th): ESPN 0.865 vs ask 0.74, edge 11.2c after fees",
-   "settled": null,
+   "settled": "2026-12-17T04:14:58.776763+00:00",
    "side": "yes",
    "start": "2026-12-17T01:00:00+00:00",
-   "status": "open",
+   "status": "lost",
    "strategy": "live-ingame",
    "team": "New Orleans",
    "ticker": "KXNBAGAME-26DEC16NYKNOP-NOP"
@@ -16689,22 +16689,8 @@
    "ticker": "KXNBAGAME-26DEC17DALPHI-PHI"
   }
  ],
- "cash": 4756.94,
+ "cash": 4867.94,
  "log": [
-  {
-   "cash": 856.53,
-   "equity": 911.9,
-   "events": [
-    "cancelled KXNCAAMBGAME-26NOV25UNICHAR-CHAR yes (not filled before start)",
-    "cancelled KXNCAAWBGAME-26NOV25SYRSOU-SOU no (not filled before start)",
-    "filled KXNCAAMBGAME-26NOV25USTUNCW-UNCW yes at 0.7",
-    "filled KXNCAAMBGAME-26NOV25UVAMARQ-UVA yes at 0.7",
-    "new fav-maker KXNFLGAME-26NOV26PHIDAL-DAL yes x30 @ 0.79"
-   ],
-   "markets": 594,
-   "matched": 85,
-   "t": "2026-11-25T16:00:07.013946+00:00"
-  },
   {
    "cash": 856.53,
    "equity": 911.9,
@@ -22223,6 +22209,18 @@
    "markets": 530,
    "matched": 22,
    "t": "2026-12-17T03:48:03.020659+00:00"
+  },
+  {
+   "cash": 4867.94,
+   "equity": 4969.9,
+   "events": [
+    "lost KXNCAAWBGAME-26DEC16UNLVWSU-UNLV no pnl -5.19",
+    "won KXNCAAFGAME-26DEC16USAFRES-FRES yes pnl 49.12",
+    "lost KXNBAGAME-26DEC16NYKNOP-NOP yes pnl -61.04"
+   ],
+   "markets": 516,
+   "matched": 22,
+   "t": "2026-12-17T04:14:58.776763+00:00"
   }
  ],
  "peak": 5145.18,
