@@ -112132,7 +112132,7 @@
    "fair": null,
    "fee": 0.21,
    "id": "202612170536-KXT20MATCH-26DEC170530IASINVMAJTIT-IASINV-yes",
-   "last_seen": 0.275,
+   "last_seen": 0.345,
    "league": "",
    "mid": 0.39,
    "payout": null,
@@ -112160,17 +112160,17 @@
    "last_seen": 0.27,
    "league": "",
    "mid": 0.27,
-   "payout": null,
+   "payout": 17.0,
    "placed": "2026-12-17T06:03:15.552199+00:00",
-   "pnl": null,
+   "pnl": 12.0,
    "price": 0.28,
    "qty": 17,
    "series": "KXT20MATCH",
-   "settled": null,
+   "settled": "2026-12-17T10:06:49.848705+00:00",
    "side": "yes",
    "spread": 0.02,
    "start": "2026-12-17T06:30:00+00:00",
-   "status": "open",
+   "status": "won",
    "team": "Westside Falcons",
    "ticker": "KXT20MATCH-26DEC170030MELTUSWSTFAL-WSTFAL",
    "volume": 653
@@ -112182,7 +112182,7 @@
    "fair": null,
    "fee": 0.26,
    "id": "202612170818-KXT20MATCH-26DEC170800MALGAMBI-MAL-yes",
-   "last_seen": 0.205,
+   "last_seen": 0.22,
    "league": "",
    "mid": 0.195,
    "payout": null,
@@ -112207,7 +112207,7 @@
    "fair": null,
    "fee": 0.29,
    "id": "202612170845-KXSAUDIPLGAME-26DEC17RIYITJ-TIE-yes",
-   "last_seen": 0.18,
+   "last_seen": 0.185,
    "league": "",
    "mid": 0.18,
    "payout": null,
@@ -112232,7 +112232,7 @@
    "fair": null,
    "fee": 0.14,
    "id": "202612170939-KXT20MATCH-26DEC170930DUBEMI-EMI-yes",
-   "last_seen": 0.54,
+   "last_seen": 0.57,
    "league": "",
    "mid": 0.54,
    "payout": null,
@@ -112257,7 +112257,7 @@
    "fair": null,
    "fee": 0.19,
    "id": "202612170939-KXVALORANTGAME-26DEC170930EFFUT-EF-yes",
-   "last_seen": 0.29,
+   "last_seen": 0.32,
    "league": "",
    "mid": 0.29,
    "payout": null,
@@ -112274,9 +112274,59 @@
    "team": "Eternal Fire",
    "ticker": "KXVALORANTGAME-26DEC170930EFFUT-EF",
    "volume": 279
+  },
+  {
+   "close": null,
+   "cost": 4.68,
+   "event": "KXNCAAWBGAME-26DEC17CAMPECU",
+   "fair": null,
+   "fee": 0.08,
+   "id": "202612171006-KXNCAAWBGAME-26DEC17CAMPECU-ECU-yes",
+   "last_seen": 0.765,
+   "league": "",
+   "mid": 0.765,
+   "payout": null,
+   "placed": "2026-12-17T10:06:49.848705+00:00",
+   "pnl": null,
+   "price": 0.78,
+   "qty": 6,
+   "series": "KXNCAAWBGAME",
+   "settled": null,
+   "side": "yes",
+   "spread": 0.03,
+   "start": "2026-12-17T16:00:00+00:00",
+   "status": "open",
+   "team": "East Carolina",
+   "ticker": "KXNCAAWBGAME-26DEC17CAMPECU-ECU",
+   "volume": 952
+  },
+  {
+   "close": null,
+   "cost": 4.83,
+   "event": "KXNCAAWBGAME-26DEC17DELSTON",
+   "fair": null,
+   "fee": 0.27,
+   "id": "202612171006-KXNCAAWBGAME-26DEC17DELSTON-DEL-yes",
+   "last_seen": 0.205,
+   "league": "",
+   "mid": 0.205,
+   "payout": null,
+   "placed": "2026-12-17T10:06:49.848705+00:00",
+   "pnl": null,
+   "price": 0.21,
+   "qty": 23,
+   "series": "KXNCAAWBGAME",
+   "settled": null,
+   "side": "yes",
+   "spread": 0.01,
+   "start": "2026-12-17T16:00:00+00:00",
+   "status": "open",
+   "team": "Delaware",
+   "ticker": "KXNCAAWBGAME-26DEC17DELSTON-DEL",
+   "volume": 4390
   }
  ],
- "cash": 4973.45,
+ "cash": 4980.59,
  "refills": [
   {
    "added": 635.09,
@@ -115068,6 +115118,8 @@
   "KXNCAAWBGAME-26DEC16UTSATXST",
   "KXNCAAWBGAME-26DEC16WINCHAR",
   "KXNCAAWBGAME-26DEC16WKUHC",
+  "KXNCAAWBGAME-26DEC17CAMPECU",
+  "KXNCAAWBGAME-26DEC17DELSTON",
   "KXNCAAWBGAME-26NOV13AMCCTXST",
   "KXNCAAWBGAME-26NOV13AUBTTU",
   "KXNCAAWBGAME-26NOV13CANCOR",
@@ -117492,16 +117544,16 @@
    "won": 16
   },
   "KXT20MATCH": {
-   "avg_clv": -0.0209,
-   "avg_price": 0.536,
+   "avg_clv": -0.0208,
+   "avg_price": 0.535,
    "buckets": {
     "10-20c": [
      14,
      1
     ],
     "20-30c": [
-     18,
-     6
+     19,
+     7
     ],
     "30-40c": [
      29,
@@ -117532,13 +117584,13 @@
      13
     ]
    },
-   "clv_n": 225,
-   "n": 227,
-   "pnl": -53.72,
-   "roi": -0.12,
-   "staked": 448.72,
-   "win_rate": 0.515,
-   "won": 117
+   "clv_n": 226,
+   "n": 228,
+   "pnl": -41.72,
+   "roi": -0.092,
+   "staked": 453.72,
+   "win_rate": 0.518,
+   "won": 118
   },
   "KXUCLGAME": {
    "avg_clv": -0.005,
@@ -117766,5 +117818,5 @@
    "won": 12
   }
  },
- "updated": "2026-12-17T09:39:48.871270+00:00"
+ "updated": "2026-12-17T10:06:49.848705+00:00"
 }
