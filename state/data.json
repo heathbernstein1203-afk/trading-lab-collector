@@ -112226,7 +112226,7 @@
    "volume": 1819
   },
   {
-   "close": null,
+   "close": 0.715,
    "cost": 4.72,
    "event": "KXT20MATCH-26DEC170930DUBEMI",
    "fair": null,
@@ -112251,7 +112251,7 @@
    "volume": 5736
   },
   {
-   "close": null,
+   "close": 0.48,
    "cost": 4.84,
    "event": "KXVALORANTGAME-26DEC170930EFFUT",
    "fair": null,
@@ -112282,7 +112282,7 @@
    "fair": null,
    "fee": 0.08,
    "id": "202612171006-KXNCAAWBGAME-26DEC17CAMPECU-ECU-yes",
-   "last_seen": 0.685,
+   "last_seen": 0.715,
    "league": "",
    "mid": 0.765,
    "payout": null,
@@ -112332,7 +112332,7 @@
    "fair": null,
    "fee": 0.01,
    "id": "202612171100-KXNCAAWBGAME-26DEC17EIUDEP-EIU-no",
-   "last_seen": 0.98,
+   "last_seen": 0.985,
    "league": "",
    "mid": 0.985,
    "payout": null,
@@ -112407,7 +112407,7 @@
    "fair": null,
    "fee": 0.23,
    "id": "202612171316-KXVALORANTGAME-26DEC171300ELEYFP-ELE-yes",
-   "last_seen": 0.355,
+   "last_seen": 0.35,
    "league": "",
    "mid": 0.34,
    "payout": null,
@@ -112682,7 +112682,7 @@
    "fair": null,
    "fee": 0.31,
    "id": "202612171410-KXUECLGAME-26DEC17FCMHAJ-HAJ-yes",
-   "last_seen": 0.135,
+   "last_seen": 0.155,
    "league": "",
    "mid": 0.115,
    "payout": null,
@@ -112732,7 +112732,7 @@
    "fair": null,
    "fee": 0.18,
    "id": "202612171410-KXUECLGAME-26DEC17KAASKB-KAA-yes",
-   "last_seen": 0.495,
+   "last_seen": 0.475,
    "league": "",
    "mid": 0.495,
    "payout": null,
@@ -112924,9 +112924,34 @@
    "team": "Jacksonville",
    "ticker": "KXNCAAWBGAME-26DEC17JACUGA-JAC",
    "volume": 2812
+  },
+  {
+   "close": null,
+   "cost": 4.86,
+   "event": "KXT20MATCH-26DEC171000ROMSTAMUSTHU",
+   "fair": null,
+   "fee": 0.25,
+   "id": "202612171532-KXT20MATCH-26DEC171000ROMSTAMUSTHU-ROMSTA-yes",
+   "last_seen": 0.265,
+   "league": "",
+   "mid": 0.265,
+   "payout": null,
+   "placed": "2026-12-17T15:32:05.236101+00:00",
+   "pnl": null,
+   "price": 0.27,
+   "qty": 18,
+   "series": "KXT20MATCH",
+   "settled": null,
+   "side": "yes",
+   "spread": 0.01,
+   "start": "2026-12-17T16:00:00+00:00",
+   "status": "open",
+   "team": "Royal Oman Stallions",
+   "ticker": "KXT20MATCH-26DEC171000ROMSTAMUSTHU-ROMSTA",
+   "volume": 147
   }
  ],
- "cash": 4879.93,
+ "cash": 4874.82,
  "refills": [
   {
    "added": 635.09,
@@ -116881,6 +116906,7 @@
   "KXT20MATCH-26DEC170530IASINVMAJTIT",
   "KXT20MATCH-26DEC170800MALGAMBI",
   "KXT20MATCH-26DEC170930DUBEMI",
+  "KXT20MATCH-26DEC171000ROMSTAMUSTHU",
   "KXT20MATCH-26NOV132230MUMHYD",
   "KXT20MATCH-26NOV140030APTPURA",
   "KXT20MATCH-26NOV140030BIHARSAU",
@@ -118442,5 +118468,5 @@
    "won": 12
   }
  },
- "updated": "2026-12-17T15:04:53.537052+00:00"
+ "updated": "2026-12-17T15:32:05.236101+00:00"
 }
