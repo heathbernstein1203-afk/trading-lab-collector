@@ -15097,7 +15097,7 @@
    "ticker": "KXNHLGAME-26DEC15CARCBJ-CAR"
   },
   {
-   "close": null,
+   "close": 0.805,
    "cost": 14.94,
    "event": "KXNBAGAME-26DEC16WASBOS",
    "fair": 0.8411,
@@ -15361,7 +15361,7 @@
    "ticker": "KXNCAAMBGAME-26DEC16MEMTEX-MEM"
   },
   {
-   "close": null,
+   "close": 0.765,
    "cost": 15.8,
    "event": "KXNCAAMBGAME-26DEC16GASTJMU",
    "fair": 0.8043,
@@ -15601,7 +15601,7 @@
    "ticker": "KXNCAAWBGAME-26DEC16USUIDHO-USU"
   },
   {
-   "close": null,
+   "close": 0.925,
    "cost": 39.99,
    "event": "KXNCAAWBGAME-26DEC16USAUSM",
    "fair": null,
@@ -15643,7 +15643,7 @@
    "settled": null,
    "side": "yes",
    "start": "2026-12-17T00:00:00+00:00",
-   "status": "pending",
+   "status": "cancelled",
    "strategy": "fav-maker",
    "team": "Alabama",
    "ticker": "KXNCAAMBGAME-26DEC16ALAUSF-ALA"
@@ -15667,7 +15667,7 @@
    "settled": null,
    "side": "no",
    "start": "2026-12-17T00:00:00+00:00",
-   "status": "pending",
+   "status": "cancelled",
    "strategy": "no-longshot",
    "team": "Jacksonville",
    "ticker": "KXNCAAMBGAME-26DEC16JACFSU-JAC"
@@ -15835,7 +15835,7 @@
    "settled": null,
    "side": "no",
    "start": "2026-12-17T00:00:00+00:00",
-   "status": "pending",
+   "status": "cancelled",
    "strategy": "no-longshot",
    "team": "Stetson",
    "ticker": "KXNCAAMBGAME-26DEC16STETWRST-STET"
@@ -15913,7 +15913,7 @@
    "ticker": "KXNCAAMBGAME-26DEC16UVUBSU-UVU"
   },
   {
-   "close": null,
+   "close": 0.955,
    "cost": 39.36,
    "event": "KXNCAAMBGAME-26DEC16ALBYSBON",
    "fair": null,
@@ -16003,7 +16003,7 @@
    "settled": null,
    "side": "no",
    "start": "2026-12-17T00:00:00+00:00",
-   "status": "pending",
+   "status": "cancelled",
    "strategy": "no-longshot",
    "team": "Florida International",
    "ticker": "KXNCAAMBGAME-26DEC16FIUUCF-FIU"
@@ -16042,16 +16042,16 @@
    "last_seen": 0.315,
    "league": "",
    "limit": null,
-   "payout": null,
+   "payout": 0.0,
    "placed": "2026-12-16T18:45:30.125576+00:00",
-   "pnl": null,
+   "pnl": -5.03,
    "price": 0.32,
    "qty": 15,
    "reason": "Women's college favorite at 0.69 (60-80c): testing whether these are overpriced",
-   "settled": null,
+   "settled": "2026-12-17T00:11:02.923431+00:00",
    "side": "no",
    "start": "2026-12-16T22:00:00+00:00",
-   "status": "open",
+   "status": "lost",
    "strategy": "wcbb-fade",
    "team": "Chattanooga",
    "ticker": "KXNCAAWBGAME-26DEC16RADCHAT-CHAT"
@@ -16081,7 +16081,7 @@
    "ticker": "KXNCAAMBGAME-26DEC16ULMULL-ULL"
   },
   {
-   "close": null,
+   "close": 0.765,
    "cost": 19.75,
    "event": "KXNCAAMBGAME-26DEC16UNCAQUC",
    "fair": 0.8057,
@@ -16183,7 +16183,7 @@
    "fair": null,
    "fee": 0.22,
    "id": "202612161912-KXNCAAWBGAME-26DEC16OHIOSLU-SLU-no",
-   "last_seen": 0.375,
+   "last_seen": 0.37,
    "league": "",
    "limit": null,
    "payout": null,
@@ -16231,7 +16231,7 @@
    "fair": null,
    "fee": 0.24,
    "id": "202612162006-KXNCAAWBGAME-26DEC16UNLVWSU-UNLV-no",
-   "last_seen": 0.32,
+   "last_seen": 0.325,
    "league": "",
    "limit": null,
    "payout": null,
@@ -16273,7 +16273,7 @@
    "ticker": "KXNCAAWBGAME-26DEC16ELONPRE-PRE"
   },
   {
-   "close": null,
+   "close": 0.975,
    "cost": 39.2,
    "event": "KXNCAAMBGAME-26DEC16SCUSBUT",
    "fair": null,
@@ -16343,22 +16343,34 @@
    "strategy": "no-longshot",
    "team": "Egnatia Rrogozhine",
    "ticker": "KXUECLGAME-26DEC17BRAEGR-EGR"
+  },
+  {
+   "close": null,
+   "cost": 0.0,
+   "event": "KXNCAAWBGAME-26DEC16ULLLT",
+   "fair": null,
+   "fee": 0.0,
+   "id": "202612170011-KXNCAAWBGAME-26DEC16ULLLT-ULL-no",
+   "last_seen": 0.97,
+   "league": "",
+   "limit": 0.97,
+   "payout": null,
+   "placed": "2026-12-17T00:11:02.923431+00:00",
+   "pnl": null,
+   "price": null,
+   "qty": 41,
+   "reason": "YES at 0.03: fading the longshot with a NO limit at 0.97",
+   "settled": null,
+   "side": "no",
+   "start": "2026-12-17T00:30:00+00:00",
+   "status": "pending",
+   "strategy": "no-longshot",
+   "team": "Louisiana",
+   "ticker": "KXNCAAWBGAME-26DEC16ULLLT-ULL"
   }
  ],
  "cash": 4820.67,
  "log": [
-  {
-   "cash": 890.9,
-   "equity": 946.34,
-   "events": [
-    "lost KXNCAAFGAME-26NOV24MOHWMU-WMU yes pnl -1.46",
-    "won KXNCAAMBGAME-26NOV24IDSTBSU-IDST no pnl 0.8",
-    "new fav-maker KXNCAAMBGAME-26NOV25YALEWRST-WRST yes x3 @ 0.7"
-   ],
-   "markets": 562,
-   "matched": 69,
-   "t": "2026-11-25T04:40:18.855403+00:00"
-  },
   {
    "cash": 888.8,
    "equity": 910.43,
@@ -21833,6 +21845,22 @@
    "markets": 535,
    "matched": 56,
    "t": "2026-12-16T23:43:56.903068+00:00"
+  },
+  {
+   "cash": 4820.67,
+   "equity": 5140.15,
+   "events": [
+    "cancelled KXNCAAMBGAME-26DEC16ALAUSF-ALA yes (not filled before start)",
+    "cancelled KXNCAAMBGAME-26DEC16JACFSU-JAC no (not filled before start)",
+    "cancelled KXNCAAMBGAME-26DEC16STETWRST-STET no (not filled before start)",
+    "cancelled KXNCAAMBGAME-26DEC16FIUUCF-FIU no (not filled before start)",
+    "lost KXNCAAWBGAME-26DEC16RADCHAT-CHAT no pnl -5.03",
+    "new no-longshot KXNCAAWBGAME-26DEC16ULLLT-ULL no x41 @ 0.97",
+    "demo FAILED KXNCAAWBGAME-26DEC16ULLLT-ULL no x41 @ 97c - refused, will retry"
+   ],
+   "markets": 579,
+   "matched": 46,
+   "t": "2026-12-17T00:11:02.923431+00:00"
   }
  ],
  "peak": 5145.18,
