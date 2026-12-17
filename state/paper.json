@@ -16687,20 +16687,58 @@
    "strategy": "fav-maker",
    "team": "Philadelphia",
    "ticker": "KXNBAGAME-26DEC17DALPHI-PHI"
+  },
+  {
+   "close": null,
+   "cost": 0.0,
+   "event": "KXNCAAWBGAME-26DEC17JACUGA",
+   "fair": null,
+   "fee": 0.0,
+   "id": "202612170441-KXNCAAWBGAME-26DEC17JACUGA-JAC-no",
+   "last_seen": 0.97,
+   "league": "",
+   "limit": 0.97,
+   "payout": null,
+   "placed": "2026-12-17T04:41:54.625056+00:00",
+   "pnl": null,
+   "price": null,
+   "qty": 41,
+   "reason": "YES at 0.03: fading the longshot with a NO limit at 0.97",
+   "settled": null,
+   "side": "no",
+   "start": "2026-12-17T21:00:00+00:00",
+   "status": "pending",
+   "strategy": "no-longshot",
+   "team": "Jacksonville",
+   "ticker": "KXNCAAWBGAME-26DEC17JACUGA-JAC"
+  },
+  {
+   "close": null,
+   "cost": 0.0,
+   "event": "KXNCAAMBGAME-26DEC17NCATHOW",
+   "fair": 0.7101,
+   "fee": 0.0,
+   "id": "202612170441-KXNCAAMBGAME-26DEC17NCATHOW-HOW-yes",
+   "last_seen": 0.7,
+   "league": "NCAAMB",
+   "limit": 0.7,
+   "payout": null,
+   "placed": "2026-12-17T04:41:54.625056+00:00",
+   "pnl": null,
+   "price": null,
+   "qty": 28,
+   "reason": "Favorite, limit 0.70 (bid 0.70, ask 0.71), sportsbook 0.710",
+   "settled": null,
+   "side": "yes",
+   "start": "2026-12-18T01:00:00+00:00",
+   "status": "pending",
+   "strategy": "fav-maker",
+   "team": "Howard",
+   "ticker": "KXNCAAMBGAME-26DEC17NCATHOW-HOW"
   }
  ],
  "cash": 4867.94,
  "log": [
-  {
-   "cash": 856.53,
-   "equity": 911.9,
-   "events": [
-    "new fav-maker KXNCAAFGAME-26NOV26TCUTTU-TTU yes x4 @ 0.86"
-   ],
-   "markets": 616,
-   "matched": 83,
-   "t": "2026-11-25T17:01:44.453631+00:00"
-  },
   {
    "cash": 856.53,
    "equity": 911.9,
@@ -22221,6 +22259,17 @@
    "markets": 516,
    "matched": 22,
    "t": "2026-12-17T04:14:58.776763+00:00"
+  },
+  {
+   "cash": 4867.94,
+   "equity": 4969.9,
+   "events": [
+    "new no-longshot KXNCAAWBGAME-26DEC17JACUGA-JAC no x41 @ 0.97",
+    "new fav-maker KXNCAAMBGAME-26DEC17NCATHOW-HOW yes x28 @ 0.7"
+   ],
+   "markets": 508,
+   "matched": 26,
+   "t": "2026-12-17T04:41:54.625056+00:00"
   }
  ],
  "peak": 5145.18,
