@@ -15154,16 +15154,16 @@
    "last_seen": 0.94,
    "league": "",
    "limit": 0.92,
-   "payout": null,
+   "payout": 0.0,
    "placed": "2026-12-16T00:15:58.460669+00:00",
-   "pnl": null,
+   "pnl": -27.6,
    "price": 0.92,
    "qty": 30,
    "reason": "YES at 0.08: fading the longshot with a NO limit at 0.92",
-   "settled": null,
+   "settled": "2026-12-17T01:32:29.505564+00:00",
    "side": "no",
    "start": "2026-12-16T23:00:00+00:00",
-   "status": "open",
+   "status": "lost",
    "strategy": "no-longshot",
    "team": "Georgia St.",
    "ticker": "KXNCAAWBGAME-26DEC16GASTCCAR-GAST"
@@ -15331,7 +15331,7 @@
    "settled": null,
    "side": "yes",
    "start": "2026-12-17T01:30:00+00:00",
-   "status": "pending",
+   "status": "cancelled",
    "strategy": "fav-maker",
    "team": "Houston",
    "ticker": "KXNBAGAME-26DEC16MILHOU-HOU"
@@ -15859,7 +15859,7 @@
    "settled": null,
    "side": "yes",
    "start": "2026-12-17T01:30:00+00:00",
-   "status": "pending",
+   "status": "cancelled",
    "strategy": "fav-maker",
    "team": "Texas St.",
    "ticker": "KXNCAAMBGAME-26DEC16SFTXST-TXST"
@@ -16138,16 +16138,16 @@
    "last_seen": 0.31,
    "league": "",
    "limit": null,
-   "payout": null,
+   "payout": 0.0,
    "placed": "2026-12-16T19:12:27.246934+00:00",
-   "pnl": null,
+   "pnl": -5.01,
    "price": 0.4,
    "qty": 12,
    "reason": "Women's college favorite at 0.60 (60-80c): testing whether these are overpriced",
-   "settled": null,
+   "settled": "2026-12-17T01:32:29.505564+00:00",
    "side": "no",
    "start": "2026-12-16T23:00:00+00:00",
-   "status": "open",
+   "status": "lost",
    "strategy": "wcbb-fade",
    "team": "Texas St.",
    "ticker": "KXNCAAWBGAME-26DEC16UTSATXST-TXST"
@@ -16469,6 +16469,7 @@
    "ticker": "KXNBAGAME-26DEC16CLEORL-CLE"
   },
   {
+   "after": 0.825,
    "close": null,
    "cost": 59.2,
    "event": "KXNBAGAME-26DEC16PHXDET",
@@ -16495,18 +16496,6 @@
  ],
  "cash": 4512.83,
  "log": [
-  {
-   "cash": 909.8,
-   "equity": 911.9,
-   "events": [
-    "won KXNCAAMBGAME-26NOV25GONZKSU-KSU no pnl 1.47",
-    "new no-longshot KXNCAAMBGAME-26NOV25NEWIS-NE no x20 @ 0.96",
-    "new fav-maker KXNCAAMBGAME-26NOV25ACSDST-SDST yes x8 @ 0.75"
-   ],
-   "markets": 561,
-   "matched": 81,
-   "t": "2026-11-25T08:48:31.107550+00:00"
-  },
   {
    "cash": 909.8,
    "equity": 911.9,
@@ -21998,6 +21987,19 @@
    "markets": 619,
    "matched": 34,
    "t": "2026-12-17T01:05:18.393932+00:00"
+  },
+  {
+   "cash": 4512.83,
+   "equity": 5107.54,
+   "events": [
+    "cancelled KXNBAGAME-26DEC16MILHOU-HOU yes (not filled before start)",
+    "cancelled KXNCAAMBGAME-26DEC16SFTXST-TXST yes (not filled before start)",
+    "lost KXNCAAWBGAME-26DEC16GASTCCAR-GAST no pnl -27.6",
+    "lost KXNCAAWBGAME-26DEC16UTSATXST-TXST no pnl -5.01"
+   ],
+   "markets": 635,
+   "matched": 29,
+   "t": "2026-12-17T01:32:29.505564+00:00"
   }
  ],
  "peak": 5145.18,
