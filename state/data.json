@@ -112135,17 +112135,17 @@
    "last_seen": 0.47,
    "league": "",
    "mid": 0.39,
-   "payout": null,
+   "payout": 0.0,
    "placed": "2026-12-17T05:36:18.194341+00:00",
-   "pnl": null,
+   "pnl": -5.01,
    "price": 0.4,
    "qty": 12,
    "series": "KXT20MATCH",
-   "settled": null,
+   "settled": "2026-12-17T14:37:51.028657+00:00",
    "side": "yes",
    "spread": 0.02,
    "start": "2026-12-17T11:30:00+00:00",
-   "status": "open",
+   "status": "lost",
    "team": "IAS Invincibles",
    "ticker": "KXT20MATCH-26DEC170530IASINVMAJTIT-IASINV",
    "volume": 193
@@ -112207,7 +112207,7 @@
    "fair": null,
    "fee": 0.29,
    "id": "202612170845-KXSAUDIPLGAME-26DEC17RIYITJ-TIE-yes",
-   "last_seen": 0.185,
+   "last_seen": 0.195,
    "league": "",
    "mid": 0.18,
    "payout": null,
@@ -112232,7 +112232,7 @@
    "fair": null,
    "fee": 0.14,
    "id": "202612170939-KXT20MATCH-26DEC170930DUBEMI-EMI-yes",
-   "last_seen": 0.615,
+   "last_seen": 0.595,
    "league": "",
    "mid": 0.54,
    "payout": null,
@@ -112257,7 +112257,7 @@
    "fair": null,
    "fee": 0.19,
    "id": "202612170939-KXVALORANTGAME-26DEC170930EFFUT-EF-yes",
-   "last_seen": 0.33,
+   "last_seen": 0.295,
    "league": "",
    "mid": 0.29,
    "payout": null,
@@ -112282,7 +112282,7 @@
    "fair": null,
    "fee": 0.08,
    "id": "202612171006-KXNCAAWBGAME-26DEC17CAMPECU-ECU-yes",
-   "last_seen": 0.765,
+   "last_seen": 0.77,
    "league": "",
    "mid": 0.765,
    "payout": null,
@@ -112307,7 +112307,7 @@
    "fair": null,
    "fee": 0.27,
    "id": "202612171006-KXNCAAWBGAME-26DEC17DELSTON-DEL-yes",
-   "last_seen": 0.195,
+   "last_seen": 0.185,
    "league": "",
    "mid": 0.205,
    "payout": null,
@@ -112382,7 +112382,7 @@
    "fair": null,
    "fee": 0.29,
    "id": "202612171248-KXVALORANTGAME-26DEC171230PCFICBBL-PCFIC-yes",
-   "last_seen": 0.2,
+   "last_seen": 0.195,
    "league": "",
    "mid": 0.155,
    "payout": null,
@@ -112482,7 +112482,7 @@
    "fair": null,
    "fee": 0.01,
    "id": "202612171410-KXUECLGAME-26DEC17ASMLIN-LIN-no",
-   "last_seen": 0.985,
+   "last_seen": 0.975,
    "league": "",
    "mid": 0.985,
    "payout": null,
@@ -112557,7 +112557,7 @@
    "fair": null,
    "fee": 0.3,
    "id": "202612171410-KXUECLGAME-26DEC17BRAEGR-TIE-yes",
-   "last_seen": 0.135,
+   "last_seen": 0.145,
    "league": "",
    "mid": 0.135,
    "payout": null,
@@ -112682,7 +112682,7 @@
    "fair": null,
    "fee": 0.31,
    "id": "202612171410-KXUECLGAME-26DEC17FCMHAJ-HAJ-yes",
-   "last_seen": 0.115,
+   "last_seen": 0.125,
    "league": "",
    "mid": 0.115,
    "payout": null,
@@ -112757,7 +112757,7 @@
    "fair": null,
    "fee": 0.06,
    "id": "202612171410-KXUECLGAME-26DEC17KAZSCF-SCF-yes",
-   "last_seen": 0.825,
+   "last_seen": 0.815,
    "league": "",
    "mid": 0.825,
    "payout": null,
@@ -112832,7 +112832,7 @@
    "fair": null,
    "fee": 0.19,
    "id": "202612171410-KXUECLGAME-26DEC17PAFHOM-HOM-yes",
-   "last_seen": 0.435,
+   "last_seen": 0.445,
    "league": "",
    "mid": 0.435,
    "payout": null,
@@ -118142,7 +118142,7 @@
    "won": 16
   },
   "KXT20MATCH": {
-   "avg_clv": -0.0213,
+   "avg_clv": -0.0209,
    "avg_price": 0.534,
    "buckets": {
     "10-20c": [
@@ -118154,7 +118154,7 @@
      7
     ],
     "30-40c": [
-     30,
+     31,
      7
     ],
     "40-50c": [
@@ -118182,12 +118182,12 @@
      13
     ]
    },
-   "clv_n": 228,
-   "n": 230,
-   "pnl": -38.21,
-   "roi": -0.082,
-   "staked": 463.21,
-   "win_rate": 0.517,
+   "clv_n": 229,
+   "n": 231,
+   "pnl": -43.22,
+   "roi": -0.092,
+   "staked": 468.22,
+   "win_rate": 0.515,
    "won": 119
   },
   "KXUCLGAME": {
@@ -118416,5 +118416,5 @@
    "won": 12
   }
  },
- "updated": "2026-12-17T14:10:42.350385+00:00"
+ "updated": "2026-12-17T14:37:51.028657+00:00"
 }
