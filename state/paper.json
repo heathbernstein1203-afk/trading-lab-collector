@@ -15682,16 +15682,16 @@
    "last_seen": 0.685,
    "league": "NHL",
    "limit": 0.7,
-   "payout": null,
+   "payout": 28.0,
    "placed": "2026-12-16T18:18:26.573684+00:00",
-   "pnl": null,
+   "pnl": 8.29,
    "price": 0.7,
    "qty": 28,
    "reason": "Favorite, limit 0.70 (bid 0.70, ask 0.71), sportsbook 0.709",
-   "settled": null,
+   "settled": "2026-12-17T05:09:03.036899+00:00",
    "side": "yes",
    "start": "2026-12-17T02:00:00+00:00",
-   "status": "open",
+   "status": "won",
    "strategy": "fav-maker",
    "team": "Anaheim",
    "ticker": "KXNHLGAME-26DEC16VANANA-ANA"
@@ -16210,16 +16210,16 @@
    "last_seen": 0.705,
    "league": "NHL",
    "limit": 0.7,
-   "payout": null,
+   "payout": 28.0,
    "placed": "2026-12-16T19:39:25.802334+00:00",
-   "pnl": null,
+   "pnl": 8.29,
    "price": 0.7,
    "qty": 28,
    "reason": "Favorite, limit 0.70 (bid 0.70, ask 0.71), sportsbook 0.709",
-   "settled": null,
+   "settled": "2026-12-17T05:09:03.036899+00:00",
    "side": "yes",
    "start": "2026-12-17T02:00:00+00:00",
-   "status": "open",
+   "status": "won",
    "strategy": "fav-maker",
    "team": "Colorado",
    "ticker": "KXNHLGAME-26DEC16NYICOL-COL"
@@ -16737,19 +16737,8 @@
    "ticker": "KXNCAAMBGAME-26DEC17NCATHOW-HOW"
   }
  ],
- "cash": 4867.94,
+ "cash": 4923.94,
  "log": [
-  {
-   "cash": 856.53,
-   "equity": 911.9,
-   "events": [
-    "cancelled KXUCLGAME-26NOV25SBHBAR-SBH no (not filled before start)",
-    "new no-longshot KXNCAAWBGAME-26NOV25UTRGVRICE-UTRGV no x20 @ 0.97"
-   ],
-   "markets": 618,
-   "matched": 80,
-   "t": "2026-11-25T17:47:56.571645+00:00"
-  },
   {
    "cash": 856.53,
    "equity": 911.9,
@@ -22270,6 +22259,17 @@
    "markets": 508,
    "matched": 26,
    "t": "2026-12-17T04:41:54.625056+00:00"
+  },
+  {
+   "cash": 4923.94,
+   "equity": 4986.48,
+   "events": [
+    "won KXNHLGAME-26DEC16VANANA-ANA yes pnl 8.29",
+    "won KXNHLGAME-26DEC16NYICOL-COL yes pnl 8.29"
+   ],
+   "markets": 500,
+   "matched": 26,
+   "t": "2026-12-17T05:09:03.036899+00:00"
   }
  ],
  "peak": 5145.18,
