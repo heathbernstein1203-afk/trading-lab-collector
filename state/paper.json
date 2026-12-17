@@ -16601,16 +16601,16 @@
    "last_seen": 0.33,
    "league": "NBA",
    "limit": null,
-   "payout": null,
+   "payout": 0.0,
    "placed": "2026-12-17T02:54:06.213994+00:00",
-   "pnl": null,
+   "pnl": -62.54,
    "price": 0.33,
    "qty": 181,
    "reason": "Live LAL @ MIN 13-6 (8:57 - 1st): ESPN 0.485 vs ask 0.33, edge 14.0c after fees",
-   "settled": null,
+   "settled": "2026-12-17T05:36:18.194341+00:00",
    "side": "yes",
    "start": "2026-12-17T02:47:00+00:00",
-   "status": "open",
+   "status": "lost",
    "strategy": "live-ingame",
    "team": "Minnesota",
    "ticker": "KXNBAGAME-26DEC16LALMIN-MIN"
@@ -16735,24 +16735,34 @@
    "strategy": "fav-maker",
    "team": "Howard",
    "ticker": "KXNCAAMBGAME-26DEC17NCATHOW-HOW"
+  },
+  {
+   "close": null,
+   "cost": 0.0,
+   "event": "KXUECLGAME-26DEC17NJAKUPS",
+   "fair": null,
+   "fee": 0.0,
+   "id": "202612170536-KXUECLGAME-26DEC17NJAKUPS-KUPS-no",
+   "last_seen": 0.95,
+   "league": "",
+   "limit": 0.95,
+   "payout": null,
+   "placed": "2026-12-17T05:36:18.194341+00:00",
+   "pnl": null,
+   "price": null,
+   "qty": 42,
+   "reason": "YES at 0.05: fading the longshot with a NO limit at 0.95",
+   "settled": null,
+   "side": "no",
+   "start": "2026-12-17T20:00:00+00:00",
+   "status": "pending",
+   "strategy": "no-longshot",
+   "team": "Kuopion Palloseura",
+   "ticker": "KXUECLGAME-26DEC17NJAKUPS-KUPS"
   }
  ],
  "cash": 4923.94,
  "log": [
-  {
-   "cash": 856.53,
-   "equity": 911.9,
-   "events": [
-    "cancelled KXNCAAMBGAME-26NOV25EKYMOH-EKY no (not filled before start)",
-    "cancelled KXNCAAWBGAME-26NOV25UTRGVRICE-UTRGV no (not filled before start)",
-    "new fav-maker KXNBAGAME-26NOV25LACMEM-MEM yes x13 @ 0.7",
-    "new fav-maker KXNBAGAME-26NOV25SACGSW-GSW yes x9 @ 0.7",
-    "new no-longshot KXNCAAMBGAME-26NOV25ARPBSDAK-ARPB no x20 @ 0.96"
-   ],
-   "markets": 624,
-   "matched": 76,
-   "t": "2026-11-25T18:49:36.726032+00:00"
-  },
   {
    "cash": 856.53,
    "equity": 909.8,
@@ -22270,6 +22280,17 @@
    "markets": 500,
    "matched": 26,
    "t": "2026-12-17T05:09:03.036899+00:00"
+  },
+  {
+   "cash": 4923.94,
+   "equity": 4923.94,
+   "events": [
+    "lost KXNBAGAME-26DEC16LALMIN-MIN yes pnl -62.54",
+    "new no-longshot KXUECLGAME-26DEC17NJAKUPS-KUPS no x42 @ 0.95"
+   ],
+   "markets": 498,
+   "matched": 26,
+   "t": "2026-12-17T05:36:18.194341+00:00"
   }
  ],
  "peak": 5145.18,
