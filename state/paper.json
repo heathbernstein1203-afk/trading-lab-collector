@@ -16759,23 +16759,34 @@
    "strategy": "no-longshot",
    "team": "Kuopion Palloseura",
    "ticker": "KXUECLGAME-26DEC17NJAKUPS-KUPS"
+  },
+  {
+   "close": null,
+   "cost": 0.0,
+   "event": "KXNCAAWBGAME-26DEC17SCUWASH",
+   "fair": null,
+   "fee": 0.0,
+   "id": "202612170603-KXNCAAWBGAME-26DEC17SCUWASH-SCU-no",
+   "last_seen": 0.95,
+   "league": "",
+   "limit": 0.95,
+   "payout": null,
+   "placed": "2026-12-17T06:03:15.552199+00:00",
+   "pnl": null,
+   "price": null,
+   "qty": 42,
+   "reason": "YES at 0.05: fading the longshot with a NO limit at 0.95",
+   "settled": null,
+   "side": "no",
+   "start": "2026-12-18T03:00:00+00:00",
+   "status": "pending",
+   "strategy": "no-longshot",
+   "team": "Santa Clara",
+   "ticker": "KXNCAAWBGAME-26DEC17SCUWASH-SCU"
   }
  ],
  "cash": 4923.94,
  "log": [
-  {
-   "cash": 856.53,
-   "equity": 909.8,
-   "events": [
-    "cancelled KXNCAAMBGAME-26NOV25ARPBSDAK-ARPB no (not filled before start)",
-    "lost KXNCAAMBGAME-26NOV25YALEWRST-WRST yes pnl -2.1",
-    "new no-longshot KXNCAAWBGAME-26NOV25ORSTVAN-ORST no x20 @ 0.97",
-    "new fav-maker KXNCAAMBGAME-26NOV26GTWNTEX-TEX yes x5 @ 0.77"
-   ],
-   "markets": 613,
-   "matched": 71,
-   "t": "2026-11-25T19:54:37.803392+00:00"
-  },
   {
    "cash": 859.53,
    "equity": 910.7,
@@ -22291,6 +22302,16 @@
    "markets": 498,
    "matched": 26,
    "t": "2026-12-17T05:36:18.194341+00:00"
+  },
+  {
+   "cash": 4923.94,
+   "equity": 4923.94,
+   "events": [
+    "new no-longshot KXNCAAWBGAME-26DEC17SCUWASH-SCU no x42 @ 0.95"
+   ],
+   "markets": 492,
+   "matched": 26,
+   "t": "2026-12-17T06:03:15.552199+00:00"
   }
  ],
  "peak": 5145.18,
