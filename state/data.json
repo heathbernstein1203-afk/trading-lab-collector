@@ -112051,7 +112051,7 @@
    "volume": 242
   },
   {
-   "close": null,
+   "close": 0.63,
    "cost": 4.48,
    "event": "KXT20MATCH-26DEC170315BHHHU",
    "fair": null,
@@ -112224,9 +112224,59 @@
    "team": "Tie",
    "ticker": "KXSAUDIPLGAME-26DEC17RIYITJ-TIE",
    "volume": 1819
+  },
+  {
+   "close": null,
+   "cost": 4.72,
+   "event": "KXT20MATCH-26DEC170930DUBEMI",
+   "fair": null,
+   "fee": 0.14,
+   "id": "202612170939-KXT20MATCH-26DEC170930DUBEMI-EMI-yes",
+   "last_seen": 0.54,
+   "league": "",
+   "mid": 0.54,
+   "payout": null,
+   "placed": "2026-12-17T09:39:48.871270+00:00",
+   "pnl": null,
+   "price": 0.59,
+   "qty": 8,
+   "series": "KXT20MATCH",
+   "settled": null,
+   "side": "yes",
+   "spread": 0.1,
+   "start": "2026-12-17T15:30:00+00:00",
+   "status": "open",
+   "team": "Mi Emirates",
+   "ticker": "KXT20MATCH-26DEC170930DUBEMI-EMI",
+   "volume": 5736
+  },
+  {
+   "close": null,
+   "cost": 4.84,
+   "event": "KXVALORANTGAME-26DEC170930EFFUT",
+   "fair": null,
+   "fee": 0.19,
+   "id": "202612170939-KXVALORANTGAME-26DEC170930EFFUT-EF-yes",
+   "last_seen": 0.29,
+   "league": "",
+   "mid": 0.29,
+   "payout": null,
+   "placed": "2026-12-17T09:39:48.871270+00:00",
+   "pnl": null,
+   "price": 0.44,
+   "qty": 11,
+   "series": "KXVALORANTGAME",
+   "settled": null,
+   "side": "yes",
+   "spread": 0.3,
+   "start": "2026-12-17T15:30:00+00:00",
+   "status": "open",
+   "team": "Eternal Fire",
+   "ticker": "KXVALORANTGAME-26DEC170930EFFUT-EF",
+   "volume": 279
   }
  ],
- "cash": 4983.34,
+ "cash": 4973.45,
  "refills": [
   {
    "added": 635.09,
@@ -116174,6 +116224,7 @@
   "KXT20MATCH-26DEC170315BHHHU",
   "KXT20MATCH-26DEC170530IASINVMAJTIT",
   "KXT20MATCH-26DEC170800MALGAMBI",
+  "KXT20MATCH-26DEC170930DUBEMI",
   "KXT20MATCH-26NOV132230MUMHYD",
   "KXT20MATCH-26NOV140030APTPURA",
   "KXT20MATCH-26NOV140030BIHARSAU",
@@ -116547,6 +116598,7 @@
   "KXVALORANTGAME-26DEC161500LEO9Z",
   "KXVALORANTGAME-26DEC170300SPERXS",
   "KXVALORANTGAME-26DEC170500MEAKRY",
+  "KXVALORANTGAME-26DEC170930EFFUT",
   "KXVALORANTGAME-26NOV140000ZFAC",
   "KXVALORANTGAME-26NOV140100LNGKBG",
   "KXVALORANTGAME-26NOV140330FPXYOU",
@@ -117714,5 +117766,5 @@
    "won": 12
   }
  },
- "updated": "2026-12-17T09:12:48.080684+00:00"
+ "updated": "2026-12-17T09:39:48.871270+00:00"
 }

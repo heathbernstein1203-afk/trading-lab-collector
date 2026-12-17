@@ -16860,17 +16860,6 @@
  "cash": 4883.9,
  "log": [
   {
-   "cash": 895.29,
-   "equity": 920.82,
-   "events": [
-    "won KXNBAGAME-26NOV25PHXHOU-HOU yes pnl 5.29",
-    "new no-longshot KXUECLGAME-26NOV26AJATHU-THU no x21 @ 0.93"
-   ],
-   "markets": 646,
-   "matched": 42,
-   "t": "2026-11-26T04:38:39.113264+00:00"
-  },
-  {
    "cash": 891.44,
    "equity": 920.82,
    "events": [
@@ -22349,6 +22338,14 @@
    "markets": 490,
    "matched": 26,
    "t": "2026-12-17T09:12:48.080684+00:00"
+  },
+  {
+   "cash": 4883.9,
+   "equity": 4923.94,
+   "events": [],
+   "markets": 490,
+   "matched": 26,
+   "t": "2026-12-17T09:39:48.871270+00:00"
   }
  ],
  "peak": 5145.18,
