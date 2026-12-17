@@ -15385,7 +15385,7 @@
    "ticker": "KXNCAAMBGAME-26DEC16GASTJMU-JMU"
   },
   {
-   "close": null,
+   "close": 0.865,
    "cost": 27.84,
    "event": "KXNBAGAME-26DEC16SACOKC",
    "fair": 0.8953,
@@ -15769,7 +15769,7 @@
    "ticker": "KXNCAAWBGAME-26DEC16MASSLMASS-MASSL"
   },
   {
-   "close": null,
+   "close": 0.925,
    "cost": 39.99,
    "event": "KXNCAAMBGAME-26DEC16MHUNW",
    "fair": 0.9374,
@@ -15979,7 +15979,7 @@
    "settled": null,
    "side": "yes",
    "start": "2026-12-17T01:00:00+00:00",
-   "status": "pending",
+   "status": "cancelled",
    "strategy": "fav-maker",
    "team": "Arkansas St.",
    "ticker": "KXNCAAMBGAME-26DEC16USAARST-ARST"
@@ -16075,7 +16075,7 @@
    "settled": null,
    "side": "yes",
    "start": "2026-12-17T01:00:00+00:00",
-   "status": "pending",
+   "status": "cancelled",
    "strategy": "fav-maker",
    "team": "Louisiana",
    "ticker": "KXNCAAMBGAME-26DEC16ULMULL-ULL"
@@ -16171,13 +16171,13 @@
    "settled": null,
    "side": "no",
    "start": "2026-12-17T01:00:00+00:00",
-   "status": "pending",
+   "status": "cancelled",
    "strategy": "no-longshot",
    "team": "Winthrop",
    "ticker": "KXNCAAMBGAME-26DEC16WINUNT-WIN"
   },
   {
-   "close": null,
+   "close": 0.37,
    "cost": 4.94,
    "event": "KXNCAAWBGAME-26DEC16OHIOSLU",
    "fair": null,
@@ -16231,7 +16231,7 @@
    "fair": null,
    "fee": 0.24,
    "id": "202612162006-KXNCAAWBGAME-26DEC16UNLVWSU-UNLV-no",
-   "last_seen": 0.315,
+   "last_seen": 0.305,
    "league": "",
    "limit": null,
    "payout": null,
@@ -16369,6 +16369,7 @@
    "ticker": "KXNCAAWBGAME-26DEC16ULLLT-ULL"
   },
   {
+   "after": 0.705,
    "close": null,
    "cost": 59.94,
    "event": "KXNCAAFGAME-26DEC16USAFRES",
@@ -16393,6 +16394,7 @@
    "ticker": "KXNCAAFGAME-26DEC16USAFRES-FRES"
   },
   {
+   "after": 0.515,
    "close": null,
    "cost": 59.92,
    "event": "KXNCAAMBGAME-26DEC16ALSTUWFL",
@@ -16417,6 +16419,7 @@
    "ticker": "KXNCAAMBGAME-26DEC16ALSTUWFL-UWFL"
   },
   {
+   "after": 0.035,
    "close": null,
    "cost": 59.84,
    "event": "KXNCAAMBGAME-26DEC16STETWRST",
@@ -16441,6 +16444,7 @@
    "ticker": "KXNCAAMBGAME-26DEC16STETWRST-STET"
   },
   {
+   "after": 0.845,
    "close": null,
    "cost": 60.0,
    "event": "KXNBAGAME-26DEC16CLEORL",
@@ -16463,18 +16467,34 @@
    "strategy": "live-ingame",
    "team": "Cleveland",
    "ticker": "KXNBAGAME-26DEC16CLEORL-CLE"
+  },
+  {
+   "close": null,
+   "cost": 59.2,
+   "event": "KXNBAGAME-26DEC16PHXDET",
+   "fair": 0.892,
+   "fee": 0.83,
+   "id": "202612170105-KXNBAGAME-26DEC16PHXDET-PHX-yes",
+   "last_seen": 0.8,
+   "league": "NBA",
+   "limit": null,
+   "payout": null,
+   "placed": "2026-12-17T01:05:18.393932+00:00",
+   "pnl": null,
+   "price": 0.8,
+   "qty": 74,
+   "reason": "Live PHX @ DET 54-35 (4:32 - 2nd): ESPN 0.892 vs ask 0.80, edge 8.1c after fees",
+   "settled": null,
+   "side": "yes",
+   "start": "2026-12-17T00:00:00+00:00",
+   "status": "open",
+   "strategy": "live-ingame",
+   "team": "Phoenix",
+   "ticker": "KXNBAGAME-26DEC16PHXDET-PHX"
   }
  ],
- "cash": 4572.86,
+ "cash": 4512.83,
  "log": [
-  {
-   "cash": 888.8,
-   "equity": 910.43,
-   "events": [],
-   "markets": 559,
-   "matched": 75,
-   "t": "2026-11-25T07:12:45.377606+00:00"
-  },
   {
    "cash": 909.8,
    "equity": 911.9,
@@ -21964,6 +21984,20 @@
    "markets": 605,
    "matched": 42,
    "t": "2026-12-17T00:38:11.145051+00:00"
+  },
+  {
+   "cash": 4512.83,
+   "equity": 5140.15,
+   "events": [
+    "cancelled KXNCAAMBGAME-26DEC16USAARST-ARST yes (not filled before start)",
+    "cancelled KXNCAAMBGAME-26DEC16ULMULL-ULL yes (not filled before start)",
+    "cancelled KXNCAAMBGAME-26DEC16WINUNT-WIN no (not filled before start)",
+    "new live-ingame KXNBAGAME-26DEC16PHXDET-PHX yes x74 @ 0.8",
+    "demo placed KXNBAGAME-26DEC16PHXDET-PHX yes x74 @ 80c"
+   ],
+   "markets": 619,
+   "matched": 34,
+   "t": "2026-12-17T01:05:18.393932+00:00"
   }
  ],
  "peak": 5145.18,
