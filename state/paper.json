@@ -15394,16 +15394,16 @@
    "last_seen": 0.865,
    "league": "NBA",
    "limit": 0.87,
-   "payout": null,
+   "payout": 32.0,
    "placed": "2026-12-16T03:25:22.365636+00:00",
-   "pnl": null,
+   "pnl": 4.16,
    "price": 0.87,
    "qty": 32,
    "reason": "Favorite, limit 0.87 (bid 0.87, ask 0.88), sportsbook 0.895",
-   "settled": null,
+   "settled": "2026-12-17T03:48:03.020659+00:00",
    "side": "yes",
    "start": "2026-12-17T01:00:00+00:00",
-   "status": "open",
+   "status": "won",
    "strategy": "fav-maker",
    "team": "Oklahoma City",
    "ticker": "KXNBAGAME-26DEC16SACOKC-OKC"
@@ -16640,6 +16640,7 @@
    "ticker": "KXNCAAMBGAME-26DEC17ILSTMURR-MURR"
   },
   {
+   "after": 0.26,
    "close": null,
    "cost": 59.94,
    "event": "KXNBAGAME-26DEC16NYKNOP",
@@ -16662,21 +16663,34 @@
    "strategy": "live-ingame",
    "team": "New Orleans",
    "ticker": "KXNBAGAME-26DEC16NYKNOP-NOP"
+  },
+  {
+   "close": null,
+   "cost": 0.0,
+   "event": "KXNBAGAME-26DEC17DALPHI",
+   "fair": 0.7209,
+   "fee": 0.0,
+   "id": "202612170348-KXNBAGAME-26DEC17DALPHI-PHI-yes",
+   "last_seen": 0.71,
+   "league": "NBA",
+   "limit": 0.71,
+   "payout": null,
+   "placed": "2026-12-17T03:48:03.020659+00:00",
+   "pnl": null,
+   "price": null,
+   "qty": 28,
+   "reason": "Favorite, limit 0.71 (bid 0.71, ask 0.72), sportsbook 0.721",
+   "settled": null,
+   "side": "yes",
+   "start": "2026-12-18T00:00:00+00:00",
+   "status": "pending",
+   "strategy": "fav-maker",
+   "team": "Philadelphia",
+   "ticker": "KXNBAGAME-26DEC17DALPHI-PHI"
   }
  ],
- "cash": 4724.94,
+ "cash": 4756.94,
  "log": [
-  {
-   "cash": 878.93,
-   "equity": 911.9,
-   "events": [
-    "filled KXUCLGAME-26NOV25ATMVIK-VIK no at 0.96",
-    "filled KXNCAAMBGAME-26NOV25CSBPEPP-PEPP yes at 0.81"
-   ],
-   "markets": 576,
-   "matched": 86,
-   "t": "2026-11-25T14:59:26.729252+00:00"
-  },
   {
    "cash": 856.53,
    "equity": 911.9,
@@ -22198,6 +22212,17 @@
    "markets": 540,
    "matched": 23,
    "t": "2026-12-17T03:21:07.809016+00:00"
+  },
+  {
+   "cash": 4756.94,
+   "equity": 4987.01,
+   "events": [
+    "won KXNBAGAME-26DEC16SACOKC-OKC yes pnl 4.16",
+    "new fav-maker KXNBAGAME-26DEC17DALPHI-PHI yes x28 @ 0.71"
+   ],
+   "markets": 530,
+   "matched": 22,
+   "t": "2026-12-17T03:48:03.020659+00:00"
   }
  ],
  "peak": 5145.18,
