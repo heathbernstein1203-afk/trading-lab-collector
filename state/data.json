@@ -112182,7 +112182,7 @@
    "fair": null,
    "fee": 0.26,
    "id": "202612170818-KXT20MATCH-26DEC170800MALGAMBI-MAL-yes",
-   "last_seen": 0.215,
+   "last_seen": 0.23,
    "league": "",
    "mid": 0.195,
    "payout": null,
@@ -112232,7 +112232,7 @@
    "fair": null,
    "fee": 0.14,
    "id": "202612170939-KXT20MATCH-26DEC170930DUBEMI-EMI-yes",
-   "last_seen": 0.6,
+   "last_seen": 0.595,
    "league": "",
    "mid": 0.54,
    "payout": null,
@@ -112307,7 +112307,7 @@
    "fair": null,
    "fee": 0.27,
    "id": "202612171006-KXNCAAWBGAME-26DEC17DELSTON-DEL-yes",
-   "last_seen": 0.19,
+   "last_seen": 0.18,
    "league": "",
    "mid": 0.205,
    "payout": null,
@@ -112374,9 +112374,34 @@
    "team": "Tie",
    "ticker": "KXSAUDIPLGAME-26DEC17HILABH-TIE",
    "volume": 11946
+  },
+  {
+   "close": null,
+   "cost": 4.93,
+   "event": "KXVALORANTGAME-26DEC171230PCFICBBL",
+   "fair": null,
+   "fee": 0.29,
+   "id": "202612171248-KXVALORANTGAME-26DEC171230PCFICBBL-PCFIC-yes",
+   "last_seen": 0.155,
+   "league": "",
+   "mid": 0.155,
+   "payout": null,
+   "placed": "2026-12-17T12:48:35.740924+00:00",
+   "pnl": null,
+   "price": 0.17,
+   "qty": 29,
+   "series": "KXVALORANTGAME",
+   "settled": null,
+   "side": "yes",
+   "spread": 0.03,
+   "start": "2026-12-17T18:30:00+00:00",
+   "status": "open",
+   "team": "Pcific Esports",
+   "ticker": "KXVALORANTGAME-26DEC171230PCFICBBL-PCFIC",
+   "volume": 419
   }
  ],
- "cash": 4989.81,
+ "cash": 4984.59,
  "refills": [
   {
    "added": 635.09,
@@ -116703,6 +116728,7 @@
   "KXVALORANTGAME-26DEC170300SPERXS",
   "KXVALORANTGAME-26DEC170500MEAKRY",
   "KXVALORANTGAME-26DEC170930EFFUT",
+  "KXVALORANTGAME-26DEC171230PCFICBBL",
   "KXVALORANTGAME-26NOV140000ZFAC",
   "KXVALORANTGAME-26NOV140100LNGKBG",
   "KXVALORANTGAME-26NOV140330FPXYOU",
@@ -117870,5 +117896,5 @@
    "won": 12
   }
  },
- "updated": "2026-12-17T12:21:34.095457+00:00"
+ "updated": "2026-12-17T12:48:35.740924+00:00"
 }
