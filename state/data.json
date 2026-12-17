@@ -112210,17 +112210,17 @@
    "last_seen": 0.195,
    "league": "",
    "mid": 0.18,
-   "payout": null,
+   "payout": 0.0,
    "placed": "2026-12-17T08:45:53.604782+00:00",
-   "pnl": null,
+   "pnl": -5.23,
    "price": 0.19,
    "qty": 26,
    "series": "KXSAUDIPLGAME",
-   "settled": null,
+   "settled": "2026-12-17T16:53:17.508651+00:00",
    "side": "yes",
    "spread": 0.02,
    "start": "2026-12-17T14:45:00+00:00",
-   "status": "open",
+   "status": "lost",
    "team": "Tie",
    "ticker": "KXSAUDIPLGAME-26DEC17RIYITJ-TIE",
    "volume": 1819
@@ -112357,7 +112357,7 @@
    "fair": null,
    "fee": 0.02,
    "id": "202612171154-KXSAUDIPLGAME-26DEC17HILABH-TIE-no",
-   "last_seen": 0.905,
+   "last_seen": 0.845,
    "league": "",
    "mid": 0.955,
    "payout": null,
@@ -112382,7 +112382,7 @@
    "fair": null,
    "fee": 0.29,
    "id": "202612171248-KXVALORANTGAME-26DEC171230PCFICBBL-PCFIC-yes",
-   "last_seen": 0.18,
+   "last_seen": 0.17,
    "league": "",
    "mid": 0.155,
    "payout": null,
@@ -112407,7 +112407,7 @@
    "fair": null,
    "fee": 0.23,
    "id": "202612171316-KXVALORANTGAME-26DEC171300ELEYFP-ELE-yes",
-   "last_seen": 0.345,
+   "last_seen": 0.34,
    "league": "",
    "mid": 0.34,
    "payout": null,
@@ -112632,7 +112632,7 @@
    "fair": null,
    "fee": 0.26,
    "id": "202612171410-KXUECLGAME-26DEC17CZVTRA-TIE-yes",
-   "last_seen": 0.255,
+   "last_seen": 0.265,
    "league": "",
    "mid": 0.255,
    "payout": null,
@@ -112832,7 +112832,7 @@
    "fair": null,
    "fee": 0.19,
    "id": "202612171410-KXUECLGAME-26DEC17PAFHOM-HOM-yes",
-   "last_seen": 0.415,
+   "last_seen": 0.405,
    "league": "",
    "mid": 0.435,
    "payout": null,
@@ -112951,7 +112951,7 @@
    "volume": 147
   },
   {
-   "close": null,
+   "close": 0.45,
    "cost": 4.6,
    "event": "KXLIIGAGAME-26DEC171130KIEOUL",
    "fair": null,
@@ -118152,11 +118152,11 @@
    "won": 131
   },
   "KXSAUDIPLGAME": {
-   "avg_clv": -0.0031,
-   "avg_price": 0.425,
+   "avg_clv": -0.0028,
+   "avg_price": 0.418,
    "buckets": {
     "10-20c": [
-     5,
+     6,
      0
     ],
     "20-30c": [
@@ -118188,12 +118188,12 @@
      4
     ]
    },
-   "clv_n": 31,
-   "n": 31,
-   "pnl": -34.43,
-   "roi": -0.534,
-   "staked": 64.43,
-   "win_rate": 0.29,
+   "clv_n": 32,
+   "n": 32,
+   "pnl": -39.66,
+   "roi": -0.569,
+   "staked": 69.66,
+   "win_rate": 0.281,
    "won": 9
   },
   "KXSERIEAGAME": {
@@ -118520,5 +118520,5 @@
    "won": 12
   }
  },
- "updated": "2026-12-17T16:26:19.060999+00:00"
+ "updated": "2026-12-17T16:53:17.508651+00:00"
 }
