@@ -16616,7 +16616,7 @@
    "ticker": "KXNBAGAME-26DEC16LALMIN-MIN"
   },
   {
-   "close": null,
+   "close": 0.795,
    "cost": 19.75,
    "event": "KXNCAAMBGAME-26DEC17ILSTMURR",
    "fair": 0.7996,
@@ -17002,30 +17002,30 @@
   },
   {
    "close": null,
-   "cost": 0.0,
+   "cost": 39.2,
    "event": "KXNCAAWBGAME-26DEC18DARTURI",
    "fair": null,
-   "fee": 0.0,
+   "fee": 0.02,
    "id": "202612171653-KXNCAAWBGAME-26DEC18DARTURI-DART-no",
-   "last_seen": 0.98,
+   "last_seen": 0.975,
    "league": "",
    "limit": 0.98,
    "payout": null,
    "placed": "2026-12-17T16:53:17.508651+00:00",
    "pnl": null,
-   "price": null,
+   "price": 0.98,
    "qty": 40,
    "reason": "YES at 0.03: fading the longshot with a NO limit at 0.98",
    "settled": null,
    "side": "no",
    "start": "2026-12-18T23:00:00+00:00",
-   "status": "pending",
+   "status": "open",
    "strategy": "no-longshot",
    "team": "Dartmouth",
    "ticker": "KXNCAAWBGAME-26DEC18DARTURI-DART"
   },
   {
-   "close": null,
+   "close": 0.255,
    "cost": 4.94,
    "event": "KXNCAAWBGAME-26DEC17DUQAKR",
    "fair": null,
@@ -17049,7 +17049,7 @@
    "ticker": "KXNCAAWBGAME-26DEC17DUQAKR-DUQ"
   },
   {
-   "close": null,
+   "close": 0.295,
    "cost": 4.8,
    "event": "KXNCAAWBGAME-26DEC17NICHHCU",
    "fair": null,
@@ -17073,7 +17073,7 @@
    "ticker": "KXNCAAWBGAME-26DEC17NICHHCU-NICH"
   },
   {
-   "close": null,
+   "close": 0.355,
    "cost": 4.9,
    "event": "KXNCAAWBGAME-26DEC17NCSTFSU",
    "fair": null,
@@ -17097,7 +17097,7 @@
    "ticker": "KXNCAAWBGAME-26DEC17NCSTFSU-NCST"
   },
   {
-   "close": null,
+   "close": 0.255,
    "cost": 4.86,
    "event": "KXNCAAWBGAME-26DEC17ALSTSCST",
    "fair": null,
@@ -17127,7 +17127,7 @@
    "fair": null,
    "fee": 0.22,
    "id": "202612171814-KXNCAAWBGAME-26DEC17RICEMTU-RICE-no",
-   "last_seen": 0.335,
+   "last_seen": 0.345,
    "league": "",
    "limit": null,
    "payout": null,
@@ -17247,7 +17247,7 @@
    "fair": null,
    "fee": 0.24,
    "id": "202612171908-KXNCAAWBGAME-26DEC17DENUMKC-UMKC-no",
-   "last_seen": 0.29,
+   "last_seen": 0.285,
    "league": "",
    "limit": null,
    "payout": null,
@@ -17355,7 +17355,7 @@
    "settled": null,
    "side": "no",
    "start": "2026-12-17T23:00:00+00:00",
-   "status": "pending",
+   "status": "cancelled",
    "strategy": "no-longshot",
    "team": "Georgia Tech",
    "ticker": "KXNCAAWBGAME-26DEC17GTUNC-GT"
@@ -17385,16 +17385,8 @@
    "ticker": "KXSERIEAGAME-26DEC18LECINT-LEC"
   }
  ],
- "cash": 4715.22,
+ "cash": 4676.0,
  "log": [
-  {
-   "cash": 882.42,
-   "equity": 938.54,
-   "events": [],
-   "markets": 1010,
-   "matched": 138,
-   "t": "2026-11-27T15:29:14.541502+00:00"
-  },
   {
    "cash": 882.42,
    "equity": 938.54,
@@ -22852,6 +22844,17 @@
    "markets": 729,
    "matched": 43,
    "t": "2026-12-17T22:46:38.556002+00:00"
+  },
+  {
+   "cash": 4676.0,
+   "equity": 4914.76,
+   "events": [
+    "filled KXNCAAWBGAME-26DEC18DARTURI-DART no at 0.98",
+    "cancelled KXNCAAWBGAME-26DEC17GTUNC-GT no (not filled before start)"
+   ],
+   "markets": 745,
+   "matched": 57,
+   "t": "2026-12-17T23:13:44.412318+00:00"
   }
  ],
  "peak": 5145.18,
