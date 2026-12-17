@@ -110960,17 +110960,17 @@
    "last_seen": 0.215,
    "league": "",
    "mid": 0.355,
-   "payout": null,
+   "payout": 13.0,
    "placed": "2026-12-16T18:18:26.573684+00:00",
-   "pnl": null,
+   "pnl": 8.11,
    "price": 0.36,
    "qty": 13,
    "series": "KXT20MATCH",
-   "settled": null,
+   "settled": "2026-12-17T12:21:34.095457+00:00",
    "side": "yes",
    "spread": 0.01,
    "start": "2026-12-16T23:30:00+00:00",
-   "status": "open",
+   "status": "won",
    "team": "Victorian Royals",
    "ticker": "KXT20MATCH-26DEC161730VICRYLMLBWLV-VICRYL",
    "volume": 112
@@ -112060,17 +112060,17 @@
    "last_seen": 0.63,
    "league": "",
    "mid": 0.63,
-   "payout": null,
+   "payout": 0.0,
    "placed": "2026-12-17T03:21:07.809016+00:00",
-   "pnl": null,
+   "pnl": -4.6,
    "price": 0.64,
    "qty": 7,
    "series": "KXT20MATCH",
-   "settled": null,
+   "settled": "2026-12-17T12:21:34.095457+00:00",
    "side": "yes",
    "spread": 0.02,
    "start": "2026-12-17T09:15:00+00:00",
-   "status": "open",
+   "status": "lost",
    "team": "Hobart Hurricanes",
    "ticker": "KXT20MATCH-26DEC170315BHHHU-HHU",
    "volume": 54477
@@ -112232,7 +112232,7 @@
    "fair": null,
    "fee": 0.14,
    "id": "202612170939-KXT20MATCH-26DEC170930DUBEMI-EMI-yes",
-   "last_seen": 0.585,
+   "last_seen": 0.6,
    "league": "",
    "mid": 0.54,
    "payout": null,
@@ -112307,7 +112307,7 @@
    "fair": null,
    "fee": 0.27,
    "id": "202612171006-KXNCAAWBGAME-26DEC17DELSTON-DEL-yes",
-   "last_seen": 0.2,
+   "last_seen": 0.19,
    "league": "",
    "mid": 0.205,
    "payout": null,
@@ -112357,7 +112357,7 @@
    "fair": null,
    "fee": 0.02,
    "id": "202612171154-KXSAUDIPLGAME-26DEC17HILABH-TIE-no",
-   "last_seen": 0.955,
+   "last_seen": 0.945,
    "league": "",
    "mid": 0.955,
    "payout": null,
@@ -112376,7 +112376,7 @@
    "volume": 11946
   }
  ],
- "cash": 4976.81,
+ "cash": 4989.81,
  "refills": [
   {
    "added": 635.09,
@@ -117596,8 +117596,8 @@
    "won": 16
   },
   "KXT20MATCH": {
-   "avg_clv": -0.0208,
-   "avg_price": 0.535,
+   "avg_clv": -0.0213,
+   "avg_price": 0.534,
    "buckets": {
     "10-20c": [
      14,
@@ -117608,8 +117608,8 @@
      7
     ],
     "30-40c": [
-     29,
-     6
+     30,
+     7
     ],
     "40-50c": [
      53,
@@ -117620,7 +117620,7 @@
      28
     ],
     "60-70c": [
-     27,
+     28,
      17
     ],
     "70-80c": [
@@ -117636,13 +117636,13 @@
      13
     ]
    },
-   "clv_n": 226,
-   "n": 228,
-   "pnl": -41.72,
-   "roi": -0.092,
-   "staked": 453.72,
-   "win_rate": 0.518,
-   "won": 118
+   "clv_n": 228,
+   "n": 230,
+   "pnl": -38.21,
+   "roi": -0.082,
+   "staked": 463.21,
+   "win_rate": 0.517,
+   "won": 119
   },
   "KXUCLGAME": {
    "avg_clv": -0.005,
@@ -117870,5 +117870,5 @@
    "won": 12
   }
  },
- "updated": "2026-12-17T11:54:38.214653+00:00"
+ "updated": "2026-12-17T12:21:34.095457+00:00"
 }
