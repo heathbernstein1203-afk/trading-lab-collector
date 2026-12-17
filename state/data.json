@@ -112276,7 +112276,7 @@
    "volume": 279
   },
   {
-   "close": null,
+   "close": 0.715,
    "cost": 4.68,
    "event": "KXNCAAWBGAME-26DEC17CAMPECU",
    "fair": null,
@@ -112301,7 +112301,7 @@
    "volume": 952
   },
   {
-   "close": null,
+   "close": 0.185,
    "cost": 4.83,
    "event": "KXNCAAWBGAME-26DEC17DELSTON",
    "fair": null,
@@ -112357,7 +112357,7 @@
    "fair": null,
    "fee": 0.02,
    "id": "202612171154-KXSAUDIPLGAME-26DEC17HILABH-TIE-no",
-   "last_seen": 0.945,
+   "last_seen": 0.905,
    "league": "",
    "mid": 0.955,
    "payout": null,
@@ -112432,7 +112432,7 @@
    "fair": null,
    "fee": 0.06,
    "id": "202612171410-KXNCAAWBGAME-26DEC17SHSUTXAM-TXAM-yes",
-   "last_seen": 0.845,
+   "last_seen": 0.855,
    "league": "",
    "mid": 0.82,
    "payout": null,
@@ -112832,7 +112832,7 @@
    "fair": null,
    "fee": 0.19,
    "id": "202612171410-KXUECLGAME-26DEC17PAFHOM-HOM-yes",
-   "last_seen": 0.435,
+   "last_seen": 0.415,
    "league": "",
    "mid": 0.435,
    "payout": null,
@@ -112882,7 +112882,7 @@
    "fair": null,
    "fee": 0.03,
    "id": "202612171410-KXUECLGAME-26DEC17TWEALM-TIE-no",
-   "last_seen": 0.895,
+   "last_seen": 0.905,
    "league": "",
    "mid": 0.905,
    "payout": null,
@@ -112926,7 +112926,7 @@
    "volume": 2812
   },
   {
-   "close": null,
+   "close": 0.195,
    "cost": 4.86,
    "event": "KXT20MATCH-26DEC171000ROMSTAMUSTHU",
    "fair": null,
@@ -112974,9 +112974,34 @@
    "team": "Kiekko-Espoo",
    "ticker": "KXLIIGAGAME-26DEC171130KIEOUL-KIE",
    "volume": 150
+  },
+  {
+   "close": null,
+   "cost": 4.9,
+   "event": "KXVALORANTGAME-26DEC171600YFPLEO",
+   "fair": null,
+   "fee": 0.11,
+   "id": "202612171626-KXVALORANTGAME-26DEC171600YFPLEO-YFP-yes",
+   "last_seen": 0.695,
+   "league": "",
+   "mid": 0.695,
+   "payout": null,
+   "placed": "2026-12-17T16:26:19.060999+00:00",
+   "pnl": null,
+   "price": 0.7,
+   "qty": 7,
+   "series": "KXVALORANTGAME",
+   "settled": null,
+   "side": "yes",
+   "spread": 0.01,
+   "start": "2026-12-17T22:00:00+00:00",
+   "status": "open",
+   "team": "YFP Gaming",
+   "ticker": "KXVALORANTGAME-26DEC171600YFPLEO-YFP",
+   "volume": 572
   }
  ],
- "cash": 4870.04,
+ "cash": 4865.03,
  "refills": [
   {
    "added": 635.09,
@@ -117327,6 +117352,7 @@
   "KXVALORANTGAME-26DEC170930EFFUT",
   "KXVALORANTGAME-26DEC171230PCFICBBL",
   "KXVALORANTGAME-26DEC171300ELEYFP",
+  "KXVALORANTGAME-26DEC171600YFPLEO",
   "KXVALORANTGAME-26NOV140000ZFAC",
   "KXVALORANTGAME-26NOV140100LNGKBG",
   "KXVALORANTGAME-26NOV140330FPXYOU",
@@ -118494,5 +118520,5 @@
    "won": 12
   }
  },
- "updated": "2026-12-17T15:59:12.862710+00:00"
+ "updated": "2026-12-17T16:26:19.060999+00:00"
 }
