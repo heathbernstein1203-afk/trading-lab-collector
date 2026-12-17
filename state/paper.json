@@ -16791,7 +16791,7 @@
    "fair": null,
    "fee": 0.05,
    "id": "202612170630-KXT20MATCH-26DEC172130UZBTHA-UZB-no",
-   "last_seen": 0.925,
+   "last_seen": 0.93,
    "league": "",
    "limit": 0.93,
    "payout": null,
@@ -16863,7 +16863,7 @@
    "fair": null,
    "fee": 0.27,
    "id": "202612171006-KXNCAAWBGAME-26DEC17DELSTON-STON-no",
-   "last_seen": 0.22,
+   "last_seen": 0.205,
    "league": "",
    "limit": null,
    "payout": null,
@@ -16887,7 +16887,7 @@
    "fair": null,
    "fee": 0.27,
    "id": "202612171006-KXNCAAWBGAME-26DEC17CAMPECU-ECU-no",
-   "last_seen": 0.25,
+   "last_seen": 0.235,
    "league": "",
    "limit": null,
    "payout": null,
@@ -16907,16 +16907,6 @@
  ],
  "cash": 4873.52,
  "log": [
-  {
-   "cash": 891.44,
-   "equity": 920.82,
-   "events": [
-    "cancelled KXT20MATCH-26NOV260030HPKER-HP no (not filled before start)"
-   ],
-   "markets": 626,
-   "matched": 44,
-   "t": "2026-11-26T07:11:12.104873+00:00"
-  },
   {
    "cash": 891.44,
    "equity": 920.82,
@@ -22393,6 +22383,14 @@
    "markets": 486,
    "matched": 26,
    "t": "2026-12-17T10:06:49.848705+00:00"
+  },
+  {
+   "cash": 4873.52,
+   "equity": 4923.94,
+   "events": [],
+   "markets": 486,
+   "matched": 26,
+   "t": "2026-12-17T10:33:51.402713+00:00"
   }
  ],
  "peak": 5145.18,
