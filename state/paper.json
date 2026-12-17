@@ -16783,20 +16783,34 @@
    "strategy": "no-longshot",
    "team": "Santa Clara",
    "ticker": "KXNCAAWBGAME-26DEC17SCUWASH-SCU"
+  },
+  {
+   "close": null,
+   "cost": 0.0,
+   "event": "KXT20MATCH-26DEC172130UZBTHA",
+   "fair": null,
+   "fee": 0.0,
+   "id": "202612170630-KXT20MATCH-26DEC172130UZBTHA-UZB-no",
+   "last_seen": 0.93,
+   "league": "",
+   "limit": 0.93,
+   "payout": null,
+   "placed": "2026-12-17T06:30:18.666249+00:00",
+   "pnl": null,
+   "price": null,
+   "qty": 43,
+   "reason": "YES at 0.08: fading the longshot with a NO limit at 0.93",
+   "settled": null,
+   "side": "no",
+   "start": "2026-12-18T03:30:00+00:00",
+   "status": "pending",
+   "strategy": "no-longshot",
+   "team": "Uzbekistan",
+   "ticker": "KXT20MATCH-26DEC172130UZBTHA-UZB"
   }
  ],
  "cash": 4923.94,
  "log": [
-  {
-   "cash": 859.53,
-   "equity": 910.7,
-   "events": [
-    "won KXNCAAMBGAME-26NOV25UVAMARQ-UVA yes pnl 0.9"
-   ],
-   "markets": 645,
-   "matched": 71,
-   "t": "2026-11-25T20:53:02.129148+00:00"
-  },
   {
    "cash": 861.82,
    "equity": 905.5,
@@ -22312,6 +22326,16 @@
    "markets": 492,
    "matched": 26,
    "t": "2026-12-17T06:03:15.552199+00:00"
+  },
+  {
+   "cash": 4923.94,
+   "equity": 4923.94,
+   "events": [
+    "new no-longshot KXT20MATCH-26DEC172130UZBTHA-UZB no x43 @ 0.93"
+   ],
+   "markets": 492,
+   "matched": 26,
+   "t": "2026-12-17T06:30:18.666249+00:00"
   }
  ],
  "peak": 5145.18,
