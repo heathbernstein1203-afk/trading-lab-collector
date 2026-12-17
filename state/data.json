@@ -112057,7 +112057,7 @@
    "fair": null,
    "fee": 0.12,
    "id": "202612170321-KXT20MATCH-26DEC170315BHHHU-HHU-yes",
-   "last_seen": 0.625,
+   "last_seen": 0.63,
    "league": "",
    "mid": 0.63,
    "payout": null,
@@ -112107,7 +112107,7 @@
    "fair": null,
    "fee": 0.19,
    "id": "202612170509-KXVALORANTGAME-26DEC170500MEAKRY-KRY-yes",
-   "last_seen": 0.425,
+   "last_seen": 0.355,
    "league": "",
    "mid": 0.425,
    "payout": null,
@@ -112132,7 +112132,7 @@
    "fair": null,
    "fee": 0.21,
    "id": "202612170536-KXT20MATCH-26DEC170530IASINVMAJTIT-IASINV-yes",
-   "last_seen": 0.37,
+   "last_seen": 0.275,
    "league": "",
    "mid": 0.39,
    "payout": null,
@@ -112182,7 +112182,7 @@
    "fair": null,
    "fee": 0.26,
    "id": "202612170818-KXT20MATCH-26DEC170800MALGAMBI-MAL-yes",
-   "last_seen": 0.195,
+   "last_seen": 0.205,
    "league": "",
    "mid": 0.195,
    "payout": null,
@@ -112199,9 +112199,34 @@
    "team": "Mali",
    "ticker": "KXT20MATCH-26DEC170800MALGAMBI-MAL",
    "volume": 604
+  },
+  {
+   "close": null,
+   "cost": 4.94,
+   "event": "KXSAUDIPLGAME-26DEC17RIYITJ",
+   "fair": null,
+   "fee": 0.29,
+   "id": "202612170845-KXSAUDIPLGAME-26DEC17RIYITJ-TIE-yes",
+   "last_seen": 0.18,
+   "league": "",
+   "mid": 0.18,
+   "payout": null,
+   "placed": "2026-12-17T08:45:53.604782+00:00",
+   "pnl": null,
+   "price": 0.19,
+   "qty": 26,
+   "series": "KXSAUDIPLGAME",
+   "settled": null,
+   "side": "yes",
+   "spread": 0.02,
+   "start": "2026-12-17T14:45:00+00:00",
+   "status": "open",
+   "team": "Tie",
+   "ticker": "KXSAUDIPLGAME-26DEC17RIYITJ-TIE",
+   "volume": 1819
   }
  ],
- "cash": 4988.57,
+ "cash": 4983.34,
  "refills": [
   {
    "added": 635.09,
@@ -115993,6 +116018,7 @@
   "KXSAUDIPLGAME-26DEC16FATAKH",
   "KXSAUDIPLGAME-26DEC16FAYALN",
   "KXSAUDIPLGAME-26DEC16SHANEO",
+  "KXSAUDIPLGAME-26DEC17RIYITJ",
   "KXSAUDIPLGAME-26NOV20AASALN",
   "KXSAUDIPLGAME-26NOV26FAIDIR",
   "KXSAUDIPLGAME-26NOV26FATRIY",
@@ -117688,5 +117714,5 @@
    "won": 12
   }
  },
- "updated": "2026-12-17T08:18:57.078265+00:00"
+ "updated": "2026-12-17T08:45:53.604782+00:00"
 }

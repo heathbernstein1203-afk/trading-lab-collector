@@ -16860,18 +16860,6 @@
  "cash": 4883.9,
  "log": [
   {
-   "cash": 836.29,
-   "equity": 905.5,
-   "events": [
-    "cancelled KXNCAAMBGAME-26NOV25EWULMU-LMU yes (not filled before start)",
-    "new no-longshot KXNCAAWBGAME-26NOV26SOUAUB-SOU no x20 @ 0.97",
-    "demo placed KXNCAAWBGAME-26NOV26SOUAUB-SOU no x20 @ 97c"
-   ],
-   "markets": 697,
-   "matched": 47,
-   "t": "2026-11-26T02:20:12.579658+00:00"
-  },
-  {
    "cash": 872.29,
    "equity": 915.53,
    "events": [
@@ -22361,6 +22349,14 @@
    "markets": 490,
    "matched": 26,
    "t": "2026-12-17T08:18:57.078265+00:00"
+  },
+  {
+   "cash": 4883.9,
+   "equity": 4923.94,
+   "events": [],
+   "markets": 490,
+   "matched": 26,
+   "t": "2026-12-17T08:45:53.604782+00:00"
   }
  ],
  "peak": 5145.18,
