@@ -16831,22 +16831,34 @@
    "strategy": "fav-maker",
    "team": "Houston Christian",
    "ticker": "KXNCAAMBGAME-26DEC17NICHHCU-HCU"
+  },
+  {
+   "close": null,
+   "cost": 0.0,
+   "event": "KXNCAAFGAME-26DEC18CINALA",
+   "fair": 0.8538,
+   "fee": 0.0,
+   "id": "202612170751-KXNCAAFGAME-26DEC18CINALA-ALA-yes",
+   "last_seen": 0.85,
+   "league": "CFB",
+   "limit": 0.85,
+   "payout": null,
+   "placed": "2026-12-17T07:51:42.227285+00:00",
+   "pnl": null,
+   "price": null,
+   "qty": 23,
+   "reason": "Favorite, limit 0.85 (bid 0.85, ask 0.86), sportsbook 0.854",
+   "settled": null,
+   "side": "yes",
+   "start": "2026-12-18T19:30:00+00:00",
+   "status": "pending",
+   "strategy": "fav-maker",
+   "team": "Alabama",
+   "ticker": "KXNCAAFGAME-26DEC18CINALA-ALA"
   }
  ],
  "cash": 4883.9,
  "log": [
-  {
-   "cash": 836.29,
-   "equity": 905.5,
-   "events": [
-    "cancelled KXNCAAWBGAME-26NOV25ORSTVAN-ORST no (not filled before start)",
-    "new no-longshot KXUECLGAME-26NOV26BRICSU-CSU no x20 @ 0.96",
-    "new fav-maker KXNCAAMBGAME-26NOV25BELLNKU-NKU yes x8 @ 0.72"
-   ],
-   "markets": 656,
-   "matched": 64,
-   "t": "2026-11-25T23:46:44.313445+00:00"
-  },
   {
    "cash": 836.29,
    "equity": 905.5,
@@ -22348,6 +22360,16 @@
    "markets": 490,
    "matched": 26,
    "t": "2026-12-17T07:24:39.507037+00:00"
+  },
+  {
+   "cash": 4883.9,
+   "equity": 4923.94,
+   "events": [
+    "new fav-maker KXNCAAFGAME-26DEC18CINALA-ALA yes x23 @ 0.85"
+   ],
+   "markets": 490,
+   "matched": 26,
+   "t": "2026-12-17T07:51:42.227285+00:00"
   }
  ],
  "peak": 5145.18,
