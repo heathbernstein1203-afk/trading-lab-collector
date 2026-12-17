@@ -16707,7 +16707,7 @@
    "settled": null,
    "side": "no",
    "start": "2026-12-17T21:00:00+00:00",
-   "status": "pending",
+   "status": "cancelled",
    "strategy": "no-longshot",
    "team": "Jacksonville",
    "ticker": "KXNCAAWBGAME-26DEC17JACUGA-JAC"
@@ -16791,7 +16791,7 @@
    "fair": null,
    "fee": 0.05,
    "id": "202612170630-KXT20MATCH-26DEC172130UZBTHA-UZB-no",
-   "last_seen": 0.775,
+   "last_seen": 0.745,
    "league": "",
    "limit": 0.93,
    "payout": null,
@@ -17031,7 +17031,7 @@
    "fair": null,
    "fee": 0.26,
    "id": "202612171720-KXNCAAWBGAME-26DEC17DUQAKR-DUQ-no",
-   "last_seen": 0.26,
+   "last_seen": 0.265,
    "league": "",
    "limit": null,
    "payout": null,
@@ -17079,7 +17079,7 @@
    "fair": null,
    "fee": 0.23,
    "id": "202612171720-KXNCAAWBGAME-26DEC17NCSTFSU-NCST-no",
-   "last_seen": 0.335,
+   "last_seen": 0.36,
    "league": "",
    "limit": null,
    "payout": null,
@@ -17127,7 +17127,7 @@
    "fair": null,
    "fee": 0.22,
    "id": "202612171814-KXNCAAWBGAME-26DEC17RICEMTU-RICE-no",
-   "last_seen": 0.36,
+   "last_seen": 0.355,
    "league": "",
    "limit": null,
    "payout": null,
@@ -17339,14 +17339,6 @@
  ],
  "cash": 4755.02,
  "log": [
-  {
-   "cash": 888.72,
-   "equity": 938.54,
-   "events": [],
-   "markets": 981,
-   "matched": 134,
-   "t": "2026-11-27T10:54:34.596075+00:00"
-  },
   {
    "cash": 888.72,
    "equity": 938.54,
@@ -22799,6 +22791,16 @@
    "markets": 707,
    "matched": 38,
    "t": "2026-12-17T20:58:10.920334+00:00"
+  },
+  {
+   "cash": 4755.02,
+   "equity": 4914.76,
+   "events": [
+    "cancelled KXNCAAWBGAME-26DEC17JACUGA-JAC no (not filled before start)"
+   ],
+   "markets": 737,
+   "matched": 39,
+   "t": "2026-12-17T21:25:17.012200+00:00"
   }
  ],
  "peak": 5145.18,
