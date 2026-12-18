@@ -17271,7 +17271,7 @@
    "fair": 0.7121,
    "fee": 0.11,
    "id": "202612172003-KXNBAGAME-26DEC18NYKWAS-NYK-yes",
-   "last_seen": 0.695,
+   "last_seen": 0.7,
    "league": "NBA",
    "limit": 0.7,
    "payout": null,
@@ -17512,7 +17512,7 @@
    "fair": 0.8594,
    "fee": 0.06,
    "id": "202612180035-KXNBAGAME-26DEC18CHISAS-SAS-yes",
-   "last_seen": 0.835,
+   "last_seen": 0.83,
    "league": "NBA",
    "limit": 0.84,
    "payout": null,
@@ -17657,7 +17657,7 @@
    "fair": null,
    "fee": 0.07,
    "id": "202612180319-KXNCAAMBGAME-26DEC18MVSUTULN-MVSU-no",
-   "last_seen": 0.915,
+   "last_seen": 0.91,
    "league": "NCAAMB",
    "limit": 0.91,
    "payout": null,
@@ -17780,16 +17780,16 @@
    "last_seen": 0.83,
    "league": "",
    "limit": 0.9,
-   "payout": null,
+   "payout": 44.0,
    "placed": "2026-12-18T06:03:03.876577+00:00",
-   "pnl": null,
+   "pnl": 4.33,
    "price": 0.9,
    "qty": 44,
    "reason": "YES at 0.10: fading the longshot with a NO limit at 0.90",
-   "settled": null,
+   "settled": "2026-12-18T11:00:53.951092+00:00",
    "side": "no",
    "start": "2026-12-18T08:30:00+00:00",
-   "status": "open",
+   "status": "won",
    "strategy": "no-longshot",
    "team": "Maldives",
    "ticker": "KXT20MATCH-26DEC180230BAHMDV-MDV"
@@ -18011,23 +18011,8 @@
    "ticker": "KXNCAAMBGAME-26DEC19UMESHAMP-UMES"
   }
  ],
- "cash": 4313.26,
+ "cash": 4357.26,
  "log": [
-  {
-   "cash": 853.34,
-   "equity": 927.94,
-   "events": [
-    "cancelled KXNCAAFGAME-26NOV28LSUARK-LSU yes (not filled before start)",
-    "cancelled KXNCAAFGAME-26NOV28MRSHULM-MRSH yes (not filled before start)",
-    "new fav-maker KXNFLGAME-26NOV29ATLMIN-MIN yes x12 @ 0.73",
-    "new fav-maker KXNFLGAME-26NOV29NOCIN-CIN yes x5 @ 0.83",
-    "new fav-maker KXNCAAFGAME-26NOV28SCARCLEM-SCAR yes x14 @ 0.7",
-    "new fav-maker KXNBAGAME-26NOV28BKNCHA-CHA yes x9 @ 0.7"
-   ],
-   "markets": 912,
-   "matched": 120,
-   "t": "2026-11-28T18:15:52.708262+00:00"
-  },
   {
    "cash": 853.34,
    "equity": 927.94,
@@ -23507,6 +23492,16 @@
    "markets": 727,
    "matched": 57,
    "t": "2026-12-18T10:33:39.683984+00:00"
+  },
+  {
+   "cash": 4357.26,
+   "equity": 4972.95,
+   "events": [
+    "won KXT20MATCH-26DEC180230BAHMDV-MDV no pnl 4.33"
+   ],
+   "markets": 725,
+   "matched": 57,
+   "t": "2026-12-18T11:00:53.951092+00:00"
   }
  ],
  "peak": 5145.18,
