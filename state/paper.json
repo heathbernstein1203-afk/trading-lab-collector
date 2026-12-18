@@ -17512,7 +17512,7 @@
    "fair": 0.8594,
    "fee": 0.06,
    "id": "202612180035-KXNBAGAME-26DEC18CHISAS-SAS-yes",
-   "last_seen": 0.83,
+   "last_seen": 0.835,
    "league": "NBA",
    "limit": 0.84,
    "payout": null,
@@ -17729,7 +17729,7 @@
    "fair": 0.8513,
    "fee": 0.03,
    "id": "202612180414-KXNCAAMBGAME-26DEC18GCFLA-FLA-yes",
-   "last_seen": 0.845,
+   "last_seen": 0.85,
    "league": "NCAAMB",
    "limit": 0.85,
    "payout": null,
@@ -17873,7 +17873,7 @@
    "fair": 0.5334,
    "fee": 4.64,
    "id": "202612180818-KXNCAAMBGAME-26DEC18BINGNIAG-BING-no",
-   "last_seen": 0.475,
+   "last_seen": 0.495,
    "league": "NCAAMB",
    "limit": null,
    "payout": null,
@@ -17961,20 +17961,58 @@
    "strategy": "fav-maker",
    "team": "Stanford",
    "ticker": "KXNCAAMBGAME-26DEC18SJSUSTAN-STAN"
+  },
+  {
+   "close": null,
+   "cost": 0.0,
+   "event": "KXNFLGAME-26DEC19SEAPHI",
+   "fair": 0.8541,
+   "fee": 0.0,
+   "id": "202612181006-KXNFLGAME-26DEC19SEAPHI-SEA-yes",
+   "last_seen": 0.84,
+   "league": "NFL",
+   "limit": 0.84,
+   "payout": null,
+   "placed": "2026-12-18T10:06:34.248210+00:00",
+   "pnl": null,
+   "price": null,
+   "qty": 23,
+   "reason": "Favorite, limit 0.84 (bid 0.84, ask 0.85), sportsbook 0.854",
+   "settled": null,
+   "side": "yes",
+   "start": "2026-12-19T22:00:00+00:00",
+   "status": "pending",
+   "strategy": "fav-maker",
+   "team": "Seattle",
+   "ticker": "KXNFLGAME-26DEC19SEAPHI-SEA"
+  },
+  {
+   "close": null,
+   "cost": 0.0,
+   "event": "KXNCAAMBGAME-26DEC19UMESHAMP",
+   "fair": null,
+   "fee": 0.0,
+   "id": "202612181006-KXNCAAMBGAME-26DEC19UMESHAMP-UMES-no",
+   "last_seen": 0.9,
+   "league": "NCAAMB",
+   "limit": 0.9,
+   "payout": null,
+   "placed": "2026-12-18T10:06:34.248210+00:00",
+   "pnl": null,
+   "price": null,
+   "qty": 44,
+   "reason": "YES at 0.10: fading the longshot with a NO limit at 0.90",
+   "settled": null,
+   "side": "no",
+   "start": "2026-12-19T19:00:00+00:00",
+   "status": "pending",
+   "strategy": "no-longshot",
+   "team": "Maryland-Eastern Shore",
+   "ticker": "KXNCAAMBGAME-26DEC19UMESHAMP-UMES"
   }
  ],
  "cash": 4352.93,
  "log": [
-  {
-   "cash": 853.34,
-   "equity": 927.94,
-   "events": [
-    "filled KXNHLGAME-26NOV28OTTCAR-CAR yes at 0.7"
-   ],
-   "markets": 939,
-   "matched": 144,
-   "t": "2026-11-28T16:21:40.904867+00:00"
-  },
   {
    "cash": 853.34,
    "equity": 927.94,
@@ -23462,6 +23500,17 @@
    "markets": 733,
    "matched": 57,
    "t": "2026-12-18T09:39:18.985874+00:00"
+  },
+  {
+   "cash": 4352.93,
+   "equity": 4968.62,
+   "events": [
+    "new fav-maker KXNFLGAME-26DEC19SEAPHI-SEA yes x23 @ 0.84",
+    "new no-longshot KXNCAAMBGAME-26DEC19UMESHAMP-UMES no x44 @ 0.9"
+   ],
+   "markets": 729,
+   "matched": 57,
+   "t": "2026-12-18T10:06:34.248210+00:00"
   }
  ],
  "peak": 5145.18,
