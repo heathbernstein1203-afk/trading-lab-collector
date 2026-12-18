@@ -17271,7 +17271,7 @@
    "fair": 0.7121,
    "fee": 0.11,
    "id": "202612172003-KXNBAGAME-26DEC18NYKWAS-NYK-yes",
-   "last_seen": 0.7,
+   "last_seen": 0.695,
    "league": "NBA",
    "limit": 0.7,
    "payout": null,
@@ -17753,7 +17753,7 @@
    "fair": null,
    "fee": 0.07,
    "id": "202612180414-KXT20MATCH-26DEC190130PSHPNTBULLS-BULLS-no",
-   "last_seen": 0.895,
+   "last_seen": 0.865,
    "league": "",
    "limit": 0.91,
    "payout": null,
@@ -17873,7 +17873,7 @@
    "fair": 0.5334,
    "fee": 4.64,
    "id": "202612180818-KXNCAAMBGAME-26DEC18BINGNIAG-BING-no",
-   "last_seen": 0.51,
+   "last_seen": 0.515,
    "league": "NCAAMB",
    "limit": null,
    "payout": null,
@@ -18013,18 +18013,6 @@
  ],
  "cash": 4318.06,
  "log": [
-  {
-   "cash": 853.34,
-   "equity": 927.94,
-   "events": [
-    "cancelled KXLALIGAGAME-26NOV28RMAALA-ALA no (not filled before start)",
-    "cancelled KXNCAAFGAME-26NOV28SCARCLEM-SCAR yes (not filled before start)",
-    "new fav-maker KXNBAGAME-26NOV28PHIHOU-HOU yes x33 @ 0.82"
-   ],
-   "markets": 836,
-   "matched": 91,
-   "t": "2026-11-28T20:20:25.086865+00:00"
-  },
   {
    "cash": 874.34,
    "equity": 928.99,
@@ -23501,6 +23489,14 @@
    "markets": 723,
    "matched": 57,
    "t": "2026-12-18T11:27:58.259999+00:00"
+  },
+  {
+   "cash": 4318.06,
+   "equity": 4972.95,
+   "events": [],
+   "markets": 724,
+   "matched": 57,
+   "t": "2026-12-18T11:55:06.872628+00:00"
   }
  ],
  "peak": 5145.18,
