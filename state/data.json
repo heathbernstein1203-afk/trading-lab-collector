@@ -114310,17 +114310,17 @@
    "last_seen": 0.325,
    "league": "",
    "mid": 0.245,
-   "payout": null,
+   "payout": 0.0,
    "placed": "2026-12-18T05:08:59.378616+00:00",
-   "pnl": null,
+   "pnl": -5.18,
    "price": 0.29,
    "qty": 17,
    "series": "KXT20MATCH",
-   "settled": null,
+   "settled": "2026-12-18T16:27:20.302888+00:00",
    "side": "yes",
    "spread": 0.09,
    "start": "2026-12-18T06:00:00+00:00",
-   "status": "open",
+   "status": "lost",
    "team": "Victorian Royals",
    "ticker": "KXT20MATCH-26DEC180000KERTGRVICRYL-VICRYL",
    "volume": 375
@@ -114607,7 +114607,7 @@
    "fair": null,
    "fee": 0.21,
    "id": "202612181033-KXLIIGAGAME-26DEC181130JOKMIK-JOK-yes",
-   "last_seen": 0.4,
+   "last_seen": 0.385,
    "league": "",
    "mid": 0.4,
    "payout": null,
@@ -114682,7 +114682,7 @@
    "fair": null,
    "fee": 0.14,
    "id": "202612181100-KXNCAAWBGAME-26DEC18GWNW-NW-yes",
-   "last_seen": 0.625,
+   "last_seen": 0.63,
    "league": "",
    "mid": 0.56,
    "payout": null,
@@ -114707,7 +114707,7 @@
    "fair": null,
    "fee": 0.11,
    "id": "202612181100-KXVALORANTGAME-26DEC181100TLCGN-TL-yes",
-   "last_seen": 0.835,
+   "last_seen": 0.725,
    "league": "",
    "mid": 0.675,
    "payout": null,
@@ -114732,7 +114732,7 @@
    "fair": null,
    "fee": 0.25,
    "id": "202612181155-KXSAUDIPLGAME-26DEC18ALTFAI-FAI-yes",
-   "last_seen": 0.045,
+   "last_seen": 0.005,
    "league": "",
    "mid": 0.285,
    "payout": null,
@@ -114782,7 +114782,7 @@
    "fair": 0.7644,
    "fee": 0.08,
    "id": "202612181222-KXNHLGAME-26DEC18CHIOTT-OTT-yes",
-   "last_seen": 0.775,
+   "last_seen": 0.765,
    "league": "NHL",
    "mid": 0.755,
    "payout": null,
@@ -114807,7 +114807,7 @@
    "fair": null,
    "fee": 0.31,
    "id": "202612181249-KXNCAAWBGAME-26DEC18HAMPNCCU-NCCU-yes",
-   "last_seen": 0.13,
+   "last_seen": 0.125,
    "league": "",
    "mid": 0.125,
    "payout": null,
@@ -114832,7 +114832,7 @@
    "fair": 0.4414,
    "fee": 0.19,
    "id": "202612181316-KXNCAAMBGAME-26DEC18LCHIFAU-FAU-yes",
-   "last_seen": 0.435,
+   "last_seen": 0.445,
    "league": "NCAAMB",
    "mid": 0.425,
    "payout": null,
@@ -120378,15 +120378,15 @@
    "won": 16
   },
   "KXT20MATCH": {
-   "avg_clv": -0.0187,
-   "avg_price": 0.532,
+   "avg_clv": -0.0185,
+   "avg_price": 0.531,
    "buckets": {
     "10-20c": [
      16,
      1
     ],
     "20-30c": [
-     20,
+     21,
      7
     ],
     "30-40c": [
@@ -120418,12 +120418,12 @@
      13
     ]
    },
-   "clv_n": 240,
-   "n": 242,
-   "pnl": -57.59,
-   "roi": -0.11,
-   "staked": 522.59,
-   "win_rate": 0.512,
+   "clv_n": 241,
+   "n": 243,
+   "pnl": -62.77,
+   "roi": -0.119,
+   "staked": 527.77,
+   "win_rate": 0.51,
    "won": 124
   },
   "KXUCLGAME": {
@@ -120656,5 +120656,5 @@
    "won": 12
   }
  },
- "updated": "2026-12-18T16:00:09.003454+00:00"
+ "updated": "2026-12-18T16:27:20.302888+00:00"
 }
