@@ -17729,7 +17729,7 @@
    "fair": 0.8513,
    "fee": 0.03,
    "id": "202612180414-KXNCAAMBGAME-26DEC18GCFLA-FLA-yes",
-   "last_seen": 0.85,
+   "last_seen": 0.845,
    "league": "NCAAMB",
    "limit": 0.85,
    "payout": null,
@@ -17988,45 +17988,31 @@
   },
   {
    "close": null,
-   "cost": 0.0,
+   "cost": 39.6,
    "event": "KXNCAAMBGAME-26DEC19UMESHAMP",
    "fair": null,
-   "fee": 0.0,
+   "fee": 0.07,
    "id": "202612181006-KXNCAAMBGAME-26DEC19UMESHAMP-UMES-no",
-   "last_seen": 0.9,
+   "last_seen": 0.895,
    "league": "NCAAMB",
    "limit": 0.9,
    "payout": null,
    "placed": "2026-12-18T10:06:34.248210+00:00",
    "pnl": null,
-   "price": null,
+   "price": 0.9,
    "qty": 44,
    "reason": "YES at 0.10: fading the longshot with a NO limit at 0.90",
    "settled": null,
    "side": "no",
    "start": "2026-12-19T19:00:00+00:00",
-   "status": "pending",
+   "status": "open",
    "strategy": "no-longshot",
    "team": "Maryland-Eastern Shore",
    "ticker": "KXNCAAMBGAME-26DEC19UMESHAMP-UMES"
   }
  ],
- "cash": 4352.93,
+ "cash": 4313.26,
  "log": [
-  {
-   "cash": 853.34,
-   "equity": 927.94,
-   "events": [
-    "cancelled KXNCAAFGAME-26NOV28NDSYR-SYR no (not filled before start)",
-    "cancelled KXNCAAFGAME-26NOV28MICHOSU-OSU yes (not filled before start)",
-    "new fav-maker KXNFLGAME-26NOV29TENJAC-JAC yes x26 @ 0.88",
-    "new fav-maker KXNFLGAME-26NOV29NYGIND-NYG yes x9 @ 0.7",
-    "new fav-maker KXNCAAFGAME-26NOV28MRSHULM-MRSH yes x20 @ 0.7"
-   ],
-   "markets": 928,
-   "matched": 131,
-   "t": "2026-11-28T17:20:27.371018+00:00"
-  },
   {
    "cash": 853.34,
    "equity": 927.94,
@@ -23511,6 +23497,16 @@
    "markets": 729,
    "matched": 57,
    "t": "2026-12-18T10:06:34.248210+00:00"
+  },
+  {
+   "cash": 4313.26,
+   "equity": 4968.62,
+   "events": [
+    "filled KXNCAAMBGAME-26DEC19UMESHAMP-UMES no at 0.9"
+   ],
+   "markets": 727,
+   "matched": 57,
+   "t": "2026-12-18T10:33:39.683984+00:00"
   }
  ],
  "peak": 5145.18,

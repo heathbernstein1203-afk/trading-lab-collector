@@ -114332,7 +114332,7 @@
    "fair": null,
    "fee": 0.11,
    "id": "202612180508-KXVALORANTGAME-26DEC180500AURFUT-FUT-yes",
-   "last_seen": 0.725,
+   "last_seen": 0.69,
    "league": "",
    "mid": 0.68,
    "payout": null,
@@ -114599,9 +114599,34 @@
    "team": "Penn",
    "ticker": "KXNCAAWBGAME-26DEC18WMPENN-PENN",
    "volume": 728
+  },
+  {
+   "close": null,
+   "cost": 4.92,
+   "event": "KXLIIGAGAME-26DEC181130JOKMIK",
+   "fair": null,
+   "fee": 0.21,
+   "id": "202612181033-KXLIIGAGAME-26DEC181130JOKMIK-JOK-yes",
+   "last_seen": 0.4,
+   "league": "",
+   "mid": 0.4,
+   "payout": null,
+   "placed": "2026-12-18T10:33:39.683984+00:00",
+   "pnl": null,
+   "price": 0.41,
+   "qty": 12,
+   "series": "KXLIIGAGAME",
+   "settled": null,
+   "side": "yes",
+   "spread": 0.02,
+   "start": "2026-12-18T16:30:00+00:00",
+   "status": "open",
+   "team": "Jokerit Helsinki",
+   "ticker": "KXLIIGAGAME-26DEC181130JOKMIK-JOK",
+   "volume": 165
   }
  ],
- "cash": 4906.79,
+ "cash": 4901.66,
  "refills": [
   {
    "added": 635.09,
@@ -114952,6 +114977,7 @@
   "KXLIIGAGAME-26DEC161130LAHHIF",
   "KXLIIGAGAME-26DEC161130LUKJOK",
   "KXLIIGAGAME-26DEC171130KIEOUL",
+  "KXLIIGAGAME-26DEC181130JOKMIK",
   "KXLIIGAGAME-26NOV131130JOKTPS",
   "KXLIIGAGAME-26NOV131130JYPKOO",
   "KXLIIGAGAME-26NOV131130MIKHPK",
@@ -120188,5 +120214,5 @@
    "won": 12
   }
  },
- "updated": "2026-12-18T10:06:34.248210+00:00"
+ "updated": "2026-12-18T10:33:39.683984+00:00"
 }
