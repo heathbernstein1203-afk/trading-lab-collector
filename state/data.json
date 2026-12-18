@@ -114457,7 +114457,7 @@
    "fair": null,
    "fee": 0.16,
    "id": "202612180818-KXVALORANTGAME-26DEC180800MDRSGE-MDR-yes",
-   "last_seen": 0.525,
+   "last_seen": 0.34,
    "league": "",
    "mid": 0.525,
    "payout": null,
@@ -114682,7 +114682,7 @@
    "fair": null,
    "fee": 0.14,
    "id": "202612181100-KXNCAAWBGAME-26DEC18GWNW-NW-yes",
-   "last_seen": 0.59,
+   "last_seen": 0.61,
    "league": "",
    "mid": 0.56,
    "payout": null,
@@ -114782,7 +114782,7 @@
    "fair": 0.7644,
    "fee": 0.08,
    "id": "202612181222-KXNHLGAME-26DEC18CHIOTT-OTT-yes",
-   "last_seen": 0.755,
+   "last_seen": 0.765,
    "league": "NHL",
    "mid": 0.755,
    "payout": null,
@@ -114799,9 +114799,34 @@
    "team": "Ottawa",
    "ticker": "KXNHLGAME-26DEC18CHIOTT-OTT",
    "volume": 44704
+  },
+  {
+   "close": null,
+   "cost": 4.94,
+   "event": "KXNCAAWBGAME-26DEC18HAMPNCCU",
+   "fair": null,
+   "fee": 0.31,
+   "id": "202612181249-KXNCAAWBGAME-26DEC18HAMPNCCU-NCCU-yes",
+   "last_seen": 0.125,
+   "league": "",
+   "mid": 0.125,
+   "payout": null,
+   "placed": "2026-12-18T12:49:18.524478+00:00",
+   "pnl": null,
+   "price": 0.13,
+   "qty": 38,
+   "series": "KXNCAAWBGAME",
+   "settled": null,
+   "side": "yes",
+   "spread": 0.01,
+   "start": "2026-12-18T18:30:00+00:00",
+   "status": "open",
+   "team": "North Carolina Central",
+   "ticker": "KXNCAAWBGAME-26DEC18HAMPNCCU-NCCU",
+   "volume": 640
   }
  ],
- "cash": 4884.0,
+ "cash": 4878.75,
  "refills": [
   {
    "added": 635.09,
@@ -117638,6 +117663,7 @@
   "KXNCAAWBGAME-26DEC17UNOIW",
   "KXNCAAWBGAME-26DEC18BUCKSYR",
   "KXNCAAWBGAME-26DEC18GWNW",
+  "KXNCAAWBGAME-26DEC18HAMPNCCU",
   "KXNCAAWBGAME-26DEC18MORGFIU",
   "KXNCAAWBGAME-26DEC18WMPENN",
   "KXNCAAWBGAME-26NOV13AMCCTXST",
@@ -120396,5 +120422,5 @@
    "won": 12
   }
  },
- "updated": "2026-12-18T12:22:12.974210+00:00"
+ "updated": "2026-12-18T12:49:18.524478+00:00"
 }
