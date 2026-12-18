@@ -17007,7 +17007,7 @@
    "fair": null,
    "fee": 0.02,
    "id": "202612171653-KXNCAAWBGAME-26DEC18DARTURI-DART-no",
-   "last_seen": 0.985,
+   "last_seen": 0.98,
    "league": "",
    "limit": 0.98,
    "payout": null,
@@ -17271,7 +17271,7 @@
    "fair": 0.7121,
    "fee": 0.11,
    "id": "202612172003-KXNBAGAME-26DEC18NYKWAS-NYK-yes",
-   "last_seen": 0.7,
+   "last_seen": 0.705,
    "league": "NBA",
    "limit": 0.7,
    "payout": null,
@@ -17753,7 +17753,7 @@
    "fair": null,
    "fee": 0.07,
    "id": "202612180414-KXT20MATCH-26DEC190130PSHPNTBULLS-BULLS-no",
-   "last_seen": 0.83,
+   "last_seen": 0.815,
    "league": "",
    "limit": 0.91,
    "payout": null,
@@ -17873,7 +17873,7 @@
    "fair": 0.5334,
    "fee": 4.64,
    "id": "202612180818-KXNCAAMBGAME-26DEC18BINGNIAG-BING-no",
-   "last_seen": 0.575,
+   "last_seen": 0.585,
    "league": "NCAAMB",
    "limit": null,
    "payout": null,
@@ -18197,7 +18197,7 @@
    "settled": null,
    "side": "no",
    "start": "2026-12-18T17:30:00+00:00",
-   "status": "pending",
+   "status": "cancelled",
    "strategy": "no-longshot",
    "team": "Al-Faisaly",
    "ticker": "KXSAUDIPLGAME-26DEC18ALTFAI-FAI"
@@ -18253,16 +18253,6 @@
  ],
  "cash": 4309.68,
  "log": [
-  {
-   "cash": 813.19,
-   "equity": 909.58,
-   "events": [
-    "filled KXNBAGAME-26NOV29MINSAC-MIN yes at 0.74"
-   ],
-   "markets": 495,
-   "matched": 61,
-   "t": "2026-11-29T10:26:31.555237+00:00"
-  },
   {
    "cash": 793.45,
    "equity": 909.58,
@@ -23695,6 +23685,16 @@
    "markets": 773,
    "matched": 67,
    "t": "2026-12-18T17:22:07.353500+00:00"
+  },
+  {
+   "cash": 4309.68,
+   "equity": 4954.41,
+   "events": [
+    "cancelled KXSAUDIPLGAME-26DEC18ALTFAI-FAI no (not filled before start)"
+   ],
+   "markets": 777,
+   "matched": 67,
+   "t": "2026-12-18T17:49:17.770907+00:00"
   }
  ],
  "peak": 5145.18,
