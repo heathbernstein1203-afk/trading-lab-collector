@@ -114410,17 +114410,17 @@
    "last_seen": 0.68,
    "league": "",
    "mid": 0.8,
-   "payout": null,
+   "payout": 0.0,
    "placed": "2026-12-18T06:03:03.876577+00:00",
-   "pnl": null,
+   "pnl": -4.93,
    "price": 0.81,
    "qty": 6,
    "series": "KXVALORANTGAME",
-   "settled": null,
+   "settled": "2026-12-18T11:27:58.259999+00:00",
    "side": "yes",
    "spread": 0.02,
    "start": "2026-12-18T09:00:00+00:00",
-   "status": "open",
+   "status": "lost",
    "team": "Sharper Esport",
    "ticker": "KXVALORANTGAME-26DEC180300MEASPE-SPE",
    "volume": 291
@@ -114457,7 +114457,7 @@
    "fair": null,
    "fee": 0.16,
    "id": "202612180818-KXVALORANTGAME-26DEC180800MDRSGE-MDR-yes",
-   "last_seen": 0.54,
+   "last_seen": 0.545,
    "league": "",
    "mid": 0.525,
    "payout": null,
@@ -114507,7 +114507,7 @@
    "fair": null,
    "fee": 0.18,
    "id": "202612180939-KXT20MATCH-26DEC180930DUBGUL-DUB-yes",
-   "last_seen": 0.475,
+   "last_seen": 0.455,
    "league": "",
    "mid": 0.465,
    "payout": null,
@@ -114657,7 +114657,7 @@
    "fair": 0.5442,
    "fee": 0.16,
    "id": "202612181100-KXNCAAMBGAME-26DEC18CHARUIC-UIC-yes",
-   "last_seen": 0.54,
+   "last_seen": 0.545,
    "league": "NCAAMB",
    "mid": 0.54,
    "payout": null,
@@ -114682,7 +114682,7 @@
    "fair": null,
    "fee": 0.14,
    "id": "202612181100-KXNCAAWBGAME-26DEC18GWNW-NW-yes",
-   "last_seen": 0.56,
+   "last_seen": 0.565,
    "league": "",
    "mid": 0.56,
    "payout": null,
@@ -120224,8 +120224,8 @@
    "won": 20
   },
   "KXVALORANTGAME": {
-   "avg_clv": -0.0301,
-   "avg_price": 0.526,
+   "avg_clv": -0.0305,
+   "avg_price": 0.527,
    "buckets": {
     "00-10c": [
      2,
@@ -120260,7 +120260,7 @@
      24
     ],
     "80-90c": [
-     13,
+     14,
      11
     ],
     "90-100c": [
@@ -120268,12 +120268,12 @@
      7
     ]
    },
-   "clv_n": 263,
-   "n": 270,
-   "pnl": -66.59,
-   "roi": -0.127,
-   "staked": 524.59,
-   "win_rate": 0.515,
+   "clv_n": 264,
+   "n": 271,
+   "pnl": -71.52,
+   "roi": -0.135,
+   "staked": 529.52,
+   "win_rate": 0.513,
    "won": 139
   },
   "KXWTAMATCH": {
@@ -120318,5 +120318,5 @@
    "won": 12
   }
  },
- "updated": "2026-12-18T11:00:53.951092+00:00"
+ "updated": "2026-12-18T11:27:58.259999+00:00"
 }
