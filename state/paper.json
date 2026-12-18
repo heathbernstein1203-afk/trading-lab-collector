@@ -16833,7 +16833,7 @@
    "ticker": "KXNCAAMBGAME-26DEC17NICHHCU-HCU"
   },
   {
-   "close": null,
+   "close": 0.825,
    "cost": 19.55,
    "event": "KXNCAAFGAME-26DEC18CINALA",
    "fair": 0.8538,
@@ -17271,7 +17271,7 @@
    "fair": 0.7121,
    "fee": 0.11,
    "id": "202612172003-KXNBAGAME-26DEC18NYKWAS-NYK-yes",
-   "last_seen": 0.7,
+   "last_seen": 0.705,
    "league": "NBA",
    "limit": 0.7,
    "payout": null,
@@ -17512,7 +17512,7 @@
    "fair": 0.8594,
    "fee": 0.06,
    "id": "202612180035-KXNBAGAME-26DEC18CHISAS-SAS-yes",
-   "last_seen": 0.835,
+   "last_seen": 0.83,
    "league": "NBA",
    "limit": 0.84,
    "payout": null,
@@ -17753,7 +17753,7 @@
    "fair": null,
    "fee": 0.07,
    "id": "202612180414-KXT20MATCH-26DEC190130PSHPNTBULLS-BULLS-no",
-   "last_seen": 0.83,
+   "last_seen": 0.825,
    "league": "",
    "limit": 0.91,
    "payout": null,
@@ -18269,7 +18269,7 @@
    "settled": null,
    "side": "no",
    "start": "2026-12-18T19:30:00+00:00",
-   "status": "pending",
+   "status": "cancelled",
    "strategy": "no-longshot",
    "team": "Bremen",
    "ticker": "KXBUNDESLIGAGAME-26DEC18BMUSVW-SVW"
@@ -18325,14 +18325,6 @@
  ],
  "cash": 4309.68,
  "log": [
-  {
-   "cash": 793.45,
-   "equity": 909.58,
-   "events": [],
-   "markets": 471,
-   "matched": 61,
-   "t": "2026-11-29T14:46:13.619919+00:00"
-  },
   {
    "cash": 793.45,
    "equity": 909.58,
@@ -23771,6 +23763,16 @@
    "markets": 858,
    "matched": 67,
    "t": "2026-12-18T19:11:14.664364+00:00"
+  },
+  {
+   "cash": 4309.68,
+   "equity": 4949.4,
+   "events": [
+    "cancelled KXBUNDESLIGAGAME-26DEC18BMUSVW-SVW no (not filled before start)"
+   ],
+   "markets": 857,
+   "matched": 66,
+   "t": "2026-12-18T19:38:39.423253+00:00"
   }
  ],
  "peak": 5145.18,
