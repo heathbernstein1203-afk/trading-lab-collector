@@ -16959,7 +16959,7 @@
    "fair": null,
    "fee": 0.05,
    "id": "202612171559-KXNCAAWBGAME-26DEC18EVANDRKE-EVAN-no",
-   "last_seen": 0.93,
+   "last_seen": 0.935,
    "league": "",
    "limit": 0.94,
    "payout": null,
@@ -17193,7 +17193,7 @@
    "ticker": "KXNCAAMBGAME-26DEC18HPLSU-LSU"
   },
   {
-   "close": null,
+   "close": 0.265,
    "cost": 5.0,
    "event": "KXNCAAWBGAME-26DEC17MCNSETAM",
    "fair": null,
@@ -17217,7 +17217,7 @@
    "ticker": "KXNCAAWBGAME-26DEC17MCNSETAM-ETAM"
   },
   {
-   "close": null,
+   "close": 0.33,
    "cost": 4.76,
    "event": "KXNCAAWBGAME-26DEC17LAMUTRGV",
    "fair": null,
@@ -17434,24 +17434,24 @@
   },
   {
    "close": null,
-   "cost": 0.0,
+   "cost": 19.55,
    "event": "KXNBAGAME-26DEC18UTABOS",
    "fair": 0.8743,
-   "fee": 0.0,
+   "fee": 0.06,
    "id": "202612180008-KXNBAGAME-26DEC18UTABOS-BOS-yes",
-   "last_seen": 0.85,
+   "last_seen": 0.845,
    "league": "NBA",
    "limit": 0.85,
    "payout": null,
    "placed": "2026-12-18T00:08:09.583085+00:00",
    "pnl": null,
-   "price": null,
+   "price": 0.85,
    "qty": 23,
    "reason": "Favorite, limit 0.85 (bid 0.85, ask 0.86), sportsbook 0.874",
    "settled": null,
    "side": "yes",
    "start": "2026-12-19T00:30:00+00:00",
-   "status": "pending",
+   "status": "open",
    "strategy": "fav-maker",
    "team": "Boston",
    "ticker": "KXNBAGAME-26DEC18UTABOS-BOS"
@@ -17481,6 +17481,7 @@
    "ticker": "KXNBAGAME-26DEC18SACNOP-NOP"
   },
   {
+   "after": 0.415,
    "close": null,
    "cost": 59.67,
    "event": "KXNCAAMBGAME-26DEC17MANWAG",
@@ -17503,21 +17504,34 @@
    "strategy": "live-ingame",
    "team": "Wagner",
    "ticker": "KXNCAAMBGAME-26DEC17MANWAG-WAG"
+  },
+  {
+   "close": null,
+   "cost": 0.0,
+   "event": "KXNBAGAME-26DEC18CHISAS",
+   "fair": 0.8594,
+   "fee": 0.0,
+   "id": "202612180035-KXNBAGAME-26DEC18CHISAS-SAS-yes",
+   "last_seen": 0.84,
+   "league": "NBA",
+   "limit": 0.84,
+   "payout": null,
+   "placed": "2026-12-18T00:35:25.283529+00:00",
+   "pnl": null,
+   "price": null,
+   "qty": 23,
+   "reason": "Favorite, limit 0.84 (bid 0.83, ask 0.85), sportsbook 0.859",
+   "settled": null,
+   "side": "yes",
+   "start": "2026-12-19T01:00:00+00:00",
+   "status": "pending",
+   "strategy": "fav-maker",
+   "team": "San Antonio",
+   "ticker": "KXNBAGAME-26DEC18CHISAS-SAS"
   }
  ],
- "cash": 4574.75,
+ "cash": 4555.14,
  "log": [
-  {
-   "cash": 890.42,
-   "equity": 940.38,
-   "events": [
-    "won KXNCAAMBGAME-26NOV27UVAXAV-UVA yes pnl 1.84",
-    "new fav-maker KXNCAAMBGAME-26NOV27NENW-NW yes x7 @ 0.89"
-   ],
-   "markets": 1060,
-   "matched": 139,
-   "t": "2026-11-27T18:17:37.931881+00:00"
-  },
   {
    "cash": 878.85,
    "equity": 940.38,
@@ -22984,6 +22998,18 @@
    "markets": 759,
    "matched": 57,
    "t": "2026-12-18T00:08:09.583085+00:00"
+  },
+  {
+   "cash": 4555.14,
+   "equity": 4914.76,
+   "events": [
+    "filled KXNBAGAME-26DEC18UTABOS-BOS yes at 0.85",
+    "new fav-maker KXNBAGAME-26DEC18CHISAS-SAS yes x23 @ 0.84",
+    "demo placed KXNBAGAME-26DEC18CHISAS-SAS yes x23 @ 84c"
+   ],
+   "markets": 775,
+   "matched": 57,
+   "t": "2026-12-18T00:35:25.283529+00:00"
   }
  ],
  "peak": 5145.18,
