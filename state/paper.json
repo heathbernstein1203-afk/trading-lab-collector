@@ -16842,16 +16842,16 @@
    "last_seen": 0.825,
    "league": "CFB",
    "limit": 0.85,
-   "payout": null,
+   "payout": 23.0,
    "placed": "2026-12-17T07:51:42.227285+00:00",
-   "pnl": null,
+   "pnl": 3.39,
    "price": 0.85,
    "qty": 23,
    "reason": "Favorite, limit 0.85 (bid 0.85, ask 0.86), sportsbook 0.854",
-   "settled": null,
+   "settled": "2026-12-18T23:19:30.852687+00:00",
    "side": "yes",
    "start": "2026-12-18T19:30:00+00:00",
-   "status": "open",
+   "status": "won",
    "strategy": "fav-maker",
    "team": "Alabama",
    "ticker": "KXNCAAFGAME-26DEC18CINALA-ALA"
@@ -17001,7 +17001,7 @@
    "ticker": "KXNHLGAME-26DEC18CHIOTT-OTT"
   },
   {
-   "close": null,
+   "close": 0.975,
    "cost": 39.2,
    "event": "KXNCAAWBGAME-26DEC18DARTURI",
    "fair": null,
@@ -17271,7 +17271,7 @@
    "fair": 0.7121,
    "fee": 0.11,
    "id": "202612172003-KXNBAGAME-26DEC18NYKWAS-NYK-yes",
-   "last_seen": 0.735,
+   "last_seen": 0.755,
    "league": "NBA",
    "limit": 0.7,
    "payout": null,
@@ -17723,7 +17723,7 @@
    "ticker": "KXNCAAMBGAME-26DEC18WMRICH-RICH"
   },
   {
-   "close": null,
+   "close": 0.865,
    "cost": 10.2,
    "event": "KXNCAAMBGAME-26DEC18GCFLA",
    "fair": 0.8513,
@@ -17753,7 +17753,7 @@
    "fair": null,
    "fee": 0.07,
    "id": "202612180414-KXT20MATCH-26DEC190130PSHPNTBULLS-BULLS-no",
-   "last_seen": 0.605,
+   "last_seen": 0.61,
    "league": "",
    "limit": 0.91,
    "payout": null,
@@ -17873,7 +17873,7 @@
    "fair": 0.5334,
    "fee": 4.64,
    "id": "202612180818-KXNCAAMBGAME-26DEC18BINGNIAG-BING-no",
-   "last_seen": 0.595,
+   "last_seen": 0.625,
    "league": "NCAAMB",
    "limit": null,
    "payout": null,
@@ -17993,7 +17993,7 @@
    "fair": null,
    "fee": 0.07,
    "id": "202612181006-KXNCAAMBGAME-26DEC19UMESHAMP-UMES-no",
-   "last_seen": 0.89,
+   "last_seen": 0.885,
    "league": "NCAAMB",
    "limit": 0.9,
    "payout": null,
@@ -18140,16 +18140,16 @@
    "last_seen": 0.27,
    "league": "",
    "limit": null,
-   "payout": null,
+   "payout": 0.0,
    "placed": "2026-12-18T15:05:17.468597+00:00",
-   "pnl": null,
+   "pnl": -5.04,
    "price": 0.3,
    "qty": 16,
    "reason": "Women's college favorite at 0.71 (60-80c): testing whether these are overpriced",
-   "settled": null,
+   "settled": "2026-12-18T23:19:30.852687+00:00",
    "side": "no",
    "start": "2026-12-18T21:00:00+00:00",
-   "status": "open",
+   "status": "lost",
    "strategy": "wcbb-fade",
    "team": "California Baptist",
    "ticker": "KXNCAAWBGAME-26DEC18HOWCBU-CBU"
@@ -18209,7 +18209,7 @@
    "fair": 0.7889,
    "fee": 0.1,
    "id": "202612181532-KXNCAAMBGAME-26DEC19ARKARIZ-ARIZ-yes",
-   "last_seen": 0.745,
+   "last_seen": 0.74,
    "league": "NCAAMB",
    "limit": 0.74,
    "payout": null,
@@ -18245,7 +18245,7 @@
    "settled": null,
    "side": "no",
    "start": "2026-12-18T23:00:00+00:00",
-   "status": "pending",
+   "status": "cancelled",
    "strategy": "no-longshot",
    "team": "Indiana St.",
    "ticker": "KXNCAAWBGAME-26DEC18MURRINST-INST"
@@ -18413,7 +18413,7 @@
    "settled": null,
    "side": "no",
    "start": "2026-12-18T23:00:00+00:00",
-   "status": "pending",
+   "status": "cancelled",
    "strategy": "no-longshot",
    "team": "Tennessee St.",
    "ticker": "KXNCAAWBGAME-26DEC18TNSTCHAT-TNST"
@@ -18491,25 +18491,8 @@
    "ticker": "KXNCAAMBGAME-26DEC19GTBUT-BUT"
   }
  ],
- "cash": 4274.19,
+ "cash": 4297.19,
  "log": [
-  {
-   "cash": 838.8,
-   "equity": 903.05,
-   "events": [
-    "won KXNFLGAME-26NOV29TENJAC-JAC yes pnl 3.12",
-    "won KXNFLGAME-26NOV29NYGIND-NYG yes pnl 2.7",
-    "won KXNFLGAME-26NOV29NOCIN-CIN yes pnl 0.85",
-    "won KXNFLGAME-26NOV29BALHOU-HOU yes pnl 5.94",
-    "lost KXNCAAMBGAME-26NOV29UNDGB-GB yes pnl -5.67",
-    "lost KXNHLGAME-26NOV29MINCHI-MIN yes pnl -2.1",
-    "won KXNCAAMBGAME-26NOV29NJITSHU-SHU yes pnl 1.89",
-    "new fav-maker KXNHLGAME-26NOV30CHIWPG-WPG yes x25 @ 0.7"
-   ],
-   "markets": 302,
-   "matched": 23,
-   "t": "2026-11-29T21:44:26.951711+00:00"
-  },
   {
    "cash": 838.8,
    "equity": 903.05,
@@ -23930,6 +23913,19 @@
    "markets": 939,
    "matched": 92,
    "t": "2026-12-18T22:52:15.680656+00:00"
+  },
+  {
+   "cash": 4297.19,
+   "equity": 4927.67,
+   "events": [
+    "cancelled KXNCAAWBGAME-26DEC18MURRINST-INST no (not filled before start)",
+    "cancelled KXNCAAWBGAME-26DEC18TNSTCHAT-TNST no (not filled before start)",
+    "won KXNCAAFGAME-26DEC18CINALA-ALA yes pnl 3.39",
+    "lost KXNCAAWBGAME-26DEC18HOWCBU-CBU no pnl -5.04"
+   ],
+   "markets": 949,
+   "matched": 91,
+   "t": "2026-12-18T23:19:30.852687+00:00"
   }
  ],
  "peak": 5145.18,
