@@ -17175,7 +17175,7 @@
    "fair": 0.7918,
    "fee": 0.08,
    "id": "202612171841-KXNCAAMBGAME-26DEC18HPLSU-LSU-yes",
-   "last_seen": 0.735,
+   "last_seen": 0.745,
    "league": "NCAAMB",
    "limit": 0.77,
    "payout": null,
@@ -17271,7 +17271,7 @@
    "fair": 0.7121,
    "fee": 0.11,
    "id": "202612172003-KXNBAGAME-26DEC18NYKWAS-NYK-yes",
-   "last_seen": 0.7,
+   "last_seen": 0.695,
    "league": "NBA",
    "limit": 0.7,
    "payout": null,
@@ -17512,7 +17512,7 @@
    "fair": 0.8594,
    "fee": 0.06,
    "id": "202612180035-KXNBAGAME-26DEC18CHISAS-SAS-yes",
-   "last_seen": 0.835,
+   "last_seen": 0.84,
    "league": "NBA",
    "limit": 0.84,
    "payout": null,
@@ -17536,7 +17536,7 @@
    "fair": null,
    "fee": 0.06,
    "id": "202612180103-KXNCAAMBGAME-26DEC18NHCSTON-NHC-no",
-   "last_seen": 0.925,
+   "last_seen": 0.93,
    "league": "NCAAMB",
    "limit": 0.92,
    "payout": null,
@@ -17657,7 +17657,7 @@
    "fair": null,
    "fee": 0.07,
    "id": "202612180319-KXNCAAMBGAME-26DEC18MVSUTULN-MVSU-no",
-   "last_seen": 0.91,
+   "last_seen": 0.905,
    "league": "NCAAMB",
    "limit": 0.91,
    "payout": null,
@@ -17753,7 +17753,7 @@
    "fair": null,
    "fee": 0.07,
    "id": "202612180414-KXT20MATCH-26DEC190130PSHPNTBULLS-BULLS-no",
-   "last_seen": 0.87,
+   "last_seen": 0.86,
    "league": "",
    "limit": 0.91,
    "payout": null,
@@ -18041,7 +18041,7 @@
    "fair": null,
    "fee": 0.21,
    "id": "202612181249-KXNCAAWBGAME-26DEC18GWNW-NW-no",
-   "last_seen": 0.4,
+   "last_seen": 0.39,
    "league": "",
    "limit": null,
    "payout": null,
@@ -18057,23 +18057,34 @@
    "strategy": "wcbb-fade",
    "team": "Northwestern",
    "ticker": "KXNCAAWBGAME-26DEC18GWNW-NW"
+  },
+  {
+   "close": null,
+   "cost": 0.0,
+   "event": "KXNCAAWBGAME-26DEC18WMPENN",
+   "fair": null,
+   "fee": 0.0,
+   "id": "202612181316-KXNCAAWBGAME-26DEC18WMPENN-WM-no",
+   "last_seen": 0.91,
+   "league": "",
+   "limit": 0.91,
+   "payout": null,
+   "placed": "2026-12-18T13:16:23.399764+00:00",
+   "pnl": null,
+   "price": null,
+   "qty": 43,
+   "reason": "YES at 0.09: fading the longshot with a NO limit at 0.91",
+   "settled": null,
+   "side": "no",
+   "start": "2026-12-18T16:00:00+00:00",
+   "status": "pending",
+   "strategy": "no-longshot",
+   "team": "William & Mary",
+   "ticker": "KXNCAAWBGAME-26DEC18WMPENN-WM"
   }
  ],
  "cash": 4313.05,
  "log": [
-  {
-   "cash": 895.34,
-   "equity": 930.46,
-   "events": [
-    "cancelled KXNBAGAME-26NOV28BKNCHA-CHA yes (not filled before start)",
-    "cancelled KXNCAAFGAME-26NOV28BSUCSU-CSU no (not filled before start)",
-    "new fav-maker KXNCAAFGAME-26NOV28TXSTUSU-TXST yes x8 @ 0.72",
-    "new no-longshot KXNCAAMBGAME-26NOV28SCSTDUQ-SCST no x21 @ 0.94"
-   ],
-   "markets": 653,
-   "matched": 62,
-   "t": "2026-11-28T23:16:04.119652+00:00"
-  },
   {
    "cash": 896.58,
    "equity": 931.51,
@@ -23537,6 +23548,16 @@
    "markets": 722,
    "matched": 57,
    "t": "2026-12-18T12:49:18.524478+00:00"
+  },
+  {
+   "cash": 4313.05,
+   "equity": 4972.95,
+   "events": [
+    "new no-longshot KXNCAAWBGAME-26DEC18WMPENN-WM no x43 @ 0.91"
+   ],
+   "markets": 727,
+   "matched": 57,
+   "t": "2026-12-18T13:16:23.399764+00:00"
   }
  ],
  "peak": 5145.18,
