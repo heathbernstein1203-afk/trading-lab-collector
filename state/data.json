@@ -113010,17 +113010,17 @@
    "last_seen": 0.795,
    "league": "NCAAMB",
    "mid": 0.795,
-   "payout": null,
+   "payout": 6.0,
    "placed": "2026-12-17T17:20:24.282251+00:00",
-   "pnl": null,
+   "pnl": 1.13,
    "price": 0.8,
    "qty": 6,
    "series": "KXNCAAMBGAME",
-   "settled": null,
+   "settled": "2026-12-18T01:30:24.778015+00:00",
    "side": "yes",
    "spread": 0.01,
    "start": "2026-12-17T23:00:00+00:00",
-   "status": "open",
+   "status": "won",
    "team": "Murray St.",
    "ticker": "KXNCAAMBGAME-26DEC17ILSTMURR-MURR",
    "volume": 10176
@@ -113035,17 +113035,17 @@
    "last_seen": 0.745,
    "league": "",
    "mid": 0.74,
-   "payout": null,
+   "payout": 0.0,
    "placed": "2026-12-17T17:20:24.282251+00:00",
-   "pnl": null,
+   "pnl": -4.58,
    "price": 0.75,
    "qty": 6,
    "series": "KXNCAAWBGAME",
-   "settled": null,
+   "settled": "2026-12-18T01:30:24.778015+00:00",
    "side": "yes",
    "spread": 0.02,
    "start": "2026-12-17T23:00:00+00:00",
-   "status": "open",
+   "status": "lost",
    "team": "Alabama St.",
    "ticker": "KXNCAAWBGAME-26DEC17ALSTSCST-ALST",
    "volume": 946
@@ -113060,17 +113060,17 @@
    "last_seen": 0.745,
    "league": "",
    "mid": 0.745,
-   "payout": null,
+   "payout": 0.0,
    "placed": "2026-12-17T17:20:24.282251+00:00",
-   "pnl": null,
+   "pnl": -4.58,
    "price": 0.75,
    "qty": 6,
    "series": "KXNCAAWBGAME",
-   "settled": null,
+   "settled": "2026-12-18T01:30:24.778015+00:00",
    "side": "yes",
    "spread": 0.01,
    "start": "2026-12-17T23:00:00+00:00",
-   "status": "open",
+   "status": "lost",
    "team": "Duquesne",
    "ticker": "KXNCAAWBGAME-26DEC17DUQAKR-DUQ",
    "volume": 8535
@@ -113110,17 +113110,17 @@
    "last_seen": 0.645,
    "league": "",
    "mid": 0.66,
-   "payout": null,
+   "payout": 0.0,
    "placed": "2026-12-17T17:20:24.282251+00:00",
-   "pnl": null,
+   "pnl": -4.8,
    "price": 0.67,
    "qty": 7,
    "series": "KXNCAAWBGAME",
-   "settled": null,
+   "settled": "2026-12-18T01:30:24.778015+00:00",
    "side": "yes",
    "spread": 0.02,
    "start": "2026-12-17T23:00:00+00:00",
-   "status": "open",
+   "status": "lost",
    "team": "North Carolina St.",
    "ticker": "KXNCAAWBGAME-26DEC17NCSTFSU-NCST",
    "volume": 1270
@@ -113135,17 +113135,17 @@
    "last_seen": 0.29,
    "league": "",
    "mid": 0.295,
-   "payout": null,
+   "payout": 16.0,
    "placed": "2026-12-17T17:20:24.282251+00:00",
-   "pnl": null,
+   "pnl": 10.96,
    "price": 0.3,
    "qty": 16,
    "series": "KXNCAAWBGAME",
-   "settled": null,
+   "settled": "2026-12-18T01:30:24.778015+00:00",
    "side": "yes",
    "spread": 0.01,
    "start": "2026-12-17T23:00:00+00:00",
-   "status": "open",
+   "status": "won",
    "team": "Houston Christian",
    "ticker": "KXNCAAWBGAME-26DEC17NICHHCU-HCU",
    "volume": 2019
@@ -113776,7 +113776,7 @@
    "volume": 443
   },
   {
-   "close": null,
+   "close": 0.805,
    "cost": 4.86,
    "event": "KXNCAAMBGAME-26DEC17NICHHCU",
    "fair": 0.8073,
@@ -113801,7 +113801,7 @@
    "volume": 5524
   },
   {
-   "close": null,
+   "close": 0.185,
    "cost": 4.94,
    "event": "KXNFLGAME-26DEC17SFLAC",
    "fair": 0.1643,
@@ -113832,7 +113832,7 @@
    "fair": 0.6218,
    "fee": 0.12,
    "id": "202612172003-KXNBAGAME-26DEC17ATLDEN-DEN-yes",
-   "last_seen": 0.625,
+   "last_seen": 0.615,
    "league": "NBA",
    "mid": 0.625,
    "payout": null,
@@ -113932,7 +113932,7 @@
    "fair": null,
    "fee": 0.3,
    "id": "202612172003-KXNCAAWBGAME-26DEC17NMSUUCRV-UCRV-yes",
-   "last_seen": 0.155,
+   "last_seen": 0.145,
    "league": "",
    "mid": 0.155,
    "payout": null,
@@ -114082,7 +114082,7 @@
    "fair": null,
    "fee": 0.22,
    "id": "202612172152-KXT20MATCH-26DEC172130UZBTHA-UZB-yes",
-   "last_seen": 0.505,
+   "last_seen": 0.495,
    "league": "",
    "mid": 0.355,
    "payout": null,
@@ -114149,9 +114149,34 @@
    "team": "Bhutan",
    "ticker": "KXT20MATCH-26DEC172230MDVBHU-BHU",
    "volume": 392
+  },
+  {
+   "close": null,
+   "cost": 4.32,
+   "event": "KXT20MATCH-26DEC180130PHISIN",
+   "fair": null,
+   "fee": 0.09,
+   "id": "202612180130-KXT20MATCH-26DEC180130PHISIN-SIN-yes",
+   "last_seen": 0.71,
+   "league": "",
+   "mid": 0.71,
+   "payout": null,
+   "placed": "2026-12-18T01:30:24.778015+00:00",
+   "pnl": null,
+   "price": 0.72,
+   "qty": 6,
+   "series": "KXT20MATCH",
+   "settled": null,
+   "side": "yes",
+   "spread": 0.02,
+   "start": "2026-12-18T07:30:00+00:00",
+   "status": "open",
+   "team": "Singapore",
+   "ticker": "KXT20MATCH-26DEC180130PHISIN-SIN",
+   "volume": 752
   }
  ],
- "cash": 4768.93,
+ "cash": 4786.52,
  "refills": [
   {
    "added": 635.09,
@@ -118153,6 +118178,7 @@
   "KXT20MATCH-26DEC171700MELPIRMLBWLV",
   "KXT20MATCH-26DEC172130UZBTHA",
   "KXT20MATCH-26DEC172230MDVBHU",
+  "KXT20MATCH-26DEC180130PHISIN",
   "KXT20MATCH-26NOV132230MUMHYD",
   "KXT20MATCH-26NOV140030APTPURA",
   "KXT20MATCH-26NOV140030BIHARSAU",
@@ -119188,8 +119214,8 @@
      86
     ],
     "70-80c": [
-     117,
-     87
+     118,
+     88
     ],
     "80-90c": [
      112,
@@ -119200,13 +119226,13 @@
      295
     ]
    },
-   "clv_n": 1343,
-   "n": 1344,
-   "pnl": -11.66,
+   "clv_n": 1344,
+   "n": 1345,
+   "pnl": -10.53,
    "roi": -0.004,
-   "staked": 2643.66,
+   "staked": 2648.53,
    "win_rate": 0.622,
-   "won": 836
+   "won": 837
   },
   "KXNCAAWBGAME": {
    "avg_clv": -0.0105,
@@ -119221,8 +119247,8 @@
      12
     ],
     "20-30c": [
-     94,
-     22
+     95,
+     23
     ],
     "30-40c": [
      96,
@@ -119237,11 +119263,11 @@
      55
     ],
     "60-70c": [
-     83,
+     84,
      44
     ],
     "70-80c": [
-     99,
+     101,
      67
     ],
     "80-90c": [
@@ -119253,13 +119279,13 @@
      333
     ]
    },
-   "clv_n": 1111,
-   "n": 1136,
-   "pnl": -282.74,
+   "clv_n": 1115,
+   "n": 1140,
+   "pnl": -285.74,
    "roi": -0.125,
-   "staked": 2259.74,
-   "win_rate": 0.605,
-   "won": 687
+   "staked": 2278.74,
+   "win_rate": 0.604,
+   "won": 688
   },
   "KXNFLGAME": {
    "avg_clv": -0.004,
@@ -119720,5 +119746,5 @@
    "won": 12
   }
  },
- "updated": "2026-12-18T01:03:00.404246+00:00"
+ "updated": "2026-12-18T01:30:24.778015+00:00"
 }
