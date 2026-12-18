@@ -16785,7 +16785,7 @@
    "ticker": "KXNCAAWBGAME-26DEC17SCUWASH-SCU"
   },
   {
-   "close": null,
+   "close": 0.515,
    "cost": 39.99,
    "event": "KXT20MATCH-26DEC172130UZBTHA",
    "fair": null,
@@ -17007,7 +17007,7 @@
    "fair": null,
    "fee": 0.02,
    "id": "202612171653-KXNCAAWBGAME-26DEC18DARTURI-DART-no",
-   "last_seen": 0.985,
+   "last_seen": 0.98,
    "league": "",
    "limit": 0.98,
    "payout": null,
@@ -17536,7 +17536,7 @@
    "fair": null,
    "fee": 0.06,
    "id": "202612180103-KXNCAAMBGAME-26DEC18NHCSTON-NHC-no",
-   "last_seen": 0.91,
+   "last_seen": 0.915,
    "league": "NCAAMB",
    "limit": 0.92,
    "payout": null,
@@ -17652,24 +17652,24 @@
   },
   {
    "close": null,
-   "cost": 0.0,
+   "cost": 39.13,
    "event": "KXNCAAMBGAME-26DEC18MVSUTULN",
    "fair": null,
-   "fee": 0.0,
+   "fee": 0.07,
    "id": "202612180319-KXNCAAMBGAME-26DEC18MVSUTULN-MVSU-no",
-   "last_seen": 0.91,
+   "last_seen": 0.905,
    "league": "NCAAMB",
    "limit": 0.91,
    "payout": null,
    "placed": "2026-12-18T03:19:44.618455+00:00",
    "pnl": null,
-   "price": null,
+   "price": 0.91,
    "qty": 43,
    "reason": "YES at 0.10: fading the longshot with a NO limit at 0.91",
    "settled": null,
    "side": "no",
    "start": "2026-12-19T00:30:00+00:00",
-   "status": "pending",
+   "status": "open",
    "strategy": "no-longshot",
    "team": "Mississippi Valley St.",
    "ticker": "KXNCAAMBGAME-26DEC18MVSUTULN-MVSU"
@@ -17723,23 +17723,8 @@
    "ticker": "KXNCAAMBGAME-26DEC18WMRICH-RICH"
   }
  ],
- "cash": 4648.65,
+ "cash": 4609.45,
  "log": [
-  {
-   "cash": 875.67,
-   "equity": 943.08,
-   "events": [
-    "cancelled KXNBAGAME-26NOV27MILDET-DET yes (not filled before start)",
-    "cancelled KXNCAAFGAME-26NOV27MINNWIS-WIS yes (not filled before start)",
-    "new no-longshot KXNCAAFGAME-26NOV28DAYTNTC-DAY no x21 @ 0.93",
-    "new fav-maker KXNCAAFGAME-26NOV28LSUARK-LSU yes x15 @ 0.84",
-    "demo placed KXNCAAFGAME-26NOV28DAYTNTC-DAY no x21 @ 93c",
-    "demo placed KXNCAAFGAME-26NOV28LSUARK-LSU yes x15 @ 84c"
-   ],
-   "markets": 1017,
-   "matched": 131,
-   "t": "2026-11-28T01:51:34.845984+00:00"
-  },
   {
    "cash": 856.14,
    "equity": 943.08,
@@ -23224,6 +23209,16 @@
    "markets": 751,
    "matched": 48,
    "t": "2026-12-18T03:19:44.618455+00:00"
+  },
+  {
+   "cash": 4609.45,
+   "equity": 4965.0,
+   "events": [
+    "filled KXNCAAMBGAME-26DEC18MVSUTULN-MVSU no at 0.91"
+   ],
+   "markets": 745,
+   "matched": 48,
+   "t": "2026-12-18T03:47:12.417211+00:00"
   }
  ],
  "peak": 5145.18,
