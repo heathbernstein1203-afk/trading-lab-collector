@@ -16791,7 +16791,7 @@
    "fair": null,
    "fee": 0.05,
    "id": "202612170630-KXT20MATCH-26DEC172130UZBTHA-UZB-no",
-   "last_seen": 0.505,
+   "last_seen": 0.495,
    "league": "",
    "limit": 0.93,
    "payout": null,
@@ -17130,16 +17130,16 @@
    "last_seen": 0.35,
    "league": "",
    "limit": null,
-   "payout": null,
+   "payout": 13.0,
    "placed": "2026-12-17T18:14:44.503291+00:00",
-   "pnl": null,
+   "pnl": 7.97,
    "price": 0.37,
    "qty": 13,
    "reason": "Women's college favorite at 0.64 (60-80c): testing whether these are overpriced",
-   "settled": null,
+   "settled": "2026-12-18T01:57:50.508197+00:00",
    "side": "no",
    "start": "2026-12-18T00:00:00+00:00",
-   "status": "open",
+   "status": "won",
    "strategy": "wcbb-fade",
    "team": "Rice",
    "ticker": "KXNCAAWBGAME-26DEC17RICEMTU-RICE"
@@ -17507,24 +17507,24 @@
   },
   {
    "close": null,
-   "cost": 0.0,
+   "cost": 19.32,
    "event": "KXNBAGAME-26DEC18CHISAS",
    "fair": 0.8594,
-   "fee": 0.0,
+   "fee": 0.06,
    "id": "202612180035-KXNBAGAME-26DEC18CHISAS-SAS-yes",
-   "last_seen": 0.84,
+   "last_seen": 0.835,
    "league": "NBA",
    "limit": 0.84,
    "payout": null,
    "placed": "2026-12-18T00:35:25.283529+00:00",
    "pnl": null,
-   "price": null,
+   "price": 0.84,
    "qty": 23,
    "reason": "Favorite, limit 0.84 (bid 0.83, ask 0.85), sportsbook 0.859",
    "settled": null,
    "side": "yes",
    "start": "2026-12-19T01:00:00+00:00",
-   "status": "pending",
+   "status": "open",
    "strategy": "fav-maker",
    "team": "San Antonio",
    "ticker": "KXNBAGAME-26DEC18CHISAS-SAS"
@@ -17602,6 +17602,7 @@
    "ticker": "KXNCAAMBGAME-26DEC18GASTPITT-GAST"
   },
   {
+   "after": 0.935,
    "close": null,
    "cost": 59.85,
    "event": "KXNCAAMBGAME-26DEC17MTUUAB",
@@ -17626,22 +17627,8 @@
    "ticker": "KXNCAAMBGAME-26DEC17MTUUAB-MTU"
   }
  ],
- "cash": 4585.73,
+ "cash": 4579.35,
  "log": [
-  {
-   "cash": 887.85,
-   "equity": 943.08,
-   "events": [
-    "cancelled KXNCAAFGAME-26NOV27NDSUSJSU-NDSU yes (not filled before start)",
-    "cancelled KXNCAAFGAME-26NOV27TEMMEM-MEM yes (not filled before start)",
-    "won KXNHLGAME-26NOV27CGYNJ-NJ yes pnl 2.7",
-    "new no-longshot KXNCAAFGAME-26NOV28BCMIA-BC no x21 @ 0.95",
-    "new fav-maker KXNCAAFGAME-26NOV28AUBALA-ALA yes x23 @ 0.85"
-   ],
-   "markets": 1136,
-   "matched": 112,
-   "t": "2026-11-27T21:27:29.299109+00:00"
-  },
   {
    "cash": 887.85,
    "equity": 943.08,
@@ -23120,6 +23107,17 @@
    "markets": 785,
    "matched": 54,
    "t": "2026-12-18T01:30:24.778015+00:00"
+  },
+  {
+   "cash": 4579.35,
+   "equity": 4974.42,
+   "events": [
+    "filled KXNBAGAME-26DEC18CHISAS-SAS yes at 0.84",
+    "won KXNCAAWBGAME-26DEC17RICEMTU-RICE no pnl 7.97"
+   ],
+   "markets": 773,
+   "matched": 53,
+   "t": "2026-12-18T01:57:50.508197+00:00"
   }
  ],
  "peak": 5145.18,
