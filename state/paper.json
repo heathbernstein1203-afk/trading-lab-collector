@@ -17175,7 +17175,7 @@
    "fair": 0.7918,
    "fee": 0.08,
    "id": "202612171841-KXNCAAMBGAME-26DEC18HPLSU-LSU-yes",
-   "last_seen": 0.705,
+   "last_seen": 0.735,
    "league": "NCAAMB",
    "limit": 0.77,
    "payout": null,
@@ -17628,24 +17628,24 @@
   },
   {
    "close": null,
-   "cost": 0.0,
+   "cost": 39.13,
    "event": "KXEPLGAME-26DEC19MCIHUL",
    "fair": null,
-   "fee": 0.0,
+   "fee": 0.07,
    "id": "202612180319-KXEPLGAME-26DEC19MCIHUL-HUL-no",
-   "last_seen": 0.91,
+   "last_seen": 0.905,
    "league": "",
    "limit": 0.91,
    "payout": null,
    "placed": "2026-12-18T03:19:44.618455+00:00",
    "pnl": null,
-   "price": null,
+   "price": 0.91,
    "qty": 43,
    "reason": "YES at 0.09: fading the longshot with a NO limit at 0.91",
    "settled": null,
    "side": "no",
    "start": "2026-12-19T15:00:00+00:00",
-   "status": "pending",
+   "status": "open",
    "strategy": "no-longshot",
    "team": "Hull City",
    "ticker": "KXEPLGAME-26DEC19MCIHUL-HUL"
@@ -17729,7 +17729,7 @@
    "fair": 0.8513,
    "fee": 0.03,
    "id": "202612180414-KXNCAAMBGAME-26DEC18GCFLA-FLA-yes",
-   "last_seen": 0.85,
+   "last_seen": 0.845,
    "league": "NCAAMB",
    "limit": 0.85,
    "payout": null,
@@ -17963,16 +17963,8 @@
    "ticker": "KXNCAAMBGAME-26DEC18SJSUSTAN-STAN"
   }
  ],
- "cash": 4392.13,
+ "cash": 4352.93,
  "log": [
-  {
-   "cash": 859.64,
-   "equity": 927.94,
-   "events": [],
-   "markets": 929,
-   "matched": 142,
-   "t": "2026-11-28T15:17:51.087621+00:00"
-  },
   {
    "cash": 853.34,
    "equity": 927.94,
@@ -23460,6 +23452,16 @@
    "markets": 735,
    "matched": 57,
    "t": "2026-12-18T09:12:16.316500+00:00"
+  },
+  {
+   "cash": 4352.93,
+   "equity": 4968.62,
+   "events": [
+    "filled KXEPLGAME-26DEC19MCIHUL-HUL no at 0.91"
+   ],
+   "markets": 733,
+   "matched": 57,
+   "t": "2026-12-18T09:39:18.985874+00:00"
   }
  ],
  "peak": 5145.18,
