@@ -17175,7 +17175,7 @@
    "fair": 0.7918,
    "fee": 0.08,
    "id": "202612171841-KXNCAAMBGAME-26DEC18HPLSU-LSU-yes",
-   "last_seen": 0.755,
+   "last_seen": 0.745,
    "league": "NCAAMB",
    "limit": 0.77,
    "payout": null,
@@ -17271,7 +17271,7 @@
    "fair": 0.7121,
    "fee": 0.11,
    "id": "202612172003-KXNBAGAME-26DEC18NYKWAS-NYK-yes",
-   "last_seen": 0.695,
+   "last_seen": 0.735,
    "league": "NBA",
    "limit": 0.7,
    "payout": null,
@@ -17572,7 +17572,7 @@
    "settled": null,
    "side": "yes",
    "start": "2026-12-18T22:30:00+00:00",
-   "status": "pending",
+   "status": "cancelled",
    "strategy": "fav-maker",
    "team": "Indiana",
    "ticker": "KXNCAAMBGAME-26DEC18MIZZIND-IND"
@@ -17729,7 +17729,7 @@
    "fair": 0.8513,
    "fee": 0.03,
    "id": "202612180414-KXNCAAMBGAME-26DEC18GCFLA-FLA-yes",
-   "last_seen": 0.855,
+   "last_seen": 0.865,
    "league": "NCAAMB",
    "limit": 0.85,
    "payout": null,
@@ -17753,7 +17753,7 @@
    "fair": null,
    "fee": 0.07,
    "id": "202612180414-KXT20MATCH-26DEC190130PSHPNTBULLS-BULLS-no",
-   "last_seen": 0.62,
+   "last_seen": 0.605,
    "league": "",
    "limit": 0.91,
    "payout": null,
@@ -18493,22 +18493,6 @@
  ],
  "cash": 4274.19,
  "log": [
-  {
-   "cash": 769.8,
-   "equity": 896.32,
-   "events": [
-    "cancelled KXNCAAMBGAME-26NOV29TNSTOKST-TNST no (not filled before start)",
-    "filled KXNCAAMBGAME-26NOV29GRAMUSM-USM yes at 0.75",
-    "won KXNCAAMBGAME-26NOV29CANUIC-CAN no pnl 0.6",
-    "lost KXNCAAMBGAME-26NOV29MEMDAY-MEM yes pnl -15.33",
-    "new no-longshot KXNCAAMBGAME-26NOV29NORFWASH-NORF no x20 @ 0.97",
-    "new no-longshot KXNCAAWBGAME-26NOV29HOUTENN-HOU no x21 @ 0.91",
-    "new no-longshot KXNCAAMBGAME-26NOV29NICHTXST-NICH no x20 @ 0.96"
-   ],
-   "markets": 373,
-   "matched": 37,
-   "t": "2026-11-29T20:46:47.042085+00:00"
-  },
   {
    "cash": 838.8,
    "equity": 903.05,
@@ -23936,6 +23920,16 @@
    "markets": 937,
    "matched": 81,
    "t": "2026-12-18T22:24:31.700894+00:00"
+  },
+  {
+   "cash": 4274.19,
+   "equity": 4929.32,
+   "events": [
+    "cancelled KXNCAAMBGAME-26DEC18MIZZIND-IND yes (not filled before start)"
+   ],
+   "markets": 939,
+   "matched": 92,
+   "t": "2026-12-18T22:52:15.680656+00:00"
   }
  ],
  "peak": 5145.18,
