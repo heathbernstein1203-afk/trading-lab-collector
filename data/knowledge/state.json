@@ -2,20 +2,7 @@
  "inj_missing": {
   "NBA": {},
   "NFL": {},
-  "NHL": {
-   "Florida Panthers|Matthew Tkachuk": [
-    "Day-To-Day",
-    "LW",
-    "day-to-day",
-    1
-   ],
-   "Minnesota Wild|Kirill Kaprizov": [
-    "Injured Reserve",
-    "LW",
-    "Kaprizov (lower body) will skate Saturday morning, and a determination on his status for that night's game versus the Canadiens will be made afterward, Dylan Loucks of The Hockey News reports.",
-    1
-   ]
-  }
+  "NHL": {}
  },
  "injuries": {
   "NBA": {
@@ -72,7 +59,7 @@
    "Charlotte Hornets|Brandon Miller": [
     "Day-To-Day",
     "F",
-    "Miller exited Friday's 121-109 win over the Thunder at halftime due to concussion-like symptoms, ending the game with seven points (2-9 FG, 1-6 3Pt, 2-2 FT), five rebounds and four assists across 16 minutes."
+    "Miller (concussion-like symptoms) is listed as probable for Saturday's game against the Trail Blazers."
    ],
    "Charlotte Hornets|Kon Knueppel": [
     "Out",
@@ -452,7 +439,7 @@
    "Orlando Magic|Wendell Carter Jr.": [
     "Day-To-Day",
     "C",
-    "Carter has been ruled out for Friday's game in Brooklyn due to a sprained left ankle."
+    "Carter (ankle) is listed as questionable for Saturday's game in Atlanta."
    ],
    "Philadelphia 76ers|Ariel Hukporti": [
     "Out",
@@ -3069,12 +3056,12 @@
    "Miami Dolphins|Kyle McCord": [
     "Active",
     "QB",
-    "Head coach Jeff Hafley said Friday that Malik Willis (groin) would start over McCord against the Packers on Sunday if the former is activated from injured reserve, Cameron Wolfe of NFL Network reports."
+    "Dolphins head coach Jeff Hafley said Friday that Malik Willis (groin) would start at quarterback over McCord in Sunday's game against the Packers if the former is activated from injured reserve, Cameron Wolfe of NFL Network reports."
    ],
    "Miami Dolphins|Malik Willis": [
-    "Injured Reserve",
+    "Active",
     "QB",
-    "Willis (groin) is listed as questionable for Sunday's game against the Packers, Barry Jackson of the Miami Herald reports."
+    "The Dolphins activated Willis (groin) from injured reserve Saturday."
    ],
    "Miami Dolphins|Marcellas Dial Jr.": [
     "Active",
@@ -3237,9 +3224,9 @@
     "Morton could be headed for a start in Week 15 against the Chiefs with Tommy DeVito nursing a rib injury that may prevent him from playing in that contest, Ian Rapoport of NFL Network reports."
    ],
    "New England Patriots|Caleb Lomu": [
-    "Doubtful",
+    "Out",
     "OT",
-    "Lomu (knee) is expected to miss time moving forward, Ian Rapoport of NFL Network reports."
+    "out"
    ],
    "New England Patriots|Channing Canada": [
     "Active",
@@ -3339,7 +3326,7 @@
    "New England Patriots|Tommy DeVito": [
     "Questionable",
     "QB",
-    "DeVito (ribs/chest) was spotted on the field during Saturday's practice session, Mike Reiss of ESPN.com  reports."
+    "DeVito (chest) is questionable for Monday's game against the Chiefs, Doug Kyed of the Boston Herald reports."
    ],
    "New England Patriots|TreVeyon Henderson": [
     "Injured Reserve",
@@ -4739,9 +4726,9 @@
     "day-to-day"
    ],
    "Dallas Stars|Tyler Seguin": [
-    "Out",
+    "Injured Reserve",
     "C",
-    "out"
+    "ir"
    ],
    "Detroit Red Wings|Mason Appleton": [
     "Injured Reserve",
@@ -4896,12 +4883,12 @@
    "New York Rangers|Pavel Dorofeyev": [
     "Injured Reserve",
     "RW",
-    "Dorofeyev (lower body) was on the ice Friday in a regular sweater, Vince Z. Mercogliano of The Athletic reports."
+    "Dorofeyev (lower body) is expected to be a game-time decision against the Islanders on Sunday, Vince Z. Mercogliano of The Athletic reports."
    ],
    "New York Rangers|Sean Durzi": [
     "Day-To-Day",
     "D",
-    "day-to-day"
+    "Durzi (undisclosed) is considered a game-time decision for Sunday's road contest against the Islanders, per Vince Z. Mercogliano of The Athletic."
    ],
    "Ottawa Senators|Warren Foegele": [
     "Injured Reserve",
@@ -5141,14 +5128,14 @@
   }
  },
  "last_counts": {
-  "big_trades": 115,
-  "injury_changes": 1,
-  "sports_news": 1,
-  "stock_news": 21,
-  "world_news": 16
+  "big_trades": 103,
+  "injury_changes": 5,
+  "sports_news": 2,
+  "stock_news": 20,
+  "world_news": 32
  },
- "last_run": "2026-12-19T18:04:59+00:00",
- "seconds": 6.9,
+ "last_run": "2026-12-19T18:32:22+00:00",
+ "seconds": 8.4,
  "seen_ids": [
   "095b2c90c7c3",
   "3a3dda5162b7",
@@ -7530,9 +7517,63 @@
   "0b692abfc03e",
   "b92ea025450a",
   "8a8dedcb6de4",
-  "b11bc09973cc"
+  "b11bc09973cc",
+  "68f4a08ed822",
+  "a48607e09991",
+  "d2761665f3b4",
+  "e7bba36fe04e",
+  "afba2de63fae",
+  "5c4ea1ecd369",
+  "7fc0207d06eb",
+  "102e60c62458",
+  "e61a709e8d8f",
+  "3f3b6f06253b",
+  "bcb06c985ae6",
+  "7ee635f26169",
+  "4e2b43f42394",
+  "f21d209275b9",
+  "4b1bcd45ff25",
+  "8be940022776",
+  "95e425f3b7c4",
+  "4fee45d9d5b4",
+  "50233ee411c1",
+  "c7cb8dbec0e0",
+  "7c6a82f18677",
+  "ee950a3cc433",
+  "52efdb658cef",
+  "2bef5a9df59f",
+  "8b524dd19ba9",
+  "f19e6b3de880",
+  "020921b19077",
+  "d750acc6b85a",
+  "647063c961ea",
+  "3ddad963bf53",
+  "dce88605578c",
+  "1adb675833ff",
+  "343a76b8e806",
+  "7a924e014b25",
+  "daa963ea1fe6",
+  "63a40042aa43",
+  "be6e8e6298cf",
+  "b062ee83dfbd",
+  "7c6efead50a5",
+  "3239f68e378d",
+  "20e51576dd27",
+  "d08884292ff6",
+  "ba89ce471c31",
+  "46b76c111ef0",
+  "02603cbf0305",
+  "3afdca3a1de6",
+  "2334b25684ab",
+  "91ed5e21a397",
+  "b1769b456a02",
+  "ec8334b36e46",
+  "7895310546b8",
+  "786e43af548e",
+  "6cc4cb7e45da",
+  "43f5c5843e29"
  ],
  "standings_at": "2026-12-19T17:10:10+00:00",
- "stock_cursor": 12,
- "trades_since": "2026-12-19T18:06:23.216491Z"
+ "stock_cursor": 24,
+ "trades_since": "2026-12-19T18:33:46.70008Z"
 }
