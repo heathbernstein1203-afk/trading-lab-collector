@@ -116785,17 +116785,17 @@
    "last_seen": 0.77,
    "league": "",
    "mid": 0.69,
-   "payout": null,
+   "payout": 7.0,
    "placed": "2026-12-19T01:36:44.730451+00:00",
-   "pnl": null,
+   "pnl": 1.99,
    "price": 0.7,
    "qty": 7,
    "series": "KXT20MATCH",
-   "settled": null,
+   "settled": "2026-12-19T10:17:46.625621+00:00",
    "side": "yes",
    "spread": 0.02,
    "start": "2026-12-19T07:30:00+00:00",
-   "status": "open",
+   "status": "won",
    "team": "Peshawar Panthers",
    "ticker": "KXT20MATCH-26DEC190130PSHPNTBULLS-PSHPNT",
    "volume": 10622
@@ -116810,17 +116810,17 @@
    "last_seen": 0.755,
    "league": "",
    "mid": 0.715,
-   "payout": null,
+   "payout": 0.0,
    "placed": "2026-12-19T02:31:32.294243+00:00",
-   "pnl": null,
+   "pnl": -4.41,
    "price": 0.72,
    "qty": 6,
    "series": "KXT20MATCH",
-   "settled": null,
+   "settled": "2026-12-19T10:17:46.625621+00:00",
    "side": "yes",
    "spread": 0.01,
    "start": "2026-12-19T07:30:00+00:00",
-   "status": "open",
+   "status": "lost",
    "team": "Singapore",
    "ticker": "KXT20MATCH-26DEC190130SINTHA-SIN",
    "volume": 105
@@ -117032,7 +117032,7 @@
    "fair": null,
    "fee": 0.02,
    "id": "202612190800-KXNCAAWBGAME-26DEC19CLEVCHS-CHS-no",
-   "last_seen": 0.95,
+   "last_seen": 0.945,
    "league": "",
    "mid": 0.955,
    "payout": null,
@@ -117282,7 +117282,7 @@
    "fair": null,
    "fee": 0.2,
    "id": "202612190922-KXLALIGAGAME-26DEC19VCFESP-VCF-yes",
-   "last_seen": 0.44,
+   "last_seen": 0.435,
    "league": "",
    "mid": 0.44,
    "payout": null,
@@ -117299,9 +117299,59 @@
    "team": "Valencia",
    "ticker": "KXLALIGAGAME-26DEC19VCFESP-VCF",
    "volume": 29854
+  },
+  {
+   "close": null,
+   "cost": 4.8,
+   "event": "KXNCAAWBGAME-26DEC19NCCUFIU",
+   "fair": null,
+   "fee": 0.02,
+   "id": "202612191017-KXNCAAWBGAME-26DEC19NCCUFIU-NCCU-no",
+   "last_seen": 0.955,
+   "league": "",
+   "mid": 0.955,
+   "payout": null,
+   "placed": "2026-12-19T10:17:46.625621+00:00",
+   "pnl": null,
+   "price": 0.96,
+   "qty": 5,
+   "series": "KXNCAAWBGAME",
+   "settled": null,
+   "side": "no",
+   "spread": 0.01,
+   "start": "2026-12-19T16:00:00+00:00",
+   "status": "open",
+   "team": "North Carolina Central",
+   "ticker": "KXNCAAWBGAME-26DEC19NCCUFIU-NCCU",
+   "volume": 9992
+  },
+  {
+   "close": null,
+   "cost": 4.95,
+   "event": "KXNCAAWBGAME-26DEC19SDSTIUIN",
+   "fair": null,
+   "fee": 0.01,
+   "id": "202612191017-KXNCAAWBGAME-26DEC19SDSTIUIN-IUIN-no",
+   "last_seen": 0.985,
+   "league": "",
+   "mid": 0.985,
+   "payout": null,
+   "placed": "2026-12-19T10:17:46.625621+00:00",
+   "pnl": null,
+   "price": 0.99,
+   "qty": 5,
+   "series": "KXNCAAWBGAME",
+   "settled": null,
+   "side": "no",
+   "spread": 0.01,
+   "start": "2026-12-19T16:00:00+00:00",
+   "status": "open",
+   "team": "IU Indy",
+   "ticker": "KXNCAAWBGAME-26DEC19SDSTIUIN-IUIN",
+   "volume": 12802
   }
  ],
- "cash": 4924.27,
+ "cash": 4921.49,
  "refills": [
   {
    "added": 635.09,
@@ -120218,6 +120268,8 @@
   "KXNCAAWBGAME-26DEC18WMPENN",
   "KXNCAAWBGAME-26DEC19BALLSF",
   "KXNCAAWBGAME-26DEC19CLEVCHS",
+  "KXNCAAWBGAME-26DEC19NCCUFIU",
+  "KXNCAAWBGAME-26DEC19SDSTIUIN",
   "KXNCAAWBGAME-26NOV13AMCCTXST",
   "KXNCAAWBGAME-26NOV13AUBTTU",
   "KXNCAAWBGAME-26NOV13CANCOR",
@@ -122718,8 +122770,8 @@
    "won": 17
   },
   "KXT20MATCH": {
-   "avg_clv": -0.0164,
-   "avg_price": 0.531,
+   "avg_clv": -0.0159,
+   "avg_price": 0.533,
    "buckets": {
     "10-20c": [
      16,
@@ -122742,11 +122794,11 @@
      31
     ],
     "60-70c": [
-     30,
-     18
+     31,
+     19
     ],
     "70-80c": [
-     14,
+     15,
      11
     ],
     "80-90c": [
@@ -122758,13 +122810,13 @@
      13
     ]
    },
-   "clv_n": 245,
-   "n": 247,
-   "pnl": -67.97,
-   "roi": -0.124,
-   "staked": 546.97,
+   "clv_n": 247,
+   "n": 249,
+   "pnl": -70.39,
+   "roi": -0.127,
+   "staked": 556.39,
    "win_rate": 0.51,
-   "won": 126
+   "won": 127
   },
   "KXUCLGAME": {
    "avg_clv": -0.005,
@@ -122996,5 +123048,5 @@
    "won": 12
   }
  },
- "updated": "2026-12-19T09:50:10.410768+00:00"
+ "updated": "2026-12-19T10:17:46.625621+00:00"
 }
