@@ -19243,35 +19243,6 @@
  "cash": 4393.03,
  "log": [
   {
-   "cash": 834.64,
-   "equity": 901.27,
-   "events": [
-    "cancelled KXNHLGAME-26NOV30CHIWPG-WPG yes (not filled before start)",
-    "cancelled KXNCAAMBGAME-26NOV30FAMUKENN-FAMU no (not filled before start)",
-    "cancelled KXNCAAMBGAME-26NOV30SEMOWICH-SEMO no (not filled before start)",
-    "cancelled KXNBAGAME-26NOV30OKCBKN-OKC yes (not filled before start)",
-    "cancelled KXNCAAMBGAME-26NOV30CHSEVAN-EVAN yes (not filled before start)",
-    "filled KXNCAAMBGAME-26DEC01FSUTENN-TENN yes at 0.7",
-    "new no-longshot KXNCAAWBGAME-26NOV30SOUORST-SOU no x21 @ 0.94",
-    "new no-longshot KXNCAAMBGAME-26DEC01UNADEP-UNA no x20 @ 0.98",
-    "new no-longshot KXNCAAWBGAME-26DEC01NORFISU-NORF no x20 @ 0.97",
-    "new no-longshot KXNCAAMBGAME-26DEC01HOFSMC-HOF no x20 @ 0.97",
-    "new fav-maker KXNCAAMBGAME-26DEC01PITTMIZZ-MIZZ yes x14 @ 0.71",
-    "new fav-maker KXNCAAMBGAME-26DEC01OREUCLA-UCLA yes x5 @ 0.88",
-    "new fav-maker KXNCAAMBGAME-26DEC01BCUGA-UGA yes x14 @ 0.8",
-    "demo placed KXNCAAWBGAME-26NOV30SOUORST-SOU no x21 @ 94c",
-    "demo placed KXNCAAMBGAME-26DEC01UNADEP-UNA no x20 @ 98c",
-    "demo placed KXNCAAWBGAME-26DEC01NORFISU-NORF no x20 @ 97c",
-    "demo placed KXNCAAMBGAME-26DEC01HOFSMC-HOF no x20 @ 97c",
-    "demo placed KXNCAAMBGAME-26DEC01PITTMIZZ-MIZZ yes x14 @ 71c",
-    "demo placed KXNCAAMBGAME-26DEC01OREUCLA-UCLA yes x5 @ 88c",
-    "demo placed KXNCAAMBGAME-26DEC01BCUGA-UGA yes x9 @ 80c"
-   ],
-   "markets": 641,
-   "matched": 42,
-   "t": "2026-12-01T01:32:11.000543+00:00"
-  },
-  {
    "cash": 869.44,
    "equity": 882.74,
    "events": [
@@ -24724,6 +24695,14 @@
    "markets": 822,
    "matched": 104,
    "t": "2026-12-19T08:55:28.243956+00:00"
+  },
+  {
+   "cash": 4393.03,
+   "equity": 4786.24,
+   "events": [],
+   "markets": 822,
+   "matched": 104,
+   "t": "2026-12-19T09:22:50.831487+00:00"
   }
  ],
  "peak": 5145.18,
