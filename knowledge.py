@@ -25,8 +25,8 @@ KDIR = os.path.join(col.DATA, "knowledge")
 ESPN = "https://site.api.espn.com/apis/site/v2/sports"
 ESPN_V2 = "https://site.api.espn.com/apis/v2/sports"
 KALSHI_TRADES = "https://api.elections.kalshi.com/trade-api/v2/markets/trades"
-YAHOO_RSS = "https://feeds.finance.yahoo.com/rss/2.0/headline"
 GNEWS = "https://news.google.com/rss/headlines/section/topic/{topic}?hl=en-US&gl=US&ceid=US:en"
+GNEWS_SEARCH = "https://news.google.com/rss/search"
 
 NEWS_LEAGUES = {  # ESPN news feeds
     "NFL": "football/nfl", "CFB": "football/college-football", "NBA": "basketball/nba",
@@ -42,7 +42,7 @@ INJ_HDR = ["seen", "league", "team", "player", "position", "change", "status", "
 TRADE_HDR = ["seen", "created", "ticker", "taker_side", "count", "yes_price", "dollars", "trade_id"]
 
 DEFAULTS = {"on": True, "budget_seconds": 150, "standings_every_hours": 12, "trade_pages": 5,
-            "big_trade_dollars": 500, "stock_symbols": None}
+            "big_trade_dollars": 500, "stock_symbols": None, "stocks_per_run": 10}
 
 
 def _num(x):
@@ -59,6 +59,7 @@ def _get_text(url, timeout=20):
         with urllib.request.urlopen(req, timeout=timeout) as r:
             return r.read().decode("utf-8", "replace")
     except Exception as e:
+        print(f"knowledge: FAILED {urllib.parse.urlsplit(url).netloc}: {type(e).__name__} {getattr(e, 'code', '')}")
         col.ERRORS.append(f"{urllib.parse.urlsplit(url).netloc}: {type(e).__name__} {getattr(e, 'code', '')}".strip())
         return None
 
@@ -235,16 +236,19 @@ def run(now, cfg):
     counts["world_news"] = _append(os.path.join(KDIR, "world_news", f"{_month(now)}.csv"), NEWS_HDR,
                                    _new_news(world, seen_ids, seen))
 
-    # 2) company headlines for every stock we watch or hold (Yahoo Finance RSS)
+    # 2) company headlines: Google News search per stock symbol, a few symbols per run in rotation
     syms = d["stock_symbols"] or col.STOCKS
+    start = st.get("stock_cursor", 0) % len(syms)
+    batch = (syms[start:] + syms[:start])[:d["stocks_per_run"]]
     stock_news = []
-    for i in range(0, len(syms), 10):
+    for sym in batch:
         if out_of_time():
             break
-        group = syms[i:i + 10]
-        txt = _get_text(f"{YAHOO_RSS}?" + urllib.parse.urlencode({"s": ",".join(group), "region": "US", "lang": "en-US"}))
+        q = f'"{sym}" stock when:2d'
+        txt = _get_text(f"{GNEWS_SEARCH}?" + urllib.parse.urlencode({"q": q, "hl": "en-US", "gl": "US", "ceid": "US:en"}))
         if txt:
-            stock_news += parse_rss(txt, "Yahoo", ",".join(group))
+            stock_news += parse_rss(txt, "GoogleNews", sym)[:15]
+    st["stock_cursor"] = (start + len(batch)) % len(syms)
     counts["stock_news"] = _append(os.path.join(KDIR, "stock_news", f"{_month(now)}.csv"), NEWS_HDR,
                                    _new_news(stock_news, seen_ids, seen))
 

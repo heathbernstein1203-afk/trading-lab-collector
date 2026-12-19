@@ -36,8 +36,8 @@ TRADES = {"trades": [
 def test_parsers():
     n = knowledge.parse_espn_news(NEWS, "NBA")
     assert n[0]["teams"] == "Boston Celtics" and n[0]["athletes"] == "Jayson Tatum" and n[0]["id"] == "espn-1"
-    r = knowledge.parse_rss(RSS, "Yahoo", "NVDA")
-    assert r[0]["headline"] == "NVDA beats estimates" and r[0]["id"] == "yahoo-g1"
+    r = knowledge.parse_rss(RSS, "GoogleNews", "NVDA")
+    assert r[0]["headline"] == "NVDA beats estimates" and r[0]["id"] == "googlenews-g1"
     assert knowledge.parse_rss("not xml", "Yahoo", "X") == []
     s = knowledge.parse_standings(STAND)
     assert s == [{"group": "East", "team": "BOS", "name": "Boston Celtics", "wins": 20, "losses": 8, "streak": "W3"}]
