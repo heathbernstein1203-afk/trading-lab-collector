@@ -16953,7 +16953,7 @@
    "ticker": "KXNCAAWBGAME-26DEC17EIUDEP-EIU"
   },
   {
-   "close": null,
+   "close": 0.96,
    "cost": 39.48,
    "event": "KXNCAAWBGAME-26DEC18EVANDRKE",
    "fair": null,
@@ -17265,7 +17265,7 @@
    "ticker": "KXNCAAWBGAME-26DEC17DENUMKC-UMKC"
   },
   {
-   "close": null,
+   "close": 0.755,
    "cost": 19.6,
    "event": "KXNBAGAME-26DEC18NYKWAS",
    "fair": 0.7121,
@@ -17596,7 +17596,7 @@
    "settled": null,
    "side": "no",
    "start": "2026-12-19T00:00:00+00:00",
-   "status": "pending",
+   "status": "cancelled",
    "strategy": "no-longshot",
    "team": "Georgia St.",
    "ticker": "KXNCAAMBGAME-26DEC18GASTPITT-GAST"
@@ -17675,7 +17675,7 @@
    "ticker": "KXNCAAMBGAME-26DEC18MVSUTULN-MVSU"
   },
   {
-   "close": null,
+   "close": 0.865,
    "cost": 19.14,
    "event": "KXNCAAMBGAME-26DEC18SIUEVALP",
    "fair": 0.8915,
@@ -17699,7 +17699,7 @@
    "ticker": "KXNCAAMBGAME-26DEC18SIUEVALP-VALP"
   },
   {
-   "close": null,
+   "close": 0.705,
    "cost": 19.44,
    "event": "KXNCAAMBGAME-26DEC18WMRICH",
    "fair": 0.7315,
@@ -17753,7 +17753,7 @@
    "fair": null,
    "fee": 0.07,
    "id": "202612180414-KXT20MATCH-26DEC190130PSHPNTBULLS-BULLS-no",
-   "last_seen": 0.605,
+   "last_seen": 0.66,
    "league": "",
    "limit": 0.91,
    "payout": null,
@@ -18293,7 +18293,7 @@
    "settled": null,
    "side": "yes",
    "start": "2026-12-19T00:00:00+00:00",
-   "status": "pending",
+   "status": "cancelled",
    "strategy": "fav-maker",
    "team": "Charleston",
    "ticker": "KXNCAAMBGAME-26DEC18UNCOCOFC-COFC"
@@ -18329,7 +18329,7 @@
    "fair": null,
    "fee": 0.27,
    "id": "202612182033-KXNCAAWBGAME-26DEC18AFAPEPP-PEPP-no",
-   "last_seen": 0.235,
+   "last_seen": 0.225,
    "league": "",
    "limit": null,
    "payout": null,
@@ -18353,7 +18353,7 @@
    "fair": null,
    "fee": 0.27,
    "id": "202612182033-KXNCAAWBGAME-26DEC18PRSTSEA-SEA-no",
-   "last_seen": 0.245,
+   "last_seen": 0.235,
    "league": "",
    "limit": null,
    "payout": null,
@@ -18377,7 +18377,7 @@
    "fair": null,
    "fee": 0.24,
    "id": "202612182033-KXNCAAWBGAME-26DEC18NEVPAC-PAC-no",
-   "last_seen": 0.295,
+   "last_seen": 0.29,
    "league": "",
    "limit": null,
    "payout": null,
@@ -18489,26 +18489,58 @@
    "strategy": "fav-maker",
    "team": "Butler",
    "ticker": "KXNCAAMBGAME-26DEC19GTBUT-BUT"
+  },
+  {
+   "close": null,
+   "cost": 0.0,
+   "event": "KXNBAGAME-26DEC18PHXMIL",
+   "fair": 0.7241,
+   "fee": 0.0,
+   "id": "202612190014-KXNBAGAME-26DEC18PHXMIL-PHX-yes",
+   "last_seen": 0.71,
+   "league": "NBA",
+   "limit": 0.71,
+   "payout": null,
+   "placed": "2026-12-19T00:14:08.740515+00:00",
+   "pnl": null,
+   "price": null,
+   "qty": 28,
+   "reason": "Favorite, limit 0.71 (bid 0.71, ask 0.72), sportsbook 0.724",
+   "settled": null,
+   "side": "yes",
+   "start": "2026-12-19T01:00:00+00:00",
+   "status": "pending",
+   "strategy": "fav-maker",
+   "team": "Phoenix",
+   "ticker": "KXNBAGAME-26DEC18PHXMIL-PHX"
+  },
+  {
+   "close": null,
+   "cost": 59.67,
+   "event": "KXNBAGAME-26DEC18GSWTOR",
+   "fair": 0.621,
+   "fee": 2.05,
+   "id": "202612190014-KXNBAGAME-26DEC18GSWTOR-TOR-yes",
+   "last_seen": 0.51,
+   "league": "NBA",
+   "limit": null,
+   "payout": null,
+   "placed": "2026-12-19T00:14:08.740515+00:00",
+   "pnl": null,
+   "price": 0.51,
+   "qty": 117,
+   "reason": "Live GS @ TOR 0-4 (11:03 - 1st): ESPN 0.621 vs ask 0.51, edge 9.4c after fees",
+   "settled": null,
+   "side": "yes",
+   "start": "2026-12-19T00:00:00+00:00",
+   "status": "open",
+   "strategy": "live-ingame",
+   "team": "Toronto",
+   "ticker": "KXNBAGAME-26DEC18GSWTOR-TOR"
   }
  ],
- "cash": 4278.0,
+ "cash": 4216.28,
  "log": [
-  {
-   "cash": 859.0,
-   "equity": 890.18,
-   "events": [
-    "cancelled KXNBAGAME-26NOV29NOPPOR-POR yes (not filled before start)",
-    "cancelled KXNCAAWBGAME-26NOV29HOUTENN-HOU no (not filled before start)",
-    "filled KXNCAAMBGAME-26NOV30LINWMOSU-MOSU yes at 0.76",
-    "won KXNCAAMBGAME-26NOV29PORTSTAN-PORT no pnl 1.26",
-    "won KXNCAAMBGAME-26NOV29WMJMU-JMU yes pnl 0.87",
-    "lost KXNCAAMBGAME-26NOV29GRAMUSM-USM yes pnl -15.0",
-    "new fav-maker KXNFLGAME-26NOV29LVCLE-CLE yes x12 @ 0.7"
-   ],
-   "markets": 228,
-   "matched": 14,
-   "t": "2026-11-29T23:43:27.022126+00:00"
-  },
   {
    "cash": 886.0,
    "equity": 897.2,
@@ -23923,6 +23955,21 @@
    "markets": 949,
    "matched": 89,
    "t": "2026-12-18T23:47:02.678602+00:00"
+  },
+  {
+   "cash": 4216.28,
+   "equity": 4927.67,
+   "events": [
+    "cancelled KXNCAAMBGAME-26DEC18GASTPITT-GAST no (not filled before start)",
+    "cancelled KXNCAAMBGAME-26DEC18UNCOCOFC-COFC yes (not filled before start)",
+    "new fav-maker KXNBAGAME-26DEC18PHXMIL-PHX yes x28 @ 0.71",
+    "new live-ingame KXNBAGAME-26DEC18GSWTOR-TOR yes x117 @ 0.51",
+    "demo placed KXNBAGAME-26DEC18PHXMIL-PHX yes x28 @ 71c",
+    "demo placed KXNBAGAME-26DEC18GSWTOR-TOR yes x117 @ 51c"
+   ],
+   "markets": 959,
+   "matched": 85,
+   "t": "2026-12-19T00:14:08.740515+00:00"
   }
  ],
  "peak": 5145.18,
