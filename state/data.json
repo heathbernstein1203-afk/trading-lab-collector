@@ -116685,17 +116685,17 @@
    "last_seen": 0.405,
    "league": "",
    "mid": 0.4,
-   "payout": null,
+   "payout": 12.0,
    "placed": "2026-12-18T22:52:15.680656+00:00",
-   "pnl": null,
+   "pnl": 6.87,
    "price": 0.41,
    "qty": 12,
    "series": "KXVALORANTGAME",
-   "settled": null,
+   "settled": "2026-12-19T08:27:52.912637+00:00",
    "side": "yes",
    "spread": 0.02,
    "start": "2026-12-19T04:30:00+00:00",
-   "status": "open",
+   "status": "won",
    "team": "100 Thieves",
    "ticker": "KXVALORANTGAME-26DEC182230100TFNC-100T",
    "volume": 834
@@ -116857,7 +116857,7 @@
    "fair": null,
    "fee": 0.16,
    "id": "202612190326-KXT20MATCH-26DEC190315SSST-SS-yes",
-   "last_seen": 0.585,
+   "last_seen": 0.565,
    "league": "",
    "mid": 0.545,
    "payout": null,
@@ -116882,7 +116882,7 @@
    "fair": null,
    "fee": 0.07,
    "id": "202612190326-KXVALORANTGAME-26DEC190300KRYSPE-SPE-yes",
-   "last_seen": 0.85,
+   "last_seen": 0.735,
    "league": "",
    "mid": 0.805,
    "payout": null,
@@ -116907,7 +116907,7 @@
    "fair": null,
    "fee": 0.09,
    "id": "202612190326-KXVALORANTGAME-26DEC190300QTDGENG-GENG-yes",
-   "last_seen": 0.745,
+   "last_seen": 0.765,
    "league": "",
    "mid": 0.73,
    "payout": null,
@@ -117101,7 +117101,7 @@
    "volume": 2702
   }
  ],
- "cash": 4934.34,
+ "cash": 4946.34,
  "refills": [
   {
    "added": 635.09,
@@ -122694,8 +122694,8 @@
    "won": 20
   },
   "KXVALORANTGAME": {
-   "avg_clv": -0.031,
-   "avg_price": 0.529,
+   "avg_clv": -0.0309,
+   "avg_price": 0.528,
    "buckets": {
     "00-10c": [
      2,
@@ -122714,8 +122714,8 @@
      10
     ],
     "40-50c": [
-     47,
-     17
+     48,
+     18
     ],
     "50-60c": [
      38,
@@ -122738,13 +122738,13 @@
      7
     ]
    },
-   "clv_n": 271,
-   "n": 278,
-   "pnl": -84.74,
-   "roi": -0.15,
-   "staked": 563.74,
-   "win_rate": 0.511,
-   "won": 142
+   "clv_n": 272,
+   "n": 279,
+   "pnl": -77.87,
+   "roi": -0.137,
+   "staked": 568.87,
+   "win_rate": 0.513,
+   "won": 143
   },
   "KXWTAMATCH": {
    "avg_clv": -0.0091,
@@ -122788,5 +122788,5 @@
    "won": 12
   }
  },
- "updated": "2026-12-19T08:00:37.323099+00:00"
+ "updated": "2026-12-19T08:27:52.912637+00:00"
 }

@@ -18209,7 +18209,7 @@
    "fair": 0.7889,
    "fee": 0.1,
    "id": "202612181532-KXNCAAMBGAME-26DEC19ARKARIZ-ARIZ-yes",
-   "last_seen": 0.745,
+   "last_seen": 0.74,
    "league": "NCAAMB",
    "limit": 0.74,
    "payout": null,
@@ -19217,39 +19217,31 @@
   },
   {
    "close": null,
-   "cost": 0.0,
+   "cost": 39.48,
    "event": "KXNCAAWBGAME-26DEC20CINTCU",
    "fair": null,
-   "fee": 0.0,
+   "fee": 0.05,
    "id": "202612190800-KXNCAAWBGAME-26DEC20CINTCU-CIN-no",
-   "last_seen": 0.94,
+   "last_seen": 0.935,
    "league": "",
    "limit": 0.94,
    "payout": null,
    "placed": "2026-12-19T08:00:37.323099+00:00",
    "pnl": null,
-   "price": null,
+   "price": 0.94,
    "qty": 42,
    "reason": "YES at 0.07: fading the longshot with a NO limit at 0.94",
    "settled": null,
    "side": "no",
    "start": "2026-12-20T20:00:00+00:00",
-   "status": "pending",
+   "status": "open",
    "strategy": "no-longshot",
    "team": "Cincinnati",
    "ticker": "KXNCAAWBGAME-26DEC20CINTCU-CIN"
   }
  ],
- "cash": 4432.56,
+ "cash": 4393.03,
  "log": [
-  {
-   "cash": 836.74,
-   "equity": 901.27,
-   "events": [],
-   "markets": 441,
-   "matched": 47,
-   "t": "2026-11-30T23:06:58.753459+00:00"
-  },
   {
    "cash": 836.74,
    "equity": 901.27,
@@ -24724,6 +24716,16 @@
    "markets": 826,
    "matched": 105,
    "t": "2026-12-19T08:00:37.323099+00:00"
+  },
+  {
+   "cash": 4393.03,
+   "equity": 4786.24,
+   "events": [
+    "filled KXNCAAWBGAME-26DEC20CINTCU-CIN no at 0.94"
+   ],
+   "markets": 824,
+   "matched": 104,
+   "t": "2026-12-19T08:27:52.912637+00:00"
   }
  ],
  "peak": 5145.18,
