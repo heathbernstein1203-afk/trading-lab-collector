@@ -116735,17 +116735,17 @@
    "last_seen": 0.645,
    "league": "",
    "mid": 0.335,
-   "payout": null,
+   "payout": 0.0,
    "placed": "2026-12-18T23:19:30.852687+00:00",
-   "pnl": null,
+   "pnl": -5.13,
    "price": 0.35,
    "qty": 14,
    "series": "KXT20MATCH",
-   "settled": null,
+   "settled": "2026-12-19T07:05:37.211779+00:00",
    "side": "yes",
    "spread": 0.03,
    "start": "2026-12-19T04:30:00+00:00",
-   "status": "open",
+   "status": "lost",
    "team": "Maldives",
    "ticker": "KXT20MATCH-26DEC182230MDVBHU-MDV",
    "volume": 532
@@ -116782,7 +116782,7 @@
    "fair": null,
    "fee": 0.11,
    "id": "202612190136-KXT20MATCH-26DEC190130PSHPNTBULLS-PSHPNT-yes",
-   "last_seen": 0.735,
+   "last_seen": 0.77,
    "league": "",
    "mid": 0.69,
    "payout": null,
@@ -116807,7 +116807,7 @@
    "fair": null,
    "fee": 0.09,
    "id": "202612190231-KXT20MATCH-26DEC190130SINTHA-SIN-yes",
-   "last_seen": 0.685,
+   "last_seen": 0.755,
    "league": "",
    "mid": 0.715,
    "payout": null,
@@ -116882,7 +116882,7 @@
    "fair": null,
    "fee": 0.07,
    "id": "202612190326-KXVALORANTGAME-26DEC190300KRYSPE-SPE-yes",
-   "last_seen": 0.825,
+   "last_seen": 0.83,
    "league": "",
    "mid": 0.805,
    "payout": null,
@@ -116951,7 +116951,7 @@
    "volume": 338
   },
   {
-   "close": null,
+   "close": 0.725,
    "cost": 4.64,
    "event": "KXT20MATCH-26DEC190100IASINVROMSTA",
    "fair": null,
@@ -116999,9 +116999,34 @@
    "team": "Tie",
    "ticker": "KXEPLGAME-26DEC19BRENEW-TIE",
    "volume": 26145
+  },
+  {
+   "close": null,
+   "cost": 4.76,
+   "event": "KXLALIGAGAME-26DEC19SEVSAN",
+   "fair": null,
+   "fee": 0.11,
+   "id": "202612190705-KXLALIGAGAME-26DEC19SEVSAN-SEV-yes",
+   "last_seen": 0.675,
+   "league": "",
+   "mid": 0.675,
+   "payout": null,
+   "placed": "2026-12-19T07:05:37.211779+00:00",
+   "pnl": null,
+   "price": 0.68,
+   "qty": 7,
+   "series": "KXLALIGAGAME",
+   "settled": null,
+   "side": "yes",
+   "spread": 0.01,
+   "start": "2026-12-19T13:00:00+00:00",
+   "status": "open",
+   "team": "Sevilla",
+   "ticker": "KXLALIGAGAME-26DEC19SEVSAN-SEV",
+   "volume": 35697
   }
  ],
- "cash": 4942.67,
+ "cash": 4937.8,
  "refills": [
   {
    "added": 635.09,
@@ -117275,6 +117300,7 @@
   "KXLALIGAGAME-26DEC13RMAOSA",
   "KXLALIGAGAME-26DEC13RSOGET",
   "KXLALIGAGAME-26DEC14ESPRCC",
+  "KXLALIGAGAME-26DEC19SEVSAN",
   "KXLALIGAGAME-26NOV20ATHESP",
   "KXLALIGAGAME-26NOV21ALADEP",
   "KXLALIGAGAME-26NOV21RMARCC",
@@ -122406,8 +122432,8 @@
    "won": 17
   },
   "KXT20MATCH": {
-   "avg_clv": -0.0184,
-   "avg_price": 0.532,
+   "avg_clv": -0.0171,
+   "avg_price": 0.531,
    "buckets": {
     "10-20c": [
      16,
@@ -122418,7 +122444,7 @@
      7
     ],
     "30-40c": [
-     31,
+     32,
      7
     ],
     "40-50c": [
@@ -122446,12 +122472,12 @@
      13
     ]
    },
-   "clv_n": 243,
-   "n": 245,
-   "pnl": -66.06,
-   "roi": -0.123,
-   "staked": 537.06,
-   "win_rate": 0.51,
+   "clv_n": 244,
+   "n": 246,
+   "pnl": -71.19,
+   "roi": -0.131,
+   "staked": 542.19,
+   "win_rate": 0.508,
    "won": 125
   },
   "KXUCLGAME": {
@@ -122684,5 +122710,5 @@
    "won": 12
   }
  },
- "updated": "2026-12-19T06:38:17.842718+00:00"
+ "updated": "2026-12-19T07:05:37.211779+00:00"
 }
