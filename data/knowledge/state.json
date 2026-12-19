@@ -1,7 +1,14 @@
 {
  "inj_missing": {
   "NBA": {},
-  "NFL": {},
+  "NFL": {
+   "Philadelphia Eagles|Makai Lemon": [
+    "Active",
+    "WR",
+    "Lemon caught four of five targets for 47 yards in Sunday's 27-0 loss to the Colts.",
+    1
+   ]
+  },
   "NHL": {}
  },
  "injuries": {
@@ -249,7 +256,7 @@
    "Los Angeles Lakers|Adou Thiero": [
     "Day-To-Day",
     "F",
-    "Thiero finished Friday's 131-116 victory over the Timberwolves with 11 points (3-3 FG, 5-8 FT), one rebound, one assist, one block and one steal over 19 minutes."
+    "Thiero is questionable to play Saturday in Denver due to a left orbital contusion, Dave McMenamin of ESPN.com reports."
    ],
    "Los Angeles Lakers|Bronny James": [
     "Out",
@@ -2519,7 +2526,7 @@
     "Briningstool didn't garner a target during Sunday's 30-20 loss to Cincinnati."
    ],
    "Kansas City Chiefs|Jaydn Ott": [
-    "Questionable",
+    "Active",
     "RB",
     "Ott (illness) did not participate in Friday's practice, Matt Derrick of ChiefsDigest.com reports."
    ],
@@ -3274,14 +3281,14 @@
     ""
    ],
    "New England Patriots|Darius Muasau": [
-    "Questionable",
+    "Active",
     "LB",
-    "questionable"
+    ""
    ],
    "New England Patriots|DeMario Douglas": [
     "Questionable",
     "WR",
-    "Douglas (ankle) remained limited in Friday's practice."
+    "Douglas (ankle/hip) is listed as questionable for Monday's game against the Chiefs."
    ],
    "New England Patriots|Drake Maye": [
     "Out",
@@ -3319,19 +3326,19 @@
     "Jones (chest) was not listed on the Patriots' injury report Friday."
    ],
    "New England Patriots|Matt Pryor": [
-    "Questionable",
+    "Active",
     "OT",
-    "questionable"
+    ""
    ],
    "New England Patriots|Morgan Moses": [
-    "Questionable",
+    "Active",
     "OT",
-    "questionable"
+    ""
    ],
    "New England Patriots|Reggie Gilliam": [
-    "Questionable",
+    "Active",
     "FB",
-    "questionable"
+    ""
    ],
    "New England Patriots|Rhamondre Stevenson": [
     "Active",
@@ -3351,12 +3358,12 @@
    "New England Patriots|TreVeyon Henderson": [
     "Injured Reserve",
     "RB",
-    "Henderson (illness) was listed as a limited participant on Friday's injury report."
+    "Henderson (illness) is listed as questionable for Monday's game against the Chiefs, Matt McMullen of the Chiefs' official site reports."
    ],
    "New England Patriots|Will Campbell": [
-    "Questionable",
+    "Active",
     "OT",
-    "questionable"
+    ""
    ],
    "New Orleans Saints|Alvin Kamara": [
     "Active",
@@ -3739,24 +3746,29 @@
     "Epenesa was re-signed by the Eagles on Tuesday."
    ],
    "Philadelphia Eagles|Ajani Cornelius": [
-    "Active",
+    "Out",
     "OT",
-    ""
+    "inactive"
+   ],
+   "Philadelphia Eagles|Cole Payton": [
+    "Out",
+    "QB",
+    "Payton (coach's decision) is inactive but will operate as the Eagles' emergency third quarterback against the Seahawks on Saturday."
    ],
    "Philadelphia Eagles|Dallas Goedert": [
     "Out",
     "TE",
-    "Goedert (shoulder) has been ruled out for Saturday's game against the Seahawks, Dave Zangaro of NBC Sports Philadelphia reports."
+    "inactive"
    ],
    "Philadelphia Eagles|Darius Cooper": [
     "Out",
     "WR",
-    "Cooper (knee) has been ruled out for Saturday's game against the Seahawks."
+    "inactive"
    ],
    "Philadelphia Eagles|Drew Kendall": [
-    "Questionable",
+    "Active",
     "C",
-    "questionable"
+    ""
    ],
    "Philadelphia Eagles|Eli Stowers": [
     "Active",
@@ -3814,24 +3826,19 @@
     "Greenard (ankle) was placed on injured reserve by the Eagles on Tuesday."
    ],
    "Philadelphia Eagles|Jonathan Jones": [
-    "Questionable",
+    "Active",
     "CB",
-    "Jones (ankle) was estimated as a limited practice participant on Tuesday's injury report."
+    ""
    ],
    "Philadelphia Eagles|Kelee Ringo": [
     "Out",
     "CB",
-    "Ringo (hamstring) is officially listed as out for Saturday's game versus Seattle."
+    "inactive"
    ],
    "Philadelphia Eagles|Mac McWilliams": [
-    "Questionable",
-    "CB",
-    "questionable"
-   ],
-   "Philadelphia Eagles|Makai Lemon": [
     "Active",
-    "WR",
-    "Lemon caught four of five targets for 47 yards in Sunday's 27-0 loss to the Colts."
+    "CB",
+    ""
    ],
    "Philadelphia Eagles|Michael Carter II": [
     "Active",
@@ -3841,7 +3848,7 @@
    "Philadelphia Eagles|Riq Woolen": [
     "Out",
     "CB",
-    "Woolen (quadriceps) has been ruled out for Saturday's game against the Seahawks."
+    "inactive"
    ],
    "Philadelphia Eagles|Tank Bigsby": [
     "Active",
@@ -4229,9 +4236,9 @@
     "Okada (knee) is officially listed as out for Saturday's game at Philadelphia, John Boyle of the Seahawks' official site reports."
    ],
    "Seattle Seahawks|Zach Charbonnet": [
-    "Questionable",
+    "Active",
     "RB",
-    "Head coach Mike Macdonald said Thursday that Charbonnet officially is listed as questionable for Saturday's game at Philadelphia after the running back came out of Week 14 action with a \"not-major\" knee injury, but he's expected to play, Gregg Bell of The Tacoma News Tribune reports."
+    "Charbonnet (knee) is listed as active Saturday at Philadelphia."
    ],
    "Tampa Bay Buccaneers|Alex Anzalone": [
     "Questionable",
@@ -5073,7 +5080,7 @@
    "Utah Mammoth|Logan Cooley": [
     "Out",
     "C",
-    "out"
+    "Cooley (lower body) won't play against Edmonton on Saturday."
    ],
    "Utah Mammoth|Maveric Lamoureux": [
     "Injured Reserve",
@@ -5148,14 +5155,14 @@
   }
  },
  "last_counts": {
-  "big_trades": 49,
-  "injury_changes": 7,
-  "sports_news": 19,
-  "stock_news": 16,
-  "world_news": 15
+  "big_trades": 88,
+  "injury_changes": 12,
+  "sports_news": 8,
+  "stock_news": 12,
+  "world_news": 21
  },
- "last_run": "2026-12-19T20:21:46+00:00",
- "seconds": 6.3,
+ "last_run": "2026-12-19T20:49:09+00:00",
+ "seconds": 5.4,
  "seen_ids": [
   "095b2c90c7c3",
   "3a3dda5162b7",
@@ -7866,9 +7873,50 @@
   "0ae7ea0e6db0",
   "79876a9b0b2a",
   "24499f83d78f",
-  "33d597910e12"
+  "33d597910e12",
+  "226aedf45363",
+  "652fcfeb3f3a",
+  "b199cacec85b",
+  "6c240143fefe",
+  "70cab09bc2cc",
+  "514a4de37bfb",
+  "739473534e05",
+  "80d58f6b1865",
+  "84bb479a4d72",
+  "6686a9e5de94",
+  "8cc143f1e06b",
+  "098ff4ede462",
+  "a3223e6442cb",
+  "a2c8404367ff",
+  "32edacca3013",
+  "ce26abd70ebf",
+  "2631836ca256",
+  "710f91942601",
+  "6ccd6d53d5f9",
+  "f13d6707c730",
+  "ee94bf88c546",
+  "b245663c1d88",
+  "a752713c375f",
+  "51a6c42a4734",
+  "f00336b0716f",
+  "a98f96e14179",
+  "ea958a21b004",
+  "4507282d4031",
+  "97e810821882",
+  "13c79310df85",
+  "20540eac76a6",
+  "b4c2cd5aba72",
+  "4c6963d2c026",
+  "cc2c0da0e40b",
+  "63c8ab0de52d",
+  "e203fbd9f90e",
+  "fc0567735170",
+  "41e22e6f7f0d",
+  "7dbb219c019d",
+  "f7aa1d8912d8",
+  "804192ca8c25"
  ],
  "standings_at": "2026-12-19T17:10:10+00:00",
- "stock_cursor": 24,
- "trades_since": "2026-12-19T20:23:05.836369Z"
+ "stock_cursor": 36,
+ "trades_since": "2026-12-19T20:50:28.423285Z"
 }

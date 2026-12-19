@@ -17915,7 +17915,7 @@
    "ticker": "KXNCAAWBGAME-26DEC18MORGFIU-MORG"
   },
   {
-   "close": null,
+   "close": 0.875,
    "cost": 19.36,
    "event": "KXNCAAFGAME-26DEC19BSUTEX",
    "fair": 0.8932,
@@ -18299,7 +18299,7 @@
    "ticker": "KXNCAAMBGAME-26DEC18UNCOCOFC-COFC"
   },
   {
-   "close": null,
+   "close": 0.905,
    "cost": 39.13,
    "event": "KXNCAAMBGAME-26DEC19AAMUTNST",
    "fair": null,
@@ -18443,7 +18443,7 @@
    "ticker": "KXNCAAMBGAME-26DEC19KUOSU-KU"
   },
   {
-   "close": null,
+   "close": 0.725,
    "cost": 19.44,
    "event": "KXNCAAMBGAME-26DEC19WVUWAKE",
    "fair": 0.7277,
@@ -18976,7 +18976,7 @@
    "ticker": "KXNCAAMBGAME-26DEC18UNMUCI-UCI"
   },
   {
-   "close": null,
+   "close": 0.715,
    "cost": 4.38,
    "event": "KXNCAAMBGAME-26DEC19UNLVSMU",
    "fair": 0.7311,
@@ -19246,7 +19246,7 @@
    "fair": null,
    "fee": 0.07,
    "id": "202612191017-KXAHLGAME-26DEC201700GRAROC-ROC-no",
-   "last_seen": 0.69,
+   "last_seen": 0.695,
    "league": "",
    "limit": 0.91,
    "payout": null,
@@ -19342,7 +19342,7 @@
    "fair": null,
    "fee": 0.04,
    "id": "202612191234-KXNCAAMBGAME-26DEC20ILLMIZZ-MIZZ-no",
-   "last_seen": 0.945,
+   "last_seen": 0.955,
    "league": "NCAAMB",
    "limit": 0.95,
    "payout": null,
@@ -19702,7 +19702,7 @@
    "fair": null,
    "fee": 0.27,
    "id": "202612191954-KXNCAAWBGAME-26DEC19DUKETEX-TEX-no",
-   "last_seen": 0.24,
+   "last_seen": 0.235,
    "league": "",
    "limit": null,
    "payout": null,
@@ -19726,7 +19726,7 @@
    "fair": null,
    "fee": 0.26,
    "id": "202612192021-KXNCAAWBGAME-26DEC19MTSTORE-ORE-no",
-   "last_seen": 0.26,
+   "last_seen": 0.255,
    "league": "",
    "limit": null,
    "payout": null,
@@ -19742,21 +19742,58 @@
    "strategy": "wcbb-fade",
    "team": "Oregon",
    "ticker": "KXNCAAWBGAME-26DEC19MTSTORE-ORE"
+  },
+  {
+   "close": null,
+   "cost": 0.0,
+   "event": "KXNCAAMBGAME-26DEC19UNCGETSU",
+   "fair": 0.8106,
+   "fee": 0.0,
+   "id": "202612192049-KXNCAAMBGAME-26DEC19UNCGETSU-ETSU-yes",
+   "last_seen": 0.79,
+   "league": "NCAAMB",
+   "limit": 0.79,
+   "payout": null,
+   "placed": "2026-12-19T20:49:09.250452+00:00",
+   "pnl": null,
+   "price": null,
+   "qty": 25,
+   "reason": "Favorite, limit 0.79 (bid 0.79, ask 0.80), sportsbook 0.811",
+   "settled": null,
+   "side": "yes",
+   "start": "2026-12-19T21:00:00+00:00",
+   "status": "pending",
+   "strategy": "fav-maker",
+   "team": "East Tennessee St.",
+   "ticker": "KXNCAAMBGAME-26DEC19UNCGETSU-ETSU"
+  },
+  {
+   "close": null,
+   "cost": 4.84,
+   "event": "KXNCAAWBGAME-26DEC19NMSUCSN",
+   "fair": null,
+   "fee": 0.27,
+   "id": "202612192049-KXNCAAWBGAME-26DEC19NMSUCSN-NMSU-no",
+   "last_seen": 0.22,
+   "league": "",
+   "limit": null,
+   "payout": null,
+   "placed": "2026-12-19T20:49:09.250452+00:00",
+   "pnl": null,
+   "price": 0.22,
+   "qty": 22,
+   "reason": "Women's college favorite at 0.79 (60-80c): testing whether these are overpriced",
+   "settled": null,
+   "side": "no",
+   "start": "2026-12-19T21:00:00+00:00",
+   "status": "open",
+   "strategy": "wcbb-fade",
+   "team": "New Mexico St.",
+   "ticker": "KXNCAAWBGAME-26DEC19NMSUCSN-NMSU"
   }
  ],
- "cash": 4216.24,
+ "cash": 4211.13,
  "log": [
-  {
-   "cash": 811.99,
-   "equity": 895.16,
-   "events": [
-    "filled KXNBAGAME-26DEC03UTAPOR-POR yes at 0.78",
-    "filled KXNCAAMBGAME-26DEC03UCRVUCI-UCI yes at 0.84"
-   ],
-   "markets": 442,
-   "matched": 44,
-   "t": "2026-12-03T10:41:28.097151+00:00"
-  },
   {
    "cash": 792.04,
    "equity": 895.16,
@@ -25133,6 +25170,17 @@
    "markets": 813,
    "matched": 78,
    "t": "2026-12-19T20:21:46.226827+00:00"
+  },
+  {
+   "cash": 4211.13,
+   "equity": 4771.14,
+   "events": [
+    "new fav-maker KXNCAAMBGAME-26DEC19UNCGETSU-ETSU yes x25 @ 0.79",
+    "new wcbb-fade KXNCAAWBGAME-26DEC19NMSUCSN-NMSU no x22 @ 0.22"
+   ],
+   "markets": 805,
+   "matched": 73,
+   "t": "2026-12-19T20:49:09.250452+00:00"
   }
  ],
  "peak": 5145.18,
