@@ -18837,7 +18837,7 @@
    "fair": 0.886,
    "fee": 0.05,
    "id": "202612190258-KXNCAAMBGAME-26DEC19TNTCCIT-TNTC-yes",
-   "last_seen": 0.885,
+   "last_seen": 0.895,
    "league": "NCAAMB",
    "limit": 0.87,
    "payout": null,
@@ -19318,7 +19318,7 @@
    "fair": null,
    "fee": 0.21,
    "id": "202612191207-KXNCAAWBGAME-26DEC19WKUYALE-YALE-no",
-   "last_seen": 0.38,
+   "last_seen": 0.39,
    "league": "",
    "limit": null,
    "payout": null,
@@ -19390,7 +19390,7 @@
    "fair": null,
    "fee": 0.2,
    "id": "202612191302-KXNCAAWBGAME-26DEC19USMODU-USM-no",
-   "last_seen": 0.395,
+   "last_seen": 0.38,
    "league": "",
    "limit": null,
    "payout": null,
@@ -19414,7 +19414,7 @@
    "fair": null,
    "fee": 0.21,
    "id": "202612191302-KXNCAAWBGAME-26DEC19TROYGAST-TROY-no",
-   "last_seen": 0.4,
+   "last_seen": 0.39,
    "league": "",
    "limit": null,
    "payout": null,
@@ -19462,7 +19462,7 @@
    "fair": null,
    "fee": 0.27,
    "id": "202612191302-KXNCAAWBGAME-26DEC19KENNWCU-WCU-no",
-   "last_seen": 0.215,
+   "last_seen": 0.23,
    "league": "",
    "limit": null,
    "payout": null,
@@ -19482,19 +19482,6 @@
  ],
  "cash": 4272.54,
  "log": [
-  {
-   "cash": 766.7,
-   "equity": 884.63,
-   "events": [
-    "cancelled KXNCAAMBGAME-26DEC01CLMBSJU-CLMB no (not filled before start)",
-    "filled KXNCAAMBGAME-26DEC01JACUCF-JAC no at 0.96",
-    "new fav-maker KXNCAAMBGAME-26DEC01SCARNCST-NCST yes x5 @ 0.77",
-    "new fav-maker KXNCAAMBGAME-26DEC01RUTGIND-IND yes x18 @ 0.86"
-   ],
-   "markets": 651,
-   "matched": 96,
-   "t": "2026-12-01T23:40:32.408397+00:00"
-  },
   {
    "cash": 768.1,
    "equity": 888.76,
@@ -24934,6 +24921,14 @@
    "markets": 816,
    "matched": 106,
    "t": "2026-12-19T13:30:18.219905+00:00"
+  },
+  {
+   "cash": 4272.54,
+   "equity": 4790.04,
+   "events": [],
+   "markets": 816,
+   "matched": 107,
+   "t": "2026-12-19T13:57:49.191101+00:00"
   }
  ],
  "peak": 5145.18,
