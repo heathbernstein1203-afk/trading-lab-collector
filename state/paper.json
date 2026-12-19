@@ -18473,7 +18473,7 @@
    "fair": 0.8025,
    "fee": 0.08,
    "id": "202612182224-KXNCAAMBGAME-26DEC19GTBUT-BUT-yes",
-   "last_seen": 0.77,
+   "last_seen": 0.755,
    "league": "NCAAMB",
    "limit": 0.78,
    "payout": null,
@@ -19390,7 +19390,7 @@
    "fair": null,
    "fee": 0.2,
    "id": "202612191302-KXNCAAWBGAME-26DEC19USMODU-USM-no",
-   "last_seen": 0.36,
+   "last_seen": 0.355,
    "league": "",
    "limit": null,
    "payout": null,
@@ -19414,7 +19414,7 @@
    "fair": null,
    "fee": 0.21,
    "id": "202612191302-KXNCAAWBGAME-26DEC19TROYGAST-TROY-no",
-   "last_seen": 0.39,
+   "last_seen": 0.42,
    "league": "",
    "limit": null,
    "payout": null,
@@ -19438,7 +19438,7 @@
    "fair": null,
    "fee": 0.2,
    "id": "202612191302-KXNCAAWBGAME-26DEC19UNFFAU-FAU-no",
-   "last_seen": 0.39,
+   "last_seen": 0.36,
    "league": "",
    "limit": null,
    "payout": null,
@@ -19558,7 +19558,7 @@
    "fair": null,
    "fee": 0.07,
    "id": "202612191452-KXNCAAWBGAME-26DEC19GONZMSU-GONZ-no",
-   "last_seen": 0.895,
+   "last_seen": 0.92,
    "league": "",
    "limit": 0.9,
    "payout": null,
@@ -19582,7 +19582,7 @@
    "fair": null,
    "fee": 0.22,
    "id": "202612191452-KXNCAAWBGAME-26DEC19IONAQUIN-IONA-no",
-   "last_seen": 0.365,
+   "last_seen": 0.405,
    "league": "",
    "limit": null,
    "payout": null,
@@ -19698,23 +19698,6 @@
  ],
  "cash": 4139.71,
  "log": [
-  {
-   "cash": 787.16,
-   "equity": 912.1,
-   "events": [
-    "cancelled KXNCAAMBGAME-26DEC02CMUMOH-MOH yes (not filled before start)",
-    "cancelled KXNBAGAME-26DEC02DENPHI-DEN yes (not filled before start)",
-    "new fav-maker KXNHLGAME-26DEC03CBJCAR-CAR yes x11 @ 0.73",
-    "new fav-maker KXNCAAMBGAME-26DEC02UNCALIP-LIP yes x8 @ 0.77",
-    "new no-longshot KXNCAAMBGAME-26DEC02ILSTEIU-EIU no x21 @ 0.94",
-    "demo placed KXNHLGAME-26DEC03CBJCAR-CAR yes x11 @ 73c",
-    "demo placed KXNCAAMBGAME-26DEC02UNCALIP-LIP yes x8 @ 77c",
-    "demo placed KXNCAAMBGAME-26DEC02ILSTEIU-EIU no x21 @ 94c"
-   ],
-   "markets": 675,
-   "matched": 50,
-   "t": "2026-12-03T00:28:45.178400+00:00"
-  },
   {
    "cash": 870.16,
    "equity": 904.1,
@@ -25116,6 +25099,14 @@
    "markets": 823,
    "matched": 103,
    "t": "2026-12-19T18:32:22.002376+00:00"
+  },
+  {
+   "cash": 4139.71,
+   "equity": 4797.96,
+   "events": [],
+   "markets": 812,
+   "matched": 102,
+   "t": "2026-12-19T18:59:59.705618+00:00"
   }
  ],
  "peak": 5145.18,
