@@ -1,4 +1,22 @@
 {
+ "inj_missing": {
+  "NBA": {},
+  "NFL": {},
+  "NHL": {
+   "Florida Panthers|Matthew Tkachuk": [
+    "Day-To-Day",
+    "LW",
+    "day-to-day",
+    1
+   ],
+   "Minnesota Wild|Kirill Kaprizov": [
+    "Injured Reserve",
+    "LW",
+    "Kaprizov (lower body) will skate Saturday morning, and a determination on his status for that night's game versus the Canadiens will be made afterward, Dylan Loucks of The Hockey News reports.",
+    1
+   ]
+  }
+ },
  "injuries": {
   "NBA": {
    "Atlanta Hawks|Aaron Wiggins": [
@@ -4720,6 +4738,11 @@
     "D",
     "day-to-day"
    ],
+   "Dallas Stars|Tyler Seguin": [
+    "Out",
+    "C",
+    "out"
+   ],
    "Detroit Red Wings|Mason Appleton": [
     "Injured Reserve",
     "C",
@@ -4770,20 +4793,10 @@
     "LW",
     "Gadjovich (neck) took the ice Thursday in a non-contact sweater, George Richards of Florida Hockey Now reports."
    ],
-   "Florida Panthers|Matthew Tkachuk": [
-    "Day-To-Day",
-    "LW",
-    "day-to-day"
-   ],
    "Los Angeles Kings|Darcy Kuemper": [
     "Injured Reserve",
     "G",
     "Kuemper (undisclosed) was placed on injured reserve Friday."
-   ],
-   "Minnesota Wild|Kirill Kaprizov": [
-    "Injured Reserve",
-    "LW",
-    "Kaprizov (lower body) will skate Saturday morning, and a determination on his status for that night's game versus the Canadiens will be made afterward, Dylan Loucks of The Hockey News reports."
    ],
    "Minnesota Wild|Yakov Trenin": [
     "Injured Reserve",
@@ -5128,14 +5141,14 @@
   }
  },
  "last_counts": {
-  "big_trades": 77,
-  "injury_changes": 16,
-  "sports_news": 2,
-  "stock_news": 18,
-  "world_news": 20
+  "big_trades": 115,
+  "injury_changes": 1,
+  "sports_news": 1,
+  "stock_news": 21,
+  "world_news": 16
  },
- "last_run": "2026-12-19T17:37:33+00:00",
- "seconds": 11.7,
+ "last_run": "2026-12-19T18:04:59+00:00",
+ "seconds": 6.9,
  "seen_ids": [
   "095b2c90c7c3",
   "3a3dda5162b7",
@@ -7479,9 +7492,47 @@
   "8f0c6bcec963",
   "7f02814d14f9",
   "0b18b3f26f70",
-  "87efc3712d97"
+  "87efc3712d97",
+  "bdba3519fba5",
+  "e94392fe344c",
+  "2e263f84f20c",
+  "2cb56f157e34",
+  "c9f3e04bec19",
+  "79f6f0a69822",
+  "6dc2399ccd40",
+  "1d660fe6fbaa",
+  "d5ab9858986f",
+  "bfcce6ff470c",
+  "4d95e90e6d1f",
+  "d08029533102",
+  "f6e5ef3f6b5d",
+  "aa6bed0eeff7",
+  "3d599846b7a4",
+  "983dbd31efd5",
+  "4d8bced2430c",
+  "31caf97dc9bb",
+  "33a0f10a4d85",
+  "3986ff49b510",
+  "9093d660d546",
+  "d91879dbe4fb",
+  "ac493c11e41f",
+  "0da083b5b4da",
+  "28b4113975f1",
+  "cb659908c9c7",
+  "a0c02bfaf18f",
+  "df649279cd47",
+  "62f33f77ee21",
+  "f0c0dd71ece1",
+  "7725350b633c",
+  "afae9d19d5c5",
+  "d15bf976130b",
+  "f39b9883c109",
+  "0b692abfc03e",
+  "b92ea025450a",
+  "8a8dedcb6de4",
+  "b11bc09973cc"
  ],
  "standings_at": "2026-12-19T17:10:10+00:00",
- "stock_cursor": 0,
- "trades_since": "2026-12-19T17:39:01.744387Z"
+ "stock_cursor": 12,
+ "trades_since": "2026-12-19T18:06:23.216491Z"
 }
