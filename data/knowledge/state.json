@@ -1,22 +1,34 @@
 {
  "inj_missing": {
-  "NBA": {},
-  "NFL": {
-   "Atlanta Falcons|Samson Ebukam": [
-    "Active",
-    "DE",
-    "Ebukam (hamstring) is active for Sunday's game against the Browns, Will McFadden of the Falcons' official site reports.",
+  "NBA": {
+   "Milwaukee Bucks|Tyler Herro": [
+    "Day-To-Day",
+    "G",
+    "Herro (foot) has been ruled out for Friday's game against the Suns.",
+    1
+   ],
+   "Orlando Magic|Wendell Carter Jr.": [
+    "Day-To-Day",
+    "C",
+    "Carter (ankle) is listed as questionable for Saturday's game in Atlanta.",
     1
    ]
   },
-  "NHL": {
-   "New York Rangers|Pavel Dorofeyev": [
-    "Injured Reserve",
-    "RW",
-    "Dorofeyev (lower body) is expected to be a game-time decision against the Islanders on Sunday, Vince Z. Mercogliano of The Athletic reports.",
+  "NFL": {
+   "Indianapolis Colts|Jalen Travis": [
+    "Active",
+    "OT",
+    "Travis (knee) was a full participant in Wednesday's practice.",
+    1
+   ],
+   "Philadelphia Eagles|Tank Bigsby": [
+    "Active",
+    "RB",
+    "Bigsby rushed twice for five yards during Sunday's 27-0 loss to the Colts.",
     1
    ]
-  }
+  },
+  "NHL": {}
  },
  "injuries": {
   "NBA": {
@@ -153,12 +165,12 @@
    "Detroit Pistons|Javonte Green": [
     "Out",
     "G",
-    "Green (adductor) has been ruled out for Friday's game against the Cavaliers."
+    "Green (adductor) is questionable for Sunday's game against the Celtics."
    ],
    "Detroit Pistons|Paul Reed": [
     "Out",
     "F",
-    "Reed (ankle) has been ruled out for Friday's game against the Cavaliers."
+    "Reed (ankle) is questionable to face the Celtics on Sunday."
    ],
    "Detroit Pistons|Taurean Prince": [
     "Out",
@@ -313,12 +325,12 @@
    "Milwaukee Bucks|Caris LeVert": [
     "Day-To-Day",
     "G",
-    "LeVert (knee) won't play Friday against the Suns."
+    "LeVert (knee) is questionable for Sunday's game versus the Warriors."
    ],
    "Milwaukee Bucks|Jaime Jaquez Jr.": [
     "Out",
     "F",
-    "Jaquez (ankle) is listed as out for Friday's game versus Phoenix."
+    "Jaquez (ankle) won't play Sunday against the Warriors."
    ],
    "Milwaukee Bucks|Myles Turner": [
     "Out",
@@ -328,12 +340,7 @@
    "Milwaukee Bucks|Nate Ament": [
     "Day-To-Day",
     "F",
-    "Ament (back) is listed as out for Friday's game against the Suns."
-   ],
-   "Milwaukee Bucks|Tyler Herro": [
-    "Day-To-Day",
-    "G",
-    "Herro (foot) has been ruled out for Friday's game against the Suns."
+    "Ament (back) is questionable for Sunday's game against Golden State."
    ],
    "Minnesota Timberwolves|Anthony Edwards": [
     "Out",
@@ -363,7 +370,7 @@
    "New Orleans Pelicans|Bennedict Mathurin": [
     "Out",
     "G",
-    "Mathurin (foot) has been ruled out for Friday's game against the Kings."
+    "Mathurin (foot) won't play in Sunday's game versus San Antonio."
    ],
    "New Orleans Pelicans|Bryce McGowens": [
     "Day-To-Day",
@@ -406,9 +413,9 @@
     "The Thunder announced that Mitchell suffered a torn ACL and MCL in his left knee and will miss the remainder of the season, Shams Charania of ESPN reports."
    ],
    "Oklahoma City Thunder|Alex Caruso": [
-    "Day-To-Day",
+    "Out",
     "G",
-    "Caruso (ankle) won't play in Friday's game against the Hornets."
+    "Caruso (ankle) is out for Sunday's game in Atlanta."
    ],
    "Oklahoma City Thunder|Cason Wallace": [
     "Out",
@@ -428,7 +435,7 @@
    "Oklahoma City Thunder|Jaylin Williams": [
     "Day-To-Day",
     "F",
-    "Williams exited Friday's 121-109 loss to the Hornets in the third quarter due to an apparent back injury and didn't return, finishing with three points (1-5 FG, 1-4 3Pt), five rebounds and an assist across 16 minutes."
+    "Williams (back) is listed as questionable for Sunday's game against the Hawks."
    ],
    "Oklahoma City Thunder|Thomas Sorber": [
     "Out",
@@ -459,11 +466,6 @@
     "Out",
     "F",
     "Banchero (right high ankle sprain) is out for Wednesday's game against the Cavaliers."
-   ],
-   "Orlando Magic|Wendell Carter Jr.": [
-    "Day-To-Day",
-    "C",
-    "Carter (ankle) is listed as questionable for Saturday's game in Atlanta."
    ],
    "Philadelphia 76ers|Ariel Hukporti": [
     "Out",
@@ -2287,11 +2289,6 @@
     "TE",
     "Indianapolis signed Bryant to its 53-man roster Wednesday."
    ],
-   "Indianapolis Colts|Jalen Travis": [
-    "Active",
-    "OT",
-    "Travis (knee) was a full participant in Wednesday's practice."
-   ],
    "Indianapolis Colts|Johnathan Edwards": [
     "Questionable",
     "CB",
@@ -2305,7 +2302,7 @@
    "Indianapolis Colts|Justin Walley": [
     "Active",
     "CB",
-    "Walley (hip) is listed as questionable for Sunday's game against Tennessee."
+    "Walley (hip) is no longer questionable to suit up Sunday versus Tennessee."
    ],
    "Indianapolis Colts|Kapena Gushiken": [
     "Active",
@@ -2331,6 +2328,11 @@
     "Injured Reserve",
     "CB",
     "The Colts placed Gardner (neck) on injured reserve Wednesday, Mike Chappell of Fox 59 News Indianapolis reports."
+   ],
+   "Indianapolis Colts|Sean McKeon": [
+    "Active",
+    "TE",
+    "The Colts elevated McKeon from their practice squad to their active roster Saturday."
    ],
    "Indianapolis Colts|Seth McGowan": [
     "Active",
@@ -2360,7 +2362,7 @@
    "Indianapolis Colts|Will Mallory": [
     "Injured Reserve",
     "TE",
-    "Mallory (hamstring) has been ruled out for Sunday's game against the Titans."
+    "Mallory (hamstring) was placed on IR on Saturday."
    ],
    "Jacksonville Jaguars|Albert Regis": [
     "Active",
@@ -3842,15 +3844,15 @@
     "CB",
     "Carter (ribs) was a full participant at the Eagles' practice Wednesday."
    ],
+   "Philadelphia Eagles|Nolan Smith Jr.": [
+    "Questionable",
+    "LB",
+    "Smith (elbow) is questionable to return to Saturday's matchup against Seattle."
+   ],
    "Philadelphia Eagles|Riq Woolen": [
     "Out",
     "CB",
     "inactive"
-   ],
-   "Philadelphia Eagles|Tank Bigsby": [
-    "Active",
-    "RB",
-    "Bigsby rushed twice for five yards during Sunday's 27-0 loss to the Colts."
    ],
    "Philadelphia Eagles|Will Shipley": [
     "Active",
@@ -4270,7 +4272,7 @@
    "Tampa Bay Buccaneers|Bucky Irving": [
     "Out",
     "RB",
-    "Irving (ankle/personal) has been ruled out for Sunday's game against the Saints."
+    "Irving (ankle/personal) has returned to the Buccaneers' facility, Jay Glazer of Fox Sports reports."
    ],
    "Tampa Bay Buccaneers|Cade Otton": [
     "Active",
@@ -4990,9 +4992,9 @@
     "General manager Alex Steen said Monday that Dube (neck) will likely be unavailable until at least early January, Lou Korac of NHL.com reports."
    ],
    "St. Louis Blues|Pavel Buchnevich": [
-    "Day-To-Day",
+    "Out",
     "LW",
-    "day-to-day"
+    "out"
    ],
    "St. Louis Blues|Torey Krug": [
     "Injured Reserve",
@@ -5147,14 +5149,14 @@
   }
  },
  "last_counts": {
-  "big_trades": 64,
-  "injury_changes": 9,
-  "sports_news": 10,
-  "stock_news": 14,
-  "world_news": 16
+  "big_trades": 50,
+  "injury_changes": 6,
+  "sports_news": 14,
+  "stock_news": 19,
+  "world_news": 20
  },
- "last_run": "2026-12-19T22:38:12+00:00",
- "seconds": 5.4,
+ "last_run": "2026-12-19T23:05:33+00:00",
+ "seconds": 6.1,
  "seen_ids": [
   "095b2c90c7c3",
   "3a3dda5162b7",
@@ -8136,9 +8138,62 @@
   "21e5141994f5",
   "a88c518b572d",
   "3b49ac639d5d",
-  "338ff37ec6c8"
+  "338ff37ec6c8",
+  "9e06cb448c3a",
+  "f1b90f3a0840",
+  "5996b60190c7",
+  "a6541b67034c",
+  "be01ab364b9a",
+  "c4cf9940257d",
+  "bcfe5f6e9c3e",
+  "81ce76629832",
+  "bac14150c233",
+  "3fe32552f39d",
+  "158be47af0b3",
+  "6fc7e99f3124",
+  "82866267bc4b",
+  "f21f88a5db3b",
+  "97e372e3088d",
+  "5cb536f93e49",
+  "ae7a354703ae",
+  "aa85754eae68",
+  "59f158920257",
+  "903e648a24d0",
+  "1f228a26e5be",
+  "6a10017b3baf",
+  "bbec13abc2cf",
+  "f0c42fc4c259",
+  "b448272c6b51",
+  "5f6cab19b147",
+  "d0398897f712",
+  "d0a4826c69ee",
+  "9ed3aae7dc56",
+  "5cd36a6bf372",
+  "dff453894747",
+  "08d9162e2fd8",
+  "ed10f32337cd",
+  "2d537eaa76f6",
+  "ef5ac9665679",
+  "9f868683823b",
+  "b493b3d5cc0d",
+  "eceec54c912a",
+  "be3af36244f4",
+  "879408fbf324",
+  "1f856a864a64",
+  "ce7bf0eeacf8",
+  "970c76661044",
+  "9062ef2b00af",
+  "be5024d8ed70",
+  "f4ee5c0fa4c1",
+  "e084c03ca95d",
+  "c23d113938e4",
+  "e5b267eb01df",
+  "74db599ec3ad",
+  "69e977c60d16",
+  "2411e3ee3096",
+  "4bd18aadd24f"
  ],
  "standings_at": "2026-12-19T17:10:10+00:00",
- "stock_cursor": 36,
- "trades_since": "2026-12-19T22:39:32.121944Z"
+ "stock_cursor": 0,
+ "trades_since": "2026-12-19T23:06:53.870407Z"
 }

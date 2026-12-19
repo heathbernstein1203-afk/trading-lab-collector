@@ -18209,7 +18209,7 @@
    "fair": 0.7889,
    "fee": 0.1,
    "id": "202612181532-KXNCAAMBGAME-26DEC19ARKARIZ-ARIZ-yes",
-   "last_seen": 0.725,
+   "last_seen": 0.705,
    "league": "NCAAMB",
    "limit": 0.74,
    "payout": null,
@@ -18452,16 +18452,16 @@
    "last_seen": 0.725,
    "league": "NCAAMB",
    "limit": 0.72,
-   "payout": null,
+   "payout": 27.0,
    "placed": "2026-12-18T22:24:31.700894+00:00",
-   "pnl": null,
+   "pnl": 7.46,
    "price": 0.72,
    "qty": 27,
    "reason": "Favorite, limit 0.72 (bid 0.71, ask 0.73), sportsbook 0.728",
-   "settled": null,
+   "settled": "2026-12-19T23:05:33.513923+00:00",
    "side": "yes",
    "start": "2026-12-19T20:30:00+00:00",
-   "status": "open",
+   "status": "won",
    "strategy": "fav-maker",
    "team": "West Virginia",
    "ticker": "KXNCAAMBGAME-26DEC19WVUWAKE-WVU"
@@ -18985,16 +18985,16 @@
    "last_seen": 0.715,
    "league": "NCAAMB",
    "limit": 0.73,
-   "payout": null,
+   "payout": 6.0,
    "placed": "2026-12-19T03:53:38.422170+00:00",
-   "pnl": null,
+   "pnl": 1.59,
    "price": 0.73,
    "qty": 6,
    "reason": "Favorite, limit 0.73 (bid 0.72, ask 0.74), sportsbook 0.731",
-   "settled": null,
+   "settled": "2026-12-19T23:05:33.513923+00:00",
    "side": "yes",
    "start": "2026-12-19T20:30:00+00:00",
-   "status": "open",
+   "status": "won",
    "strategy": "fav-maker",
    "team": "SMU",
    "ticker": "KXNCAAMBGAME-26DEC19UNLVSMU-SMU"
@@ -19366,7 +19366,7 @@
    "fair": null,
    "fee": 0.02,
    "id": "202612191302-KXNCAAMBGAME-26DEC20NHCBC-NHC-no",
-   "last_seen": 0.975,
+   "last_seen": 0.985,
    "league": "NCAAMB",
    "limit": 0.98,
    "payout": null,
@@ -19696,7 +19696,7 @@
    "ticker": "KXNCAAWBGAME-26DEC19MRSHUSA-USA"
   },
   {
-   "close": null,
+   "close": 0.215,
    "cost": 5.0,
    "event": "KXNCAAWBGAME-26DEC19DUKETEX",
    "fair": null,
@@ -19777,16 +19777,16 @@
    "last_seen": 0.22,
    "league": "",
    "limit": null,
-   "payout": null,
+   "payout": 0.0,
    "placed": "2026-12-19T20:49:09.250452+00:00",
-   "pnl": null,
+   "pnl": -5.11,
    "price": 0.22,
    "qty": 22,
    "reason": "Women's college favorite at 0.79 (60-80c): testing whether these are overpriced",
-   "settled": null,
+   "settled": "2026-12-19T23:05:33.513923+00:00",
    "side": "no",
    "start": "2026-12-19T21:00:00+00:00",
-   "status": "open",
+   "status": "lost",
    "strategy": "wcbb-fade",
    "team": "New Mexico St.",
    "ticker": "KXNCAAWBGAME-26DEC19NMSUCSN-NMSU"
@@ -19840,18 +19840,8 @@
    "ticker": "KXNCAAMBGAME-26DEC19WYOPORT-WYO"
   }
  ],
- "cash": 4354.5,
+ "cash": 4387.5,
  "log": [
-  {
-   "cash": 753.45,
-   "equity": 895.16,
-   "events": [
-    "filled KXNCAAMBGAME-26DEC03GRAMHOW-HOW yes at 0.8"
-   ],
-   "markets": 788,
-   "matched": 58,
-   "t": "2026-12-03T21:51:41.271603+00:00"
-  },
   {
    "cash": 753.45,
    "equity": 895.16,
@@ -25241,6 +25231,18 @@
    "markets": 713,
    "matched": 55,
    "t": "2026-12-19T22:38:12.031567+00:00"
+  },
+  {
+   "cash": 4387.5,
+   "equity": 4774.37,
+   "events": [
+    "won KXNCAAMBGAME-26DEC19WVUWAKE-WVU yes pnl 7.46",
+    "won KXNCAAMBGAME-26DEC19UNLVSMU-SMU yes pnl 1.59",
+    "lost KXNCAAWBGAME-26DEC19NMSUCSN-NMSU no pnl -5.11"
+   ],
+   "markets": 703,
+   "matched": 51,
+   "t": "2026-12-19T23:05:33.513923+00:00"
   }
  ],
  "peak": 5145.18,
