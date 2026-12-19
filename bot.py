@@ -29,6 +29,7 @@ import extras
 import live
 import backtest
 import refill
+import knowledge
 
 CONFIG = os.environ.get("BOT_CONFIG", "config.json")
 STATE = os.environ.get("BOT_STATE", "state/paper.json")
@@ -607,6 +608,10 @@ def run(now, kalshi_rows, espn_rows):
         events += extras.run(now, cfg, set(col.KALSHI_SERIES) | set(other.SERIES))
     except Exception as e:
         print("extras error:", type(e).__name__, e)
+    try:  # news, injuries, standings, company headlines, world news, big Kalshi trades (read-only)
+        events += knowledge.run(now, cfg)
+    except Exception as e:
+        print("knowledge error:", type(e).__name__, e)
     try:  # stock backtests, once a week
         if cfg.get("backtest", {}).get("on", True):
             events += backtest.maybe_run(now)

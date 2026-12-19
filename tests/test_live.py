@@ -12,6 +12,7 @@ import live
 
 NOW = dt.datetime(2026, 12, 16, 2, 0, tzinfo=dt.timezone.utc)  # 9 PM ET on Dec 15
 CFG = json.load(open("config.json"))
+CFG["strategies"]["live-ingame"]["on"] = True  # test the rule even while it is paused in config.json
 
 
 def event(prob, sa=50, sh=52, period=3, clock="6:00", state="in"):

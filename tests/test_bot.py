@@ -4,7 +4,8 @@ d = tempfile.mkdtemp()
 os.environ.update(BOT_STATE=d + "/paper.json", BOT_DEMO_STATE=d + "/demo.json", DATA_DIR=d + "/data",
                   BOT_DATA_STATE=d + "/data.json", BOT_OTHER_STATE=d + "/other.json", BOT_WILD_STATE=d + "/wild.json",
                   BOT_PARLAY_STATE=d + "/parlay.json", BOT_CATS_STATE=d + "/cats.json")
-import collector as col, bot
+import collector as col, bot, knowledge
+knowledge._get_text = lambda url, timeout=20: None  # no real news sites in tests
 
 now = dt.datetime(2026, 11, 15, 12, 0, tzinfo=dt.timezone.utc)
 start = "2026-11-15T18:00Z"

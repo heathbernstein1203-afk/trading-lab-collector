@@ -35,14 +35,15 @@
       "min_volume": 1000
     },
     "live-ingame": {
-      "on": true,
+      "on": false,
       "stake": 60,
       "min_edge": 0.08,
       "lo": 0.15,
       "hi": 0.85,
       "min_volume_24h": 10000,
       "max_per_run": 5,
-      "max_per_day": 10
+      "max_per_day": 10,
+      "note": "Paused Dec 18 (Heath agreed): auto-bot run 4-7, -$317 on $677; bought on average ~12c above Kalshi's next price. Review before turning back on."
     },
     "wcbb-fade": {
       "on": true,
@@ -119,5 +120,13 @@
     "note": "Separate fake $500 parlay pot (state/parlay.json): keeps running totals for every traded+settled Kalshi combo (what buyers at the last trade price got back, by legs, same-game vs mixed, and topic; a 10% sample of rows goes to data/parlays/), and places ~$1 paper bets on combos real buyers just bought (public trade feed) at the price they paid, balanced across 2-3 / 4-6 / 7+ legs and same-game / mixed. Never copied to the demo.",
     "trade_pages": 2,
     "csv_sample_pct": 10
+  },
+  "knowledge": {
+    "on": true,
+    "budget_seconds": 150,
+    "standings_every_hours": 12,
+    "trade_pages": 5,
+    "big_trade_dollars": 500,
+    "note": "Dec 18 (Heath): learn the teams, players, stocks, companies and the world 24/7, not just the odds. Read-only: ESPN news, injuries and standings, Yahoo Finance company headlines, Google News world/business/tech/sports headlines, and Kalshi trades of $500+, saved to data/knowledge/."
   }
 }
