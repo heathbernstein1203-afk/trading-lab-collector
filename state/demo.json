@@ -38,8 +38,8 @@
   "2026-12-18": 299.6,
   "2026-12-19": 238.58
  },
- "last_balance": 2210.36,
- "last_check": "2026-12-19T01:09:19.200448+00:00",
+ "last_balance": 2309.55,
+ "last_check": "2026-12-19T01:36:44.730451+00:00",
  "orders": [
   {
    "bet": "202611131951-KXNCAAFGAME-26NOV14STANVT-VT-yes",
@@ -3131,7 +3131,44 @@
    "resp": "01a28bd9-9c00-77f2-b025-0d3de8f96cda",
    "retry": 0,
    "t": "2026-12-19T01:09:19.200448+00:00"
+  },
+  {
+   "bet": "202612190136-KXNBAGAME-26DEC18LALMIN-MIN-yes",
+   "ok": false,
+   "price": 0.66,
+   "qty": 90,
+   "resp": "{\"error\":{\"code\":\"Trading_is_not_currently_allowed_in_Washington_on_markets_in_Sports,_Elections,_Politics,_Culture,_Tech_and_Science,_and_Mentions.\",\"message\":\"Trading is not currently allowed in Washington on markets in Sports, Elections, Politics, Culture, Tech and Science, and Mentions.\"}}",
+   "retry": 0,
+   "t": "2026-12-19T01:36:44.730451+00:00"
   }
  ],
- "retry": []
+ "retry": [
+  {
+   "bet": {
+    "close": null,
+    "cost": 59.4,
+    "event": "KXNBAGAME-26DEC18LALMIN",
+    "fair": 0.813,
+    "fee": 1.42,
+    "id": "202612190136-KXNBAGAME-26DEC18LALMIN-MIN-yes",
+    "last_seen": 0.66,
+    "league": "NBA",
+    "limit": null,
+    "payout": null,
+    "placed": "2026-12-19T01:36:44.730451+00:00",
+    "pnl": null,
+    "price": 0.66,
+    "qty": 90,
+    "reason": "Live LAL @ MIN 24-31 (1:22 - 1st): ESPN 0.813 vs ask 0.66, edge 13.7c after fees",
+    "settled": null,
+    "side": "yes",
+    "start": "2026-12-19T01:00:00+00:00",
+    "status": "open",
+    "strategy": "live-ingame",
+    "team": "Minnesota",
+    "ticker": "KXNBAGAME-26DEC18LALMIN-MIN"
+   },
+   "tries": 0
+  }
+ ]
 }
