@@ -17753,7 +17753,7 @@
    "fair": null,
    "fee": 0.07,
    "id": "202612180414-KXT20MATCH-26DEC190130PSHPNTBULLS-BULLS-no",
-   "last_seen": 0.805,
+   "last_seen": 0.74,
    "league": "",
    "limit": 0.91,
    "payout": null,
@@ -18837,7 +18837,7 @@
    "fair": 0.886,
    "fee": 0.05,
    "id": "202612190258-KXNCAAMBGAME-26DEC19TNTCCIT-TNTC-yes",
-   "last_seen": 0.88,
+   "last_seen": 0.875,
    "league": "NCAAMB",
    "limit": 0.87,
    "payout": null,
@@ -19170,17 +19170,6 @@
  ],
  "cash": 4440.37,
  "log": [
-  {
-   "cash": 836.74,
-   "equity": 901.27,
-   "events": [
-    "new fav-maker KXNHLGAME-26DEC01SJNJ-NJ yes x9 @ 0.7",
-    "demo placed KXNHLGAME-26DEC01SJNJ-NJ yes x1 @ 70c"
-   ],
-   "markets": 379,
-   "matched": 31,
-   "t": "2026-11-30T19:02:12.449148+00:00"
-  },
   {
    "cash": 836.74,
    "equity": 901.27,
@@ -24647,6 +24636,14 @@
    "markets": 832,
    "matched": 105,
    "t": "2026-12-19T06:10:49.527548+00:00"
+  },
+  {
+   "cash": 4440.37,
+   "equity": 4779.37,
+   "events": [],
+   "markets": 832,
+   "matched": 105,
+   "t": "2026-12-19T06:38:17.842718+00:00"
   }
  ],
  "peak": 5145.18,
