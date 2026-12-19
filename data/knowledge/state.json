@@ -2,14 +2,7 @@
  "inj_missing": {
   "NBA": {},
   "NFL": {},
-  "NHL": {
-   "Vancouver Canucks|Tom Willander": [
-    "Day-To-Day",
-    "D",
-    "day-to-day",
-    1
-   ]
-  }
+  "NHL": {}
  },
  "injuries": {
   "NBA": {
@@ -96,7 +89,7 @@
    "Chicago Bulls|Norman Powell": [
     "Day-To-Day",
     "G",
-    "Powell ended Friday's 111-107 win over the Spurs with 24 points (6-16 FG, 4-8 3Pt, 8-10 FT), one rebound, one assist and one steal across 31 minutes."
+    "Powell (illness) is listed as questionable ahead of Saturday's game against the Mavericks."
    ],
    "Chicago Bulls|Patrick Williams": [
     "Day-To-Day",
@@ -253,15 +246,25 @@
     "F",
     "Nnaji is out for Friday's game against the Heat, per Tomer Azarly of ClutchPoints.com."
    ],
+   "Los Angeles Lakers|Adou Thiero": [
+    "Day-To-Day",
+    "F",
+    "Thiero finished Friday's 131-116 victory over the Timberwolves with 11 points (3-3 FG, 5-8 FT), one rebound, one assist, one block and one steal over 19 minutes."
+   ],
    "Los Angeles Lakers|Bronny James": [
     "Out",
     "G",
-    "James (illness) is listed as out for Friday's game in Minnesota."
+    "James (illness) is out for Saturday's game in Denver, Dave McMenamin of ESPN.com reports."
+   ],
+   "Los Angeles Lakers|Luka Doncic": [
+    "Out",
+    "G",
+    "Doncic has been ruled out for Saturday's game against the Nuggets due to a right calf contusion, Dave McMenamin of ESPN.com reports."
    ],
    "Los Angeles Lakers|Matisse Thybulle": [
     "Day-To-Day",
     "G",
-    "Thybulle (knee) will not return to Friday's game at Minnesota, Thuc Nhi Nguyen of the Los Angeles Times reports. He'll finish with two steals in six minutes."
+    "Thybulle (knee) is questionable for Saturday's game against Denver, Dave McMenamin of ESPN.com reports."
    ],
    "Memphis Grizzlies|Cameron Boozer": [
     "Out",
@@ -1876,7 +1879,7 @@
     "The NFL upheld Clark's one-game suspension Wednesday, Dave Birkett of the Detroit Free Press reports."
    ],
    "Detroit Lions|DeAndre Carter": [
-    "Questionable",
+    "Out",
     "WR",
     "Carter (abdomen) is listed as questionable for Sunday's game against the Vikings, Eric Woodyard of ESPN.com reports."
    ],
@@ -3331,9 +3334,9 @@
     "questionable"
    ],
    "New England Patriots|Rhamondre Stevenson": [
-    "Questionable",
+    "Active",
     "RB",
-    "Stevenson (knee) remained a limited participant on Friday's injury report, according to Matt McMullen of the Chiefs' official site."
+    "Stevenson (knee) was a full participant in Saturday's practice and does not have an injury designation for Monday's game against Kansas City, Matt McMullen of the Chiefs&#39; official site reports."
    ],
    "New England Patriots|Robert Spillane": [
     "Active",
@@ -4778,9 +4781,9 @@
     "Janmark (undisclosed) was recalled from his conditioning loan Thursday but will remain on long-term injured reserve."
    ],
    "Edmonton Oilers|Shakir Mukhamadullin": [
-    "Day-To-Day",
+    "Out",
     "D",
-    "Head coach Mike Babcock said Friday that Mukhamadullin (undisclosed) is considered day-to-day, Oilers play-by-play announcer Jack Michaels reports."
+    "Mukhamadullin (undisclosed) won't play against Utah on Saturday, per Janson Duench of The Athletic."
    ],
    "Edmonton Oilers|Trent Frederic": [
     "Injured Reserve",
@@ -5067,6 +5070,11 @@
     "D",
     "ir-nr"
    ],
+   "Utah Mammoth|Logan Cooley": [
+    "Out",
+    "C",
+    "out"
+   ],
    "Utah Mammoth|Maveric Lamoureux": [
     "Injured Reserve",
     "D",
@@ -5140,14 +5148,14 @@
   }
  },
  "last_counts": {
-  "big_trades": 75,
-  "injury_changes": 11,
-  "sports_news": 7,
-  "stock_news": 22,
-  "world_news": 24
+  "big_trades": 49,
+  "injury_changes": 7,
+  "sports_news": 19,
+  "stock_news": 16,
+  "world_news": 15
  },
- "last_run": "2026-12-19T19:54:24+00:00",
- "seconds": 7.3,
+ "last_run": "2026-12-19T20:21:46+00:00",
+ "seconds": 6.3,
  "seen_ids": [
   "095b2c90c7c3",
   "3a3dda5162b7",
@@ -7808,9 +7816,59 @@
   "0bd2d6be7eac",
   "3de3c8a32020",
   "6a874bd7a916",
-  "9248f39fbffa"
+  "9248f39fbffa",
+  "cac46c12e5d0",
+  "1751d1562836",
+  "2cd144759e5e",
+  "72ddb410a40a",
+  "24aa10c9f841",
+  "67cdf547e0cc",
+  "cf2c783fab87",
+  "c2200bb913ce",
+  "f78d3fd94924",
+  "e1a3d3ffa798",
+  "6d0811ce29b2",
+  "aea4bdba8a83",
+  "82ecf23bd687",
+  "8318758b2a07",
+  "62a86ec382a9",
+  "9d304e434166",
+  "d91d3d08b15e",
+  "07a86276d0ba",
+  "4311c4ad83df",
+  "13e11091ce44",
+  "9dc6c6d2ae5d",
+  "3da74eed522a",
+  "a027efbdbbcc",
+  "fc197667b967",
+  "cf68cf87b27c",
+  "bffba0dcf8d4",
+  "b25c29443e81",
+  "1dfd59c1db5f",
+  "cf80d0838d92",
+  "a896aa942180",
+  "42a9267c9fb1",
+  "a263d6167145",
+  "bfd61d71d63e",
+  "92c14123bbe8",
+  "38f47bf9822f",
+  "3a66fdb1e465",
+  "fa52211c642f",
+  "2832f0258efe",
+  "50cc9d3fbba0",
+  "972bef14cf06",
+  "1086591ce1f5",
+  "9db8bff7cf65",
+  "b26ac2789823",
+  "750bbecd84fb",
+  "bd60190020e4",
+  "31ffebbcb482",
+  "0ae7ea0e6db0",
+  "79876a9b0b2a",
+  "24499f83d78f",
+  "33d597910e12"
  ],
  "standings_at": "2026-12-19T17:10:10+00:00",
- "stock_cursor": 12,
- "trades_since": "2026-12-19T19:55:47.901858Z"
+ "stock_cursor": 24,
+ "trades_since": "2026-12-19T20:23:05.836369Z"
 }
