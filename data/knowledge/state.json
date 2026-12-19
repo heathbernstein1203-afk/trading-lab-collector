@@ -1,27 +1,15 @@
 {
  "inj_missing": {
-  "NBA": {
-   "Denver Nuggets|Derrick Jones Jr.": [
+  "NBA": {},
+  "NFL": {},
+  "NHL": {
+   "Vancouver Canucks|Tom Willander": [
     "Day-To-Day",
-    "F",
-    "Jones (trade pending) is listed as questionable for Saturday's game against the Lakers.",
-    1
-   ],
-   "Denver Nuggets|Kris Dunn": [
-    "Day-To-Day",
-    "G",
-    "Dunn (trade) is questionable for Saturday's game against the Lakers.",
-    1
-   ],
-   "Denver Nuggets|Rui Hachimura": [
-    "Day-To-Day",
-    "F",
-    "Hachimura (trade pending) is listed as questionable for Saturday's game against the Lakers.",
+    "D",
+    "day-to-day",
     1
    ]
-  },
-  "NFL": {},
-  "NHL": {}
+  }
  },
  "injuries": {
   "NBA": {
@@ -90,10 +78,35 @@
     "F",
     "Wilson (hand) has been cleared for controlled contact and will be re-evaluated in approximately two weeks, Brett Siegel of ClutchPoints.com reports."
    ],
+   "Chicago Bulls|Jalen Smith": [
+    "Day-To-Day",
+    "F",
+    "Smith (calf) is listed as doubtful for Saturday's game versus Dallas."
+   ],
+   "Chicago Bulls|Josh Giddey": [
+    "Day-To-Day",
+    "G",
+    "Giddey (shoulder) is listed as probable for Saturday's game in Dallas."
+   ],
    "Chicago Bulls|Noa Essengue": [
     "Day-To-Day",
     "F",
-    "Essengue (neck) is out for Friday's game against the Spurs."
+    "Essengue is listed as questionable for Saturday's game against the Mavericks due to a left pelvic contusion."
+   ],
+   "Chicago Bulls|Norman Powell": [
+    "Day-To-Day",
+    "G",
+    "Powell ended Friday's 111-107 win over the Spurs with 24 points (6-16 FG, 4-8 3Pt, 8-10 FT), one rebound, one assist and one steal across 31 minutes."
+   ],
+   "Chicago Bulls|Patrick Williams": [
+    "Day-To-Day",
+    "F",
+    "Williams (hamstring) is listed as probable for Saturday's game against the Mavericks."
+   ],
+   "Chicago Bulls|Tre Jones": [
+    "Day-To-Day",
+    "G",
+    "Jones is questionable for Saturday's game against Dallas due to an illness."
    ],
    "Cleveland Cavaliers|Nae'Qwan Tomlin": [
     "Out",
@@ -123,12 +136,12 @@
    "Dallas Mavericks|Sergio de Larrea": [
     "Out",
     "F",
-    "De Larrea (knee) is listed as questionable for Saturday's game against the Bulls."
+    "De Larrea (knee) is listed as doubtful for Saturday's game against the Bulls."
    ],
    "Dallas Mavericks|Tarik Biberovic": [
     "Out",
     "F",
-    "Biberovic (heel) is doubtful to play Saturday against the Bulls."
+    "Biberovic (heel) has been ruled out for Saturday's game against Chicago."
    ],
    "Denver Nuggets|Trevon Brazile": [
     "Out",
@@ -383,7 +396,7 @@
    "Oklahoma City Thunder|Ajay Mitchell": [
     "Out",
     "G",
-    "Mitchell exited Friday's 121-109 loss to the Hornets in the second quarter and did not return due to an apparent left knee injury, finishing with 12 points (5-7 FG, 1-3 3Pt, 1-2 FT), four assists, two rebounds and one steal across 15 minutes."
+    "The Thunder announced that Mitchell suffered a torn ACL and MCL in his left knee and will miss the remainder of the season, Shams Charania of ESPN reports."
    ],
    "Oklahoma City Thunder|Alex Caruso": [
     "Day-To-Day",
@@ -740,7 +753,7 @@
    "Atlanta Falcons|Brian Robinson Jr.": [
     "Injured Reserve",
     "RB",
-    "Robinson (hamstring) is listed as questionable for Sunday's game in Washington, but he remains on injured reserve for the time being, Marc Raimondi of ESPN.com reports."
+    "The Commanders are expected to activate Robinson (hamstring) from injured reserve, which will make him available to play Sunday against the Commanders, Ian Rapoport of NFL Network reports."
    ],
    "Atlanta Falcons|C.J. Henderson": [
     "Active",
@@ -3403,9 +3416,9 @@
     "questionable"
    ],
    "New Orleans Saints|Jalen Moreno-Cropper": [
-    "Questionable",
+    "Active",
     "WR",
-    "questionable"
+    ""
    ],
    "New Orleans Saints|Jordyn Tyson": [
     "Active",
@@ -3693,9 +3706,9 @@
     "Taylor caught four of five targets for 54 yards during Sunday's 24-22 loss to the Broncos."
    ],
    "New York Jets|Max Mitchell": [
-    "Injured Reserve",
+    "Questionable",
     "OT",
-    "The Jets designated Mitchell (concussion) to return from injured reserve Wednesday."
+    "questionable"
    ],
    "New York Jets|Omar Cooper Jr.": [
     "Active",
@@ -5065,9 +5078,9 @@
     "ir"
    ],
    "Vancouver Canucks|Elias Pettersson": [
-    "Day-To-Day",
+    "Out",
     "C",
-    "day-to-day"
+    "out"
    ],
    "Vancouver Canucks|Filip Chytil": [
     "Injured Reserve",
@@ -5093,11 +5106,6 @@
     "Injured Reserve",
     "G",
     "Co-president of hockey operations Henrik Sedin said Monday that he hopes Demko (hip) will be ready to return before Christmas, Kevin Woodley of NHL.com reports."
-   ],
-   "Vancouver Canucks|Tom Willander": [
-    "Day-To-Day",
-    "D",
-    "day-to-day"
    ],
    "Vancouver Canucks|Zeev Buium": [
     "Injured Reserve",
@@ -5132,14 +5140,14 @@
   }
  },
  "last_counts": {
-  "big_trades": 101,
-  "injury_changes": 3,
-  "sports_news": 6,
-  "stock_news": 107,
-  "world_news": 25
+  "big_trades": 75,
+  "injury_changes": 11,
+  "sports_news": 7,
+  "stock_news": 22,
+  "world_news": 24
  },
- "last_run": "2026-12-19T19:27:15+00:00",
- "seconds": 5.3,
+ "last_run": "2026-12-19T19:54:24+00:00",
+ "seconds": 7.3,
  "seen_ids": [
   "095b2c90c7c3",
   "3a3dda5162b7",
@@ -7747,9 +7755,62 @@
   "6a3dba9739e0",
   "392a8ad1ea99",
   "c137ce308fc2",
-  "41eead93d6b3"
+  "41eead93d6b3",
+  "9a41995b934c",
+  "e0a725407025",
+  "a6f56500a430",
+  "9d1158c6db88",
+  "306970559757",
+  "190958238b1c",
+  "176439ebb019",
+  "6e53fedb8667",
+  "6dfe4e241d2c",
+  "3d327940bc58",
+  "907c5b45ff5e",
+  "c1ce84f29c0f",
+  "067f868cecd1",
+  "437b44fe4b73",
+  "dbd8cd564800",
+  "5923be57c281",
+  "ec127646bddd",
+  "f51b6e287907",
+  "d7acf6d08efc",
+  "79dce6b2e582",
+  "8c558e29b41c",
+  "350410fefbdb",
+  "fa05e5eaec75",
+  "ae3792460b23",
+  "bf766b590e29",
+  "8c4427ac8630",
+  "514e8506975a",
+  "dce511f95fce",
+  "71e9542f7821",
+  "a874456cb728",
+  "bd8712f30ace",
+  "ddbb1026bffe",
+  "572daa999e33",
+  "a887f29a3ea9",
+  "485ee13e6162",
+  "d8ed0f6db4d3",
+  "463e9b7f54b9",
+  "d7f8d1cf9d66",
+  "dbabc7f44a18",
+  "860bcfb1677b",
+  "3dcaf1a1376d",
+  "9c5c284b9a0a",
+  "803f025a749d",
+  "c45240afe10a",
+  "5ecd6731bff4",
+  "d96953935b44",
+  "c4fc4aba0f25",
+  "83ceaccd756a",
+  "86863b6ef115",
+  "0bd2d6be7eac",
+  "3de3c8a32020",
+  "6a874bd7a916",
+  "9248f39fbffa"
  ],
  "standings_at": "2026-12-19T17:10:10+00:00",
- "stock_cursor": 0,
- "trades_since": "2026-12-19T19:28:34.029673Z"
+ "stock_cursor": 12,
+ "trades_since": "2026-12-19T19:55:47.901858Z"
 }
