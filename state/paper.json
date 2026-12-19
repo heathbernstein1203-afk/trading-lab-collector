@@ -17747,7 +17747,7 @@
    "ticker": "KXNCAAMBGAME-26DEC18GCFLA-FLA"
   },
   {
-   "close": null,
+   "close": 0.765,
    "cost": 39.13,
    "event": "KXT20MATCH-26DEC190130PSHPNTBULLS",
    "fair": null,
@@ -19166,18 +19166,34 @@
    "strategy": "fav-maker",
    "team": "Tampa Bay",
    "ticker": "KXNFLGAME-26DEC20NOTB-TB"
+  },
+  {
+   "close": null,
+   "cost": 0.0,
+   "event": "KXNCAAWBGAME-26DEC19CLEVCHS",
+   "fair": null,
+   "fee": 0.0,
+   "id": "202612190733-KXNCAAWBGAME-26DEC19CLEVCHS-CHS-no",
+   "last_seen": 0.95,
+   "league": "",
+   "limit": 0.95,
+   "payout": null,
+   "placed": "2026-12-19T07:33:12.759766+00:00",
+   "pnl": null,
+   "price": null,
+   "qty": 42,
+   "reason": "YES at 0.06: fading the longshot with a NO limit at 0.95",
+   "settled": null,
+   "side": "no",
+   "start": "2026-12-19T14:00:00+00:00",
+   "status": "pending",
+   "strategy": "no-longshot",
+   "team": "Chicago St.",
+   "ticker": "KXNCAAWBGAME-26DEC19CLEVCHS-CHS"
   }
  ],
  "cash": 4420.56,
  "log": [
-  {
-   "cash": 836.74,
-   "equity": 901.27,
-   "events": [],
-   "markets": 403,
-   "matched": 44,
-   "t": "2026-11-30T20:46:21.594507+00:00"
-  },
   {
    "cash": 836.74,
    "equity": 901.27,
@@ -24646,6 +24662,16 @@
    "markets": 830,
    "matched": 105,
    "t": "2026-12-19T07:05:37.211779+00:00"
+  },
+  {
+   "cash": 4420.56,
+   "equity": 4779.37,
+   "events": [
+    "new no-longshot KXNCAAWBGAME-26DEC19CLEVCHS-CHS no x42 @ 0.95"
+   ],
+   "markets": 828,
+   "matched": 105,
+   "t": "2026-12-19T07:33:12.759766+00:00"
   }
  ],
  "peak": 5145.18,
