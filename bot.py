@@ -74,6 +74,14 @@ def taker_fee(qty, price):
     return math.ceil(0.07 * qty * price * (1 - price) * 100) / 100
 
 
+def fav_ok(st, event, fair, limit, ticker=""):
+    """fav-maker filter: skip listed series (e.g. KXNBAGAME) and need the sportsbook
+    fair price at least min_margin above our limit (Dec 19: 199 bets, CLV -1.3c)."""
+    if any(str(event).startswith(p) or str(ticker).startswith(p) for p in st.get("skip_series", [])):
+        return False
+    return fair >= limit + st.get("min_margin", 0.0) - 1e-9
+
+
 def maker_fee(qty, price):
     """Kalshi charges resting limit orders a quarter of the taker rate on sports game series (fee schedule, 2026)."""
     return math.ceil(round(0.0175 * qty * price * (1 - price) * 100, 6)) / 100
@@ -360,7 +368,7 @@ def find_bets(state, cfg, markets, now):
             limit = round(m["bid"] + 0.01, 2)
             if limit >= m["ask"]:  # 1c spread: join the bid instead of paying the ask
                 limit = round(m["bid"], 2)
-            if fair >= limit + st.get("min_margin", 0.0):
+            if fav_ok(st, m["event"], fair, limit, m.get("ticker", "")):
                 stake = kelly_stake(fair, limit, bank, cfg["kelly_fraction"], min(cap, st["max_stake"] * mult))
                 qty = int(stake // limit)
                 if qty >= 1 and room(qty * limit):

@@ -24,8 +24,12 @@
       "on": true,
       "lo": 0.7,
       "hi": 0.92,
-      "min_margin": 0.0,
-      "max_stake": 20
+      "min_margin": 0.02,
+      "max_stake": 20,
+      "skip_series": [
+        "KXNBAGAME"
+      ],
+      "note": "Dec 19 (Heath said go): firm verdict at 199 settled was 145-54, -5.9%, CLV -1.3c, NBA worst (39-20 at 0.778, -$122). Now skips NBA and needs the sportsbook 2c+ above the limit (was 0c). Re-judge after 100 more bets."
     },
     "no-longshot": {
       "on": true,
