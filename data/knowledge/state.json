@@ -1,28 +1,22 @@
 {
  "inj_missing": {
-  "NBA": {
-   "Boston Celtics|Baylor Scheierman": [
-    "Day-To-Day",
-    "G",
-    "Scheierman (rest) won't play in Friday's game against the Jazz, Zack Cox of the Boston Herald reports.",
-    1
-   ],
-   "Charlotte Hornets|Brandon Miller": [
-    "Day-To-Day",
-    "F",
-    "Miller (concussion-like symptoms) is listed as probable for Saturday's game against the Trail Blazers.",
-    1
-   ]
-  },
+  "NBA": {},
   "NFL": {
-   "New York Giants|Arvell Reese": [
+   "Atlanta Falcons|Samson Ebukam": [
     "Active",
-    "LB",
-    "Reese recorded eight total tackles (five solo) and two passes defensed during Sunday's 33-23 loss to the 49ers.",
+    "DE",
+    "Ebukam (hamstring) is active for Sunday's game against the Browns, Will McFadden of the Falcons' official site reports.",
     1
    ]
   },
-  "NHL": {}
+  "NHL": {
+   "New York Rangers|Pavel Dorofeyev": [
+    "Injured Reserve",
+    "RW",
+    "Dorofeyev (lower body) is expected to be a game-time decision against the Islanders on Sunday, Vince Z. Mercogliano of The Athletic reports.",
+    1
+   ]
+  }
  },
  "injuries": {
   "NBA": {
@@ -154,7 +148,7 @@
    "Detroit Pistons|Jalen Duren": [
     "Day-To-Day",
     "C",
-    "Duren (hamstring) won't play in Friday's game against Cleveland, Hunter Patterson of The Athletic reports."
+    "Duren (hamstring) is questionable for Sunday's game in Boston."
    ],
    "Detroit Pistons|Javonte Green": [
     "Out",
@@ -197,9 +191,9 @@
     "Moody (knee) participated in parts of Wednesday's practice and will continue to increase his on-court workload during practice in the coming weeks."
    ],
    "Houston Rockets|Steven Adams": [
-    "Day-To-Day",
+    "Out",
     "C",
-    "Adams (back) has been ruled out for Friday's game at Memphis."
+    "Adams (back) won't play Sunday in Toronto."
    ],
    "Indiana Pacers|Ben Sheppard": [
     "Out",
@@ -374,12 +368,17 @@
    "New Orleans Pelicans|Bryce McGowens": [
     "Day-To-Day",
     "G",
-    "McGowens (illness) is out for Friday's game against the Kings."
+    "McGowens (illness) is probable to face the Spurs on Sunday."
    ],
    "New Orleans Pelicans|Karlo Matkovic": [
     "Out",
     "F",
-    "Matkovic (Achilles) has been ruled out for Friday's game against the Kings."
+    "Matkovic (Achilles) has been ruled out for Sunday's game versus the Spurs."
+   ],
+   "New Orleans Pelicans|Trendon Watford": [
+    "Day-To-Day",
+    "F",
+    "Watford is questionable for Sunday's game against the Spurs due to a right ankle sprain."
    ],
    "New York Knicks|Jordan Clarkson": [
     "Out",
@@ -522,9 +521,9 @@
     "Simmons underwent successful surgery Tuesday to repair a torn right Achilles tendon, James Ham of ESPN 1320 Sacramento reports."
    ],
    "Sacramento Kings|Keegan Murray": [
-    "Day-To-Day",
+    "Out",
     "F",
-    "Murray (ankle) is listed as out for Friday's game against New Orleans."
+    "Murray (ankle) has been ruled out for Sunday's game against the Heat."
    ],
    "San Antonio Spurs|De'Aaron Fox": [
     "Out",
@@ -778,6 +777,11 @@
     "OT",
     "Williams (illness) was not listed on the Falcons' official injury report Wednesday, Will McFadden of the team's official site reports."
    ],
+   "Atlanta Falcons|Daniel Jones": [
+    "Active",
+    "QB",
+    "Jones was elevated from the Falcons' practice squad to their active roster Saturday."
+   ],
    "Atlanta Falcons|DeMarcco Hellams": [
     "Questionable",
     "S",
@@ -842,11 +846,6 @@
     "Active",
     "CB",
     ""
-   ],
-   "Atlanta Falcons|Samson Ebukam": [
-    "Active",
-    "DE",
-    "Ebukam (hamstring) is active for Sunday's game against the Browns, Will McFadden of the Falcons' official site reports."
    ],
    "Atlanta Falcons|Sydney Brown": [
     "Active",
@@ -979,7 +978,7 @@
     "The Ravens placed Hendrickson (elbow) on injured reserve Friday."
    ],
    "Baltimore Ravens|Tyler Loop": [
-    "Active",
+    "Questionable",
     "PK",
     "The Ravens activated Loop (right groin) from injured reserve Saturday, Ryan Mink of the team's official site reports."
    ],
@@ -1476,7 +1475,7 @@
    "Cincinnati Bengals|Samaje Perine": [
     "Questionable",
     "RB",
-    "Perine (hip) is slated to be listed as questionable for Sunday's game against the Panthers, Geoff Hobson of the Bengals' official site reports."
+    "The Bengals didn't elevate a running back from their practice squad to their active roster ahead of Sunday's clash against Carolina, which could bode well for Perine's (hip) chances of playing, per Ben Baby of ESPN.com."
    ],
    "Cincinnati Bengals|Tahj Brooks": [
     "Active",
@@ -4905,11 +4904,6 @@
     "RW",
     "Bjorkstrand (upper body) is expected to be sidelined for 2-3 months, Peter Baugh of The Athletic reports Saturday."
    ],
-   "New York Rangers|Pavel Dorofeyev": [
-    "Injured Reserve",
-    "RW",
-    "Dorofeyev (lower body) is expected to be a game-time decision against the Islanders on Sunday, Vince Z. Mercogliano of The Athletic reports."
-   ],
    "New York Rangers|Sean Durzi": [
     "Day-To-Day",
     "D",
@@ -5038,7 +5032,7 @@
    "Tampa Bay Lightning|Yanni Gourde": [
     "Out",
     "C",
-    "Gourde (undisclosed) is not expected to play in Saturday's road contest against the Maple Leafs, per Gabby Shirley of the Lightning's official site."
+    "Gourde (lower body) is week-to-week, per Eduardo A. Encina of the Tampa Bay Times on Saturday."
    ],
    "Toronto Maple Leafs|Cade Webber": [
     "Injured Reserve",
@@ -5131,9 +5125,9 @@
     "ir"
    ],
    "Washington Capitals|Boone Jenner": [
-    "Out",
+    "Injured Reserve",
     "C",
-    "Jenner will be sidelined for 3-4 weeks after having surgery to repair a fractured finger, the Caps announced Friday."
+    "ir"
    ],
    "Washington Capitals|Jakob Chychrun": [
     "Injured Reserve",
@@ -5153,14 +5147,14 @@
   }
  },
  "last_counts": {
-  "big_trades": 107,
+  "big_trades": 64,
   "injury_changes": 9,
-  "sports_news": 23,
-  "stock_news": 15,
-  "world_news": 15
+  "sports_news": 10,
+  "stock_news": 14,
+  "world_news": 16
  },
- "last_run": "2026-12-19T22:10:55+00:00",
- "seconds": 6.2,
+ "last_run": "2026-12-19T22:38:12+00:00",
+ "seconds": 5.4,
  "seen_ids": [
   "095b2c90c7c3",
   "3a3dda5162b7",
@@ -8102,9 +8096,49 @@
   "a2b76e7263d8",
   "626001484de8",
   "33bfda9e7c8e",
-  "2db70cd398b7"
+  "2db70cd398b7",
+  "79c1af7add7b",
+  "fe4cc4d715f8",
+  "d7f63ce2b44c",
+  "730153697d13",
+  "f7b9de60564e",
+  "f2a9d7474b26",
+  "7c483f974510",
+  "9a867b7bcc82",
+  "26aeb2e91d8d",
+  "41d649d12ecc",
+  "aca96318a655",
+  "4ff8e1194d84",
+  "2a5ceaf90a93",
+  "b79479174f5f",
+  "cbe99c3c48ec",
+  "0f93be16b2dd",
+  "9cc5076239eb",
+  "20cd03ec2287",
+  "d94447b3c470",
+  "f6737fe3d999",
+  "34c35c7ecacd",
+  "5524450e595f",
+  "ee7ba59b0af3",
+  "dd643ad889cd",
+  "cd3f3f1d4d8c",
+  "b3c3371e6ca0",
+  "7582dc04fd70",
+  "e17e318eab6f",
+  "01a39f09fd3c",
+  "57b5695e4c30",
+  "f0c7126024e3",
+  "69d849043d48",
+  "d3f4d809b9f5",
+  "48d541c40f5f",
+  "d57c43aa7912",
+  "bdc8b2890f8c",
+  "21e5141994f5",
+  "a88c518b572d",
+  "3b49ac639d5d",
+  "338ff37ec6c8"
  ],
  "standings_at": "2026-12-19T17:10:10+00:00",
- "stock_cursor": 24,
- "trades_since": "2026-12-19T22:12:17.103612Z"
+ "stock_cursor": 36,
+ "trades_since": "2026-12-19T22:39:32.121944Z"
 }
