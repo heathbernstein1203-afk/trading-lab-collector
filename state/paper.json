@@ -17753,7 +17753,7 @@
    "fair": null,
    "fee": 0.07,
    "id": "202612180414-KXT20MATCH-26DEC190130PSHPNTBULLS-BULLS-no",
-   "last_seen": 0.805,
+   "last_seen": 0.8,
    "league": "",
    "limit": 0.91,
    "payout": null,
@@ -17844,24 +17844,24 @@
   },
   {
    "close": null,
-   "cost": 0.0,
+   "cost": 39.48,
    "event": "KXLALIGAGAME-26DEC19BARRSO",
    "fair": null,
-   "fee": 0.0,
+   "fee": 0.05,
    "id": "202612180818-KXLALIGAGAME-26DEC19BARRSO-RSO-no",
-   "last_seen": 0.94,
+   "last_seen": 0.935,
    "league": "",
    "limit": 0.94,
    "payout": null,
    "placed": "2026-12-18T08:18:05.897890+00:00",
    "pnl": null,
-   "price": null,
+   "price": 0.94,
    "qty": 42,
    "reason": "YES at 0.06: fading the longshot with a NO limit at 0.94",
    "settled": null,
    "side": "no",
    "start": "2026-12-19T20:00:00+00:00",
-   "status": "pending",
+   "status": "open",
    "strategy": "no-longshot",
    "team": "Real Sociedad",
    "ticker": "KXLALIGAGAME-26DEC19BARRSO-RSO"
@@ -17993,7 +17993,7 @@
    "fair": null,
    "fee": 0.07,
    "id": "202612181006-KXNCAAMBGAME-26DEC19UMESHAMP-UMES-no",
-   "last_seen": 0.895,
+   "last_seen": 0.905,
    "league": "NCAAMB",
    "limit": 0.9,
    "payout": null,
@@ -18209,7 +18209,7 @@
    "fair": 0.7889,
    "fee": 0.1,
    "id": "202612181532-KXNCAAMBGAME-26DEC19ARKARIZ-ARIZ-yes",
-   "last_seen": 0.745,
+   "last_seen": 0.74,
    "league": "NCAAMB",
    "limit": 0.74,
    "payout": null,
@@ -18765,7 +18765,7 @@
    "fair": 0.8838,
    "fee": 0.05,
    "id": "202612190258-KXNCAAMBGAME-26DEC19USUTLSA-USU-yes",
-   "last_seen": 0.865,
+   "last_seen": 0.875,
    "league": "NCAAMB",
    "limit": 0.87,
    "payout": null,
@@ -18837,7 +18837,7 @@
    "fair": 0.886,
    "fee": 0.05,
    "id": "202612190258-KXNCAAMBGAME-26DEC19TNTCCIT-TNTC-yes",
-   "last_seen": 0.87,
+   "last_seen": 0.875,
    "league": "NCAAMB",
    "limit": 0.87,
    "payout": null,
@@ -19030,7 +19030,7 @@
    "fair": null,
    "fee": 0.21,
    "id": "202612190420-KXNCAAWBGAME-26DEC19BALLSF-SF-no",
-   "last_seen": 0.41,
+   "last_seen": 0.395,
    "league": "",
    "limit": null,
    "payout": null,
@@ -19072,18 +19072,8 @@
    "ticker": "KXNCAAMBGAME-26DEC19COPPJOES-COPP"
   }
  ],
- "cash": 4322.12,
+ "cash": 4282.59,
  "log": [
-  {
-   "cash": 870.59,
-   "equity": 901.27,
-   "events": [
-    "new fav-maker KXNCAAMBGAME-26NOV30WIUHCU-HCU yes x14 @ 0.9"
-   ],
-   "markets": 338,
-   "matched": 22,
-   "t": "2026-11-30T14:45:28.551933+00:00"
-  },
   {
    "cash": 857.99,
    "equity": 901.27,
@@ -24546,6 +24536,16 @@
    "markets": 856,
    "matched": 100,
    "t": "2026-12-19T04:20:43.172159+00:00"
+  },
+  {
+   "cash": 4282.59,
+   "equity": 4704.16,
+   "events": [
+    "filled KXLALIGAGAME-26DEC19BARRSO-RSO no at 0.94"
+   ],
+   "markets": 852,
+   "matched": 100,
+   "t": "2026-12-19T04:48:31.678012+00:00"
   }
  ],
  "peak": 5145.18,
