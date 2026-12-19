@@ -36,10 +36,10 @@
   "2026-12-16": 299.99,
   "2026-12-17": 299.49,
   "2026-12-18": 299.6,
-  "2026-12-19": 238.58
+  "2026-12-19": 298.43
  },
- "last_balance": 2309.55,
- "last_check": "2026-12-19T02:58:52.791279+00:00",
+ "last_balance": 2249.7,
+ "last_check": "2026-12-19T03:26:09.582480+00:00",
  "orders": [
   {
    "bet": "202611131951-KXNCAAFGAME-26NOV14STANVT-VT-yes",
@@ -3140,6 +3140,15 @@
    "resp": "{\"error\":{\"code\":\"Trading_is_not_currently_allowed_in_Washington_on_markets_in_Sports,_Elections,_Politics,_Culture,_Tech_and_Science,_and_Mentions.\",\"message\":\"Trading is not currently allowed in Washington on markets in Sports, Elections, Politics, Culture, Tech and Science, and Mentions.\"}}",
    "retry": 0,
    "t": "2026-12-19T01:36:44.730451+00:00"
+  },
+  {
+   "bet": "202612190326-KXNCAAMBGAME-26DEC18UNMUCI-UCI-yes",
+   "ok": true,
+   "price": 0.45,
+   "qty": 133,
+   "resp": "01a28c56-e250-7793-98f0-0efc1b498bae",
+   "retry": 0,
+   "t": "2026-12-19T03:26:09.582480+00:00"
   }
  ],
  "retry": []
