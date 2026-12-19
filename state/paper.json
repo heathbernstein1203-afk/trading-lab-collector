@@ -18765,7 +18765,7 @@
    "fair": 0.8838,
    "fee": 0.05,
    "id": "202612190258-KXNCAAMBGAME-26DEC19USUTLSA-USU-yes",
-   "last_seen": 0.865,
+   "last_seen": 0.87,
    "league": "NCAAMB",
    "limit": 0.87,
    "payout": null,
@@ -19246,7 +19246,7 @@
    "fair": null,
    "fee": 0.07,
    "id": "202612191017-KXAHLGAME-26DEC201700GRAROC-ROC-no",
-   "last_seen": 0.745,
+   "last_seen": 0.71,
    "league": "",
    "limit": 0.91,
    "payout": null,
@@ -19266,14 +19266,6 @@
  ],
  "cash": 4346.34,
  "log": [
-  {
-   "cash": 764.9,
-   "equity": 882.74,
-   "events": [],
-   "markets": 624,
-   "matched": 61,
-   "t": "2026-12-01T11:00:52.737696+00:00"
-  },
   {
    "cash": 764.9,
    "equity": 882.74,
@@ -24711,6 +24703,14 @@
    "markets": 820,
    "matched": 106,
    "t": "2026-12-19T10:45:28.885060+00:00"
+  },
+  {
+   "cash": 4346.34,
+   "equity": 4790.04,
+   "events": [],
+   "markets": 820,
+   "matched": 106,
+   "t": "2026-12-19T11:12:51.944365+00:00"
   }
  ],
  "peak": 5145.18,
