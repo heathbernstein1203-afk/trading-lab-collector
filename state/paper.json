@@ -17010,16 +17010,16 @@
    "last_seen": 0.975,
    "league": "",
    "limit": 0.98,
-   "payout": null,
+   "payout": 40.0,
    "placed": "2026-12-17T16:53:17.508651+00:00",
-   "pnl": null,
+   "pnl": 0.78,
    "price": 0.98,
    "qty": 40,
    "reason": "YES at 0.03: fading the longshot with a NO limit at 0.98",
-   "settled": null,
+   "settled": "2026-12-19T01:09:19.200448+00:00",
    "side": "no",
    "start": "2026-12-18T23:00:00+00:00",
-   "status": "open",
+   "status": "won",
    "strategy": "no-longshot",
    "team": "Dartmouth",
    "ticker": "KXNCAAWBGAME-26DEC18DARTURI-DART"
@@ -17169,7 +17169,7 @@
    "ticker": "KXVALORANTGAME-26DEC171230PCFICBBL-PCFIC"
   },
   {
-   "close": null,
+   "close": 0.765,
    "cost": 19.25,
    "event": "KXNCAAMBGAME-26DEC18HPLSU",
    "fair": 0.7918,
@@ -17385,7 +17385,7 @@
    "ticker": "KXSERIEAGAME-26DEC18LECINT-LEC"
   },
   {
-   "close": null,
+   "close": 0.765,
    "cost": 19.5,
    "event": "KXNBAGAME-26DEC18LACMIA",
    "fair": 0.8232,
@@ -17427,7 +17427,7 @@
    "settled": null,
    "side": "yes",
    "start": "2026-12-19T01:00:00+00:00",
-   "status": "pending",
+   "status": "cancelled",
    "strategy": "fav-maker",
    "team": "Kansas St.",
    "ticker": "KXNCAAMBGAME-26DEC18UALRKSU-KSU"
@@ -17457,7 +17457,7 @@
    "ticker": "KXNBAGAME-26DEC18UTABOS-BOS"
   },
   {
-   "close": null,
+   "close": 0.735,
    "cost": 19.98,
    "event": "KXNBAGAME-26DEC18SACNOP",
    "fair": 0.7666,
@@ -17506,7 +17506,7 @@
    "ticker": "KXNCAAMBGAME-26DEC17MANWAG-WAG"
   },
   {
-   "close": null,
+   "close": 0.825,
    "cost": 19.32,
    "event": "KXNBAGAME-26DEC18CHISAS",
    "fair": 0.8594,
@@ -17813,7 +17813,7 @@
    "settled": null,
    "side": "yes",
    "start": "2026-12-19T01:00:00+00:00",
-   "status": "pending",
+   "status": "cancelled",
    "strategy": "fav-maker",
    "team": "Southern Illinois",
    "ticker": "KXNCAAMBGAME-26DEC18UNISIU-SIU"
@@ -18371,7 +18371,7 @@
    "ticker": "KXNCAAWBGAME-26DEC18PRSTSEA-SEA"
   },
   {
-   "close": null,
+   "close": 0.29,
    "cost": 4.8,
    "event": "KXNCAAWBGAME-26DEC18NEVPAC",
    "fair": null,
@@ -18509,7 +18509,7 @@
    "settled": null,
    "side": "yes",
    "start": "2026-12-19T01:00:00+00:00",
-   "status": "pending",
+   "status": "cancelled",
    "strategy": "fav-maker",
    "team": "Phoenix",
    "ticker": "KXNBAGAME-26DEC18PHXMIL-PHX"
@@ -18540,6 +18540,7 @@
    "ticker": "KXNBAGAME-26DEC18GSWTOR-TOR"
   },
   {
+   "after": 0.565,
    "close": null,
    "cost": 59.84,
    "event": "KXNBAGAME-26DEC18OKCCHA",
@@ -18562,22 +18563,58 @@
    "strategy": "live-ingame",
    "team": "Oklahoma City",
    "ticker": "KXNBAGAME-26DEC18OKCCHA-OKC"
+  },
+  {
+   "close": null,
+   "cost": 0.0,
+   "event": "KXNCAAWBGAME-26DEC18CSFSUU",
+   "fair": null,
+   "fee": 0.0,
+   "id": "202612190109-KXNCAAWBGAME-26DEC18CSFSUU-CSF-no",
+   "last_seen": 0.9,
+   "league": "",
+   "limit": 0.9,
+   "payout": null,
+   "placed": "2026-12-19T01:09:19.200448+00:00",
+   "pnl": null,
+   "price": null,
+   "qty": 44,
+   "reason": "YES at 0.10: fading the longshot with a NO limit at 0.90",
+   "settled": null,
+   "side": "no",
+   "start": "2026-12-19T01:30:00+00:00",
+   "status": "pending",
+   "strategy": "no-longshot",
+   "team": "Cal State Fullerton",
+   "ticker": "KXNCAAWBGAME-26DEC18CSFSUU-CSF"
+  },
+  {
+   "close": null,
+   "cost": 59.59,
+   "event": "KXNBAGAME-26DEC18CLEDET",
+   "fair": 0.751,
+   "fee": 1.72,
+   "id": "202612190109-KXNBAGAME-26DEC18CLEDET-DET-yes",
+   "last_seen": 0.59,
+   "league": "NBA",
+   "limit": null,
+   "payout": null,
+   "placed": "2026-12-19T01:09:19.200448+00:00",
+   "pnl": null,
+   "price": 0.59,
+   "qty": 101,
+   "reason": "Live CLE @ DET 26-33 (11:27 - 2nd): ESPN 0.751 vs ask 0.59, edge 14.4c after fees",
+   "settled": null,
+   "side": "yes",
+   "start": "2026-12-19T00:30:00+00:00",
+   "status": "open",
+   "strategy": "live-ingame",
+   "team": "Detroit",
+   "ticker": "KXNBAGAME-26DEC18CLEDET-DET"
   }
  ],
- "cash": 4135.51,
+ "cash": 4114.2,
  "log": [
-  {
-   "cash": 886.0,
-   "equity": 897.2,
-   "events": [
-    "cancelled KXNFLGAME-26NOV29LVCLE-CLE yes (not filled before start)",
-    "new no-longshot KXNCAAMBGAME-26NOV30MONTASU-MONT no x20 @ 0.96",
-    "demo FAILED KXNCAAMBGAME-26NOV30MONTASU-MONT no x20 @ 96c - geo-blocked, will retry"
-   ],
-   "markets": 328,
-   "matched": 15,
-   "t": "2026-11-30T02:25:06.647745+00:00"
-  },
   {
    "cash": 886.0,
    "equity": 897.2,
@@ -23990,6 +24027,23 @@
    "markets": 959,
    "matched": 79,
    "t": "2026-12-19T00:41:43.217583+00:00"
+  },
+  {
+   "cash": 4114.2,
+   "equity": 4928.45,
+   "events": [
+    "cancelled KXNCAAMBGAME-26DEC18UALRKSU-KSU yes (not filled before start)",
+    "cancelled KXNCAAMBGAME-26DEC18UNISIU-SIU yes (not filled before start)",
+    "cancelled KXNBAGAME-26DEC18PHXMIL-PHX yes (not filled before start)",
+    "won KXNCAAWBGAME-26DEC18DARTURI-DART no pnl 0.78",
+    "new no-longshot KXNCAAWBGAME-26DEC18CSFSUU-CSF no x44 @ 0.9",
+    "new live-ingame KXNBAGAME-26DEC18CLEDET-DET yes x101 @ 0.59",
+    "demo placed KXNCAAWBGAME-26DEC18CSFSUU-CSF no x44 @ 90c",
+    "demo placed KXNBAGAME-26DEC18CLEDET-DET yes x101 @ 59c"
+   ],
+   "markets": 965,
+   "matched": 73,
+   "t": "2026-12-19T01:09:19.200448+00:00"
   }
  ],
  "peak": 5145.18,
