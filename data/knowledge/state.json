@@ -1,36 +1,24 @@
 {
  "inj_missing": {
   "NBA": {
-   "Portland Trail Blazers|Jrue Holiday": [
-    "Out",
+   "Boston Celtics|Baylor Scheierman": [
+    "Day-To-Day",
     "G",
-    "Holiday (shoulder) is questionable for Saturday's game in Charlotte.",
+    "Scheierman (rest) won't play in Friday's game against the Jazz, Zack Cox of the Boston Herald reports.",
     1
    ],
-   "Portland Trail Blazers|Yang Hansen": [
-    "Out",
-    "C",
-    "Hansen (ankle) is questionable for Saturday's game against Charlotte.",
+   "Charlotte Hornets|Brandon Miller": [
+    "Day-To-Day",
+    "F",
+    "Miller (concussion-like symptoms) is listed as probable for Saturday's game against the Trail Blazers.",
     1
    ]
   },
   "NFL": {
-   "Baltimore Ravens|Riley Patterson": [
+   "New York Giants|Arvell Reese": [
     "Active",
-    "PK",
-    "With Tyler Loop (groin) set to return from injured reserve for Sunday's game against the Steelers, Patterson is not expected to kick for Baltimore in Week 15, Jonas Shaffer of TheBaltimoreBanner.com reports.",
-    1
-   ],
-   "Detroit Lions|Seth McLaughlin": [
-    "Active",
-    "C",
-    "McLaughlin (back) does not carry an official injury designation ahead of Sunday's game at Minnesota, Eric Woodyard of ESPN.com reports.",
-    1
-   ],
-   "Tennessee Titans|Garrett Dellinger": [
-    "Active",
-    "G",
-    "",
+    "LB",
+    "Reese recorded eight total tackles (five solo) and two passes defensed during Sunday's 33-23 loss to the 49ers.",
     1
    ]
   },
@@ -41,7 +29,7 @@
    "Atlanta Hawks|Aaron Wiggins": [
     "Out",
     "G",
-    "Wiggins (Achilles) won't play in Saturday's game against the Magic, Brad Rowland of the Locked On Podcast Network reports."
+    "Wiggins has been diagnosed with left Achilles tendinitis and will be re-evaluated in 10-14 days, Brad Rowland of the Locked On Podcast Network reports."
    ],
    "Atlanta Hawks|Asa Newell": [
     "Out",
@@ -68,11 +56,6 @@
     "F",
     "Atlanta recalled Gueye (foot) from the G League's College Park Skyhawks on Tuesday."
    ],
-   "Boston Celtics|Baylor Scheierman": [
-    "Day-To-Day",
-    "G",
-    "Scheierman (rest) won't play in Friday's game against the Jazz, Zack Cox of the Boston Herald reports."
-   ],
    "Boston Celtics|Neemias Queta": [
     "Day-To-Day",
     "C",
@@ -82,11 +65,6 @@
     "Out",
     "G",
     "Traore will be re-evaluated in approximately 8-10 weeks due to a right hamstring strain, Michael Scotto of HoopsHype.com reports."
-   ],
-   "Charlotte Hornets|Brandon Miller": [
-    "Day-To-Day",
-    "F",
-    "Miller (concussion-like symptoms) is listed as probable for Saturday's game against the Trail Blazers."
    ],
    "Charlotte Hornets|Kon Knueppel": [
     "Out",
@@ -331,12 +309,12 @@
    "Miami Heat|Andrew Wiggins": [
     "Day-To-Day",
     "F",
-    "Wiggins (personal) is out for Friday's game against the Clippers."
+    "Wiggins (personal) is listed as questionable for Sunday's game versus Sacramento."
    ],
    "Miami Heat|Davion Mitchell": [
     "Day-To-Day",
     "G",
-    "Mitchell (hamstring) won't play in Friday's game against the Clippers, Eric Nehm of The Athletic reports."
+    "Mitchell (hamstring) is probable for Sunday's game against the Kings."
    ],
    "Milwaukee Bucks|Caris LeVert": [
     "Day-To-Day",
@@ -566,7 +544,7 @@
    "Toronto Raptors|Jakob Poeltl": [
     "Day-To-Day",
     "C",
-    "Poeltl won't return to Friday's game against the Warriors due to an oblique injury, Eric Smith of Sportsnet 590 The Fan reports."
+    "Poeltl (oblique) is listed as questionable for Sunday's game against the Rockets."
    ],
    "Toronto Raptors|Jamal Shead": [
     "Day-To-Day",
@@ -576,7 +554,7 @@
    "Toronto Raptors|Jamison Battle": [
     "Day-To-Day",
     "F",
-    "Battle (back) won't play in Friday's game against the Warriors, Blake Murphy of Sportsnet.ca reports."
+    "Battle (back) is questionable for Sunday's game versus the Rockets."
    ],
    "Toronto Raptors|Kawhi Leonard": [
     "Out",
@@ -611,7 +589,7 @@
    "Washington Wizards|Anthony Davis": [
     "Day-To-Day",
     "F",
-    "Davis (back) has been ruled out for Friday's game against the Knicks."
+    "Davis (back) is questionable for Sunday's game in Brooklyn."
    ],
    "Washington Wizards|Jamir Watkins": [
     "Out",
@@ -622,6 +600,11 @@
     "Out",
     "F",
     "Champagnie (foot) is expected to miss several months, per Josh Robbins of The Athletic."
+   ],
+   "Washington Wizards|Tre Johnson": [
+    "Day-To-Day",
+    "G",
+    "Johnson is questionable for Sunday's game against the Nets with a right knee contusion."
    ],
    "Washington Wizards|Tristan Vukcevic": [
     "Out",
@@ -1166,7 +1149,7 @@
     "Lloyd was diagnosed Monday with a Grade 2 adductor strain that is expected to keep the linebacker sidelined for about two weeks, Ian Rapoport of NFL Network reports."
    ],
    "Carolina Panthers|Feleipe Franks": [
-    "Out",
+    "Injured Reserve",
     "TE",
     "Franks (wrist) has been ruled out for Sunday's game against the Bengals."
    ],
@@ -1293,7 +1276,7 @@
    "Chicago Bears|Coby Bryant": [
     "Injured Reserve",
     "S",
-    "Bryant (knee) is listed as questionable for Saturday's game against the Bills."
+    "Bryant (knee) was not activated from injured reserve and has been ruled out for Saturday's game against Buffalo."
    ],
    "Chicago Bears|Cole Kmet": [
     "Injured Reserve",
@@ -1318,7 +1301,7 @@
    "Chicago Bears|Hayden Large": [
     "Questionable",
     "TE",
-    "questionable"
+    "The Bears activated Large (abdomen) from injured reserve Saturday."
    ],
    "Chicago Bears|Jordan McFadden": [
     "Active",
@@ -1348,7 +1331,7 @@
    "Chicago Bears|Ozzy Trapilo": [
     "Injured Reserve",
     "OT",
-    "ir"
+    "The Bears placed Trapilo (foot) on injured reserve Saturday."
    ],
    "Chicago Bears|Qadir Ismail": [
     "Active",
@@ -3101,9 +3084,9 @@
     "McCord will be the Dolphins' QB2 against the Packers on Sunday after Malik Willis (groin) was activated from injured reserve Saturday, Jeremy Fowler of ESPN.com reports."
    ],
    "Miami Dolphins|Malik Willis": [
-    "Active",
+    "Questionable",
     "QB",
-    "Willis (groin) is expected to be activated from injured reserve and start Sunday against the Packers, Ian Rapoport of NFL Network reports."
+    "The Dolphins activated Willis (groin) from injured reserve Saturday."
    ],
    "Miami Dolphins|Marcellas Dial Jr.": [
     "Active",
@@ -3515,10 +3498,10 @@
     "LB",
     "Carter (neck) does not have an injury designation for Sunday's game against the Seahawks."
    ],
-   "New York Giants|Arvell Reese": [
+   "New York Giants|Ben Sauls": [
     "Active",
-    "LB",
-    "Reese recorded eight total tackles (five solo) and two passes defensed during Sunday's 33-23 loss to the 49ers."
+    "PK",
+    "The Giants elevated Sauls from the practice squad to the active roster Saturday ahead of Sunday's game versus the Browns, Dan Salomone of the team's official site reports."
    ],
    "New York Giants|Bryan Hudson": [
     "Injured Reserve",
@@ -4553,7 +4536,7 @@
    "Washington Commanders|Dyami Brown": [
     "Injured Reserve",
     "WR",
-    "ir"
+    "The Commanders placed Brown (knee) on injured reserve Saturday."
    ],
    "Washington Commanders|Esa Pole": [
     "Active",
@@ -5170,14 +5153,14 @@
   }
  },
  "last_counts": {
-  "big_trades": 88,
-  "injury_changes": 14,
-  "sports_news": 19,
-  "stock_news": 23,
-  "world_news": 16
+  "big_trades": 107,
+  "injury_changes": 9,
+  "sports_news": 23,
+  "stock_news": 15,
+  "world_news": 15
  },
- "last_run": "2026-12-19T21:43:38+00:00",
- "seconds": 6.4,
+ "last_run": "2026-12-19T22:10:55+00:00",
+ "seconds": 6.2,
  "seen_ids": [
   "095b2c90c7c3",
   "3a3dda5162b7",
@@ -8066,9 +8049,62 @@
   "4245175389c7",
   "d902105e434d",
   "1002ff55c68a",
-  "4a6f2575ccb1"
+  "4a6f2575ccb1",
+  "4ba83c5b9f47",
+  "36e3b4e3e28d",
+  "72735ba8ce25",
+  "b761bfed10c5",
+  "738a826a270a",
+  "f4a877684bc4",
+  "fbb83879c46a",
+  "59b4d0d6e3dc",
+  "f67d1f54de06",
+  "8ef88a313e3c",
+  "38b5c6fda41c",
+  "9b6d77d9e421",
+  "2d81176beeb8",
+  "b33e57facf08",
+  "215fcaf1c46c",
+  "c68f93852fc1",
+  "fb0b1ed17c55",
+  "62a0a094e36a",
+  "d6f2b63bcded",
+  "3299c503e625",
+  "71cc83f28b6c",
+  "4da60f846ede",
+  "04b08d9294d5",
+  "7af538764baf",
+  "5a0c86a029d9",
+  "0bc9e1785ef9",
+  "890e4de2647e",
+  "869413337854",
+  "8c48d5f7d329",
+  "c64271a1ec9d",
+  "424e1d5e07a5",
+  "573b41ebf710",
+  "c270dd3f11f1",
+  "0e03d6e21478",
+  "e0aff4a52ddf",
+  "b8a23b39c1bb",
+  "2ea0d6caf71b",
+  "7f624ae2a5b3",
+  "d19e0b4bff7f",
+  "be6a50ca2e8f",
+  "51f483bbea1a",
+  "dec39db953e4",
+  "ed3e282c4525",
+  "f9af2f0ad7bf",
+  "0434ec1be0d0",
+  "359bd588cb7a",
+  "52d82d4e8fc2",
+  "f67ae267faf9",
+  "736d51fecc6c",
+  "a2b76e7263d8",
+  "626001484de8",
+  "33bfda9e7c8e",
+  "2db70cd398b7"
  ],
  "standings_at": "2026-12-19T17:10:10+00:00",
- "stock_cursor": 12,
- "trades_since": "2026-12-19T21:45:00.731341Z"
+ "stock_cursor": 24,
+ "trades_since": "2026-12-19T22:12:17.103612Z"
 }

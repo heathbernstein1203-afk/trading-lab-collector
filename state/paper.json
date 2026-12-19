@@ -17852,16 +17852,16 @@
    "last_seen": 0.945,
    "league": "",
    "limit": 0.94,
-   "payout": null,
+   "payout": 42.0,
    "placed": "2026-12-18T08:18:05.897890+00:00",
-   "pnl": null,
+   "pnl": 2.47,
    "price": 0.94,
    "qty": 42,
    "reason": "YES at 0.06: fading the longshot with a NO limit at 0.94",
-   "settled": null,
+   "settled": "2026-12-19T22:10:55.432694+00:00",
    "side": "no",
    "start": "2026-12-19T20:00:00+00:00",
-   "status": "open",
+   "status": "won",
    "strategy": "no-longshot",
    "team": "Real Sociedad",
    "ticker": "KXLALIGAGAME-26DEC19BARRSO-RSO"
@@ -17963,7 +17963,7 @@
    "ticker": "KXNCAAMBGAME-26DEC18SJSUSTAN-STAN"
   },
   {
-   "close": null,
+   "close": 0.835,
    "cost": 19.32,
    "event": "KXNFLGAME-26DEC19SEAPHI",
    "fair": 0.8541,
@@ -18209,7 +18209,7 @@
    "fair": 0.7889,
    "fee": 0.1,
    "id": "202612181532-KXNCAAMBGAME-26DEC19ARKARIZ-ARIZ-yes",
-   "last_seen": 0.73,
+   "last_seen": 0.725,
    "league": "NCAAMB",
    "limit": 0.74,
    "payout": null,
@@ -19489,16 +19489,16 @@
    "last_seen": 0.385,
    "league": "",
    "limit": null,
-   "payout": null,
+   "payout": 0.0,
    "placed": "2026-12-19T14:25:02.139839+00:00",
-   "pnl": null,
+   "pnl": -5.01,
    "price": 0.4,
    "qty": 12,
    "reason": "Women's college favorite at 0.61 (60-80c): testing whether these are overpriced",
-   "settled": null,
+   "settled": "2026-12-19T22:10:55.432694+00:00",
    "side": "no",
    "start": "2026-12-19T20:00:00+00:00",
-   "status": "open",
+   "status": "lost",
    "strategy": "wcbb-fade",
    "team": "Colorado St.",
    "ticker": "KXNCAAWBGAME-26DEC19UNCOCSU-CSU"
@@ -19666,7 +19666,7 @@
    "settled": null,
    "side": "no",
    "start": "2026-12-19T22:00:00+00:00",
-   "status": "pending",
+   "status": "cancelled",
    "strategy": "no-longshot",
    "team": "Wyoming",
    "ticker": "KXNCAAWBGAME-26DEC19WYOPORT-WYO"
@@ -19702,7 +19702,7 @@
    "fair": null,
    "fee": 0.27,
    "id": "202612191954-KXNCAAWBGAME-26DEC19DUKETEX-TEX-no",
-   "last_seen": 0.235,
+   "last_seen": 0.225,
    "league": "",
    "limit": null,
    "payout": null,
@@ -19720,7 +19720,7 @@
    "ticker": "KXNCAAWBGAME-26DEC19DUKETEX-TEX"
   },
   {
-   "close": null,
+   "close": 0.255,
    "cost": 4.94,
    "event": "KXNCAAWBGAME-26DEC19MTSTORE",
    "fair": null,
@@ -19840,20 +19840,8 @@
    "ticker": "KXNCAAMBGAME-26DEC19WYOPORT-WYO"
   }
  ],
- "cash": 4326.72,
+ "cash": 4368.72,
  "log": [
-  {
-   "cash": 759.05,
-   "equity": 895.16,
-   "events": [
-    "cancelled KXSAUDIPLGAME-26DEC03HILDIR-DIR no (not filled before start)",
-    "new fav-maker KXNCAAFGAME-26DEC04NDSUUNM-UNM yes x14 @ 0.71",
-    "new fav-maker KXNCAAFGAME-26DEC04JVSTLIB-LIB yes x19 @ 0.82"
-   ],
-   "markets": 532,
-   "matched": 50,
-   "t": "2026-12-03T17:57:39.322253+00:00"
-  },
   {
    "cash": 759.05,
    "equity": 895.16,
@@ -25238,6 +25226,18 @@
    "markets": 750,
    "matched": 59,
    "t": "2026-12-19T21:43:38.373119+00:00"
+  },
+  {
+   "cash": 4368.72,
+   "equity": 4765.01,
+   "events": [
+    "cancelled KXNCAAWBGAME-26DEC19WYOPORT-WYO no (not filled before start)",
+    "won KXLALIGAGAME-26DEC19BARRSO-RSO no pnl 2.47",
+    "lost KXNCAAWBGAME-26DEC19UNCOCSU-CSU no pnl -5.01"
+   ],
+   "markets": 725,
+   "matched": 55,
+   "t": "2026-12-19T22:10:55.432694+00:00"
   }
  ],
  "peak": 5145.18,
