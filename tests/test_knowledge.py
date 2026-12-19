@@ -55,6 +55,23 @@ def test_injury_changes():
     assert ("Derrick White", "removed") in [(r[3], r[5]) for r in back]
 
 
+def test_injury_flap_is_not_logged():
+    a, b = knowledge.parse_injuries(INJ_A), knowledge.parse_injuries(INJ_B)
+    missing = {}
+    # White (in B) disappears for one run and comes back: no rows at all
+    assert [r[5] for r in knowledge.injury_changes(b, a, "t1", "NBA", missing)] == ["status"]
+    assert "Boston Celtics|Derrick White" in missing
+    rows = knowledge.injury_changes(a, b, "t2", "NBA", missing)
+    assert [(r[3], r[5]) for r in rows] == [("Jayson Tatum", "status")]
+    assert missing == {}
+    # gone two runs in a row: logged as removed once, on the second run
+    assert [r[5] for r in knowledge.injury_changes(b, a, "t3", "NBA", missing)] == ["status"]
+    rows = knowledge.injury_changes(a, a, "t4", "NBA", missing)
+    assert [(r[3], r[5], r[7]) for r in rows] == [("Derrick White", "removed", "Out")]
+    assert missing == {}
+    assert knowledge.injury_changes(a, a, "t5", "NBA", missing) == []
+
+
 def test_run_offline(tmp_path, monkeypatch):
     monkeypatch.setattr(knowledge, "KDIR", str(tmp_path))
     calls = {"inj": 0}

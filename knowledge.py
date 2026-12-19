@@ -133,18 +133,39 @@ def parse_injuries(js):
     return out
 
 
-def injury_changes(old, new, seen, league):
+def injury_changes(old, new, seen, league, missing=None):
+    """Rows for every injury added, changed or removed between two lists.
+
+    With a `missing` dict (kept between runs), a player who drops off the feed is only logged as
+    removed after two runs in a row without him: ESPN's NHL feed sometimes leaves out its whole
+    injured-reserve block for one run, which used to log the same 13 players as removed and
+    re-added every other run (Dec 19). Players who come back after one missed run are not re-added.
+    """
     rows = []
+    gone = {} if missing is None else missing
     for k, (st, pos, det) in new.items():
         team, player = k.split("|", 1)
-        if k not in old:
+        prev = old.get(k) or (gone[k][:3] if k in gone else None)
+        if prev is None:
             rows.append([seen, league, team, player, pos, "added", st, "", det])
-        elif old[k][0] != st:
-            rows.append([seen, league, team, player, pos, "status", st, old[k][0], det])
+        elif prev[0] != st:
+            rows.append([seen, league, team, player, pos, "status", st, prev[0], det])
+        gone.pop(k, None)
     for k, (st, pos, det) in old.items():
-        if k not in new:
+        if k in new:
+            continue
+        if missing is None:
             team, player = k.split("|", 1)
             rows.append([seen, league, team, player, pos, "removed", "", st, ""])
+        else:
+            gone[k] = [st, pos, det, 1]
+    if missing is not None:
+        for k in [k for k, v in gone.items() if k not in new and k not in old]:
+            gone[k][3] += 1
+            if gone[k][3] >= 2:
+                team, player = k.split("|", 1)
+                rows.append([seen, league, team, player, gone[k][1], "removed", "", gone[k][0], ""])
+                del gone[k]
     return rows
 
 
@@ -263,7 +284,7 @@ def run(now, cfg):
             continue
         new = parse_injuries(js)
         if lg in inj_state:  # first sight of a league only sets the baseline
-            inj_rows += injury_changes(inj_state[lg], new, seen, lg)
+            inj_rows += injury_changes(inj_state[lg], new, seen, lg, st.setdefault("inj_missing", {}).setdefault(lg, {}))
         inj_state[lg] = new
     st["injuries"] = inj_state
     counts["injury_changes"] = _append(os.path.join(KDIR, "injury_changes", f"{_month(now)}.csv"), INJ_HDR, inj_rows)
