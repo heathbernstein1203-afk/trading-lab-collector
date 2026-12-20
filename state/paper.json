@@ -20110,7 +20110,7 @@
    "fair": null,
    "fee": 0.24,
    "id": "202612201125-KXNCAAWBGAME-26DEC20FORPSU-PSU-no",
-   "last_seen": 0.28,
+   "last_seen": 0.275,
    "league": "",
    "limit": null,
    "payout": null,
@@ -20130,14 +20130,6 @@
  ],
  "cash": 4541.2,
  "log": [
-  {
-   "cash": 782.17,
-   "equity": 871.23,
-   "events": [],
-   "markets": 971,
-   "matched": 145,
-   "t": "2026-12-05T08:19:56.317779+00:00"
-  },
   {
    "cash": 782.17,
    "equity": 871.23,
@@ -25494,6 +25486,14 @@
    "markets": 639,
    "matched": 61,
    "t": "2026-12-20T11:25:54.140865+00:00"
+  },
+  {
+   "cash": 4541.2,
+   "equity": 4807.18,
+   "events": [],
+   "markets": 637,
+   "matched": 61,
+   "t": "2026-12-20T11:53:05.012099+00:00"
   }
  ],
  "peak": 5145.18,
