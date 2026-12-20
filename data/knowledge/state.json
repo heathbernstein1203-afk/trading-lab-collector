@@ -1,24 +1,23 @@
 {
  "inj_missing": {
-  "NBA": {
-   "LA Clippers|Zeke Nnaji": [
-    "Day-To-Day",
-    "F",
-    "Nnaji is out for Friday's game against the Heat, per Tomer Azarly of ClutchPoints.com.",
-    1
-   ]
-  },
+  "NBA": {},
   "NFL": {
-   "Chicago Bears|Rome Odunze": [
+   "Baltimore Ravens|Derrick Henry": [
     "Active",
-    "WR",
-    "Odunze brought in four of six targets for 63 yards in the Bears' 29-23 win over the Dolphins on Sunday.",
+    "RB",
+    "Henry rushed 15 times for 26 yards and a touchdown and failed to bring in his only target in the Ravens' 33-32 loss to the Buccaneers on Sunday.",
     1
    ],
-   "Indianapolis Colts|Shane Buechele": [
+   "Jacksonville Jaguars|Caleb Ransaw": [
     "Active",
-    "QB",
-    "Buechele (coach's decision) is inactive but will serve as the emergency third quarterback against the Eagles.",
+    "S",
+    "Ransaw (concussion) wasn't listed on Saturday's injury report and has no designation for Monday's game against the Steelers.",
+    1
+   ],
+   "Miami Dolphins|Willie Gay Jr.": [
+    "Active",
+    "LB",
+    "Gay (neck) is not listed on the Dolphins' injury report ahead of Sunday's game against the Bears.",
     1
    ]
   },
@@ -244,7 +243,7 @@
    "LA Clippers|Yanic Konan Niederhauser": [
     "Out",
     "C",
-    "Niederhauser totaled nine points (3-8 FG, 0-2 3Pt, 3-5 FT), seven rebounds and two blocks over 20 minutes during Friday's 117-106 loss to the Heat."
+    "Niederhauser (toe) is listed as questionable for Sunday's game against the Pacers."
    ],
    "Los Angeles Lakers|Adou Thiero": [
     "Out",
@@ -873,6 +872,11 @@
     "DT",
     ""
    ],
+   "Baltimore Ravens|Bilhal Kone": [
+    "Injured Reserve",
+    "CB",
+    "Kone (quadriceps) was not activated from injured reserve Saturday, and he has been ruled out for Sunday's game against the Steelers, Ryan Mink of the Ravens' official site reports."
+   ],
    "Baltimore Ravens|Chandler Rivers": [
     "Active",
     "CB",
@@ -882,11 +886,6 @@
     "Active",
     "OT",
     "Edoga (knee) does not carry an official injury designation ahead of Sunday's game at Pittsburgh."
-   ],
-   "Baltimore Ravens|Derrick Henry": [
-    "Active",
-    "RB",
-    "Henry rushed 15 times for 26 yards and a touchdown and failed to bring in his only target in the Ravens' 33-32 loss to the Buccaneers on Sunday."
    ],
    "Baltimore Ravens|Devin Duvernay": [
     "Active",
@@ -1161,7 +1160,7 @@
    "Carolina Panthers|Ikem Ekwonu": [
     "Out",
     "OT",
-    "Ekwonu (knee) is listed as questionable for Sunday's game against the Bengals."
+    "Ekwonu (knee) was not activated from the reserve/PUP list Saturday and has been ruled out for Sunday's game against Cincinnati, Joe Person of The Athletic reports."
    ],
    "Carolina Panthers|Ja'Tavion Sanders": [
     "Active",
@@ -1466,7 +1465,7 @@
    "Cincinnati Bengals|Oren Burks": [
     "Injured Reserve",
     "LB",
-    "The Bengals designated Burks (groin) to return from injured reserve Wednesday."
+    "Burks (groin) was not activated from injured reserve and has been ruled out for Sunday's game against the Panthers."
    ],
    "Cincinnati Bengals|Samaje Perine": [
     "Questionable",
@@ -2398,15 +2397,15 @@
     "WR",
     ""
    ],
-   "Jacksonville Jaguars|Caleb Ransaw": [
-    "Active",
-    "S",
-    "Ransaw (concussion) wasn't listed on Saturday's injury report and has no designation for Monday's game against the Steelers."
-   ],
    "Jacksonville Jaguars|Cam Little": [
     "Active",
     "PK",
     "Little made both of his field-goal attempts and all three of his PATs during Monday night's 27-9 win over the Steelers."
+   ],
+   "Jacksonville Jaguars|Carter Bradley": [
+    "Active",
+    "QB",
+    "The Jaguars elevated Bradley from the practice squad to the active roster Saturday."
    ],
    "Jacksonville Jaguars|Chris Rodriguez Jr.": [
     "Active",
@@ -3093,15 +3092,15 @@
     "RB",
     "Gordon (ankle) is listed as questionable for Sunday's game against the Packers, Barry Jackson of the Miami Herald reports."
    ],
+   "Miami Dolphins|Trey Moore": [
+    "Injured Reserve",
+    "LB",
+    "The Dolphins did not activate Moore (ankle) from injured reserve Saturday, which means he has been ruled out for Sunday's game against the Packers."
+   ],
    "Miami Dolphins|Will Kacmarek": [
     "Active",
     "TE",
     "Kacmarek (ankle) does not have an injury designation for Sunday's game against the Packers, David Furones of the South Florida Sun Sentinel reports."
-   ],
-   "Miami Dolphins|Willie Gay Jr.": [
-    "Active",
-    "LB",
-    "Gay (neck) is not listed on the Dolphins' injury report ahead of Sunday's game against the Bears."
    ],
    "Miami Dolphins|Zayne Anderson": [
     "Questionable",
@@ -3806,7 +3805,7 @@
    "Philadelphia Eagles|Joe Milton III": [
     "Questionable",
     "QB",
-    "Milton was spotted on crutches following Saturday's loss to the Seahawks, Jimmy Kempski of PhillyVoice.com reports."
+    "Milton said after Saturday's loss to Seattle that nothing is broken, but he's in significant pain and expects to know more about his ankle injury Sunday, EJ Smith of The Philadelphia Inquirer reports."
    ],
    "Philadelphia Eagles|Johnny Mundt": [
     "Active",
@@ -5143,14 +5142,14 @@
   }
  },
  "last_counts": {
-  "big_trades": 104,
-  "injury_changes": 22,
-  "sports_news": 9,
-  "stock_news": 17,
+  "big_trades": 106,
+  "injury_changes": 6,
+  "sports_news": 8,
+  "stock_news": 23,
   "world_news": 17
  },
- "last_run": "2026-12-20T01:50:30+00:00",
- "seconds": 6.4,
+ "last_run": "2026-12-20T02:17:44+00:00",
+ "seconds": 9.3,
  "seen_ids": [
   "095b2c90c7c3",
   "3a3dda5162b7",
@@ -8478,9 +8477,57 @@
   "5c8f2b08c800",
   "38f12186b101",
   "41638ea30bd2",
-  "3ee51b5c677d"
+  "3ee51b5c677d",
+  "2cc3f4a06a67",
+  "fee560c182d5",
+  "c03413e98b86",
+  "6cd3f50b038e",
+  "34354c13cdf1",
+  "e5226dc6c481",
+  "2b4795cf6c8f",
+  "827936bf07a8",
+  "d60a6f98cec1",
+  "e24954f9d718",
+  "882d665eaa16",
+  "b59e0b1b91bc",
+  "e86836a547ae",
+  "881315d7f097",
+  "f62211fe5e75",
+  "33ebf302d9cc",
+  "475da85162af",
+  "0c216226548e",
+  "76ff32ac6760",
+  "f21d527bf995",
+  "ff7e0faffa9d",
+  "9a22755917d7",
+  "974ccebcbb2f",
+  "30d1ea8bff3d",
+  "49344362e85d",
+  "cae07e9909f0",
+  "999951e95d72",
+  "f6b9172fd346",
+  "4189f2e85a51",
+  "d6f6a9ad962e",
+  "7838b6a315db",
+  "9d50e0babecc",
+  "79f29efb0489",
+  "b9a3b27d038a",
+  "34e843912738",
+  "1abd7ec4d2e5",
+  "020c059cad49",
+  "a3d9b6a937c8",
+  "ca345e01230c",
+  "93967b75186f",
+  "cb0cc3ebce1e",
+  "3548c2784e34",
+  "60abd8ba87bf",
+  "ed14a89fd0c8",
+  "00094373f76d",
+  "c81713157ef3",
+  "1222abe5695f",
+  "779c59171daf"
  ],
  "standings_at": "2026-12-19T17:10:10+00:00",
- "stock_cursor": 24,
- "trades_since": "2026-12-20T01:51:52.330581Z"
+ "stock_cursor": 36,
+ "trades_since": "2026-12-20T02:19:09.20413Z"
 }

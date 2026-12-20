@@ -18855,7 +18855,7 @@
    "ticker": "KXNCAAMBGAME-26DEC19TNTCCIT-TNTC"
   },
   {
-   "close": null,
+   "close": 0.745,
    "cost": 10.5,
    "event": "KXNCAAMBGAME-26DEC19CLEMCIN",
    "fair": 0.7523,
@@ -19798,7 +19798,7 @@
    "fair": null,
    "fee": 0.23,
    "id": "202612192116-KXNCAAWBGAME-26DEC19BALLORST-ORST-no",
-   "last_seen": 0.3,
+   "last_seen": 0.295,
    "league": "",
    "limit": null,
    "payout": null,
@@ -19886,20 +19886,34 @@
    "strategy": "no-longshot",
    "team": "Northwestern",
    "ticker": "KXNCAAMBGAME-26DEC20NWOKST-NW"
+  },
+  {
+   "close": null,
+   "cost": 0.0,
+   "event": "KXNCAAMBGAME-26DEC20UNDMTST",
+   "fair": 0.8604,
+   "fee": 0.0,
+   "id": "202612200217-KXNCAAMBGAME-26DEC20UNDMTST-MTST-yes",
+   "last_seen": 0.83,
+   "league": "NCAAMB",
+   "limit": 0.83,
+   "payout": null,
+   "placed": "2026-12-20T02:17:44.580708+00:00",
+   "pnl": null,
+   "price": null,
+   "qty": 24,
+   "reason": "Favorite, limit 0.83 (bid 0.83, ask 0.84), sportsbook 0.860",
+   "settled": null,
+   "side": "yes",
+   "start": "2026-12-20T23:00:00+00:00",
+   "status": "pending",
+   "strategy": "fav-maker",
+   "team": "Montana St.",
+   "ticker": "KXNCAAMBGAME-26DEC20UNDMTST-MTST"
   }
  ],
  "cash": 4499.86,
  "log": [
-  {
-   "cash": 839.54,
-   "equity": 876.45,
-   "events": [
-    "new fav-maker KXNCAAFGAME-26DEC05TEXUGA-UGA yes x11 @ 0.75"
-   ],
-   "markets": 772,
-   "matched": 40,
-   "t": "2026-12-04T09:04:02.137369+00:00"
-  },
   {
    "cash": 839.54,
    "equity": 876.45,
@@ -25273,6 +25287,17 @@
    "markets": 711,
    "matched": 54,
    "t": "2026-12-20T01:50:30.818441+00:00"
+  },
+  {
+   "cash": 4499.86,
+   "equity": 4795.49,
+   "events": [
+    "new fav-maker KXNCAAMBGAME-26DEC20UNDMTST-MTST yes x24 @ 0.83",
+    "demo placed KXNCAAMBGAME-26DEC20UNDMTST-MTST yes x24 @ 83c"
+   ],
+   "markets": 713,
+   "matched": 53,
+   "t": "2026-12-20T02:17:44.580708+00:00"
   }
  ],
  "peak": 5145.18,
