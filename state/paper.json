@@ -19246,7 +19246,7 @@
    "fair": null,
    "fee": 0.07,
    "id": "202612191017-KXAHLGAME-26DEC201700GRAROC-ROC-no",
-   "last_seen": 0.68,
+   "last_seen": 0.695,
    "league": "",
    "limit": 0.91,
    "payout": null,
@@ -19849,16 +19849,16 @@
    "last_seen": 0.375,
    "league": "",
    "limit": null,
-   "payout": null,
+   "payout": 0.0,
    "placed": "2026-12-19T23:33:13.512054+00:00",
-   "pnl": null,
+   "pnl": -5.13,
    "price": 0.41,
    "qty": 12,
    "reason": "Women's college favorite at 0.60 (60-80c): testing whether these are overpriced",
-   "settled": null,
+   "settled": "2026-12-20T06:51:57.222133+00:00",
    "side": "no",
    "start": "2026-12-20T04:00:00+00:00",
-   "status": "open",
+   "status": "lost",
    "strategy": "wcbb-fade",
    "team": "USC",
    "ticker": "KXNCAAWBGAME-26DEC19NDUSC-USC"
@@ -20058,17 +20058,6 @@
  ],
  "cash": 4551.26,
  "log": [
-  {
-   "cash": 802.89,
-   "equity": 876.45,
-   "events": [
-    "cancelled KXBUNDESLIGAGAME-26DEC04BMUPAD-PAD no (not filled before start)",
-    "new no-longshot KXLALIGAGAME-26DEC05BARRCC-RCC no x21 @ 0.94"
-   ],
-   "markets": 967,
-   "matched": 52,
-   "t": "2026-12-04T20:07:04.694147+00:00"
-  },
   {
    "cash": 783.15,
    "equity": 876.45,
@@ -25457,6 +25446,16 @@
    "markets": 651,
    "matched": 60,
    "t": "2026-12-20T06:24:35.528050+00:00"
+  },
+  {
+   "cash": 4551.26,
+   "equity": 4807.18,
+   "events": [
+    "lost KXNCAAWBGAME-26DEC19NDUSC-USC no pnl -5.13"
+   ],
+   "markets": 651,
+   "matched": 60,
+   "t": "2026-12-20T06:51:57.222133+00:00"
   }
  ],
  "peak": 5145.18,

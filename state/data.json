@@ -121560,17 +121560,17 @@
    "last_seen": 0.395,
    "league": "",
    "mid": 0.405,
-   "payout": null,
+   "payout": 0.0,
    "placed": "2026-12-19T22:10:55.432694+00:00",
-   "pnl": null,
+   "pnl": -5.13,
    "price": 0.41,
    "qty": 12,
    "series": "KXNCAAWBGAME",
-   "settled": null,
+   "settled": "2026-12-20T06:51:57.222133+00:00",
    "side": "yes",
    "spread": 0.01,
    "start": "2026-12-20T04:00:00+00:00",
-   "status": "open",
+   "status": "lost",
    "team": "Notre Dame",
    "ticker": "KXNCAAWBGAME-26DEC19NDUSC-ND",
    "volume": 20519
@@ -121757,7 +121757,7 @@
    "fair": null,
    "fee": 0.27,
    "id": "202612200312-KXT20MATCH-26DEC200130SINPHI-PHI-yes",
-   "last_seen": 0.345,
+   "last_seen": 0.375,
    "league": "",
    "mid": 0.21,
    "payout": null,
@@ -121857,7 +121857,7 @@
    "fair": null,
    "fee": 0.24,
    "id": "202612200557-KXT20MATCH-26DEC200100IASINVMFHSTR-MFHSTR-yes",
-   "last_seen": 0.24,
+   "last_seen": 0.29,
    "league": "",
    "mid": 0.27,
    "payout": null,
@@ -121874,9 +121874,34 @@
    "team": "Mustafa Fragrance House Strikers",
    "ticker": "KXT20MATCH-26DEC200100IASINVMFHSTR-MFHSTR",
    "volume": 691
+  },
+  {
+   "close": null,
+   "cost": 4.93,
+   "event": "KXVALORANTGAME-26DEC200300QTDNS",
+   "fair": null,
+   "fee": 0.25,
+   "id": "202612200651-KXVALORANTGAME-26DEC200300QTDNS-QTD-yes",
+   "last_seen": 0.285,
+   "league": "",
+   "mid": 0.285,
+   "payout": null,
+   "placed": "2026-12-20T06:51:57.222133+00:00",
+   "pnl": null,
+   "price": 0.29,
+   "qty": 17,
+   "series": "KXVALORANTGAME",
+   "settled": null,
+   "side": "yes",
+   "spread": 0.01,
+   "start": "2026-12-20T09:00:00+00:00",
+   "status": "open",
+   "team": "QT DIG",
+   "ticker": "KXVALORANTGAME-26DEC200300QTDNS-QTD",
+   "volume": 126
   }
  ],
- "cash": 4847.15,
+ "cash": 4841.97,
  "refills": [
   {
    "added": 635.09,
@@ -126582,6 +126607,7 @@
   "KXVALORANTGAME-26DEC192000100TLOUD",
   "KXVALORANTGAME-26DEC192230100TSEN",
   "KXVALORANTGAME-26DEC200000RRQGENG",
+  "KXVALORANTGAME-26DEC200300QTDNS",
   "KXVALORANTGAME-26DEC200300SPEMEA",
   "KXVALORANTGAME-26NOV140000ZFAC",
   "KXVALORANTGAME-26NOV140100LNGKBG",
@@ -127267,7 +127293,7 @@
      38
     ],
     "40-50c": [
-     100,
+     101,
      35
     ],
     "50-60c": [
@@ -127291,11 +127317,11 @@
      352
     ]
    },
-   "clv_n": 1205,
-   "n": 1230,
-   "pnl": -278.41,
-   "roi": -0.102,
-   "staked": 2721.41,
+   "clv_n": 1206,
+   "n": 1231,
+   "pnl": -283.54,
+   "roi": -0.104,
+   "staked": 2726.54,
    "win_rate": 0.604,
    "won": 743
   },
@@ -127758,5 +127784,5 @@
    "won": 12
   }
  },
- "updated": "2026-12-20T06:24:35.528050+00:00"
+ "updated": "2026-12-20T06:51:57.222133+00:00"
 }
