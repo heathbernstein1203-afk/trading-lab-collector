@@ -19342,7 +19342,7 @@
    "fair": null,
    "fee": 0.04,
    "id": "202612191234-KXNCAAMBGAME-26DEC20ILLMIZZ-MIZZ-no",
-   "last_seen": 0.955,
+   "last_seen": 0.945,
    "league": "NCAAMB",
    "limit": 0.95,
    "payout": null,
@@ -20593,16 +20593,16 @@
    "last_seen": 0.395,
    "league": "",
    "limit": null,
-   "payout": null,
+   "payout": 12.0,
    "placed": "2026-12-20T18:43:44.723842+00:00",
-   "pnl": null,
+   "pnl": 6.99,
    "price": 0.4,
    "qty": 12,
    "reason": "Women's college favorite at 0.60 (60-80c): testing whether these are overpriced",
-   "settled": null,
+   "settled": "2026-12-20T23:44:45.053821+00:00",
    "side": "no",
    "start": "2026-12-20T21:00:00+00:00",
-   "status": "open",
+   "status": "won",
    "strategy": "wcbb-fade",
    "team": "SMU",
    "ticker": "KXNCAAWBGAME-26DEC20UTSASMU-SMU"
@@ -20680,19 +20680,8 @@
    "ticker": "KXNCAAWBGAME-26DEC20DUKEUSC-USC"
   }
  ],
- "cash": 4559.56,
+ "cash": 4571.56,
  "log": [
-  {
-   "cash": 857.91,
-   "equity": 888.99,
-   "events": [
-    "new fav-maker KXNFLGAME-26DEC06GBNO-GB yes x5 @ 0.72",
-    "demo placed KXNFLGAME-26DEC06GBNO-GB yes x5 @ 72c"
-   ],
-   "markets": 505,
-   "matched": 57,
-   "t": "2026-12-06T10:51:17.772725+00:00"
-  },
   {
    "cash": 857.91,
    "equity": 888.99,
@@ -26043,6 +26032,16 @@
    "markets": 546,
    "matched": 26,
    "t": "2026-12-20T23:16:52.208851+00:00"
+  },
+  {
+   "cash": 4571.56,
+   "equity": 4715.37,
+   "events": [
+    "won KXNCAAWBGAME-26DEC20UTSASMU-SMU no pnl 6.99"
+   ],
+   "markets": 540,
+   "matched": 26,
+   "t": "2026-12-20T23:44:45.053821+00:00"
   }
  ],
  "peak": 5145.18,
