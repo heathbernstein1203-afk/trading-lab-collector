@@ -19246,7 +19246,7 @@
    "fair": null,
    "fee": 0.07,
    "id": "202612191017-KXAHLGAME-26DEC201700GRAROC-ROC-no",
-   "last_seen": 0.72,
+   "last_seen": 0.715,
    "league": "",
    "limit": 0.91,
    "payout": null,
@@ -20058,18 +20058,6 @@
  ],
  "cash": 4551.26,
  "log": [
-  {
-   "cash": 771.84,
-   "equity": 876.45,
-   "events": [
-    "filled KXNCAAFGAME-26DEC04SDSUBSU-BSU yes at 0.87",
-    "cancelled KXNCAAMBGAME-26DEC04TNSTGRAM-TNST yes (not filled before start)",
-    "new no-longshot KXNCAAWBGAME-26DEC04YALEGONZ-YALE no x22 @ 0.9"
-   ],
-   "markets": 1031,
-   "matched": 85,
-   "t": "2026-12-04T23:52:30.198295+00:00"
-  },
   {
    "cash": 771.84,
    "equity": 876.45,
@@ -25454,6 +25442,14 @@
    "markets": 649,
    "matched": 61,
    "t": "2026-12-20T08:13:49.527147+00:00"
+  },
+  {
+   "cash": 4551.26,
+   "equity": 4807.18,
+   "events": [],
+   "markets": 649,
+   "matched": 61,
+   "t": "2026-12-20T08:41:08.355223+00:00"
   }
  ],
  "peak": 5145.18,
