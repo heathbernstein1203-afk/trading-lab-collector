@@ -19210,13 +19210,13 @@
    "settled": null,
    "side": "no",
    "start": "2026-12-20T20:00:00+00:00",
-   "status": "pending",
+   "status": "cancelled",
    "strategy": "no-longshot",
    "team": "Deportivo De La Coruna",
    "ticker": "KXLALIGAGAME-26DEC20DEPRMA-DEP"
   },
   {
-   "close": null,
+   "close": 0.985,
    "cost": 39.48,
    "event": "KXNCAAWBGAME-26DEC20CINTCU",
    "fair": null,
@@ -20224,7 +20224,7 @@
    "ticker": "KXNCAAWBGAME-26DEC20KENTFAU-FAU"
   },
   {
-   "close": null,
+   "close": 0.275,
    "cost": 4.86,
    "event": "KXNCAAWBGAME-26DEC20OKSTKU",
    "fair": null,
@@ -20248,7 +20248,7 @@
    "ticker": "KXNCAAWBGAME-26DEC20OKSTKU-OKST"
   },
   {
-   "close": null,
+   "close": 0.33,
    "cost": 4.76,
    "event": "KXNCAAWBGAME-26DEC20SIUDRKE",
    "fair": null,
@@ -20344,7 +20344,7 @@
    "ticker": "KXNCAAWBGAME-26DEC20HAWPEPP-PEPP"
   },
   {
-   "close": null,
+   "close": 0.985,
    "cost": 39.2,
    "event": "KXNCAAMBGAME-26DEC20SOUCAL",
    "fair": 0.9874,
@@ -20578,7 +20578,7 @@
    "settled": null,
    "side": "no",
    "start": "2026-12-20T20:00:00+00:00",
-   "status": "pending",
+   "status": "cancelled",
    "strategy": "no-longshot",
    "team": "Evansville",
    "ticker": "KXNCAAWBGAME-26DEC20EVANUNI-EVAN"
@@ -20590,7 +20590,7 @@
    "fair": null,
    "fee": 0.21,
    "id": "202612201843-KXNCAAWBGAME-26DEC20UTSASMU-SMU-no",
-   "last_seen": 0.39,
+   "last_seen": 0.395,
    "league": "",
    "limit": null,
    "payout": null,
@@ -20608,7 +20608,7 @@
    "ticker": "KXNCAAWBGAME-26DEC20UTSASMU-SMU"
   },
   {
-   "close": null,
+   "close": 0.205,
    "cost": 4.83,
    "event": "KXNCAAWBGAME-26DEC20SJUMARQ",
    "fair": null,
@@ -20658,22 +20658,6 @@
  ],
  "cash": 4471.42,
  "log": [
-  {
-   "cash": 851.47,
-   "equity": 884.91,
-   "events": [
-    "cancelled KXNCAAMBGAME-26DEC05UCSDUCI-UCI yes (not filled before start)",
-    "cancelled KXNHLGAME-26DEC05DALVAN-DAL yes (not filled before start)",
-    "won KXNHLGAME-26DEC05TORCAR-CAR yes pnl 0.54",
-    "new fav-maker KXNBAGAME-26DEC06LACMIN-MIN yes x12 @ 0.72",
-    "demo placed (retry 1) KXNCAAMBGAME-26DEC06LMCCLEM-LMC no x20 @ 98c",
-    "demo placed (retry 1) KXNCAAMBGAME-26DEC06MDOSU-OSU yes x19 @ 74c",
-    "demo placed KXNBAGAME-26DEC06LACMIN-MIN yes x12 @ 72c"
-   ],
-   "markets": 547,
-   "matched": 38,
-   "t": "2026-12-06T03:28:28.262023+00:00"
-  },
   {
    "cash": 871.8,
    "equity": 888.99,
@@ -26013,6 +25997,17 @@
    "markets": 635,
    "matched": 44,
    "t": "2026-12-20T19:39:21.258038+00:00"
+  },
+  {
+   "cash": 4471.42,
+   "equity": 4797.9,
+   "events": [
+    "cancelled KXLALIGAGAME-26DEC20DEPRMA-DEP no (not filled before start)",
+    "cancelled KXNCAAWBGAME-26DEC20EVANUNI-EVAN no (not filled before start)"
+   ],
+   "markets": 631,
+   "matched": 43,
+   "t": "2026-12-20T20:06:40.651304+00:00"
   }
  ],
  "peak": 5145.18,
