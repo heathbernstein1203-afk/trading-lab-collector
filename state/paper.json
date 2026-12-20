@@ -19222,7 +19222,7 @@
    "fair": null,
    "fee": 0.05,
    "id": "202612190800-KXNCAAWBGAME-26DEC20CINTCU-CIN-no",
-   "last_seen": 0.965,
+   "last_seen": 0.975,
    "league": "",
    "limit": 0.94,
    "payout": null,
@@ -20078,20 +20078,58 @@
    "strategy": "wcbb-fade",
    "team": "Towson",
    "ticker": "KXNCAAWBGAME-26DEC20TOWSCOOK-TOWS"
+  },
+  {
+   "close": null,
+   "cost": 0.0,
+   "event": "KXNCAAMBGAME-26DEC20PRSTORE",
+   "fair": 0.908,
+   "fee": 0.0,
+   "id": "202612201125-KXNCAAMBGAME-26DEC20PRSTORE-PRST-no",
+   "last_seen": 0.9,
+   "league": "NCAAMB",
+   "limit": 0.9,
+   "payout": null,
+   "placed": "2026-12-20T11:25:54.140865+00:00",
+   "pnl": null,
+   "price": null,
+   "qty": 44,
+   "reason": "YES at 0.10: fading the longshot with a NO limit at 0.90",
+   "settled": null,
+   "side": "no",
+   "start": "2026-12-20T21:30:00+00:00",
+   "status": "pending",
+   "strategy": "no-longshot",
+   "team": "Portland St.",
+   "ticker": "KXNCAAMBGAME-26DEC20PRSTORE-PRST"
+  },
+  {
+   "close": null,
+   "cost": 4.76,
+   "event": "KXNCAAWBGAME-26DEC20FORPSU",
+   "fair": null,
+   "fee": 0.24,
+   "id": "202612201125-KXNCAAWBGAME-26DEC20FORPSU-PSU-no",
+   "last_seen": 0.28,
+   "league": "",
+   "limit": null,
+   "payout": null,
+   "placed": "2026-12-20T11:25:54.140865+00:00",
+   "pnl": null,
+   "price": 0.28,
+   "qty": 17,
+   "reason": "Women's college favorite at 0.72 (60-80c): testing whether these are overpriced",
+   "settled": null,
+   "side": "no",
+   "start": "2026-12-20T17:00:00+00:00",
+   "status": "open",
+   "strategy": "wcbb-fade",
+   "team": "Penn St.",
+   "ticker": "KXNCAAWBGAME-26DEC20FORPSU-PSU"
   }
  ],
- "cash": 4546.2,
+ "cash": 4541.2,
  "log": [
-  {
-   "cash": 782.17,
-   "equity": 871.23,
-   "events": [
-    "filled KXNCAAMBGAME-26DEC05NMSUUNM-NMSU no at 0.94"
-   ],
-   "markets": 971,
-   "matched": 145,
-   "t": "2026-12-05T07:04:04.389316+00:00"
-  },
   {
    "cash": 782.17,
    "equity": 871.23,
@@ -25445,6 +25483,17 @@
    "markets": 645,
    "matched": 61,
    "t": "2026-12-20T10:58:28.279745+00:00"
+  },
+  {
+   "cash": 4541.2,
+   "equity": 4807.18,
+   "events": [
+    "new no-longshot KXNCAAMBGAME-26DEC20PRSTORE-PRST no x44 @ 0.9",
+    "new wcbb-fade KXNCAAWBGAME-26DEC20FORPSU-PSU no x17 @ 0.28"
+   ],
+   "markets": 639,
+   "matched": 61,
+   "t": "2026-12-20T11:25:54.140865+00:00"
   }
  ],
  "peak": 5145.18,
