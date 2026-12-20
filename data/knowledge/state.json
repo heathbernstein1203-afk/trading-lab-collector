@@ -6,22 +6,35 @@
     "Active",
     "WR",
     "Virgil brought in both of his targets for 114 yards with two touchdowns in the Cardinals' 39-38 win over the Eagles on Sunday.",
-    1
+    2
    ],
    "Baltimore Ravens|Mark Andrews": [
     "Active",
     "TE",
     "Andrews caught both of his targets for 19 yards during Sunday's 33-32 loss to the Buccaneers.",
-    1
+    2
    ],
    "Houston Texans|Nico Collins": [
     "Active",
     "WR",
     "Collins caught seven of nine targets for 83 yards in Sunday's 22-19 overtime loss to the Commanders.",
+    2
+   ],
+   "New York Jets|Anez Cooper": [
+    "Injured Reserve",
+    "G",
+    "The Jets didn't activate Cooper (shoulder) from injured reserve Saturday.",
     1
    ]
   },
-  "NHL": {}
+  "NHL": {
+   "Winnipeg Jets|Stuart Skinner": [
+    "Day-To-Day",
+    "G",
+    "Skinner didn't complete Saturday's game against Dallas because he was dealing with an illness, per Mike McIntyre of the Winnipeg Free Press.",
+    1
+   ]
+  }
  },
  "injuries": {
   "NBA": {
@@ -184,6 +197,11 @@
     "Day-To-Day",
     "G",
     "Curry (elbow) is questionable for Sunday's game against the Bucks."
+   ],
+   "Houston Rockets|Jabari Smith Jr.": [
+    "Day-To-Day",
+    "F",
+    "Smith (ankle) exited Sunday's game against Toronto, Will Guillory of The Athletic reports."
    ],
    "Houston Rockets|Steven Adams": [
     "Out",
@@ -635,7 +653,7 @@
    "Arizona Cardinals|Hjalte Froholdt": [
     "Questionable",
     "C",
-    "questionable"
+    "Froholdt (knee) is questionable to return to Sunday's matchup against the Jets, Darren Urban of the Cardinals' official site reports."
    ],
    "Arizona Cardinals|Jared Harrison-Hunte": [
     "Out",
@@ -893,7 +911,7 @@
     "Cuevas (concussion) has returned to Sunday's game versus the Steelers, Jamison Hensley of ESPN.com reports."
    ],
    "Baltimore Ravens|Justice Hill": [
-    "Questionable",
+    "Active",
     "RB",
     "Hill is being evaluated for a possible concussion during Sunday's game against the Steelers."
    ],
@@ -1273,7 +1291,7 @@
     "Thieneman (concussion) has been ruled out for the rest of Saturday's game against the Bills."
    ],
    "Chicago Bears|Elijah Hicks": [
-    "Questionable",
+    "Doubtful",
     "S",
     "Hicks (toe) is questionable to return to Sunday's game against the Bills."
    ],
@@ -1298,7 +1316,7 @@
     "Monangai rushed nine times for 42 yards and a touchdown and brought in his only target for 17 yards in the Bears' 34-28 loss to the Bills on Saturday."
    ],
    "Chicago Bears|Kyler Gordon": [
-    "Questionable",
+    "Doubtful",
     "CB",
     "Gordon (hamstring) will likely not be available for Friday's game against the Packers, Jason Lieser of the Chicago Sun-Times reports."
    ],
@@ -1980,7 +1998,7 @@
    "Green Bay Packers|Christian Watson": [
     "Active",
     "WR",
-    "Watson isn't listed on Thursday's injury report, Rob Demovsky of ESPN.com reports."
+    "Watson caught six of 11 targets for 56 yards and a touchdown in Sunday's 28-7 win over the Dolphins."
    ],
    "Green Bay Packers|Collin Oliver": [
     "Injured Reserve",
@@ -2013,9 +2031,9 @@
     "Love has returned to Sunday's game against the Dolphins, Matt Schneidman of The Athletic reports."
    ],
    "Green Bay Packers|Josh Jacobs": [
-    "Active",
+    "Questionable",
     "RB",
-    "Jacobs (finger/quadriceps/illness) doesn't have a designation for Sunday's game versus the Dolphins, Wes Hodkiewicz of the Packers' official site reports."
+    "questionable"
    ],
    "Green Bay Packers|Josh Whyle": [
     "Injured Reserve",
@@ -2708,7 +2726,7 @@
     "Tucker reeled in five of seven targets for 87 yards and one touchdown during Sunday's 41-18 defeat to the Chargers."
    ],
    "Las Vegas Raiders|Trey Zuhn III": [
-    "Active",
+    "Questionable",
     "C",
     "Zuhn (illness) is active for Sunday's game against the Broncos."
    ],
@@ -3592,11 +3610,6 @@
     "WR",
     "Mitchell (hip) was a full participant in Thursday's practice."
    ],
-   "New York Jets|Anez Cooper": [
-    "Injured Reserve",
-    "G",
-    "The Jets didn't activate Cooper (shoulder) from injured reserve Saturday."
-   ],
    "New York Jets|Blake Freeland": [
     "Injured Reserve",
     "OT",
@@ -3611,6 +3624,11 @@
     "Active",
     "RB",
     "Hall rushed 11 times for 41 yards while catching three of seven targets for 15 yards in Sunday's 24-22 loss to the Broncos."
+   ],
+   "New York Jets|Dylan Parham": [
+    "Questionable",
+    "G",
+    "Parham (knee) is questionable to return to Sunday's game against the Cardinals."
    ],
    "New York Jets|Garrett Wilson": [
     "Active",
@@ -4313,9 +4331,9 @@
     "inactive"
    ],
    "Tampa Bay Buccaneers|Kameron Johnson": [
-    "Active",
+    "Questionable",
     "WR",
-    "Johnson went without a target while playing two of the Buccaneers' 78 snaps on offense in Sunday's 33-32 win over the Ravens. He also returned three kickoffs for 65 yards."
+    "Johnson (ankle) left the field on a cart during Sunday's loss to New Orleans, Greg Auman of Fox Sports reports."
    ],
    "Tampa Bay Buccaneers|Sean Tucker": [
     "Active",
@@ -4345,7 +4363,7 @@
    "Tennessee Titans|Carnell Tate": [
     "Questionable",
     "WR",
-    "Tate (ankle) has been ruled out for the rest of Sunday's game against the Colts, Paul Kuharsky of PaulKuharsky.com reports."
+    "Following Sunday's 20-14 win over the Colts, coach Robert Saleh said that the Titans are hopeful Tate is dealing with a low ankle sprain, and didn't suffer any broken bones during the contest, Jim Wyatt of the team's official site reports."
    ],
    "Tennessee Titans|Chandler Zavala": [
     "Out",
@@ -5130,26 +5148,21 @@
     "Bjugstad (pectoral), Dawson Mercer, Nico Daws, Alexander Command and a pair of draft picks were traded to the Jets from the Devils on Friday in exchange for Connor Hellebuyck."
    ],
    "Winnipeg Jets|Nico Daws": [
-    "Day-To-Day",
+    "Out",
     "G",
-    "Although Daws entered Saturday's 4-2 win over Dallas in the third period to replace Stuart Skinner (illness), Daws is also dealing with an illness."
-   ],
-   "Winnipeg Jets|Stuart Skinner": [
-    "Day-To-Day",
-    "G",
-    "Skinner didn't complete Saturday's game against Dallas because he was dealing with an illness, per Mike McIntyre of the Winnipeg Free Press."
+    "out"
    ]
   }
  },
  "last_counts": {
-  "big_trades": 103,
-  "injury_changes": 11,
-  "sports_news": 21,
-  "stock_news": 40,
+  "big_trades": 105,
+  "injury_changes": 9,
+  "sports_news": 17,
+  "stock_news": 43,
   "world_news": 18
  },
- "last_run": "2026-12-20T21:29:14+00:00",
- "seconds": 7.5,
+ "last_run": "2026-12-20T21:56:56+00:00",
+ "seconds": 5.5,
  "seen_ids": [
   "095b2c90c7c3",
   "3a3dda5162b7",
@@ -10298,9 +10311,87 @@
   "77db1110d9e1",
   "dbf31b68e2b4",
   "affba864fcca",
-  "d33396a37ac8"
+  "d33396a37ac8",
+  "283d097e3882",
+  "4efe310dc19c",
+  "6cc98781f867",
+  "6df388b90659",
+  "6c597a92a90b",
+  "ea45dce09779",
+  "879b69d1c60e",
+  "c4535ec593ea",
+  "f1c2c41c3da8",
+  "f216d4ea9f2d",
+  "899a1cc45aa5",
+  "ae6b08ac63f4",
+  "c76d6e6e2e8e",
+  "730132d7ccd0",
+  "7f44ccbeaaec",
+  "b16aaf475f3a",
+  "ac3acf447682",
+  "df2d174e5e1b",
+  "9de1b734fd6b",
+  "6063ff6e1e11",
+  "6664921bb7e1",
+  "f7249792d78c",
+  "63a3466463c5",
+  "7af231554b3b",
+  "93d019052fc9",
+  "57c4fa8f53b8",
+  "dd6069809dd2",
+  "98ce955e0ee2",
+  "9b54d0868fc3",
+  "e4c591fc9111",
+  "2cab772d6ff0",
+  "43482fb51411",
+  "c0fa26a87d87",
+  "4e27d678d0ba",
+  "b13d6c838339",
+  "a6dd0b173c04",
+  "4d7f44b76bb1",
+  "5a460f59bf19",
+  "a82a071d4763",
+  "7f8a5d700fee",
+  "532b4030377f",
+  "4ea4dcc90331",
+  "1519352231f8",
+  "fa9d426de015",
+  "4c09d9f546da",
+  "d8bde81266a0",
+  "629b4ceb7ad8",
+  "14670bd43bc7",
+  "4c30a9785ef7",
+  "8ba8200630ad",
+  "f596cc81d73b",
+  "9227f4f576f6",
+  "d5e183290937",
+  "c456093c3758",
+  "f420de97fc38",
+  "d4d5d849176f",
+  "cabb256ee222",
+  "34a249b9f23f",
+  "c91e4ac4026d",
+  "7561e50c3b49",
+  "bd8cb719a4d3",
+  "7c5ecb5a2502",
+  "d0600d1c03be",
+  "5186ae7cdfcc",
+  "c57c0d2bb5a7",
+  "50d727de6d69",
+  "f2bc1bfc5f6a",
+  "e0ec3998348b",
+  "12292aa7e579",
+  "8084b3f3dc77",
+  "ea1835d73bd2",
+  "40e785486e1f",
+  "ac7ae60d5912",
+  "07eb147d0e5a",
+  "59f1bceaf67c",
+  "afbbe0c0b1e7",
+  "5d4808db5645",
+  "d7498b264b7b"
  ],
  "standings_at": "2026-12-20T17:48:55+00:00",
- "stock_cursor": 12,
- "trades_since": "2026-12-20T21:30:44.938715Z"
+ "stock_cursor": 24,
+ "trades_since": "2026-12-20T21:58:23.350227Z"
 }
