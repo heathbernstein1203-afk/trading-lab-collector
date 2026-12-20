@@ -1,41 +1,48 @@
 {
  "inj_missing": {
-  "NBA": {},
-  "NFL": {
-   "Dallas Cowboys|Camden Brown": [
-    "Active",
-    "WR",
-    "",
-    1
-   ],
-   "Dallas Cowboys|Kendre Miller": [
-    "Active",
-    "RB",
-    "The Cowboys reverted Miller to the practice squad Tuesday.",
-    1
-   ],
-   "Philadelphia Eagles|Eli Stowers": [
-    "Active",
-    "TE",
-    "Stowers failed to bring either of his two targets in the Eagles' 27-0 loss to the Colts on Sunday.",
-    1
-   ],
-   "Philadelphia Eagles|Will Shipley": [
-    "Active",
-    "RB",
-    "Shipley returned two kicks for 40 yards and logged one tackle in the Eagles' 27-0 loss to the Colts on Sunday.",
-    1
-   ],
-   "Seattle Seahawks|Patrick O'Connell": [
-    "Active",
-    "LB",
-    "",
-    1
-   ],
-   "Tennessee Titans|Chandler Zavala": [
-    "Active",
+  "NBA": {
+   "Chicago Bulls|Josh Giddey": [
+    "Day-To-Day",
     "G",
-    "Zavala (hamstring) is active  for Sunday's game against the Lions.",
+    "Giddey (shoulder) is listed as probable for Saturday's game in Dallas.",
+    1
+   ],
+   "Chicago Bulls|Patrick Williams": [
+    "Day-To-Day",
+    "F",
+    "Williams (hamstring) is listed as probable for Saturday's game against the Mavericks.",
+    1
+   ]
+  },
+  "NFL": {
+   "Baltimore Ravens|Jaylinn Hawkins": [
+    "Active",
+    "S",
+    "Hawkins (head) has returned to Sunday's game against the Buccaneers, Jonas Shaffer of TheBaltimoreBanner.com reports.",
+    1
+   ],
+   "Denver Broncos|Jarrett Stidham": [
+    "Active",
+    "QB",
+    "Stidham completed one of two pass attempts for 14 yards and carried twice for minus-2 yards in Sunday's 41-10 win over the Dolphins.",
+    1
+   ],
+   "Green Bay Packers|Jordan Love": [
+    "Active",
+    "QB",
+    "Love completed 25 of 35 passes for 282 yards and three touchdowns in Sunday's 40-37 loss to the Bills. He added two rushing attempts for no gain and scored a rushing touchdown.",
+    1
+   ],
+   "Philadelphia Eagles|Jonathan Greenard": [
+    "Injured Reserve",
+    "LB",
+    "Greenard (ankle) was placed on injured reserve by the Eagles on Tuesday.",
+    1
+   ],
+   "Washington Commanders|Jacory Croskey-Merritt": [
+    "Active",
+    "RB",
+    "Croskey-Merritt carried the ball 17 times for 130 yards and caught his only target for four yards in Sunday's 22-19 overtime win over the Texans.",
     1
    ]
   },
@@ -98,20 +105,10 @@
     "F",
     "Smith (calf) has been ruled out for Saturday's game against the Mavericks, K.C. Johnson of Chicago Sports Network reports."
    ],
-   "Chicago Bulls|Josh Giddey": [
-    "Day-To-Day",
-    "G",
-    "Giddey (shoulder) is listed as probable for Saturday's game in Dallas."
-   ],
    "Chicago Bulls|Noa Essengue": [
     "Out",
     "F",
     "Essengue (pelvic contusion) won't play in Saturday's game against the Mavericks, K.C. Johnson of Chicago Sports Network reports."
-   ],
-   "Chicago Bulls|Patrick Williams": [
-    "Day-To-Day",
-    "F",
-    "Williams (hamstring) is listed as probable for Saturday's game against the Mavericks."
    ],
    "Cleveland Cavaliers|Nae'Qwan Tomlin": [
     "Out",
@@ -269,9 +266,9 @@
     "Nnaji is out for Friday's game against the Heat, per Tomer Azarly of ClutchPoints.com."
    ],
    "Los Angeles Lakers|Adou Thiero": [
-    "Day-To-Day",
+    "Out",
     "F",
-    "Thiero is questionable to play Saturday in Denver due to a left orbital contusion, Dave McMenamin of ESPN.com reports."
+    "Thiero (face) is out for Saturday's game against the Nuggets."
    ],
    "Los Angeles Lakers|Bronny James": [
     "Out",
@@ -284,9 +281,9 @@
     "Doncic has been ruled out for Saturday's game against the Nuggets due to a right calf contusion, Dave McMenamin of ESPN.com reports."
    ],
    "Los Angeles Lakers|Matisse Thybulle": [
-    "Day-To-Day",
+    "Out",
     "G",
-    "Thybulle (knee) is questionable for Saturday's game against Denver, Dave McMenamin of ESPN.com reports."
+    "Thybulle (knee) has been ruled out for Saturday's game against the Nuggets, Ryan Ward of SI.com reports."
    ],
    "Memphis Grizzlies|Cameron Boozer": [
     "Out",
@@ -910,10 +907,15 @@
     "RB",
     "Henry rushed 15 times for 26 yards and a touchdown and failed to bring in his only target in the Ravens' 33-32 loss to the Buccaneers on Sunday."
    ],
+   "Baltimore Ravens|Devin Duvernay": [
+    "Active",
+    "WR",
+    "The Ravens signed Duvernay from the practice squad to the active roster Saturday, Ryan Mink of the team's official site reports."
+   ],
    "Baltimore Ravens|Devontez Walker": [
     "Injured Reserve",
     "WR",
-    "ir"
+    "The Ravens placed Walker (knee) on injured reserve Saturday, Ryan Mink of the team's official site reports."
    ],
    "Baltimore Ravens|Ja'Kobi Lane": [
     "Active",
@@ -924,11 +926,6 @@
     "Active",
     "QB",
     "Brissett completed 19 of 28 passes for 303 yards with three touchdowns and one interception while adding two rushes for minus-6 yards in the Ravens' 33-32 loss to the Buccaneers on Sunday."
-   ],
-   "Baltimore Ravens|Jaylinn Hawkins": [
-    "Active",
-    "S",
-    "Hawkins (head) has returned to Sunday's game against the Buccaneers, Jonas Shaffer of TheBaltimoreBanner.com reports."
    ],
    "Baltimore Ravens|John Jenkins": [
     "Active",
@@ -1193,7 +1190,7 @@
    "Carolina Panthers|Jaycee Horn": [
     "Injured Reserve",
     "CB",
-    "Horn (quadriceps) is listed as questionable for Sunday's game against the Bengals."
+    "Horn (quadriceps) has been downgraded from questionable to out for Sunday's game against the Bengals, Joe Person of The Athletic reports."
    ],
    "Carolina Panthers|John Metchie III": [
     "Active",
@@ -1800,11 +1797,6 @@
     "DE",
     "Uwazurike (shoulder) is active for Sunday's game against the Jets, Parker Gabriel of The Denver Post reports."
    ],
-   "Denver Broncos|Jarrett Stidham": [
-    "Active",
-    "QB",
-    "Stidham completed one of two pass attempts for 14 yards and carried twice for minus-2 yards in Sunday's 41-10 win over the Dolphins."
-   ],
    "Denver Broncos|Jaylen Waddle": [
     "Active",
     "WR",
@@ -1829,6 +1821,11 @@
     "Active",
     "OT",
     ""
+   ],
+   "Denver Broncos|Lil'Jordan Humphrey": [
+    "Active",
+    "WR",
+    "The Broncos elevated Humphrey from the practice squad to the active roster Saturday, Zac Stevens of TheDNVR.com reports."
    ],
    "Denver Broncos|Luke Wattenberg": [
     "Active",
@@ -2045,6 +2042,11 @@
     "G",
     ""
    ],
+   "Green Bay Packers|Drake Dabney": [
+    "Active",
+    "TE",
+    "The Packers elevated Dabney from the practice squad to the active roster Saturday."
+   ],
    "Green Bay Packers|Jager Burton": [
     "Active",
     "C",
@@ -2054,11 +2056,6 @@
     "Active",
     "TE",
     "Smith failed to reel in his lone target while playing 37 of the Packers' 63 snaps on offense in Sunday's 40-37 loss to the Bills."
-   ],
-   "Green Bay Packers|Jordan Love": [
-    "Active",
-    "QB",
-    "Love completed 25 of 35 passes for 282 yards and three touchdowns in Sunday's 40-37 loss to the Bills. He added two rushing attempts for no gain and scored a rushing touchdown."
    ],
    "Green Bay Packers|Josh Jacobs": [
     "Active",
@@ -2668,7 +2665,7 @@
    "Las Vegas Raiders|Deven Thompkins": [
     "Active",
     "WR",
-    "Thompkins reverted to the Raiders' practice squad on Monday, per the NFL's official transaction log."
+    "The Raiders elevated Thompkins from the practice squad to the active roster Saturday, Sam Warren of The Athletic reports."
    ],
    "Las Vegas Raiders|Dont'e Thornton Jr.": [
     "Active",
@@ -3788,7 +3785,7 @@
    "Philadelphia Eagles|DeVonta Smith": [
     "Active",
     "WR",
-    ""
+    "Smith (back) returned to Saturday's game against the Seahawks, Brooks Kubena of The Athletic reports."
    ],
    "Philadelphia Eagles|Drew Kendall": [
     "Active",
@@ -3826,19 +3823,14 @@
     "Campbell (knee) doesn't have an injury designation for Saturday's game against the Seahawks."
    ],
    "Philadelphia Eagles|Joe Milton III": [
-    "Active",
+    "Questionable",
     "QB",
-    "Head coach Nick Sirianni said Tuesday that Milton remains the Eagles' starting quarterback heading into a Week 15 matchup with the Seahawks,  Dave Zangaro of NBC Sports Philadelphia reports."
+    "Milton suffered an ankle injury during Saturday's game against the Seahawks, EJ Smith of The Philadelphia Inquirer reports."
    ],
    "Philadelphia Eagles|Johnny Mundt": [
     "Active",
     "TE",
     "Mundt wasn't targeted in Sunday's 27-0 loss to the Colts."
-   ],
-   "Philadelphia Eagles|Jonathan Greenard": [
-    "Injured Reserve",
-    "LB",
-    "Greenard (ankle) was placed on injured reserve by the Eagles on Tuesday."
    ],
    "Philadelphia Eagles|Jonathan Jones": [
     "Active",
@@ -3874,6 +3866,11 @@
     "Out",
     "RB",
     "Barkley (stinger) has been ruled out for the rest of Saturday's game against the Seahawks."
+   ],
+   "Philadelphia Eagles|Will Shipley": [
+    "Questionable",
+    "RB",
+    "Shipley (oblique) is questionable to return to Saturday's game against the Seahawks."
    ],
    "Philadelphia Eagles|Zach Ertz": [
     "Active",
@@ -4251,9 +4248,9 @@
     "Knight is dealing with an ankle injury and is questionable to return to Saturday's matchup against Philadelphia, John Boyle of the Seahawks' official site reports."
    ],
    "Seattle Seahawks|Zach Charbonnet": [
-    "Active",
+    "Out",
     "RB",
-    "Charbonnet (knee) is listed as active Saturday at Philadelphia."
+    "Charbonnet suffered a concussion during Saturday's game at Philadelphia."
    ],
    "Tampa Bay Buccaneers|Alex Anzalone": [
     "Questionable",
@@ -4565,10 +4562,10 @@
     "CB",
     ""
    ],
-   "Washington Commanders|Jacory Croskey-Merritt": [
+   "Washington Commanders|Jaden Bradley": [
     "Active",
-    "RB",
-    "Croskey-Merritt carried the ball 17 times for 130 yards and caught his only target for four yards in Sunday's 22-19 overtime win over the Texans."
+    "WR",
+    "The Commanders signed Bradley off the practice squad to the active roster Saturday."
    ],
    "Washington Commanders|Jayden Daniels": [
     "Active",
@@ -5100,14 +5097,14 @@
   }
  },
  "last_counts": {
-  "big_trades": 196,
+  "big_trades": 76,
   "injury_changes": 14,
-  "sports_news": 15,
+  "sports_news": 7,
   "stock_news": 19,
-  "world_news": 24
+  "world_news": 12
  },
- "last_run": "2026-12-20T00:28:01+00:00",
- "seconds": 5.8,
+ "last_run": "2026-12-20T00:55:38+00:00",
+ "seconds": 6.1,
  "seen_ids": [
   "095b2c90c7c3",
   "3a3dda5162b7",
@@ -8306,9 +8303,47 @@
   "f56f2b1d2a9b",
   "6026ee35aa2f",
   "659612ef82fe",
-  "014ecd527c78"
+  "014ecd527c78",
+  "dfaa4a5bb8e5",
+  "6e1be71f48ad",
+  "d260af2a23c9",
+  "c26cdad01edd",
+  "d14131ab6148",
+  "41cc6334d44b",
+  "9e1b1b9cb1ae",
+  "589af0f6859b",
+  "cafb5a2c8c1e",
+  "9abea710d29d",
+  "4ac13e038447",
+  "c916f5608d89",
+  "5f7e3872ec91",
+  "6e00d316a684",
+  "38cb14b6795d",
+  "4b40b68a17e1",
+  "afbfb30a13bc",
+  "2227fdbebb0d",
+  "b3462f04e3b5",
+  "d08fa6af4b5e",
+  "44863f35c6ae",
+  "ee95e433c3bc",
+  "2e514e6ff0a0",
+  "ea2d0798ed22",
+  "f9344c792ab0",
+  "17520d7d5195",
+  "4f95bf9a0711",
+  "62472fb63da6",
+  "192717511d7d",
+  "5e0c6defd1a5",
+  "92816e3d3911",
+  "1aa2e98c6dfa",
+  "97f6c4888a4f",
+  "b10e26077fe1",
+  "931a1c26618c",
+  "eea4063a8971",
+  "4f2f0f4e7193",
+  "9980b5280083"
  ],
  "standings_at": "2026-12-19T17:10:10+00:00",
- "stock_cursor": 36,
- "trades_since": "2026-12-20T00:29:26.952934Z"
+ "stock_cursor": 0,
+ "trades_since": "2026-12-20T00:57:02.767268Z"
 }

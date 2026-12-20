@@ -17972,16 +17972,16 @@
    "last_seen": 0.835,
    "league": "NFL",
    "limit": 0.84,
-   "payout": null,
+   "payout": 23.0,
    "placed": "2026-12-18T10:06:34.248210+00:00",
-   "pnl": null,
+   "pnl": 3.62,
    "price": 0.84,
    "qty": 23,
    "reason": "Favorite, limit 0.84 (bid 0.84, ask 0.85), sportsbook 0.854",
-   "settled": null,
+   "settled": "2026-12-20T00:55:38.014718+00:00",
    "side": "yes",
    "start": "2026-12-19T22:00:00+00:00",
-   "status": "open",
+   "status": "won",
    "strategy": "fav-maker",
    "team": "Seattle",
    "ticker": "KXNFLGAME-26DEC19SEAPHI-SEA"
@@ -18029,7 +18029,7 @@
    "settled": null,
    "side": "yes",
    "start": "2026-12-20T00:30:00+00:00",
-   "status": "pending",
+   "status": "cancelled",
    "strategy": "fav-maker",
    "team": "Miami (FL)",
    "ticker": "KXNCAAFGAME-26DEC19TTUMIA-MIA"
@@ -19246,7 +19246,7 @@
    "fair": null,
    "fee": 0.07,
    "id": "202612191017-KXAHLGAME-26DEC201700GRAROC-ROC-no",
-   "last_seen": 0.695,
+   "last_seen": 0.685,
    "league": "",
    "limit": 0.91,
    "payout": null,
@@ -19817,24 +19817,24 @@
   },
   {
    "close": null,
-   "cost": 0.0,
+   "cost": 19.44,
    "event": "KXNCAAMBGAME-26DEC19WYOPORT",
    "fair": 0.8301,
-   "fee": 0.0,
+   "fee": 0.07,
    "id": "202612192143-KXNCAAMBGAME-26DEC19WYOPORT-WYO-yes",
-   "last_seen": 0.81,
+   "last_seen": 0.805,
    "league": "NCAAMB",
    "limit": 0.81,
    "payout": null,
    "placed": "2026-12-19T21:43:38.373119+00:00",
    "pnl": null,
-   "price": null,
+   "price": 0.81,
    "qty": 24,
    "reason": "Favorite, limit 0.81 (bid 0.81, ask 0.82), sportsbook 0.830",
    "settled": null,
    "side": "yes",
    "start": "2026-12-20T01:00:00+00:00",
-   "status": "pending",
+   "status": "open",
    "strategy": "fav-maker",
    "team": "Wyoming",
    "ticker": "KXNCAAMBGAME-26DEC19WYOPORT-WYO"
@@ -19888,19 +19888,8 @@
    "ticker": "KXNCAAMBGAME-26DEC20NWOKST-NW"
   }
  ],
- "cash": 4466.37,
+ "cash": 4469.86,
  "log": [
-  {
-   "cash": 803.87,
-   "equity": 867.42,
-   "events": [
-    "lost KXNCAAMBGAME-26DEC03UCSBCSB-UCSB yes pnl -26.56",
-    "demo placed (retry 1) KXNCAAMBGAME-26DEC04BRADUNT-UNT yes x27 @ 79c"
-   ],
-   "markets": 794,
-   "matched": 37,
-   "t": "2026-12-04T05:08:21.415398+00:00"
-  },
   {
    "cash": 860.87,
    "equity": 876.45,
@@ -25281,6 +25270,18 @@
    "markets": 693,
    "matched": 52,
    "t": "2026-12-20T00:28:01.005262+00:00"
+  },
+  {
+   "cash": 4469.86,
+   "equity": 4793.02,
+   "events": [
+    "cancelled KXNCAAFGAME-26DEC19TTUMIA-MIA yes (not filled before start)",
+    "filled KXNCAAMBGAME-26DEC19WYOPORT-WYO yes at 0.81",
+    "won KXNFLGAME-26DEC19SEAPHI-SEA yes pnl 3.62"
+   ],
+   "markets": 699,
+   "matched": 55,
+   "t": "2026-12-20T00:55:38.014718+00:00"
   }
  ],
  "peak": 5145.18,
