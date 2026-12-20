@@ -119985,17 +119985,17 @@
    "last_seen": 0.715,
    "league": "NCAAMB",
    "mid": 0.735,
-   "payout": null,
+   "payout": 6.0,
    "placed": "2026-12-19T16:42:40.010131+00:00",
-   "pnl": null,
+   "pnl": 1.47,
    "price": 0.74,
    "qty": 6,
    "series": "KXNCAAMBGAME",
-   "settled": null,
+   "settled": "2026-12-20T01:22:55.409527+00:00",
    "side": "yes",
    "spread": 0.01,
    "start": "2026-12-19T22:30:00+00:00",
-   "status": "open",
+   "status": "won",
    "team": "Purdue",
    "ticker": "KXNCAAMBGAME-26DEC19COLOPUR-PUR",
    "volume": 1696
@@ -120035,17 +120035,17 @@
    "last_seen": 0.535,
    "league": "NCAAMB",
    "mid": 0.525,
-   "payout": null,
+   "payout": 0.0,
    "placed": "2026-12-19T16:42:40.010131+00:00",
-   "pnl": null,
+   "pnl": -4.93,
    "price": 0.53,
    "qty": 9,
    "series": "KXNCAAMBGAME",
-   "settled": null,
+   "settled": "2026-12-20T01:22:55.409527+00:00",
    "side": "yes",
    "spread": 0.01,
    "start": "2026-12-19T22:30:00+00:00",
-   "status": "open",
+   "status": "lost",
    "team": "Stephen F. Austin",
    "ticker": "KXNCAAMBGAME-26DEC19SFAUTRGV-SFA",
    "volume": 571
@@ -120110,17 +120110,17 @@
    "last_seen": 0.485,
    "league": "NCAAMB",
    "mid": 0.495,
-   "payout": null,
+   "payout": 0.0,
    "placed": "2026-12-19T17:10:10.478023+00:00",
-   "pnl": null,
+   "pnl": -5.18,
    "price": 0.5,
    "qty": 10,
    "series": "KXNCAAMBGAME",
-   "settled": null,
+   "settled": "2026-12-20T01:22:55.409527+00:00",
    "side": "yes",
    "spread": 0.01,
    "start": "2026-12-19T23:00:00+00:00",
-   "status": "open",
+   "status": "lost",
    "team": "Dayton",
    "ticker": "KXNCAAMBGAME-26DEC19DAYLIB-DAY",
    "volume": 6871
@@ -120160,17 +120160,17 @@
    "last_seen": 0.455,
    "league": "NCAAMB",
    "mid": 0.465,
-   "payout": null,
+   "payout": 10.0,
    "placed": "2026-12-19T17:10:10.478023+00:00",
-   "pnl": null,
+   "pnl": 5.12,
    "price": 0.47,
    "qty": 10,
    "series": "KXNCAAMBGAME",
-   "settled": null,
+   "settled": "2026-12-20T01:22:55.409527+00:00",
    "side": "yes",
    "spread": 0.01,
    "start": "2026-12-19T23:00:00+00:00",
-   "status": "open",
+   "status": "won",
    "team": "Southeastern Louisiana",
    "ticker": "KXNCAAMBGAME-26DEC19SELAETAM-SELA",
    "volume": 5547
@@ -120210,17 +120210,17 @@
    "last_seen": 0.235,
    "league": "",
    "mid": 0.235,
-   "payout": null,
+   "payout": 0.0,
    "placed": "2026-12-19T17:10:10.478023+00:00",
-   "pnl": null,
+   "pnl": -5.06,
    "price": 0.24,
    "qty": 20,
    "series": "KXNCAAWBGAME",
-   "settled": null,
+   "settled": "2026-12-20T01:22:55.409527+00:00",
    "side": "yes",
    "spread": 0.01,
    "start": "2026-12-19T23:00:00+00:00",
-   "status": "open",
+   "status": "lost",
    "team": "Duke",
    "ticker": "KXNCAAWBGAME-26DEC19DUKETEX-DUKE",
    "volume": 4893
@@ -121051,7 +121051,7 @@
    "volume": 108
   },
   {
-   "close": null,
+   "close": 0.665,
    "cost": 4.83,
    "event": "KXNBAGAME-26DEC19CHIDAL",
    "fair": 0.687,
@@ -121076,7 +121076,7 @@
    "volume": 102199
   },
   {
-   "close": null,
+   "close": 0.755,
    "cost": 4.38,
    "event": "KXNCAAFGAME-26DEC19SFAMTST",
    "fair": null,
@@ -121101,7 +121101,7 @@
    "volume": 88168
   },
   {
-   "close": null,
+   "close": 0.455,
    "cost": 4.6,
    "event": "KXNCAAMBGAME-26DEC19CARKORU",
    "fair": 0.4516,
@@ -121126,7 +121126,7 @@
    "volume": 991
   },
   {
-   "close": null,
+   "close": 0.695,
    "cost": 4.9,
    "event": "KXNCAAMBGAME-26DEC19VILLCREI",
    "fair": 0.6992,
@@ -121151,7 +121151,7 @@
    "volume": 28822
   },
   {
-   "close": null,
+   "close": 0.195,
    "cost": 4.86,
    "event": "KXNCAAMBGAME-26DEC19WYOPORT",
    "fair": 0.1699,
@@ -121176,7 +121176,7 @@
    "volume": 615
   },
   {
-   "close": null,
+   "close": 0.625,
    "cost": 4.41,
    "event": "KXNFLGAME-26DEC19CHIBUF",
    "fair": 0.6158,
@@ -121282,7 +121282,7 @@
    "fair": null,
    "fee": 0.31,
    "id": "202612191954-KXNCAAWBGAME-26DEC19UCLASCAR-UCLA-yes",
-   "last_seen": 0.105,
+   "last_seen": 0.1,
    "league": "",
    "mid": 0.125,
    "payout": null,
@@ -121357,7 +121357,7 @@
    "fair": null,
    "fee": 0.21,
    "id": "202612192021-KXVALORANTGAME-26DEC192000100TLOUD-LOUD-yes",
-   "last_seen": 0.4,
+   "last_seen": 0.41,
    "league": "",
    "mid": 0.405,
    "payout": null,
@@ -121532,7 +121532,7 @@
    "fair": null,
    "fee": 0.22,
    "id": "202612192143-KXT20MATCH-26DEC192130THAPHI-PHI-yes",
-   "last_seen": 0.375,
+   "last_seen": 0.38,
    "league": "",
    "mid": 0.37,
    "payout": null,
@@ -121657,7 +121657,7 @@
    "fair": null,
    "fee": 0.16,
    "id": "202612200000-KXAHLGAME-26DEC192100COASAN-SAN-yes",
-   "last_seen": 0.51,
+   "last_seen": 0.52,
    "league": "",
    "mid": 0.51,
    "payout": null,
@@ -121726,7 +121726,7 @@
    "volume": 270
   }
  ],
- "cash": 4679.33,
+ "cash": 4695.33,
  "refills": [
   {
    "added": 635.09,
@@ -127058,11 +127058,11 @@
      58
     ],
     "40-50c": [
-     164,
-     88
+     166,
+     89
     ],
     "50-60c": [
-     214,
+     215,
      113
     ],
     "60-70c": [
@@ -127070,8 +127070,8 @@
      90
     ],
     "70-80c": [
-     126,
-     96
+     127,
+     97
     ],
     "80-90c": [
      121,
@@ -127082,13 +127082,13 @@
      314
     ]
    },
-   "clv_n": 1444,
-   "n": 1445,
-   "pnl": -5.64,
-   "roi": -0.002,
-   "staked": 3137.64,
-   "win_rate": 0.623,
-   "won": 900
+   "clv_n": 1448,
+   "n": 1449,
+   "pnl": -9.16,
+   "roi": -0.003,
+   "staked": 3157.16,
+   "win_rate": 0.622,
+   "won": 902
   },
   "KXNCAAWBGAME": {
    "avg_clv": -0.01,
@@ -127103,7 +127103,7 @@
      13
     ],
     "20-30c": [
-     105,
+     106,
      27
     ],
     "30-40c": [
@@ -127135,11 +127135,11 @@
      352
     ]
    },
-   "clv_n": 1201,
-   "n": 1226,
-   "pnl": -271.23,
-   "roi": -0.1,
-   "staked": 2701.23,
+   "clv_n": 1202,
+   "n": 1227,
+   "pnl": -276.29,
+   "roi": -0.102,
+   "staked": 2706.29,
    "win_rate": 0.604,
    "won": 741
   },
@@ -127602,5 +127602,5 @@
    "won": 12
   }
  },
- "updated": "2026-12-20T00:55:38.014718+00:00"
+ "updated": "2026-12-20T01:22:55.409527+00:00"
 }
