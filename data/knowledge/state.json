@@ -1,36 +1,41 @@
 {
  "inj_missing": {
-  "NBA": {
-   "Chicago Bulls|Norman Powell": [
-    "Day-To-Day",
-    "G",
-    "Powell (illness) is listed as questionable ahead of Saturday's game against the Mavericks.",
-    1
-   ],
-   "Chicago Bulls|Tre Jones": [
-    "Day-To-Day",
-    "G",
-    "Jones (illness) has been upgraded to probable ahead of Saturday's matchup with the Mavericks.",
-    1
-   ]
-  },
+  "NBA": {},
   "NFL": {
-   "Chicago Bears|Luther Burden III": [
+   "Dallas Cowboys|Camden Brown": [
     "Active",
     "WR",
-    "Burden brought in two of five targets for 61 yards and a touchdown in the Bears' 29-23 win over the Dolphins on Sunday.",
+    "",
     1
    ],
-   "Philadelphia Eagles|Jake Elliott": [
+   "Dallas Cowboys|Kendre Miller": [
     "Active",
-    "PK",
-    "Elliott did not attempt a kick during Sunday's 27-0 loss to the Colts.",
+    "RB",
+    "The Cowboys reverted Miller to the practice squad Tuesday.",
     1
    ],
-   "Seattle Seahawks|Anthony Bradford": [
-    "Injured Reserve",
+   "Philadelphia Eagles|Eli Stowers": [
+    "Active",
+    "TE",
+    "Stowers failed to bring either of his two targets in the Eagles' 27-0 loss to the Colts on Sunday.",
+    1
+   ],
+   "Philadelphia Eagles|Will Shipley": [
+    "Active",
+    "RB",
+    "Shipley returned two kicks for 40 yards and logged one tackle in the Eagles' 27-0 loss to the Colts on Sunday.",
+    1
+   ],
+   "Seattle Seahawks|Patrick O'Connell": [
+    "Active",
+    "LB",
+    "",
+    1
+   ],
+   "Tennessee Titans|Chandler Zavala": [
+    "Active",
     "G",
-    "The Seahawks placed Bradford (knee) on injured reserve Wednesday, John Boyle of the team's official site reports.",
+    "Zavala (hamstring) is active  for Sunday's game against the Lions.",
     1
    ]
   },
@@ -484,19 +489,19 @@
     "Walker (illness) is out Thursday against Dallas."
    ],
    "Phoenix Suns|Collin Gillespie": [
-    "Day-To-Day",
+    "Out",
     "G",
-    "Gillespie (ankle) has been ruled out for Friday's game against the Bucks."
+    "Gillespie (ankle) has been ruled out for Sunday's game against Memphis."
    ],
    "Phoenix Suns|Dillon Brooks": [
     "Day-To-Day",
     "F",
-    "Brooks (knee) has been ruled out for the remainder of Friday's game against Milwaukee, Duane Rankin of The Arizona Republic reports."
+    "Brooks (knee) is listed as doubtful for Sunday's game against the Grizzlies."
    ],
    "Phoenix Suns|Koa Peat": [
     "Out",
     "F",
-    "Peat (ankle) has been ruled out for Friday's game against the Bucks."
+    "Peat (ankle) has been ruled out for Sunday's game against the Grizzlies."
    ],
    "Phoenix Suns|Luke Kennard": [
     "Out",
@@ -547,6 +552,11 @@
     "Out",
     "F",
     "Johnson will miss at least a few weeks due to a right hamstring strain, Shams Charania of ESPN reports."
+   ],
+   "San Antonio Spurs|Tobias Harris": [
+    "Out",
+    "F",
+    "Harris (calf) has been ruled out for Sunday's game against the Pelicans, Carolina Teague reports."
    ],
    "Toronto Raptors|Jakob Poeltl": [
     "Day-To-Day",
@@ -1033,7 +1043,7 @@
    "Buffalo Bills|Greg Rousseau": [
     "Out",
     "LB",
-    "Rousseau (knee) is not expected to play in Saturday night's game against the Bears, NFL reporter Jordan Schultz reports."
+    "Rousseau (knee) is inactive for Saturday's game against Chicago."
    ],
    "Buffalo Bills|Jalon Kilgore": [
     "Out",
@@ -1248,7 +1258,7 @@
    "Chicago Bears|Austin Booker": [
     "Out",
     "DE",
-    "inactive"
+    "Booker (oblique) is inactive for Saturday's game against the Bills."
    ],
    "Chicago Bears|Buddy Johnson": [
     "Active",
@@ -1273,7 +1283,7 @@
    "Chicago Bears|Case Keenum": [
     "Out",
     "QB",
-    "inactive"
+    "Keenum (coach's decision) is inactive and working as Chicago's emergency third quarterback Saturday against Buffalo."
    ],
    "Chicago Bears|Clark Phillips III": [
     "Out",
@@ -1306,9 +1316,9 @@
     "The Bears placed Bush (knee) on injured reserve Tuesday, Larry Mayer of the Bears' official site reports."
    ],
    "Chicago Bears|Hayden Large": [
-    "Questionable",
+    "Active",
     "TE",
-    "The Bears activated Large (abdomen) from injured reserve Saturday."
+    "Large (abdomen) is active for Saturday's game against the Bills."
    ],
    "Chicago Bears|Jordan McFadden": [
     "Active",
@@ -1353,7 +1363,7 @@
    "Chicago Bears|Salvon Ahmed": [
     "Out",
     "RB",
-    "inactive"
+    "Ahmed (coach's decision) is inactive for Saturday night's battle against Buffalo."
    ],
    "Chicago Bears|Sam Roush": [
     "Active",
@@ -1620,6 +1630,11 @@
     "OT",
     ""
    ],
+   "Dallas Cowboys|Anthony Smith": [
+    "Active",
+    "WR",
+    "Smith was elevated from the Cowboys' practice squad to their active roster Saturday, Jon Machota of The Athletic reports."
+   ],
    "Dallas Cowboys|Brandon Aubrey": [
     "Active",
     "PK",
@@ -1629,11 +1644,6 @@
     "Active",
     "TE",
     "Spann-Ford caught two passes for 25 yards on three targets in Monday night's 36-10 loss to the Seahawks."
-   ],
-   "Dallas Cowboys|Camden Brown": [
-    "Active",
-    "WR",
-    ""
    ],
    "Dallas Cowboys|CeeDee Lamb": [
     "Active",
@@ -1675,6 +1685,11 @@
     "TE",
     "Ferguson (knee/ankle) is listed as questionable for Sunday's game at the Rams, Patrik Walker of the Cowboys' official site reports."
    ],
+   "Dallas Cowboys|Jashaun Corbin": [
+    "Active",
+    "RB",
+    "The Cowboys elevated Corbin from their practice squad to their active roster Saturday, Jon Machota of The Athletic reports."
+   ],
    "Dallas Cowboys|Javonte Williams": [
     "Active",
     "RB",
@@ -1689,11 +1704,6 @@
     "Questionable",
     "WR",
     "Turpin (toe) is officially listed as questionable for Sunday's game against the Rams, Todd Archer of ESPN.com reports."
-   ],
-   "Dallas Cowboys|Kendre Miller": [
-    "Active",
-    "RB",
-    "The Cowboys reverted Miller to the practice squad Tuesday."
    ],
    "Dallas Cowboys|LT Overton": [
     "Injured Reserve",
@@ -2163,7 +2173,7 @@
    "Houston Texans|Henry To'oTo'o": [
     "Questionable",
     "LB",
-    "To'oTo'o (hand) is listed as questionable for Sunday's game against the Jaguars."
+    "To'oTo'o (hand) is listed as questionable but expected to play against the Jaguars on Sunday, Aaron Wilson of KPRC 2 Houston reports."
    ],
    "Houston Texans|Jake Hansen": [
     "Questionable",
@@ -2573,7 +2583,7 @@
    "Kansas City Chiefs|L'Jarius Sneed": [
     "Injured Reserve",
     "CB",
-    "Sneed (knee) has been ruled out for Sunday's game against the Bengals."
+    "Sneed (knee, IR) is questionable to play Monday against the Patriots, Matt McMullen of the Chiefs' official site reports."
    ],
    "Kansas City Chiefs|Melvin Smith Jr.": [
     "Injured Reserve",
@@ -3755,6 +3765,11 @@
     "OT",
     "inactive"
    ],
+   "Philadelphia Eagles|Byron Young": [
+    "Active",
+    "DT",
+    "Young (pectoral) has returned to Saturday's game against the Seahawks, Andrew DiCecco of InsideTheBirds.com reports."
+   ],
    "Philadelphia Eagles|Cole Payton": [
     "Out",
     "QB",
@@ -3770,15 +3785,15 @@
     "WR",
     "inactive"
    ],
+   "Philadelphia Eagles|DeVonta Smith": [
+    "Active",
+    "WR",
+    ""
+   ],
    "Philadelphia Eagles|Drew Kendall": [
     "Active",
     "C",
     "Kendall (knee/heel) is active for Saturday's game against the Seahawks."
-   ],
-   "Philadelphia Eagles|Eli Stowers": [
-    "Active",
-    "TE",
-    "Stowers failed to bring either of his two targets in the Eagles' 27-0 loss to the Colts on Sunday."
    ],
    "Philadelphia Eagles|Elijah Moore": [
     "Active",
@@ -3859,11 +3874,6 @@
     "Out",
     "RB",
     "Barkley (stinger) has been ruled out for the rest of Saturday's game against the Seahawks."
-   ],
-   "Philadelphia Eagles|Will Shipley": [
-    "Active",
-    "RB",
-    "Shipley returned two kicks for 40 yards and logged one tackle in the Eagles' 27-0 loss to the Colts on Sunday."
    ],
    "Philadelphia Eagles|Zach Ertz": [
     "Active",
@@ -4210,11 +4220,6 @@
     "QB",
     "Mullens (coach's decision) is inactive but will operate as the Seahawks' emergency third quarterback against the Eagles on Saturday."
    ],
-   "Seattle Seahawks|Patrick O'Connell": [
-    "Active",
-    "LB",
-    ""
-   ],
    "Seattle Seahawks|Quenton Nelson": [
     "Active",
     "G",
@@ -4239,6 +4244,11 @@
     "Out",
     "S",
     "inactive"
+   ],
+   "Seattle Seahawks|Tyrice Knight": [
+    "Questionable",
+    "LB",
+    "Knight is dealing with an ankle injury and is questionable to return to Saturday's matchup against Philadelphia, John Boyle of the Seahawks' official site reports."
    ],
    "Seattle Seahawks|Zach Charbonnet": [
     "Active",
@@ -4385,11 +4395,6 @@
     "WR",
     "Tate brought in six of 11 targets for 112 yards and a touchdown in the Titans' 31-24 loss to the Lions on Sunday."
    ],
-   "Tennessee Titans|Chandler Zavala": [
-    "Active",
-    "G",
-    "Zavala (hamstring) is active  for Sunday's game against the Lions."
-   ],
    "Tennessee Titans|Corey Thornton": [
     "Active",
     "CB",
@@ -4454,6 +4459,11 @@
     "Active",
     "CB",
     ""
+   ],
+   "Tennessee Titans|K.J. Osborn": [
+    "Active",
+    "WR",
+    "The Titans signed Osborn off the practice squad to the active roster Saturday, Jim Wyatt of the team's official site reports."
    ],
    "Tennessee Titans|Nicholas Singleton": [
     "Active",
@@ -5090,14 +5100,14 @@
   }
  },
  "last_counts": {
-  "big_trades": 76,
-  "injury_changes": 30,
-  "sports_news": 18,
-  "stock_news": 16,
-  "world_news": 16
+  "big_trades": 196,
+  "injury_changes": 14,
+  "sports_news": 15,
+  "stock_news": 19,
+  "world_news": 24
  },
- "last_run": "2026-12-20T00:00:36+00:00",
- "seconds": 9.3,
+ "last_run": "2026-12-20T00:28:01+00:00",
+ "seconds": 5.8,
  "seen_ids": [
   "095b2c90c7c3",
   "3a3dda5162b7",
@@ -8238,9 +8248,67 @@
   "97aa277248fb",
   "06d463cb821c",
   "02dc590bb7fe",
-  "cf7782705170"
+  "cf7782705170",
+  "825e1c53480e",
+  "6174aded6931",
+  "ab210d9a6c7d",
+  "60d602f40e55",
+  "2b9ceee154bf",
+  "7443be53b743",
+  "e6d90e346bc3",
+  "cceb6946e2a7",
+  "28dbe2344344",
+  "6ee2df7b1b9c",
+  "ca6bddb71c1f",
+  "202bf2dc1dd5",
+  "ee25523f72ca",
+  "02901c50ed2d",
+  "e413c7970a08",
+  "92536029d7fe",
+  "dfbc233343b1",
+  "b949b5cac7d8",
+  "83191f051458",
+  "48220cbadec0",
+  "eb3d986698f1",
+  "ad2a564d1c4a",
+  "805ff3d746ad",
+  "0aa1d7e19c72",
+  "f1568a6d96d3",
+  "0f3db180c018",
+  "2773da9ad46b",
+  "190d96ad3ca9",
+  "5d6ddc95b77a",
+  "0d2616c97332",
+  "791fd13b4f09",
+  "16a6543f32ee",
+  "a5b87a62b1a0",
+  "9e586b57ea2d",
+  "78ad8942d0ac",
+  "fa278ea001fe",
+  "f6c2ee73686f",
+  "ad860825597d",
+  "1993c1207341",
+  "f2609833b759",
+  "147ed37b0c19",
+  "57c57befccc0",
+  "0876ba02161e",
+  "38f5a17093cc",
+  "69538708bb1f",
+  "f6f0ba547213",
+  "7ca5d164ae2d",
+  "6bff72822a16",
+  "7b58370dee1d",
+  "9a9f1cd8947c",
+  "abb38906d602",
+  "c61512c4a3eb",
+  "72c0987bd6aa",
+  "cf05d18cda94",
+  "f56f2b1d2a9b",
+  "6026ee35aa2f",
+  "659612ef82fe",
+  "014ecd527c78"
  ],
  "standings_at": "2026-12-19T17:10:10+00:00",
- "stock_cursor": 24,
- "trades_since": "2026-12-20T00:02:03.904813Z"
+ "stock_cursor": 36,
+ "trades_since": "2026-12-20T00:29:26.952934Z"
 }

@@ -17924,16 +17924,16 @@
    "last_seen": 0.875,
    "league": "CFB",
    "limit": 0.88,
-   "payout": null,
+   "payout": 22.0,
    "placed": "2026-12-18T08:45:07.698043+00:00",
-   "pnl": null,
+   "pnl": 2.59,
    "price": 0.88,
    "qty": 22,
    "reason": "Favorite, limit 0.88 (bid 0.88, ask 0.89), sportsbook 0.893",
-   "settled": null,
+   "settled": "2026-12-20T00:28:01.005262+00:00",
    "side": "yes",
    "start": "2026-12-19T20:30:00+00:00",
-   "status": "open",
+   "status": "won",
    "strategy": "fav-maker",
    "team": "Texas",
    "ticker": "KXNCAAFGAME-26DEC19BSUTEX-TEX"
@@ -19729,16 +19729,16 @@
    "last_seen": 0.255,
    "league": "",
    "limit": null,
-   "payout": null,
+   "payout": 19.0,
    "placed": "2026-12-19T20:21:46.226827+00:00",
-   "pnl": null,
+   "pnl": 13.8,
    "price": 0.26,
    "qty": 19,
    "reason": "Women's college favorite at 0.74 (60-80c): testing whether these are overpriced",
-   "settled": null,
+   "settled": "2026-12-20T00:28:01.005262+00:00",
    "side": "no",
    "start": "2026-12-19T22:00:00+00:00",
-   "status": "open",
+   "status": "won",
    "strategy": "wcbb-fade",
    "team": "Oregon",
    "ticker": "KXNCAAWBGAME-26DEC19MTSTORE-ORE"
@@ -19846,7 +19846,7 @@
    "fair": null,
    "fee": 0.21,
    "id": "202612192333-KXNCAAWBGAME-26DEC19NDUSC-USC-no",
-   "last_seen": 0.395,
+   "last_seen": 0.405,
    "league": "",
    "limit": null,
    "payout": null,
@@ -19888,23 +19888,8 @@
    "ticker": "KXNCAAMBGAME-26DEC20NWOKST-NW"
   }
  ],
- "cash": 4425.37,
+ "cash": 4466.37,
  "log": [
-  {
-   "cash": 803.87,
-   "equity": 893.98,
-   "events": [
-    "cancelled KXNCAAMBGAME-26DEC03CBUUCSD-UCSD yes (not filled before start)",
-    "lost KXNHLGAME-26DEC03CBJCAR-CAR yes pnl -8.03",
-    "won KXNBAGAME-26DEC03WASMIA-MIA yes pnl 3.6",
-    "won KXNCAAMBGAME-26DEC03GRAMHOW-HOW yes pnl 1.4",
-    "new fav-maker KXNCAAMBGAME-26DEC04BRADUNT-UNT yes x27 @ 0.79",
-    "demo FAILED KXNCAAMBGAME-26DEC04BRADUNT-UNT yes x27 @ 79c - geo-blocked, will retry"
-   ],
-   "markets": 814,
-   "matched": 31,
-   "t": "2026-12-04T03:55:35.702904+00:00"
-  },
   {
    "cash": 803.87,
    "equity": 867.42,
@@ -25285,6 +25270,17 @@
    "markets": 711,
    "matched": 50,
    "t": "2026-12-20T00:00:36.240903+00:00"
+  },
+  {
+   "cash": 4466.37,
+   "equity": 4789.4,
+   "events": [
+    "won KXNCAAFGAME-26DEC19BSUTEX-TEX yes pnl 2.59",
+    "won KXNCAAWBGAME-26DEC19MTSTORE-ORE no pnl 13.8"
+   ],
+   "markets": 693,
+   "matched": 52,
+   "t": "2026-12-20T00:28:01.005262+00:00"
   }
  ],
  "peak": 5145.18,
