@@ -20182,7 +20182,7 @@
    "fair": null,
    "fee": 0.26,
    "id": "202612201220-KXNCAAWBGAME-26DEC20FSUIND-IND-no",
-   "last_seen": 0.245,
+   "last_seen": 0.265,
    "league": "",
    "limit": null,
    "payout": null,
@@ -20230,7 +20230,7 @@
    "fair": null,
    "fee": 0.25,
    "id": "202612201410-KXNCAAWBGAME-26DEC20OKSTKU-OKST-no",
-   "last_seen": 0.27,
+   "last_seen": 0.26,
    "league": "",
    "limit": null,
    "payout": null,
@@ -20254,7 +20254,7 @@
    "fair": null,
    "fee": 0.22,
    "id": "202612201410-KXNCAAWBGAME-26DEC20SIUDRKE-DRKE-no",
-   "last_seen": 0.34,
+   "last_seen": 0.335,
    "league": "",
    "limit": null,
    "payout": null,
@@ -20270,18 +20270,34 @@
    "strategy": "wcbb-fade",
    "team": "Drake",
    "ticker": "KXNCAAWBGAME-26DEC20SIUDRKE-DRKE"
+  },
+  {
+   "close": null,
+   "cost": 0.0,
+   "event": "KXNCAAMBGAME-26DEC20HOWUTEP",
+   "fair": 0.761,
+   "fee": 0.0,
+   "id": "202612201437-KXNCAAMBGAME-26DEC20HOWUTEP-UTEP-yes",
+   "last_seen": 0.73,
+   "league": "NCAAMB",
+   "limit": 0.73,
+   "payout": null,
+   "placed": "2026-12-20T14:37:32.058361+00:00",
+   "pnl": null,
+   "price": null,
+   "qty": 27,
+   "reason": "Favorite, limit 0.73 (bid 0.73, ask 0.74), sportsbook 0.761",
+   "settled": null,
+   "side": "yes",
+   "start": "2026-12-21T02:00:00+00:00",
+   "status": "pending",
+   "strategy": "fav-maker",
+   "team": "UTEP",
+   "ticker": "KXNCAAMBGAME-26DEC20HOWUTEP-UTEP"
   }
  ],
  "cash": 4510.79,
  "log": [
-  {
-   "cash": 780.71,
-   "equity": 871.23,
-   "events": [],
-   "markets": 960,
-   "matched": 147,
-   "t": "2026-12-05T14:47:13.686204+00:00"
-  },
   {
    "cash": 780.71,
    "equity": 871.23,
@@ -25644,6 +25660,16 @@
    "markets": 636,
    "matched": 60,
    "t": "2026-12-20T14:10:13.580390+00:00"
+  },
+  {
+   "cash": 4510.79,
+   "equity": 4807.18,
+   "events": [
+    "new fav-maker KXNCAAMBGAME-26DEC20HOWUTEP-UTEP yes x27 @ 0.73"
+   ],
+   "markets": 636,
+   "matched": 60,
+   "t": "2026-12-20T14:37:32.058361+00:00"
   }
  ],
  "peak": 5145.18,
