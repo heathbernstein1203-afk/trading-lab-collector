@@ -19246,7 +19246,7 @@
    "fair": null,
    "fee": 0.07,
    "id": "202612191017-KXAHLGAME-26DEC201700GRAROC-ROC-no",
-   "last_seen": 0.72,
+   "last_seen": 0.715,
    "league": "",
    "limit": 0.91,
    "payout": null,
@@ -19966,7 +19966,7 @@
    "fair": 0.8605,
    "fee": 0.06,
    "id": "202612200245-KXNCAAMBGAME-26DEC20COOKUNT-UNT-yes",
-   "last_seen": 0.835,
+   "last_seen": 0.83,
    "league": "NCAAMB",
    "limit": 0.84,
    "payout": null,
@@ -20058,27 +20058,6 @@
  ],
  "cash": 4551.26,
  "log": [
-  {
-   "cash": 771.84,
-   "equity": 860.87,
-   "events": [
-    "cancelled KXNCAAFGAME-26DEC04NDSUUNM-UNM yes (not filled before start)",
-    "cancelled KXNCAAWBGAME-26DEC04YALEGONZ-YALE no (not filled before start)",
-    "cancelled KXNCAAMBGAME-26DEC04FAMUNORF-NORF yes (not filled before start)",
-    "lost KXNCAAFGAME-26DEC04JVSTLIB-LIB yes pnl -15.58",
-    "new no-longshot KXNCAAFGAME-26DEC05HARVMTST-HARV no x22 @ 0.9",
-    "new no-longshot KXNCAAMBGAME-26DEC05TXSTHOU-TXST no x20 @ 0.96",
-    "new fav-maker KXNCAAFGAME-26DEC05TOLBUFF-TOL yes x17 @ 0.72",
-    "new fav-maker KXNCAAMBGAME-26DEC05QUCWEBB-QUC yes x20 @ 0.79",
-    "demo placed KXNCAAFGAME-26DEC05HARVMTST-HARV no x22 @ 90c",
-    "demo placed KXNCAAMBGAME-26DEC05TXSTHOU-TXST no x20 @ 96c",
-    "demo placed KXNCAAFGAME-26DEC05TOLBUFF-TOL yes x17 @ 72c",
-    "demo placed KXNCAAMBGAME-26DEC05QUCWEBB-QUC yes x20 @ 79c"
-   ],
-   "markets": 1013,
-   "matched": 92,
-   "t": "2026-12-05T02:41:37.291225+00:00"
-  },
   {
    "cash": 779.04,
    "equity": 866.54,
@@ -25445,6 +25424,14 @@
    "markets": 649,
    "matched": 61,
    "t": "2026-12-20T09:08:41.916929+00:00"
+  },
+  {
+   "cash": 4551.26,
+   "equity": 4807.18,
+   "events": [],
+   "markets": 649,
+   "matched": 61,
+   "t": "2026-12-20T09:36:17.630578+00:00"
   }
  ],
  "peak": 5145.18,

@@ -121801,7 +121801,7 @@
    "volume": 2128
   },
   {
-   "close": null,
+   "close": 0.735,
    "cost": 4.96,
    "event": "KXT20MATCH-26DEC200315HHUPSC",
    "fair": null,
@@ -122124,9 +122124,59 @@
    "team": "Tie",
    "ticker": "KXBUNDESLIGAGAME-26DEC20SCFVFB-TIE",
    "volume": 424
+  },
+  {
+   "close": null,
+   "cost": 4.8,
+   "event": "KXLALIGAGAME-26DEC20RCCATM",
+   "fair": null,
+   "fee": 0.26,
+   "id": "202612200936-KXLALIGAGAME-26DEC20RCCATM-RCC-yes",
+   "last_seen": 0.235,
+   "league": "",
+   "mid": 0.235,
+   "payout": null,
+   "placed": "2026-12-20T09:36:17.630578+00:00",
+   "pnl": null,
+   "price": 0.24,
+   "qty": 20,
+   "series": "KXLALIGAGAME",
+   "settled": null,
+   "side": "yes",
+   "spread": 0.01,
+   "start": "2026-12-20T15:15:00+00:00",
+   "status": "open",
+   "team": "Celta Vigo",
+   "ticker": "KXLALIGAGAME-26DEC20RCCATM-RCC",
+   "volume": 14372
+  },
+  {
+   "close": null,
+   "cost": 4.68,
+   "event": "KXT20MATCH-26DEC200930GULADKR",
+   "fair": null,
+   "fee": 0.16,
+   "id": "202612200936-KXT20MATCH-26DEC200930GULADKR-ADKR-yes",
+   "last_seen": 0.515,
+   "league": "",
+   "mid": 0.515,
+   "payout": null,
+   "placed": "2026-12-20T09:36:17.630578+00:00",
+   "pnl": null,
+   "price": 0.52,
+   "qty": 9,
+   "series": "KXT20MATCH",
+   "settled": null,
+   "side": "yes",
+   "spread": 0.01,
+   "start": "2026-12-20T15:30:00+00:00",
+   "status": "open",
+   "team": "Abu Dhabi Knight Riders",
+   "ticker": "KXT20MATCH-26DEC200930GULADKR-ADKR",
+   "volume": 8533
   }
  ],
- "cash": 4816.37,
+ "cash": 4806.47,
  "refills": [
   {
    "added": 635.09,
@@ -122422,6 +122472,7 @@
   "KXLALIGAGAME-26DEC19OSAVIL",
   "KXLALIGAGAME-26DEC19SEVSAN",
   "KXLALIGAGAME-26DEC19VCFESP",
+  "KXLALIGAGAME-26DEC20RCCATM",
   "KXLALIGAGAME-26DEC20RVCMCF",
   "KXLALIGAGAME-26NOV20ATHESP",
   "KXLALIGAGAME-26NOV21ALADEP",
@@ -126425,6 +126476,7 @@
   "KXT20MATCH-26DEC200100IASINVMFHSTR",
   "KXT20MATCH-26DEC200130SINPHI",
   "KXT20MATCH-26DEC200315HHUPSC",
+  "KXT20MATCH-26DEC200930GULADKR",
   "KXT20MATCH-26NOV132230MUMHYD",
   "KXT20MATCH-26NOV140030APTPURA",
   "KXT20MATCH-26NOV140030BIHARSAU",
@@ -128018,5 +128070,5 @@
    "won": 12
   }
  },
- "updated": "2026-12-20T09:08:41.916929+00:00"
+ "updated": "2026-12-20T09:36:17.630578+00:00"
 }
