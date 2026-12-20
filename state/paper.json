@@ -19906,7 +19906,7 @@
    "settled": null,
    "side": "yes",
    "start": "2026-12-20T23:00:00+00:00",
-   "status": "pending",
+   "status": "cancelled",
    "strategy": "fav-maker",
    "team": "Montana St.",
    "ticker": "KXNCAAMBGAME-26DEC20UNDMTST-MTST"
@@ -19969,16 +19969,16 @@
    "last_seen": 0.825,
    "league": "NCAAMB",
    "limit": 0.84,
-   "payout": null,
+   "payout": 0.0,
    "placed": "2026-12-20T02:45:04.897626+00:00",
-   "pnl": null,
+   "pnl": -19.38,
    "price": 0.84,
    "qty": 23,
    "reason": "Favorite, limit 0.84 (bid 0.84, ask 0.85), sportsbook 0.861",
-   "settled": null,
+   "settled": "2026-12-20T23:16:52.208851+00:00",
    "side": "yes",
    "start": "2026-12-20T21:00:00+00:00",
-   "status": "open",
+   "status": "lost",
    "strategy": "fav-maker",
    "team": "North Texas",
    "ticker": "KXNCAAMBGAME-26DEC20COOKUNT-UNT"
@@ -20278,7 +20278,7 @@
    "fair": 0.761,
    "fee": 0.1,
    "id": "202612201437-KXNCAAMBGAME-26DEC20HOWUTEP-UTEP-yes",
-   "last_seen": 0.73,
+   "last_seen": 0.735,
    "league": "NCAAMB",
    "limit": 0.73,
    "payout": null,
@@ -20329,16 +20329,16 @@
    "last_seen": 0.315,
    "league": "",
    "limit": null,
-   "payout": null,
+   "payout": 0.0,
    "placed": "2026-12-20T15:04:44.827030+00:00",
-   "pnl": null,
+   "pnl": -5.04,
    "price": 0.3,
    "qty": 16,
    "reason": "Women's college favorite at 0.70 (60-80c): testing whether these are overpriced",
-   "settled": null,
+   "settled": "2026-12-20T23:16:52.208851+00:00",
    "side": "no",
    "start": "2026-12-20T21:00:00+00:00",
-   "status": "open",
+   "status": "lost",
    "strategy": "wcbb-fade",
    "team": "Pepperdine",
    "ticker": "KXNCAAWBGAME-26DEC20HAWPEPP-PEPP"
@@ -20650,7 +20650,7 @@
    "settled": null,
    "side": "no",
    "start": "2026-12-20T22:30:00+00:00",
-   "status": "pending",
+   "status": "cancelled",
    "strategy": "no-longshot",
    "team": "Clemson",
    "ticker": "KXNCAAWBGAME-26DEC20CLEMLOU-CLEM"
@@ -20682,16 +20682,6 @@
  ],
  "cash": 4559.56,
  "log": [
-  {
-   "cash": 857.91,
-   "equity": 888.99,
-   "events": [
-    "filled KXNCAAMBGAME-26DEC06UALRARST-ARST yes at 0.84"
-   ],
-   "markets": 505,
-   "matched": 57,
-   "t": "2026-12-06T09:50:31.063625+00:00"
-  },
   {
    "cash": 857.91,
    "equity": 888.99,
@@ -26040,6 +26030,19 @@
    "markets": 548,
    "matched": 31,
    "t": "2026-12-20T22:24:16.264927+00:00"
+  },
+  {
+   "cash": 4559.56,
+   "equity": 4708.38,
+   "events": [
+    "cancelled KXNCAAMBGAME-26DEC20UNDMTST-MTST yes (not filled before start)",
+    "cancelled KXNCAAWBGAME-26DEC20CLEMLOU-CLEM no (not filled before start)",
+    "lost KXNCAAMBGAME-26DEC20COOKUNT-UNT yes pnl -19.38",
+    "lost KXNCAAWBGAME-26DEC20HAWPEPP-PEPP no pnl -5.04"
+   ],
+   "markets": 546,
+   "matched": 26,
+   "t": "2026-12-20T23:16:52.208851+00:00"
   }
  ],
  "peak": 5145.18,

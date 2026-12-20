@@ -1,43 +1,67 @@
 {
  "inj_missing": {
   "NBA": {
+   "New Orleans Pelicans|Bryce McGowens": [
+    "Day-To-Day",
+    "G",
+    "McGowens (illness) is probable to face the Spurs on Sunday.",
+    1
+   ],
    "Philadelphia 76ers|Jabari Walker": [
     "Day-To-Day",
     "F",
     "Walker (illness) is out Thursday against Dallas.",
-    1
+    2
    ]
   },
   "NFL": {
+   "Arizona Cardinals|Harrison Wallace III": [
+    "Active",
+    "WR",
+    "Wallace secured all 10 targets for 114 yards in the Cardinals' 39-38 win over the Eagles on Sunday.",
+    1
+   ],
    "Arizona Cardinals|Reggie Virgil": [
     "Active",
     "WR",
     "Virgil brought in both of his targets for 114 yards with two touchdowns in the Cardinals' 39-38 win over the Eagles on Sunday.",
-    3
+    4
+   ],
+   "Atlanta Falcons|Kyle Pitts Sr.": [
+    "Active",
+    "TE",
+    "Pitts (foot) doesn't have a designation for Sunday's game at Washington, Marc Raimondi of ESPN.com reports.",
+    1
+   ],
+   "Baltimore Ravens|Chandler Rivers": [
+    "Active",
+    "CB",
+    "",
+    1
    ],
    "Baltimore Ravens|Mark Andrews": [
     "Active",
     "TE",
     "Andrews caught both of his targets for 19 yards during Sunday's 33-32 loss to the Buccaneers.",
-    3
+    4
    ],
    "Denver Broncos|Tyler Badie": [
     "Active",
     "RB",
     "Badie turned eight carries into 24 yards and recorded one solo tackle on special teams during the Broncos' 41-10 win over the Dolphins on Sunday.",
-    1
+    2
    ],
    "Houston Texans|Nico Collins": [
     "Active",
     "WR",
     "Collins caught seven of nine targets for 83 yards in Sunday's 22-19 overtime loss to the Commanders.",
-    3
+    4
    ],
    "New York Jets|Anez Cooper": [
     "Injured Reserve",
     "G",
     "The Jets didn't activate Cooper (shoulder) from injured reserve Saturday.",
-    2
+    3
    ]
   },
   "NHL": {
@@ -45,25 +69,25 @@
     "Day-To-Day",
     "D",
     "Lundkvist left Saturday's game against the Jets due to an illness, per Mike Heika of the Stars' official site.",
-    1
+    2
    ],
    "Detroit Red Wings|Nate Danielson": [
     "Day-To-Day",
     "C",
     "day-to-day",
-    1
+    2
    ],
    "New Jersey Devils|Cody Glass": [
     "Injured Reserve",
     "C",
     "ir",
-    1
+    2
    ],
    "Winnipeg Jets|Stuart Skinner": [
     "Day-To-Day",
     "G",
     "Skinner didn't complete Saturday's game against Dallas because he was dealing with an illness, per Mike McIntyre of the Winnipeg Free Press.",
-    2
+    3
    ]
   }
  },
@@ -120,14 +144,19 @@
     "Wilson (hand) has been cleared for controlled contact and will be re-evaluated in approximately two weeks, Brett Siegel of ClutchPoints.com reports."
    ],
    "Chicago Bulls|Jalen Smith": [
-    "Day-To-Day",
+    "Out",
     "F",
-    "Smith (calf) has been ruled out for Saturday's game against the Mavericks, K.C. Johnson of Chicago Sports Network reports."
+    "Smith (calf) has been ruled out for Monday's game at Miami."
+   ],
+   "Chicago Bulls|Nic Claxton": [
+    "Day-To-Day",
+    "C",
+    "Claxton is probable for Monday's game against the Heat due to right groin soreness."
    ],
    "Chicago Bulls|Noa Essengue": [
     "Day-To-Day",
     "F",
-    "Essengue (pelvic contusion) won't play in Saturday's game against the Mavericks, K.C. Johnson of Chicago Sports Network reports."
+    "Essengue (pelvis) is listed as questionable for Monday's game against Miami."
    ],
    "Cleveland Cavaliers|Nae'Qwan Tomlin": [
     "Out",
@@ -352,7 +381,7 @@
    "Miami Heat|Andrew Wiggins": [
     "Out",
     "F",
-    "Wiggins (personal) is available for Sunday's game against the Kings."
+    "Wiggins (back) has been ruled out for Sunday's game against the Kings."
    ],
    "Milwaukee Bucks|Caris LeVert": [
     "Out",
@@ -377,7 +406,12 @@
    "Minnesota Timberwolves|Anthony Edwards": [
     "Out",
     "G",
-    "Edwards underwent a successful arthroscopic procedure on his right knee Thursday, the Timberwolves announced."
+    "Edwards (knee) has been ruled out for Monday's game against the Suns."
+   ],
+   "Minnesota Timberwolves|Bones Hyland": [
+    "Day-To-Day",
+    "G",
+    "Hyland is questionable for Monday's game against the Suns due to a right ankle sprain."
    ],
    "Minnesota Timberwolves|Donte DiVincenzo": [
     "Out",
@@ -392,7 +426,7 @@
    "Minnesota Timberwolves|Terrence Shannon Jr.": [
     "Out",
     "G",
-    "Shannon (wrist) has been ruled out for Friday's game against the Lakers."
+    "Shannon (wrist) is questionable for Monday's game against Phoenix."
    ],
    "New Orleans Pelicans|AJ Johnson": [
     "Day-To-Day",
@@ -404,20 +438,20 @@
     "G",
     "Mathurin (foot) won't play in Sunday's game versus San Antonio."
    ],
-   "New Orleans Pelicans|Bryce McGowens": [
-    "Day-To-Day",
-    "G",
-    "McGowens (illness) is probable to face the Spurs on Sunday."
-   ],
    "New Orleans Pelicans|Karlo Matkovic": [
     "Out",
     "F",
     "Matkovic (Achilles) has been ruled out for Sunday's game versus the Spurs."
    ],
    "New Orleans Pelicans|Trendon Watford": [
-    "Day-To-Day",
+    "Out",
     "F",
-    "Watford is questionable for Sunday's game against the Spurs due to a right ankle sprain."
+    "Watford (ankle) has been ruled out for Sunday's game against the Spurs, Jim Eichenhofer of the Pelicans' official site reports."
+   ],
+   "New York Knicks|Jalen Brunson": [
+    "Out",
+    "G",
+    "Brunson (wrist) won't play in Monday's game against Cleveland, Stefan Bondy of The New York Post reports."
    ],
    "New York Knicks|Jordan Clarkson": [
     "Out",
@@ -425,14 +459,14 @@
     "Clarkson (foot) will be re-evaluated in one week, Stefan Bondy of The New York Post reports."
    ],
    "New York Knicks|Landry Shamet": [
-    "Day-To-Day",
+    "Out",
     "G",
-    "Shamet won't play Friday against the Wizards due to a right calf injury."
+    "Shamet (calf) is out for Monday's game against the Cavaliers."
    ],
    "New York Knicks|Miles McBride": [
     "Out",
     "G",
-    "McBride (groin) has been ruled out for Friday's game against the Wizards."
+    "McBride (groin) is listed as out for Monday's game versus Cleveland, Stefan Bondy of The New York Post reports."
    ],
    "New York Knicks|Mohamed Diawara": [
     "Out",
@@ -465,9 +499,9 @@
     "Williams (ankle) has been ruled out for Monday's game against the Pacers, according to the NBA's official injury report."
    ],
    "Oklahoma City Thunder|Jaylin Williams": [
-    "Day-To-Day",
+    "Out",
     "F",
-    "Williams (back) is listed as questionable for Sunday's game against the Hawks."
+    "Williams (back) is out for Sunday's game against the Hawks."
    ],
    "Oklahoma City Thunder|Thomas Sorber": [
     "Out",
@@ -522,7 +556,7 @@
    "Philadelphia 76ers|Rayan Rupert": [
     "Day-To-Day",
     "G",
-    "Rupert chipped in 10 points (4-9 FG, 1-5 3Pt, 1-2 FT), seven rebounds, one assist and one steal over 27 minutes during Saturday's 131-93 loss to the Rockets."
+    "Rupert (personal) is listed as doubtful for Monday's game versus Charlotte."
    ],
    "Phoenix Suns|Collin Gillespie": [
     "Out",
@@ -676,11 +710,6 @@
     "RB",
     "Hull rushed four times for 14 yards in Sunday's 39-38 win over the Eagles. He failed to catch his lone target."
    ],
-   "Arizona Cardinals|Harrison Wallace III": [
-    "Active",
-    "WR",
-    "Wallace secured all 10 targets for 114 yards in the Cardinals' 39-38 win over the Eagles on Sunday."
-   ],
    "Arizona Cardinals|Hayden Conner": [
     "Out",
     "G",
@@ -695,6 +724,11 @@
     "Out",
     "DE",
     "inactive"
+   ],
+   "Arizona Cardinals|Jayden Williams": [
+    "Questionable",
+    "OT",
+    "Williams (knee) has been ruled out for the remainder of Sunday's game against the Jets."
    ],
    "Arizona Cardinals|Jeremiyah Love": [
     "Injured Reserve",
@@ -717,9 +751,9 @@
     "Johnson (coach's decision) is inactive and serving as Arizona's emergency third quarterback Sunday versus the Jets, Darren Urban of the Cardinals' official site reports."
    ],
    "Arizona Cardinals|Kedon Slovis": [
-    "Active",
+    "Questionable",
     "QB",
-    "Head coach Mike LaFleur said Wednesday that Slovis will start Sunday's game against the Jets. Darren Urban of the Cardinals' official site reports."
+    "Slovis suffered an abdominal injury during Sunday's game against the Jets, Bo Brack of GoPHNX.com reports."
    ],
    "Arizona Cardinals|Mack Wilson Sr.": [
     "Active",
@@ -766,6 +800,11 @@
     "S",
     "Williams (knee) is inactive for Sunday's matchup versus the Jets, Darren Urban of the Cardinals' official site reports."
    ],
+   "Atlanta Falcons|Andy Dalton": [
+    "Active",
+    "QB",
+    "Dalton completed 24 of 37 passes for 309 yards and three touchdowns with one interception in Sunday's 22-21 win over the Commanders. He also threw a two-point conversion."
+   ],
    "Atlanta Falcons|Bijan Robinson": [
     "Questionable",
     "RB",
@@ -784,7 +823,7 @@
    "Atlanta Falcons|Brian Robinson Jr.": [
     "Active",
     "RB",
-    "The Falcons activated Robinson (hamstring) from injured reserve Saturday and removed his questionable designation for Sunday's game at Washington, Will McFadden of the team's official site reports."
+    "Robinson carried the ball 11 times for 36 yards and caught two of three targets for 12 yards in Sunday's 22-21 win over the Commanders."
    ],
    "Atlanta Falcons|C.J. Henderson": [
     "Active",
@@ -829,7 +868,7 @@
    "Atlanta Falcons|Jahan Dotson": [
     "Active",
     "WR",
-    "Dotson caught one of his four targets for seven yards in Sunday's 27-13 loss to the Browns."
+    "Dotson caught four of seven targets for 80 yards and a touchdown in Sunday's 22-21 win over the Commanders."
    ],
    "Atlanta Falcons|Jam Miller": [
     "Out",
@@ -850,11 +889,6 @@
     "Active",
     "RB",
     "Herbert will be the Falcons' third-string running back against the Commanders on Sunday after Brian Robinson (hamstring) was activated from injured reserve Saturday, per Will McFadden of the Falcons' official site."
-   ],
-   "Atlanta Falcons|Kyle Pitts Sr.": [
-    "Active",
-    "TE",
-    "Pitts (foot) doesn't have a designation for Sunday's game at Washington, Marc Raimondi of ESPN.com reports."
    ],
    "Atlanta Falcons|LaCale London": [
     "Active",
@@ -889,7 +923,7 @@
    "Atlanta Falcons|Zachariah Branch": [
     "Active",
     "WR",
-    "Branch (hamstring) doesn't have an injury designation for Sunday's game against the Commanders."
+    "Branch caught three of four targets for 81 yards and a touchdown in Sunday's 22-21 win over the Commanders."
    ],
    "Baltimore Ravens|Adam Randall": [
     "Out",
@@ -911,15 +945,15 @@
     "CB",
     "Kone (quadriceps) was not activated from injured reserve Saturday, and he has been ruled out for Sunday's game against the Steelers, Ryan Mink of the Ravens' official site reports."
    ],
-   "Baltimore Ravens|Chandler Rivers": [
-    "Active",
-    "CB",
-    ""
-   ],
    "Baltimore Ravens|Chuma Edoga": [
     "Active",
     "OT",
     "Edoga (knee) does not carry an official injury designation ahead of Sunday's game at Pittsburgh."
+   ],
+   "Baltimore Ravens|Derrick Henry": [
+    "Active",
+    "RB",
+    "Henry rushed 10 times for 40 yards and a touchdown while catching three of four targets for four yards in Sunday's 13-13 tie against the Steelers."
    ],
    "Baltimore Ravens|Devin Duvernay": [
     "Active",
@@ -1414,7 +1448,7 @@
    "Cincinnati Bengals|Chase Brown": [
     "Questionable",
     "RB",
-    "Brown is questionable to return to Sunday's game against the Panthers after sustaining a left ankle injury."
+    "Brown is questionable to return to Sunday's game against the Panthers after exiting in the fourth quarter due to a left ankle injury."
    ],
    "Cincinnati Bengals|Colbie Young": [
     "Active",
@@ -1772,9 +1806,9 @@
     "Trautman caught all three of his targets for 29 yards during Sunday's 24-22 win over the Jets."
    ],
    "Denver Broncos|Alex Singleton": [
-    "Active",
+    "Questionable",
     "LB",
-    "Singleton recorded six total tackles (three solo), including 1.0 sacks, during Sunday's 41-10 win over the Dolphins."
+    "Singleton (ankle) is questionable to return to Sunday's game against the Raiders, Mike Klis of 9News Denver reports."
    ],
    "Denver Broncos|Bo Nix": [
     "Active",
@@ -1854,7 +1888,7 @@
    "Denver Broncos|Mike McGlinchey": [
     "Questionable",
     "OT",
-    "McGlinchey (ankle) is questionable to return to Sunday's contest against the Raiders, Parker Gabriel of The Denver Post reports."
+    "McGlinchey (ankle) has been ruled out for the remainder of the Sunday's contest against the Raiders, Mike Klis of 9News Denver reports."
    ],
    "Denver Broncos|Pat Bryant": [
     "Active",
@@ -2064,7 +2098,7 @@
    "Green Bay Packers|Jordan Love": [
     "Active",
     "QB",
-    "Love has returned to Sunday's game against the Dolphins, Matt Schneidman of The Athletic reports."
+    "Love completed 21 of 31 passes for 215 yards and two touchdowns in Sunday's 28-7 win over the Dolphins. He also rushed six times for 47 yards and a touchdown."
    ],
    "Green Bay Packers|Josh Jacobs": [
     "Questionable",
@@ -4869,9 +4903,9 @@
     "Duclair (lower body) was placed on injured reserve Sunday and will be sidelined for 4-6 weeks."
    ],
    "New York Islanders|Bo Horvat": [
-    "Day-To-Day",
+    "Out",
     "C",
-    "Horvat left Friday's game versus the Golden Knights due to an undisclosed injury, and there was no update on his status after the contest, Stefen Rosner of NHL.com reports."
+    "out"
    ],
    "New York Islanders|Kyle Palmieri": [
     "Injured Reserve",
@@ -4879,9 +4913,9 @@
     "Palmieri is expected to miss the next 6-8 months with a torn ACL and meniscus in his right knee, the team announced Friday."
    ],
    "New York Islanders|Mitchell Chaffee": [
-    "Day-To-Day",
+    "Out",
     "RW",
-    "Chaffee (lower body) won't return to Friday's game versus the Golden Knights."
+    "out"
    ],
    "New York Islanders|Ryan Pulock": [
     "Injured Reserve",
@@ -5176,14 +5210,14 @@
   }
  },
  "last_counts": {
-  "big_trades": 134,
-  "injury_changes": 6,
-  "sports_news": 21,
-  "stock_news": 25,
-  "world_news": 25
+  "big_trades": 111,
+  "injury_changes": 14,
+  "sports_news": 26,
+  "stock_news": 26,
+  "world_news": 24
  },
- "last_run": "2026-12-20T22:24:16+00:00",
- "seconds": 9.8,
+ "last_run": "2026-12-20T23:16:52+00:00",
+ "seconds": 5.5,
  "seen_ids": [
   "095b2c90c7c3",
   "3a3dda5162b7",
@@ -10481,9 +10515,85 @@
   "b68b008e3343",
   "56fbb44debea",
   "37c2d0d68a8f",
-  "5904bb6bec6e"
+  "5904bb6bec6e",
+  "e7150bc9a8ec",
+  "0cb278d974a9",
+  "8f5e18d72bfd",
+  "9d5d0b822f07",
+  "a8161c249ff6",
+  "21430cfacc87",
+  "add30735f996",
+  "22a85d60b2ed",
+  "e065c450b7b4",
+  "7bec950ba6cb",
+  "1cf5ed92256f",
+  "3c8ddf41a106",
+  "bc2659108dfd",
+  "eb23ce20b351",
+  "6d867ac5bf7d",
+  "87086009ce92",
+  "d9439809ac10",
+  "ccdd83111ac0",
+  "0299b7a0e5a4",
+  "31a436a20a3c",
+  "163638cf4fc3",
+  "4cf8e84af922",
+  "aee41f36ec19",
+  "00f8afc9fde2",
+  "034ed125e329",
+  "265f1682bf08",
+  "1154a06b92b0",
+  "56fce8f82de5",
+  "8acaff001e72",
+  "d2efcbf5a7f6",
+  "e3e70e9c52f7",
+  "3e4a3eccdaa7",
+  "f85a5f3bd19c",
+  "d698476608f4",
+  "26ac8fb4671f",
+  "2611ce2a59d5",
+  "f76e88003bfc",
+  "69da2010b22e",
+  "7ff365adb70f",
+  "b2825917d2f1",
+  "b02fed0d9389",
+  "241561e7c628",
+  "5dfa49aca963",
+  "05ba00d99b63",
+  "1135813f8e3a",
+  "56b3649997c3",
+  "58f7d7899d94",
+  "e6016331a15c",
+  "88f276ab2a4f",
+  "921c10bc4530",
+  "024a3d8d5363",
+  "b09e760c7faf",
+  "2e2e738160eb",
+  "97930449128a",
+  "0f3fd269c736",
+  "fabbc6c8cdb9",
+  "6ac0ab9b00d7",
+  "cf1b8f08dbcd",
+  "e92e430f525c",
+  "e2d0177ef690",
+  "7fbb495db63e",
+  "24fde6b2fadf",
+  "37764c914342",
+  "b09271413530",
+  "6a352c40bfb3",
+  "c6acd1aa7303",
+  "5c0c77bc14d6",
+  "1ad558c99f0b",
+  "410b2e33b4f9",
+  "7de71692a776",
+  "58e49ab38605",
+  "f2fbdf84f0eb",
+  "577c1df28002",
+  "8343f5b72b20",
+  "daf0f08d80a0",
+  "5ce3b02e92ad"
  ],
  "standings_at": "2026-12-20T17:48:55+00:00",
- "stock_cursor": 36,
- "trades_since": "2026-12-20T22:25:50.549977Z"
+ "stock_cursor": 0,
+ "trades_since": "2026-12-20T23:18:42.937841Z"
 }
