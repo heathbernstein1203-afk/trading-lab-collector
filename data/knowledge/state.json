@@ -2,45 +2,26 @@
  "inj_missing": {
   "NBA": {},
   "NFL": {
-   "Atlanta Falcons|Jake Moody": [
-    "Active",
-    "PK",
-    "Moody missed his lone field-goal attempt and went 1-for-2 on extra-point tries during the Falcons' 27-13 loss to the Browns on Sunday.",
-    1
-   ],
-   "Cincinnati Bengals|Dalton Risner": [
-    "Active",
-    "G",
-    "Risner (knee) was a full participant at the Bengals' practice Wednesday, Zac Jackson of The Athletic reports.",
-    1
-   ],
-   "Indianapolis Colts|Quez Watkins": [
+   "Arizona Cardinals|Reggie Virgil": [
     "Active",
     "WR",
-    "Watkins caught one of two targets for a 41-yard touchdown during Sunday's 27-0 win over the Eagles.",
+    "Virgil brought in both of his targets for 114 yards with two touchdowns in the Cardinals' 39-38 win over the Eagles on Sunday.",
     1
    ],
-   "Jacksonville Jaguars|Josh Cameron": [
+   "Baltimore Ravens|Mark Andrews": [
+    "Active",
+    "TE",
+    "Andrews caught both of his targets for 19 yards during Sunday's 33-32 loss to the Buccaneers.",
+    1
+   ],
+   "Houston Texans|Nico Collins": [
     "Active",
     "WR",
-    "Cameron brought in five of six targets for 49 yards in the Jaguars' 27-9 win over the Steelers on Monday night.",
-    1
-   ],
-   "Miami Dolphins|Chukwuebuka Godrick": [
-    "Injured Reserve",
-    "OT",
-    "The Dolphins placed Godrick (elbow) on injured reserve Monday.",
+    "Collins caught seven of nine targets for 83 yards in Sunday's 22-19 overtime loss to the Commanders.",
     1
    ]
   },
-  "NHL": {
-   "Colorado Avalanche|Nathan MacKinnon": [
-    "Injured Reserve",
-    "C",
-    "MacKinnon (lower body) practiced Tuesday and is stringing together good days of progress, Jesse Montano of Altitude Sports Radio reports.",
-    1
-   ]
-  }
+  "NHL": {}
  },
  "injuries": {
   "NBA": {
@@ -651,6 +632,11 @@
     "G",
     "inactive"
    ],
+   "Arizona Cardinals|Hjalte Froholdt": [
+    "Questionable",
+    "C",
+    "questionable"
+   ],
    "Arizona Cardinals|Jared Harrison-Hunte": [
     "Out",
     "DE",
@@ -695,11 +681,6 @@
     "Active",
     "WR",
     "The Cardinals elevated Dorsett from the practice squad to the active roster Saturday."
-   ],
-   "Arizona Cardinals|Reggie Virgil": [
-    "Active",
-    "WR",
-    "Virgil brought in both of his targets for 114 yards with two touchdowns in the Cardinals' 39-38 win over the Eagles on Sunday."
    ],
    "Arizona Cardinals|Riley Wilson": [
     "Out",
@@ -777,7 +758,7 @@
     "Hellams (foot) is active for Sunday's game against the Commanders, Tori McElhaney of the Falcons' official site reports."
    ],
    "Atlanta Falcons|Drake London": [
-    "Out",
+    "Questionable",
     "WR",
     "London (concussion) has been ruled out for the remainder of Sunday's game against the Commanders, Daniel Flick of Sports Illustrated reports."
    ],
@@ -911,6 +892,11 @@
     "TE",
     "Cuevas (concussion) has returned to Sunday's game versus the Steelers, Jamison Hensley of ESPN.com reports."
    ],
+   "Baltimore Ravens|Justice Hill": [
+    "Questionable",
+    "RB",
+    "Hill is being evaluated for a possible concussion during Sunday's game against the Steelers."
+   ],
    "Baltimore Ravens|Keyon Martin": [
     "Out",
     "CB",
@@ -920,11 +906,6 @@
     "Injured Reserve",
     "QB",
     "Jackson (thumb) hasn't been ruled out from playing again this season despite the fact that Baltimore is essentially eliminated from playoff contention, Jamison Hensley of ESPN reports."
-   ],
-   "Baltimore Ravens|Mark Andrews": [
-    "Active",
-    "TE",
-    "Andrews caught both of his targets for 19 yards during Sunday's 33-32 loss to the Buccaneers."
    ],
    "Baltimore Ravens|Marlon Humphrey": [
     "Active",
@@ -1244,7 +1225,7 @@
    "Chicago Bears|Cairo Santos": [
     "Active",
     "PK",
-    "Santos missed his sole field-goal attempt but made all four of the Bears' PATs in Sunday's 34-28 loss to the Bills."
+    "Santos missed his sole field-goal attempt but made all four of the Bears' PAT tries in Sunday's 34-28 loss to the Bills."
    ],
    "Chicago Bears|Caleb Williams": [
     "Active",
@@ -1319,7 +1300,7 @@
    "Chicago Bears|Kyler Gordon": [
     "Questionable",
     "CB",
-    "Gordon has been ruled out for Saturday's game against the Bills due to a hamstring injury."
+    "Gordon (hamstring) will likely not be available for Friday's game against the Packers, Jason Lieser of the Chicago Sun-Times reports."
    ],
    "Chicago Bears|Luther Burden III": [
     "Active",
@@ -1379,7 +1360,7 @@
    "Cincinnati Bengals|Chase Brown": [
     "Questionable",
     "RB",
-    "questionable"
+    "Brown is questionable to return to Sunday's game against the Panthers after sustaining a left ankle injury."
    ],
    "Cincinnati Bengals|Colbie Young": [
     "Active",
@@ -1439,7 +1420,7 @@
    "Cincinnati Bengals|Jordan Battle": [
     "Questionable",
     "S",
-    "questionable"
+    "Battle (neck) is questionable to return to Sunday's game against the Panthers."
    ],
    "Cincinnati Bengals|Landon Robinson": [
     "Out",
@@ -2136,6 +2117,11 @@
     "TE",
     "Schultz caught three of seven targets for 31 yards during Sunday's 22-19 overtime loss to Washington."
    ],
+   "Houston Texans|Derek Stingley Jr.": [
+    "Active",
+    "CB",
+    ""
+   ],
    "Houston Texans|Dominique Robinson": [
     "Questionable",
     "DE",
@@ -2154,7 +2140,7 @@
    "Houston Texans|Henry To'oTo'o": [
     "Questionable",
     "LB",
-    "To'oTo'o (hand) is active for Sunday's game against the Jaguars."
+    "To'oTo'o (shoulder) is questionable to return to Sunday's matchup against the Jaguars."
    ],
    "Houston Texans|Jake Hansen": [
     "Out",
@@ -2195,11 +2181,6 @@
     "Active",
     "DT",
     ""
-   ],
-   "Houston Texans|Nico Collins": [
-    "Active",
-    "WR",
-    "Collins caught seven of nine targets for 83 yards in Sunday's 22-19 overtime loss to the Commanders."
    ],
    "Houston Texans|Reed Blankenship": [
     "Active",
@@ -4362,7 +4343,7 @@
     "Ridley failed to catch his lone target in Sunday's 31-24 loss to the Lions."
    ],
    "Tennessee Titans|Carnell Tate": [
-    "Out",
+    "Questionable",
     "WR",
     "Tate (ankle) has been ruled out for the rest of Sunday's game against the Colts, Paul Kuharsky of PaulKuharsky.com reports."
    ],
@@ -5161,14 +5142,14 @@
   }
  },
  "last_counts": {
-  "big_trades": 183,
-  "injury_changes": 16,
-  "sports_news": 13,
-  "stock_news": 37,
-  "world_news": 24
+  "big_trades": 103,
+  "injury_changes": 11,
+  "sports_news": 21,
+  "stock_news": 40,
+  "world_news": 18
  },
- "last_run": "2026-12-20T21:01:47+00:00",
- "seconds": 8.5,
+ "last_run": "2026-12-20T21:29:14+00:00",
+ "seconds": 7.5,
  "seen_ids": [
   "095b2c90c7c3",
   "3a3dda5162b7",
@@ -10238,9 +10219,88 @@
   "69221195f46e",
   "669ee8b55f0e",
   "4595a155a75f",
-  "9746f39467dd"
+  "9746f39467dd",
+  "f888b2d44b1b",
+  "1db30399ff7a",
+  "d89d444ef2c9",
+  "d1f3e0ebc3fa",
+  "600d0f6b1be3",
+  "4e194893438f",
+  "6f86a4d7f812",
+  "571699afe57b",
+  "17836e53cec0",
+  "5235efd88b93",
+  "e959ac6946af",
+  "e43d3cd5a80e",
+  "bf668e1cb4b9",
+  "4aa7b6178909",
+  "a8b635d4cfca",
+  "b9fa5729b5cc",
+  "75b597d1d4ef",
+  "32b5f3973661",
+  "c4f4d55a0066",
+  "a2673629ecd2",
+  "5a46cad7a965",
+  "fa02fbc4b06b",
+  "c2e57312acd3",
+  "4d42664f3204",
+  "99251b58f20c",
+  "d0da0f69b7a2",
+  "64812b09488b",
+  "92d29c6c2c0a",
+  "e3b930b29619",
+  "1793be912d61",
+  "504863f37872",
+  "f204f528b56a",
+  "95dd2391099e",
+  "8741a7403a4f",
+  "8e694db85d19",
+  "ac2a4ca09655",
+  "a7380cc3c444",
+  "a20ab63b42e7",
+  "0a7f192a3eba",
+  "8a3611e117ec",
+  "b37e981e97bb",
+  "d615ed8ab7f3",
+  "e2fda5d52c5b",
+  "39615800e0b3",
+  "0ea0d2b05284",
+  "3ab13cba41c2",
+  "88f0a0f5d444",
+  "e8dc19c4319d",
+  "721ced0b3f66",
+  "f308cc7efd36",
+  "a40c0a8ec991",
+  "bf13e8d3ce34",
+  "7d7cddcf6257",
+  "838f2bb01610",
+  "52cd51ce8810",
+  "6400efbff3eb",
+  "754f175f6bc0",
+  "7b0e7c8c8496",
+  "39602a33f836",
+  "d5d878f91c84",
+  "74c727b67ff4",
+  "cce0fe817691",
+  "0fb79748e6bb",
+  "c673474bb0c0",
+  "ed97d72a7873",
+  "6cc8a4fb3cb7",
+  "1d915beb83d4",
+  "ef367372c882",
+  "75cd52cbdd82",
+  "68814eff3476",
+  "bff9c439f429",
+  "7bab4de2dcfc",
+  "51b3f7cb8fc5",
+  "a6dab3f73a5b",
+  "a61621d1ba1a",
+  "77db1110d9e1",
+  "dbf31b68e2b4",
+  "affba864fcca",
+  "d33396a37ac8"
  ],
  "standings_at": "2026-12-20T17:48:55+00:00",
- "stock_cursor": 0,
- "trades_since": "2026-12-20T21:03:20.50239Z"
+ "stock_cursor": 12,
+ "trades_since": "2026-12-20T21:30:44.938715Z"
 }
