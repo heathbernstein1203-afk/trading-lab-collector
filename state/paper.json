@@ -20056,7 +20056,7 @@
    "ticker": "KXNCAAMBGAME-26DEC20NIAGDUQ-NIAG"
   },
   {
-   "close": null,
+   "close": 0.185,
    "cost": 4.8,
    "event": "KXNCAAWBGAME-26DEC20TOWSCOOK",
    "fair": null,
@@ -20158,7 +20158,7 @@
    "fair": null,
    "fee": 0.27,
    "id": "202612201220-KXNCAAWBGAME-26DEC20MSSTDAV-MSST-no",
-   "last_seen": 0.225,
+   "last_seen": 0.22,
    "league": "",
    "limit": null,
    "payout": null,
@@ -20230,7 +20230,7 @@
    "fair": null,
    "fee": 0.25,
    "id": "202612201410-KXNCAAWBGAME-26DEC20OKSTKU-OKST-no",
-   "last_seen": 0.28,
+   "last_seen": 0.275,
    "league": "",
    "limit": null,
    "payout": null,
@@ -20278,7 +20278,7 @@
    "fair": 0.761,
    "fee": 0.1,
    "id": "202612201437-KXNCAAMBGAME-26DEC20HOWUTEP-UTEP-yes",
-   "last_seen": 0.725,
+   "last_seen": 0.735,
    "league": "NCAAMB",
    "limit": 0.73,
    "payout": null,
@@ -20302,7 +20302,7 @@
    "fair": null,
    "fee": 0.24,
    "id": "202612201504-KXNCAAWBGAME-26DEC20TULNTXST-TULN-no",
-   "last_seen": 0.325,
+   "last_seen": 0.33,
    "league": "",
    "limit": null,
    "payout": null,
@@ -20394,19 +20394,6 @@
  ],
  "cash": 4441.53,
  "log": [
-  {
-   "cash": 764.91,
-   "equity": 871.23,
-   "events": [
-    "cancelled KXNCAAMBGAME-26DEC05DRKEMSU-DRKE no (not filled before start)",
-    "new fav-maker KXNFLGAME-26DEC06DETATL-DET yes x4 @ 0.74",
-    "new fav-maker KXNFLGAME-26DEC06LACTB-TB yes x21 @ 0.71",
-    "new fav-maker KXNCAAMBGAME-26DEC05UNLVSDSU-SDSU yes x3 @ 0.78"
-   ],
-   "markets": 866,
-   "matched": 103,
-   "t": "2026-12-05T19:52:45.299008+00:00"
-  },
   {
    "cash": 784.91,
    "equity": 875.43,
@@ -25767,6 +25754,14 @@
    "markets": 611,
    "matched": 63,
    "t": "2026-12-20T16:26:41.756896+00:00"
+  },
+  {
+   "cash": 4441.53,
+   "equity": 4807.18,
+   "events": [],
+   "markets": 611,
+   "matched": 63,
+   "t": "2026-12-20T16:54:15.065329+00:00"
   }
  ],
  "peak": 5145.18,
