@@ -1,42 +1,17 @@
 {
  "inj_missing": {
-  "NBA": {
-   "Miami Heat|Andrew Wiggins": [
-    "Day-To-Day",
-    "F",
-    "Wiggins (personal) is listed as questionable for Sunday's game versus Sacramento.",
-    1
-   ],
-   "Miami Heat|Davion Mitchell": [
-    "Day-To-Day",
-    "G",
-    "Mitchell (hamstring) is probable for Sunday's game against the Kings.",
-    1
-   ]
-  },
+  "NBA": {},
   "NFL": {
-   "Chicago Bears|Devin Bush": [
-    "Injured Reserve",
-    "LB",
-    "The Bears placed Bush (knee) on injured reserve Tuesday, Larry Mayer of the Bears' official site reports.",
-    1
-   ],
-   "New York Giants|Tyler Nubin": [
+   "Baltimore Ravens|Jacoby Brissett": [
     "Active",
-    "S",
-    "",
+    "QB",
+    "Brissett completed 19 of 28 passes for 303 yards with three touchdowns and one interception while adding two rushes for minus-6 yards in the Ravens' 33-32 loss to the Buccaneers on Sunday.",
     1
    ],
-   "Philadelphia Eagles|Elijah Moore": [
+   "Houston Texans|Nikko Remigio": [
     "Active",
     "WR",
-    "Moore rushed one time for 16 yards in Sunday's 27-0 loss to the Colts.",
-    1
-   ],
-   "Philadelphia Eagles|Michael Carter II": [
-    "Active",
-    "CB",
-    "Carter (ribs) was a full participant at the Eagles' practice Wednesday.",
+    "Remigio (concussion) does not carry an injury designation into Sunday's game against Washington.",
     1
    ]
   },
@@ -150,9 +125,9 @@
     "Cunningham (knee) will miss at least two more weeks, per Shams Charania of ESPN."
    ],
    "Detroit Pistons|Jalen Duren": [
-    "Day-To-Day",
+    "Out",
     "C",
-    "Duren (hamstring) is questionable for Sunday's game in Boston."
+    "Duren (hamstring) has been ruled out for Sunday's game against the Celtics."
    ],
    "Detroit Pistons|Javonte Green": [
     "Out",
@@ -322,7 +297,7 @@
    "Milwaukee Bucks|Caris LeVert": [
     "Out",
     "G",
-    "LeVert (knee) is questionable for Sunday's game versus the Warriors."
+    "LeVert (knee) has been ruled out for Sunday's game against the Warriors."
    ],
    "Milwaukee Bucks|Jaime Jaquez Jr.": [
     "Out",
@@ -347,7 +322,7 @@
    "Minnesota Timberwolves|Donte DiVincenzo": [
     "Out",
     "G",
-    "DiVincenzo (Achilles) was recalled from the G League's Iowa Wolves by Minnesota on Monday."
+    "Head coach Chris Finch said DiVincenzo (Achilles) was a full participant in Sunday's practice, Jack Azoulay-Haron of ClutchPoints.com reports."
    ],
    "Minnesota Timberwolves|Joan Beringer": [
     "Out",
@@ -926,15 +901,15 @@
     "OT",
     "inactive"
    ],
-   "Baltimore Ravens|Jacoby Brissett": [
-    "Active",
-    "QB",
-    "Brissett completed 19 of 28 passes for 303 yards with three touchdowns and one interception while adding two rushes for minus-6 yards in the Ravens' 33-32 loss to the Buccaneers on Sunday."
-   ],
    "Baltimore Ravens|John Jenkins": [
     "Out",
     "DT",
     "inactive"
+   ],
+   "Baltimore Ravens|Josh Cuevas": [
+    "Active",
+    "TE",
+    "Cuevas (concussion) has returned to Sunday's game versus the Steelers, Jamison Hensley of ESPN.com reports."
    ],
    "Baltimore Ravens|Justice Hill": [
     "Active",
@@ -2161,6 +2136,11 @@
     "TE",
     "Schultz caught three of seven targets for 31 yards during Sunday's 22-19 overtime loss to Washington."
    ],
+   "Houston Texans|Dominique Robinson": [
+    "Questionable",
+    "DE",
+    "questionable"
+   ],
    "Houston Texans|Ed Ingram": [
     "Out",
     "G",
@@ -2220,11 +2200,6 @@
     "Active",
     "WR",
     "Collins caught seven of nine targets for 83 yards in Sunday's 22-19 overtime loss to the Commanders."
-   ],
-   "Houston Texans|Nikko Remigio": [
-    "Active",
-    "WR",
-    "Remigio (concussion) does not carry an injury designation into Sunday's game against Washington."
    ],
    "Houston Texans|Reed Blankenship": [
     "Active",
@@ -2307,9 +2282,9 @@
     ""
    ],
    "Indianapolis Colts|Justin Walley": [
-    "Active",
+    "Questionable",
     "CB",
-    "Walley (hip) is no longer questionable to suit up Sunday versus Tennessee."
+    "questionable"
    ],
    "Indianapolis Colts|Kapena Gushiken": [
     "Active",
@@ -3869,7 +3844,7 @@
    "Philadelphia Eagles|Tanner McKee": [
     "Active",
     "QB",
-    "McKee took over for an injured Joe Milton (ankle) with 1:14 remaining in the Eagles' 25-17 loss to the Seahawks on Saturday and completed two of six passes for 19 yards with no touchdowns and one interception and rushed twice for 20 yards. He also fumbled once but recovered."
+    "McKee is likely to start Thursday against the Texans with Joe Milton (ankle) not expected to be available, Mike Garafolo of NFL Network reports."
    ],
    "Philadelphia Eagles|Will Shipley": [
     "Questionable",
@@ -5191,14 +5166,14 @@
   }
  },
  "last_counts": {
-  "big_trades": 108,
-  "injury_changes": 7,
-  "sports_news": 4,
-  "stock_news": 27,
-  "world_news": 20
+  "big_trades": 111,
+  "injury_changes": 10,
+  "sports_news": 6,
+  "stock_news": 31,
+  "world_news": 15
  },
- "last_run": "2026-12-20T18:16:08+00:00",
- "seconds": 9.0,
+ "last_run": "2026-12-20T18:43:44+00:00",
+ "seconds": 6.0,
  "seen_ids": [
   "095b2c90c7c3",
   "3a3dda5162b7",
@@ -9937,9 +9912,61 @@
   "ffc5e27fe614",
   "9691221c33b5",
   "d3f981688660",
-  "0d28f7fed48d"
+  "0d28f7fed48d",
+  "79ec3e774863",
+  "4694322326e3",
+  "f33bb71b4eed",
+  "06d8ab1d389a",
+  "b587a2f4c1d9",
+  "40417d2b129f",
+  "5cec6c26a37c",
+  "0a860d0c43ab",
+  "169fe81ff32d",
+  "5f93e6beee92",
+  "23ca18fe1e59",
+  "01d1ea8ed011",
+  "8db4b563c81b",
+  "80ccf0d05776",
+  "b3839d739e4f",
+  "1f068434d678",
+  "0af2620a7c7c",
+  "d4df0dd5d3f3",
+  "93d91993cbfd",
+  "3303dbd2e981",
+  "68b2b378c1cd",
+  "c702893352da",
+  "53b556a4317f",
+  "f5c88bd7753f",
+  "d2d36954ea33",
+  "709c3ce414e9",
+  "ad94cebacc61",
+  "59c862668ea9",
+  "f3a5012b952f",
+  "b29576307cfa",
+  "98f56bfd8945",
+  "1395f1f513d2",
+  "32072b47f449",
+  "24a4a07f6dbd",
+  "9bf73038b58f",
+  "4971d815d1d1",
+  "3de64aa7fce8",
+  "3b6fab906e21",
+  "e4f611bdc6a8",
+  "a58ee42ee1ff",
+  "63b5215a08de",
+  "f8b0f7bdf5d3",
+  "e3f4dc61484c",
+  "9e8c1981765d",
+  "a80c2491204d",
+  "85aad313237a",
+  "da230a07733a",
+  "54a2f267549e",
+  "106460dc7369",
+  "6ab742c4122e",
+  "61a02dbc7366",
+  "55c7a0882c84"
  ],
  "standings_at": "2026-12-20T17:48:55+00:00",
- "stock_cursor": 24,
- "trades_since": "2026-12-20T18:17:49.18977Z"
+ "stock_cursor": 36,
+ "trades_since": "2026-12-20T18:45:17.049932Z"
 }
