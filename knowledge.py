@@ -42,7 +42,8 @@ INJ_HDR = ["seen", "league", "team", "player", "position", "change", "status", "
 TRADE_HDR = ["seen", "created", "ticker", "taker_side", "count", "yes_price", "dollars", "trade_id"]
 
 DEFAULTS = {"on": True, "budget_seconds": 150, "standings_every_hours": 12, "trade_pages": 5,
-            "big_trade_dollars": 500, "stock_symbols": None, "stocks_per_run": 10}
+            "big_trade_dollars": 500, "stock_symbols": None, "stocks_per_run": 10,
+            "remove_after_runs": 12}
 
 
 def _num(x):
@@ -133,13 +134,14 @@ def parse_injuries(js):
     return out
 
 
-def injury_changes(old, new, seen, league, missing=None):
+def injury_changes(old, new, seen, league, missing=None, runs=2):
     """Rows for every injury added, changed or removed between two lists.
 
     With a `missing` dict (kept between runs), a player who drops off the feed is only logged as
-    removed after two runs in a row without him: ESPN's NHL feed sometimes leaves out its whole
+    removed after `runs` runs in a row without him: ESPN's NHL feed sometimes leaves out its whole
     injured-reserve block for one run, which used to log the same 13 players as removed and
-    re-added every other run (Dec 19). Players who come back after one missed run are not re-added.
+    re-added every other run (Dec 19), and on Dec 20 it dropped the block for 3-6 runs at a
+    time, so the default in run() is 12 runs (about 6 hours). Players who come back after one missed run are not re-added.
     """
     rows = []
     gone = {} if missing is None else missing
@@ -162,7 +164,7 @@ def injury_changes(old, new, seen, league, missing=None):
     if missing is not None:
         for k in [k for k, v in gone.items() if k not in new and k not in old]:
             gone[k][3] += 1
-            if gone[k][3] >= 2:
+            if gone[k][3] >= runs:
                 team, player = k.split("|", 1)
                 rows.append([seen, league, team, player, gone[k][1], "removed", "", gone[k][0], ""])
                 del gone[k]
@@ -284,7 +286,8 @@ def run(now, cfg):
             continue
         new = parse_injuries(js)
         if lg in inj_state:  # first sight of a league only sets the baseline
-            inj_rows += injury_changes(inj_state[lg], new, seen, lg, st.setdefault("inj_missing", {}).setdefault(lg, {}))
+            inj_rows += injury_changes(inj_state[lg], new, seen, lg, st.setdefault("inj_missing", {}).setdefault(lg, {}),
+                                      int(d.get("remove_after_runs", 12)))
         inj_state[lg] = new
     st["injuries"] = inj_state
     counts["injury_changes"] = _append(os.path.join(KDIR, "injury_changes", f"{_month(now)}.csv"), INJ_HDR, inj_rows)

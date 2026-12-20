@@ -70,6 +70,16 @@ def test_injury_flap_is_not_logged():
     assert [(r[3], r[5], r[7]) for r in rows] == [("Derrick White", "removed", "Out")]
     assert missing == {}
     assert knowledge.injury_changes(a, a, "t5", "NBA", missing) == []
+    # with runs=4, a 3-run gap is ignored and a 4-run gap is logged once
+    m = {}
+    knowledge.injury_changes(b, a, "u1", "NBA", m, runs=4)
+    assert knowledge.injury_changes(a, a, "u2", "NBA", m, runs=4) == []
+    assert knowledge.injury_changes(a, a, "u3", "NBA", m, runs=4) == []
+    assert [(r[3], r[5]) for r in knowledge.injury_changes(a, b, "u4", "NBA", m, runs=4)] == [("Jayson Tatum", "status")]
+    knowledge.injury_changes(b, a, "v1", "NBA", m, runs=4)
+    for i in range(2):
+        assert knowledge.injury_changes(a, a, "v", "NBA", m, runs=4) == []
+    assert [r[5] for r in knowledge.injury_changes(a, a, "v4", "NBA", m, runs=4)] == ["removed"]
 
 
 def test_run_offline(tmp_path, monkeypatch):
