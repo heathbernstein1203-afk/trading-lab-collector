@@ -20030,21 +20030,34 @@
    "strategy": "no-longshot",
    "team": "UC Davis",
    "ticker": "KXNCAAWBGAME-26DEC20UCDHARV-UCD"
+  },
+  {
+   "close": null,
+   "cost": 0.0,
+   "event": "KXNCAAMBGAME-26DEC20NIAGDUQ",
+   "fair": null,
+   "fee": 0.0,
+   "id": "202612200624-KXNCAAMBGAME-26DEC20NIAGDUQ-NIAG-no",
+   "last_seen": 0.93,
+   "league": "NCAAMB",
+   "limit": 0.93,
+   "payout": null,
+   "placed": "2026-12-20T06:24:35.528050+00:00",
+   "pnl": null,
+   "price": null,
+   "qty": 43,
+   "reason": "YES at 0.07: fading the longshot with a NO limit at 0.93",
+   "settled": null,
+   "side": "no",
+   "start": "2026-12-20T19:00:00+00:00",
+   "status": "pending",
+   "strategy": "no-longshot",
+   "team": "Niagara",
+   "ticker": "KXNCAAMBGAME-26DEC20NIAGDUQ-NIAG"
   }
  ],
  "cash": 4551.26,
  "log": [
-  {
-   "cash": 802.89,
-   "equity": 876.45,
-   "events": [
-    "cancelled KXNCAAWBGAME-26DEC04PROVSJU-PROV no (not filled before start)",
-    "new fav-maker KXNCAAFGAME-26DEC05INDUCLA-IND yes x22 @ 0.84"
-   ],
-   "markets": 929,
-   "matched": 52,
-   "t": "2026-12-04T19:00:19.757233+00:00"
-  },
   {
    "cash": 802.89,
    "equity": 876.45,
@@ -25434,6 +25447,16 @@
    "markets": 655,
    "matched": 58,
    "t": "2026-12-20T05:57:04.966407+00:00"
+  },
+  {
+   "cash": 4551.26,
+   "equity": 4812.31,
+   "events": [
+    "new no-longshot KXNCAAMBGAME-26DEC20NIAGDUQ-NIAG no x43 @ 0.93"
+   ],
+   "markets": 651,
+   "matched": 60,
+   "t": "2026-12-20T06:24:35.528050+00:00"
   }
  ],
  "peak": 5145.18,
