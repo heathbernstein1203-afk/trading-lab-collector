@@ -20054,21 +20054,34 @@
    "strategy": "no-longshot",
    "team": "Niagara",
    "ticker": "KXNCAAMBGAME-26DEC20NIAGDUQ-NIAG"
+  },
+  {
+   "close": null,
+   "cost": 4.8,
+   "event": "KXNCAAWBGAME-26DEC20TOWSCOOK",
+   "fair": null,
+   "fee": 0.26,
+   "id": "202612201031-KXNCAAWBGAME-26DEC20TOWSCOOK-TOWS-no",
+   "last_seen": 0.24,
+   "league": "",
+   "limit": null,
+   "payout": null,
+   "placed": "2026-12-20T10:31:07.637756+00:00",
+   "pnl": null,
+   "price": 0.24,
+   "qty": 20,
+   "reason": "Women's college favorite at 0.78 (60-80c): testing whether these are overpriced",
+   "settled": null,
+   "side": "no",
+   "start": "2026-12-20T16:30:00+00:00",
+   "status": "open",
+   "strategy": "wcbb-fade",
+   "team": "Towson",
+   "ticker": "KXNCAAWBGAME-26DEC20TOWSCOOK-TOWS"
   }
  ],
- "cash": 4551.26,
+ "cash": 4546.2,
  "log": [
-  {
-   "cash": 792.04,
-   "equity": 868.23,
-   "events": [
-    "won KXNCAAFGAME-26DEC04SDSUBSU-BSU yes pnl 1.69",
-    "new fav-maker KXNCAAMBGAME-26DEC05VTWVU-WVU yes x16 @ 0.75"
-   ],
-   "markets": 985,
-   "matched": 143,
-   "t": "2026-12-05T04:58:24.828916+00:00"
-  },
   {
    "cash": 801.91,
    "equity": 871.23,
@@ -25426,6 +25439,17 @@
    "markets": 647,
    "matched": 61,
    "t": "2026-12-20T10:03:55.600545+00:00"
+  },
+  {
+   "cash": 4546.2,
+   "equity": 4807.18,
+   "events": [
+    "new wcbb-fade KXNCAAWBGAME-26DEC20TOWSCOOK-TOWS no x20 @ 0.24",
+    "demo placed KXNCAAWBGAME-26DEC20TOWSCOOK-TOWS no x3 @ 24c"
+   ],
+   "markets": 645,
+   "matched": 61,
+   "t": "2026-12-20T10:31:07.637756+00:00"
   }
  ],
  "peak": 5145.18,
