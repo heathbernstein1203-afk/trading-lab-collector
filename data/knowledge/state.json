@@ -1,7 +1,14 @@
 {
  "inj_missing": {
   "NBA": {},
-  "NFL": {},
+  "NFL": {
+   "Las Vegas Raiders|Ian Thomas": [
+    "Active",
+    "TE",
+    "Thomas (ankle) was not listed on the Raiders' injury report Wednesday, Paul Gutierrez of the team's official site reports.",
+    1
+   ]
+  },
   "NHL": {}
  },
  "injuries": {
@@ -2643,11 +2650,6 @@
     "QB",
     "Mendoza completed 17 of 33 passes for 211 yards, no touchdowns and no interceptions and rushed twice for 19 yards during Sunday's 41-18 loss to the Chargers."
    ],
-   "Las Vegas Raiders|Ian Thomas": [
-    "Active",
-    "TE",
-    "Thomas (ankle) was not listed on the Raiders' injury report Wednesday, Paul Gutierrez of the team's official site reports."
-   ],
    "Las Vegas Raiders|JJ Pegues": [
     "Questionable",
     "DT",
@@ -2662,6 +2664,11 @@
     "Active",
     "WR",
     "Nailor (knee) doesn't have an injury designation for Sunday's game against Denver, Sam Warren of The Athletic reports."
+   ],
+   "Las Vegas Raiders|Jeremy Chinn": [
+    "Questionable",
+    "S",
+    "Chinn was added to the injury report Saturday due to a back injury and an illness, and he's been deemed questionable to play Sunday against Denver, Sam Warren of The Athletic reports."
    ],
    "Las Vegas Raiders|Jermod McCoy": [
     "Active",
@@ -4723,12 +4730,12 @@
    "Dallas Stars|Mikko Rantanen": [
     "Day-To-Day",
     "RW",
-    "day-to-day"
+    "Rantanen (upper body) isn't likely to play Sunday versus Winnipeg, per Mike Heika of the Stars' official site."
    ],
    "Dallas Stars|Nils Lundkvist": [
     "Day-To-Day",
     "D",
-    "day-to-day"
+    "Lundkvist left Saturday's game against the Jets due to an illness, per Mike Heika of the Stars' official site."
    ],
    "Dallas Stars|Radek Faksa": [
     "Injured Reserve",
@@ -5135,22 +5142,27 @@
     "C",
     "Bjugstad (pectoral), Dawson Mercer, Nico Daws, Alexander Command and a pair of draft picks were traded to the Jets from the Devils on Friday in exchange for Connor Hellebuyck."
    ],
+   "Winnipeg Jets|Nico Daws": [
+    "Day-To-Day",
+    "G",
+    "Although Daws entered Saturday's 4-2 win over Dallas in the third period to replace Stuart Skinner (illness), Daws is also dealing with an illness."
+   ],
    "Winnipeg Jets|Stuart Skinner": [
     "Day-To-Day",
     "G",
-    "day-to-day"
+    "Skinner didn't complete Saturday's game against Dallas because he was dealing with an illness, per Mike McIntyre of the Winnipeg Free Press."
    ]
   }
  },
  "last_counts": {
-  "big_trades": 359,
-  "injury_changes": 1,
-  "sports_news": 4,
-  "stock_news": 12,
-  "world_news": 13
+  "big_trades": 136,
+  "injury_changes": 2,
+  "sports_news": 5,
+  "stock_news": 13,
+  "world_news": 9
  },
- "last_run": "2026-12-20T04:07:34+00:00",
- "seconds": 7.1,
+ "last_run": "2026-12-20T04:35:05+00:00",
+ "seconds": 5.3,
  "seen_ids": [
   "095b2c90c7c3",
   "3a3dda5162b7",
@@ -8681,9 +8693,36 @@
   "43768289ef0e",
   "fe78093ad8e5",
   "5864352cd08e",
-  "f9bcbbe956ae"
+  "f9bcbbe956ae",
+  "47293de67b6a",
+  "f1a868f0baf1",
+  "f5b758272dd3",
+  "37412cc7a3f9",
+  "3e16f761f5d0",
+  "ed82d68e8036",
+  "69fd9f9daf0b",
+  "070e438a2162",
+  "70741167f5d3",
+  "13e48a6826be",
+  "f5beb8f26c7c",
+  "1b3ec6119bce",
+  "a5ca17a29010",
+  "b37e2422b9f2",
+  "5bee3127f97b",
+  "fae1836bf124",
+  "f8f0cd57e607",
+  "397158d31924",
+  "f4ab5e0ca3e8",
+  "94d844113752",
+  "729ccad86c17",
+  "be8e4be820ae",
+  "e7e641a4cd04",
+  "2b2575a483e4",
+  "7be20a83118d",
+  "89236573ca28",
+  "b730ea056eab"
  ],
  "standings_at": "2026-12-19T17:10:10+00:00",
- "stock_cursor": 36,
- "trades_since": "2026-12-20T04:08:56.458997Z"
+ "stock_cursor": 0,
+ "trades_since": "2026-12-20T04:36:22.563784Z"
 }

@@ -18768,16 +18768,16 @@
    "last_seen": 0.865,
    "league": "NCAAMB",
    "limit": 0.87,
-   "payout": null,
+   "payout": 22.0,
    "placed": "2026-12-19T02:58:52.791279+00:00",
-   "pnl": null,
+   "pnl": 2.81,
    "price": 0.87,
    "qty": 22,
    "reason": "Favorite, limit 0.87 (bid 0.86, ask 0.88), sportsbook 0.884",
-   "settled": null,
+   "settled": "2026-12-20T04:35:05.586215+00:00",
    "side": "yes",
    "start": "2026-12-20T01:30:00+00:00",
-   "status": "open",
+   "status": "won",
    "strategy": "fav-maker",
    "team": "Utah St.",
    "ticker": "KXNCAAMBGAME-26DEC19USUTLSA-USU"
@@ -18864,16 +18864,16 @@
    "last_seen": 0.745,
    "league": "NCAAMB",
    "limit": 0.75,
-   "payout": null,
+   "payout": 14.0,
    "placed": "2026-12-19T02:58:52.791279+00:00",
-   "pnl": null,
+   "pnl": 3.45,
    "price": 0.75,
    "qty": 14,
    "reason": "Favorite, limit 0.75 (bid 0.74, ask 0.76), sportsbook 0.752",
-   "settled": null,
+   "settled": "2026-12-20T04:35:05.586215+00:00",
    "side": "yes",
    "start": "2026-12-20T02:00:00+00:00",
-   "status": "open",
+   "status": "won",
    "strategy": "fav-maker",
    "team": "Cincinnati",
    "ticker": "KXNCAAMBGAME-26DEC19CLEMCIN-CIN"
@@ -19222,7 +19222,7 @@
    "fair": null,
    "fee": 0.05,
    "id": "202612190800-KXNCAAWBGAME-26DEC20CINTCU-CIN-no",
-   "last_seen": 0.935,
+   "last_seen": 0.95,
    "league": "",
    "limit": 0.94,
    "payout": null,
@@ -20032,16 +20032,8 @@
    "ticker": "KXNCAAWBGAME-26DEC20UCDHARV-UCD"
   }
  ],
- "cash": 4515.26,
+ "cash": 4551.26,
  "log": [
-  {
-   "cash": 820.14,
-   "equity": 876.45,
-   "events": [],
-   "markets": 765,
-   "matched": 40,
-   "t": "2026-12-04T15:02:50.420246+00:00"
-  },
   {
    "cash": 820.14,
    "equity": 876.45,
@@ -25434,6 +25426,17 @@
    "markets": 675,
    "matched": 56,
    "t": "2026-12-20T04:07:34.907091+00:00"
+  },
+  {
+   "cash": 4551.26,
+   "equity": 4817.34,
+   "events": [
+    "won KXNCAAMBGAME-26DEC19USUTLSA-USU yes pnl 2.81",
+    "won KXNCAAMBGAME-26DEC19CLEMCIN-CIN yes pnl 3.45"
+   ],
+   "markets": 669,
+   "matched": 57,
+   "t": "2026-12-20T04:35:05.586215+00:00"
   }
  ],
  "peak": 5145.18,
