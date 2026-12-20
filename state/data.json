@@ -121832,7 +121832,7 @@
    "fair": null,
    "fee": 0.24,
    "id": "202612200557-KXSERIEAGAME-26DEC20FIOBFC-BFC-yes",
-   "last_seen": 0.265,
+   "last_seen": 0.255,
    "league": "",
    "mid": 0.275,
    "payout": null,
@@ -122032,7 +122032,7 @@
    "fair": null,
    "fee": 0.03,
    "id": "202612200813-KXNCAAWBGAME-26DEC20CLEVEWU-EWU-yes",
-   "last_seen": 0.9,
+   "last_seen": 0.895,
    "league": "",
    "mid": 0.905,
    "payout": null,
@@ -122157,7 +122157,7 @@
    "fair": null,
    "fee": 0.16,
    "id": "202612200936-KXT20MATCH-26DEC200930GULADKR-ADKR-yes",
-   "last_seen": 0.525,
+   "last_seen": 0.505,
    "league": "",
    "mid": 0.515,
    "payout": null,
@@ -122207,7 +122207,7 @@
    "fair": null,
    "fee": 0.19,
    "id": "202612201003-KXVALORANTGAME-26DEC201000PCFICTT-PCFIC-yes",
-   "last_seen": 0.425,
+   "last_seen": 0.41,
    "league": "",
    "mid": 0.415,
    "payout": null,
@@ -122299,9 +122299,34 @@
    "team": "Towson",
    "ticker": "KXNCAAWBGAME-26DEC20TOWSCOOK-TOWS",
    "volume": 130
+  },
+  {
+   "close": null,
+   "cost": 4.8,
+   "event": "KXT20MATCH-26DEC200530MAJTITROMSTA",
+   "fair": null,
+   "fee": 0.14,
+   "id": "202612201058-KXT20MATCH-26DEC200530MAJTITROMSTA-ROMSTA-yes",
+   "last_seen": 0.565,
+   "league": "",
+   "mid": 0.565,
+   "payout": null,
+   "placed": "2026-12-20T10:58:28.279745+00:00",
+   "pnl": null,
+   "price": 0.6,
+   "qty": 8,
+   "series": "KXT20MATCH",
+   "settled": null,
+   "side": "yes",
+   "spread": 0.07,
+   "start": "2026-12-20T11:30:00+00:00",
+   "status": "open",
+   "team": "Royal Oman Stallions",
+   "ticker": "KXT20MATCH-26DEC200530MAJTITROMSTA-ROMSTA",
+   "volume": 266
   }
  ],
- "cash": 4803.34,
+ "cash": 4798.4,
  "refills": [
   {
    "added": 635.09,
@@ -126605,6 +126630,7 @@
   "KXT20MATCH-26DEC200100IASINVMFHSTR",
   "KXT20MATCH-26DEC200130SINPHI",
   "KXT20MATCH-26DEC200315HHUPSC",
+  "KXT20MATCH-26DEC200530MAJTITROMSTA",
   "KXT20MATCH-26DEC200930GULADKR",
   "KXT20MATCH-26NOV132230MUMHYD",
   "KXT20MATCH-26NOV140030APTPURA",
@@ -128200,5 +128226,5 @@
    "won": 12
   }
  },
- "updated": "2026-12-20T10:31:07.637756+00:00"
+ "updated": "2026-12-20T10:58:28.279745+00:00"
 }
