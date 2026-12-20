@@ -19114,13 +19114,13 @@
    "settled": null,
    "side": "yes",
    "start": "2026-12-20T18:00:00+00:00",
-   "status": "pending",
+   "status": "cancelled",
    "strategy": "fav-maker",
    "team": "Washington",
    "ticker": "KXNFLGAME-26DEC20ATLWAS-WAS"
   },
   {
-   "close": null,
+   "close": 0.875,
    "cost": 19.58,
    "event": "KXNFLGAME-26DEC20MIAGB",
    "fair": 0.8964,
@@ -19144,7 +19144,7 @@
    "ticker": "KXNFLGAME-26DEC20MIAGB-GB"
   },
   {
-   "close": null,
+   "close": 0.725,
    "cost": 19.71,
    "event": "KXNFLGAME-26DEC20NOTB",
    "fair": 0.7351,
@@ -19882,7 +19882,7 @@
    "settled": null,
    "side": "no",
    "start": "2026-12-20T18:00:00+00:00",
-   "status": "pending",
+   "status": "cancelled",
    "strategy": "no-longshot",
    "team": "Northwestern",
    "ticker": "KXNCAAMBGAME-26DEC20NWOKST-NW"
@@ -19984,7 +19984,7 @@
    "ticker": "KXNCAAMBGAME-26DEC20COOKUNT-UNT"
   },
   {
-   "close": null,
+   "close": 0.98,
    "cost": 39.2,
    "event": "KXNCAAWBGAME-26DEC20CHATALA",
    "fair": null,
@@ -20128,7 +20128,7 @@
    "ticker": "KXNCAAWBGAME-26DEC20FORPSU-PSU"
   },
   {
-   "close": null,
+   "close": 0.225,
    "cost": 4.8,
    "event": "KXNCAAWBGAME-26DEC20WICHSHSU",
    "fair": null,
@@ -20152,7 +20152,7 @@
    "ticker": "KXNCAAWBGAME-26DEC20WICHSHSU-SHSU"
   },
   {
-   "close": null,
+   "close": 0.215,
    "cost": 4.83,
    "event": "KXNCAAWBGAME-26DEC20MSSTDAV",
    "fair": null,
@@ -20176,7 +20176,7 @@
    "ticker": "KXNCAAWBGAME-26DEC20MSSTDAV-MSST"
   },
   {
-   "close": null,
+   "close": 0.285,
    "cost": 4.8,
    "event": "KXNCAAWBGAME-26DEC20FSUIND",
    "fair": null,
@@ -20326,7 +20326,7 @@
    "fair": null,
    "fee": 0.24,
    "id": "202612201504-KXNCAAWBGAME-26DEC20HAWPEPP-PEPP-no",
-   "last_seen": 0.29,
+   "last_seen": 0.295,
    "league": "",
    "limit": null,
    "payout": null,
@@ -20530,31 +20530,38 @@
    "settled": null,
    "side": "no",
    "start": "2026-12-20T18:00:00+00:00",
-   "status": "pending",
+   "status": "cancelled",
    "strategy": "no-longshot",
    "team": "UNC Greensboro",
    "ticker": "KXNCAAWBGAME-26DEC20UNCGELON-UNCG"
+  },
+  {
+   "close": null,
+   "cost": 0.0,
+   "event": "KXNCAAMBGAME-26DEC20IDSTNDSU",
+   "fair": 0.7561,
+   "fee": 0.0,
+   "id": "202612201816-KXNCAAMBGAME-26DEC20IDSTNDSU-NDSU-yes",
+   "last_seen": 0.73,
+   "league": "NCAAMB",
+   "limit": 0.73,
+   "payout": null,
+   "placed": "2026-12-20T18:16:08.103475+00:00",
+   "pnl": null,
+   "price": null,
+   "qty": 27,
+   "reason": "Favorite, limit 0.73 (bid 0.73, ask 0.74), sportsbook 0.756",
+   "settled": null,
+   "side": "yes",
+   "start": "2026-12-20T19:00:00+00:00",
+   "status": "pending",
+   "strategy": "fav-maker",
+   "team": "North Dakota St.",
+   "ticker": "KXNCAAMBGAME-26DEC20IDSTNDSU-NDSU"
   }
  ],
  "cash": 4441.53,
  "log": [
-  {
-   "cash": 849.91,
-   "equity": 879.42,
-   "events": [
-    "cancelled KXNCAAMBGAME-26DEC05TXSTHOU-TXST no (not filled before start)",
-    "cancelled KXNCAAMBGAME-26DEC05IDHOPRST-PRST yes (not filled before start)",
-    "won KXLALIGAGAME-26DEC05BARRCC-RCC no pnl 1.26",
-    "new fav-maker KXNBAGAME-26DEC06SACDEN-DEN yes x29 @ 0.86",
-    "new fav-maker KXNCAAMBGAME-26DEC05SDAKSF-SF yes x3 @ 0.78",
-    "new fav-maker KXNCAAMBGAME-26DEC05UCSDUCI-UCI yes x11 @ 0.73",
-    "new fav-maker KXNCAAMBGAME-26DEC05CPUCSB-UCSB yes x4 @ 0.86",
-    "new fav-maker KXNCAAMBGAME-26DEC06BUTUNC-UNC yes x3 @ 0.72"
-   ],
-   "markets": 654,
-   "matched": 72,
-   "t": "2026-12-05T22:43:06.910988+00:00"
-  },
   {
    "cash": 862.55,
    "equity": 881.62,
@@ -25902,6 +25909,19 @@
    "markets": 638,
    "matched": 65,
    "t": "2026-12-20T17:48:55.871444+00:00"
+  },
+  {
+   "cash": 4441.53,
+   "equity": 4807.18,
+   "events": [
+    "cancelled KXNFLGAME-26DEC20ATLWAS-WAS yes (not filled before start)",
+    "cancelled KXNCAAMBGAME-26DEC20NWOKST-NW no (not filled before start)",
+    "cancelled KXNCAAWBGAME-26DEC20UNCGELON-UNCG no (not filled before start)",
+    "new fav-maker KXNCAAMBGAME-26DEC20IDSTNDSU-NDSU yes x27 @ 0.73"
+   ],
+   "markets": 670,
+   "matched": 51,
+   "t": "2026-12-20T18:16:08.103475+00:00"
   }
  ],
  "peak": 5145.18,
