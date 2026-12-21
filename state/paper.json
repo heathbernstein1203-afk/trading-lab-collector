@@ -21409,16 +21409,16 @@
    "last_seen": 0.34,
    "league": "",
    "limit": null,
-   "payout": null,
+   "payout": 0.0,
    "placed": "2026-12-21T18:42:59.581457+00:00",
-   "pnl": null,
+   "pnl": -5.13,
    "price": 0.35,
    "qty": 14,
    "reason": "Women's college favorite at 0.66 (60-80c): testing whether these are overpriced",
-   "settled": null,
+   "settled": "2026-12-21T23:19:39.202199+00:00",
    "side": "no",
    "start": "2026-12-21T21:00:00+00:00",
-   "status": "open",
+   "status": "lost",
    "strategy": "wcbb-fade",
    "team": "Montana St.",
    "ticker": "KXNCAAWBGAME-26DEC21MTSTSCU-MTST"
@@ -21466,7 +21466,7 @@
    "settled": null,
    "side": "no",
    "start": "2026-12-21T23:00:00+00:00",
-   "status": "pending",
+   "status": "cancelled",
    "strategy": "no-longshot",
    "team": "California Baptist",
    "ticker": "KXNCAAMBGAME-26DEC21CBUPUR-CBU"
@@ -21553,22 +21553,22 @@
    "last_seen": 0.27,
    "league": "",
    "limit": null,
-   "payout": null,
+   "payout": 18.0,
    "placed": "2026-12-21T20:33:56.016255+00:00",
-   "pnl": null,
+   "pnl": 12.89,
    "price": 0.27,
    "qty": 18,
    "reason": "Women's college favorite at 0.73 (60-80c): testing whether these are overpriced",
-   "settled": null,
+   "settled": "2026-12-21T23:19:39.202199+00:00",
    "side": "no",
    "start": "2026-12-21T21:00:00+00:00",
-   "status": "open",
+   "status": "won",
    "strategy": "wcbb-fade",
    "team": "Auburn",
    "ticker": "KXNCAAWBGAME-26DEC21TLSAAUB-AUB"
   },
   {
-   "close": null,
+   "close": 0.285,
    "cost": 4.8,
    "event": "KXNCAAWBGAME-26DEC21BRWNBRY",
    "fair": null,
@@ -21664,16 +21664,8 @@
    "ticker": "KXNCAAWBGAME-26DEC21NWSTLAM-NWST"
   }
  ],
- "cash": 4352.65,
+ "cash": 4370.65,
  "log": [
-  {
-   "cash": 849.74,
-   "equity": 915.07,
-   "events": [],
-   "markets": 538,
-   "matched": 54,
-   "t": "2026-12-08T20:54:37.676717+00:00"
-  },
   {
    "cash": 849.74,
    "equity": 888.47,
@@ -27000,6 +26992,18 @@
    "markets": 474,
    "matched": 61,
    "t": "2026-12-21T22:51:59.751577+00:00"
+  },
+  {
+   "cash": 4370.65,
+   "equity": 4675.8,
+   "events": [
+    "cancelled KXNCAAMBGAME-26DEC21CBUPUR-CBU no (not filled before start)",
+    "lost KXNCAAWBGAME-26DEC21MTSTSCU-MTST no pnl -5.13",
+    "won KXNCAAWBGAME-26DEC21TLSAAUB-AUB no pnl 12.89"
+   ],
+   "markets": 468,
+   "matched": 67,
+   "t": "2026-12-21T23:19:39.202199+00:00"
   }
  ],
  "peak": 5145.18,
