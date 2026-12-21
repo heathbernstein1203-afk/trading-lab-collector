@@ -20737,16 +20737,16 @@
    "last_seen": 0.705,
    "league": "NCAAMB",
    "limit": 0.72,
-   "payout": null,
+   "payout": 27.0,
    "placed": "2026-12-21T02:57:58.723203+00:00",
-   "pnl": null,
+   "pnl": 7.46,
    "price": 0.72,
    "qty": 27,
    "reason": "Favorite, limit 0.72 (bid 0.71, ask 0.73), sportsbook 0.742",
-   "settled": null,
+   "settled": "2026-12-21T22:24:19.473836+00:00",
    "side": "yes",
    "start": "2026-12-21T20:00:00+00:00",
-   "status": "open",
+   "status": "won",
    "strategy": "fav-maker",
    "team": "Air Force",
    "ticker": "KXNCAAMBGAME-26DEC21EKYAFA-AFA"
@@ -20761,16 +20761,16 @@
    "last_seen": 0.835,
    "league": "NCAAMB",
    "limit": 0.87,
-   "payout": null,
+   "payout": 22.0,
    "placed": "2026-12-21T03:27:58.233358+00:00",
-   "pnl": null,
+   "pnl": 2.81,
    "price": 0.87,
    "qty": 22,
    "reason": "Favorite, limit 0.87 (bid 0.87, ask 0.88), sportsbook 0.902",
-   "settled": null,
+   "settled": "2026-12-21T22:24:19.473836+00:00",
    "side": "yes",
    "start": "2026-12-21T20:00:00+00:00",
-   "status": "open",
+   "status": "won",
    "strategy": "fav-maker",
    "team": "UAB",
    "ticker": "KXNCAAMBGAME-26DEC21UNCAUAB-UAB"
@@ -21358,7 +21358,7 @@
    "fair": null,
    "fee": 0.27,
    "id": "202612211815-KXNCAAWBGAME-26DEC21MTUUSF-USF-no",
-   "last_seen": 0.225,
+   "last_seen": 0.23,
    "league": "",
    "limit": null,
    "payout": null,
@@ -21442,7 +21442,7 @@
    "settled": null,
    "side": "no",
    "start": "2026-12-21T22:00:00+00:00",
-   "status": "pending",
+   "status": "cancelled",
    "strategy": "no-longshot",
    "team": "Seattle",
    "ticker": "KXNCAAWBGAME-26DEC21SEAIDHO-SEA"
@@ -21574,7 +21574,7 @@
    "fair": null,
    "fee": 0.24,
    "id": "202612212033-KXNCAAWBGAME-26DEC21BRWNBRY-BRY-no",
-   "last_seen": 0.295,
+   "last_seen": 0.285,
    "league": "",
    "limit": null,
    "payout": null,
@@ -21592,7 +21592,7 @@
    "ticker": "KXNCAAWBGAME-26DEC21BRWNBRY-BRY"
   },
   {
-   "close": null,
+   "close": 0.255,
    "cost": 4.94,
    "event": "KXNCAAWBGAME-26DEC21NAULBSU",
    "fair": null,
@@ -21622,7 +21622,7 @@
    "fair": 0.6318,
    "fee": 6.16,
    "id": "202612212156-KXNCAAMBGAME-26DEC21BSUSCU-SCU-yes",
-   "last_seen": 0.37,
+   "last_seen": 0.355,
    "league": "NCAAMB",
    "limit": null,
    "payout": null,
@@ -21640,16 +21640,8 @@
    "ticker": "KXNCAAMBGAME-26DEC21BSUSCU-SCU"
   }
  ],
- "cash": 4303.65,
+ "cash": 4352.65,
  "log": [
-  {
-   "cash": 849.74,
-   "equity": 915.07,
-   "events": [],
-   "markets": 524,
-   "matched": 49,
-   "t": "2026-12-08T18:57:31.271277+00:00"
-  },
   {
    "cash": 849.74,
    "equity": 915.07,
@@ -26970,6 +26962,18 @@
    "markets": 498,
    "matched": 56,
    "t": "2026-12-21T21:56:39.140818+00:00"
+  },
+  {
+   "cash": 4352.65,
+   "equity": 4668.04,
+   "events": [
+    "cancelled KXNCAAWBGAME-26DEC21SEAIDHO-SEA no (not filled before start)",
+    "won KXNCAAMBGAME-26DEC21EKYAFA-AFA yes pnl 7.46",
+    "won KXNCAAMBGAME-26DEC21UNCAUAB-UAB yes pnl 2.81"
+   ],
+   "markets": 480,
+   "matched": 58,
+   "t": "2026-12-21T22:24:19.473836+00:00"
   }
  ],
  "peak": 5145.18,
