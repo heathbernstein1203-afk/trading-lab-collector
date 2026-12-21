@@ -20722,7 +20722,7 @@
    "settled": null,
    "side": "no",
    "start": "2026-12-21T18:00:00+00:00",
-   "status": "pending",
+   "status": "cancelled",
    "strategy": "no-longshot",
    "team": "West Georgia",
    "ticker": "KXNCAAWBGAME-26DEC21UWGAGT-UWGA"
@@ -20734,7 +20734,7 @@
    "fair": 0.7417,
    "fee": 0.1,
    "id": "202612210257-KXNCAAMBGAME-26DEC21EKYAFA-AFA-yes",
-   "last_seen": 0.695,
+   "last_seen": 0.7,
    "league": "NCAAMB",
    "limit": 0.72,
    "payout": null,
@@ -20905,22 +20905,22 @@
    "last_seen": 0.25,
    "league": "",
    "limit": null,
-   "payout": null,
+   "payout": 0.0,
    "placed": "2026-12-21T10:26:47.580015+00:00",
-   "pnl": null,
+   "pnl": -5.18,
    "price": 0.29,
    "qty": 17,
    "reason": "Women's college favorite at 0.72 (60-80c): testing whether these are overpriced",
-   "settled": null,
+   "settled": "2026-12-21T18:15:24.866058+00:00",
    "side": "no",
    "start": "2026-12-21T16:00:00+00:00",
-   "status": "open",
+   "status": "lost",
    "strategy": "wcbb-fade",
    "team": "Washington St.",
    "ticker": "KXNCAAWBGAME-26DEC21HCWSU-WSU"
   },
   {
-   "close": null,
+   "close": 0.195,
    "cost": 4.83,
    "event": "KXNCAAWBGAME-26DEC21FGCUAC",
    "fair": null,
@@ -20944,7 +20944,7 @@
    "ticker": "KXNCAAWBGAME-26DEC21FGCUAC-AC"
   },
   {
-   "close": null,
+   "close": 0.225,
    "cost": 4.94,
    "event": "KXNCAAWBGAME-26DEC21JOESLIB",
    "fair": null,
@@ -21064,7 +21064,7 @@
    "ticker": "KXNCAAWBGAME-26DEC21LONGCOOK-LONG"
   },
   {
-   "close": null,
+   "close": 0.335,
    "cost": 4.76,
    "event": "KXNCAAWBGAME-26DEC21CANMSM",
    "fair": null,
@@ -21094,7 +21094,7 @@
    "fair": null,
    "fee": 0.2,
    "id": "202612211311-KXNCAAWBGAME-26DEC21DELBUCK-BUCK-no",
-   "last_seen": 0.395,
+   "last_seen": 0.385,
    "league": "",
    "limit": null,
    "payout": null,
@@ -21112,7 +21112,7 @@
    "ticker": "KXNCAAWBGAME-26DEC21DELBUCK-BUCK"
   },
   {
-   "close": null,
+   "close": 0.265,
    "cost": 4.93,
    "event": "KXNCAAWBGAME-26DEC21WINECU",
    "fair": null,
@@ -21350,18 +21350,34 @@
    "strategy": "fav-maker",
    "team": "Kansas City",
    "ticker": "KXNFLGAME-26DEC21NEKC-KC"
+  },
+  {
+   "close": null,
+   "cost": 4.83,
+   "event": "KXNCAAWBGAME-26DEC21MTUUSF",
+   "fair": null,
+   "fee": 0.27,
+   "id": "202612211815-KXNCAAWBGAME-26DEC21MTUUSF-USF-no",
+   "last_seen": 0.23,
+   "league": "",
+   "limit": null,
+   "payout": null,
+   "placed": "2026-12-21T18:15:24.866058+00:00",
+   "pnl": null,
+   "price": 0.23,
+   "qty": 21,
+   "reason": "Women's college favorite at 0.78 (60-80c): testing whether these are overpriced",
+   "settled": null,
+   "side": "no",
+   "start": "2026-12-21T23:30:00+00:00",
+   "status": "open",
+   "strategy": "wcbb-fade",
+   "team": "South Florida",
+   "ticker": "KXNCAAWBGAME-26DEC21MTUUSF-USF"
   }
  ],
- "cash": 4456.15,
+ "cash": 4451.05,
  "log": [
-  {
-   "cash": 865.58,
-   "equity": 915.07,
-   "events": [],
-   "markets": 479,
-   "matched": 45,
-   "t": "2026-12-08T08:46:00.401624+00:00"
-  },
   {
    "cash": 865.58,
    "equity": 915.07,
@@ -26654,6 +26670,18 @@
    "markets": 581,
    "matched": 63,
    "t": "2026-12-21T17:47:46.359727+00:00"
+  },
+  {
+   "cash": 4451.05,
+   "equity": 4679.38,
+   "events": [
+    "cancelled KXNCAAWBGAME-26DEC21UWGAGT-UWGA no (not filled before start)",
+    "lost KXNCAAWBGAME-26DEC21HCWSU-WSU no pnl -5.18",
+    "new wcbb-fade KXNCAAWBGAME-26DEC21MTUUSF-USF no x21 @ 0.23"
+   ],
+   "markets": 579,
+   "matched": 66,
+   "t": "2026-12-21T18:15:24.866058+00:00"
   }
  ],
  "peak": 5145.18,
