@@ -20842,7 +20842,7 @@
    "settled": null,
    "side": "no",
    "start": "2026-12-21T16:00:00+00:00",
-   "status": "pending",
+   "status": "cancelled",
    "strategy": "no-longshot",
    "team": "Delaware St.",
    "ticker": "KXNCAAWBGAME-26DEC21DSUHOF-DSU"
@@ -20896,7 +20896,7 @@
    "ticker": "KXNCAAFGAME-26DEC22TOLGASO-GASO"
   },
   {
-   "close": null,
+   "close": 0.25,
    "cost": 4.93,
    "event": "KXNCAAWBGAME-26DEC21HCWSU",
    "fair": null,
@@ -21046,7 +21046,7 @@
    "fair": null,
    "fee": 0.2,
    "id": "202612211311-KXNCAAWBGAME-26DEC21LONGCOOK-LONG-no",
-   "last_seen": 0.355,
+   "last_seen": 0.35,
    "league": "",
    "limit": null,
    "payout": null,
@@ -21094,7 +21094,7 @@
    "fair": null,
    "fee": 0.2,
    "id": "202612211311-KXNCAAWBGAME-26DEC21DELBUCK-BUCK-no",
-   "last_seen": 0.39,
+   "last_seen": 0.395,
    "league": "",
    "limit": null,
    "payout": null,
@@ -21118,7 +21118,7 @@
    "fair": null,
    "fee": 0.25,
    "id": "202612211311-KXNCAAWBGAME-26DEC21WINECU-ECU-no",
-   "last_seen": 0.26,
+   "last_seen": 0.265,
    "league": "",
    "limit": null,
    "payout": null,
@@ -21142,7 +21142,7 @@
    "fair": null,
    "fee": 0.27,
    "id": "202612211339-KXNCAAWBGAME-26DEC21TOWSSTET-TOWS-no",
-   "last_seen": 0.215,
+   "last_seen": 0.22,
    "league": "",
    "limit": null,
    "payout": null,
@@ -21330,21 +21330,6 @@
  ],
  "cash": 4456.15,
  "log": [
-  {
-   "cash": 891.07,
-   "equity": 908.59,
-   "events": [
-    "won KXNCAAMBGAME-26DEC07WMMISS-WM no pnl 0.4",
-    "new no-longshot KXNCAAMBGAME-26DEC08UTSASMU-UTSA no x28 @ 0.95",
-    "demo placed (retry 1) KXNCAAMBGAME-26DEC08HAMPWAKE-HAMP no x28 @ 97c",
-    "demo placed (retry 1) KXNCAAMBGAME-26DEC08FAIRPROV-FAIR no x28 @ 97c",
-    "demo placed (retry 1) KXNCAAMBGAME-26DEC08NEBPSU-NEB yes x17 @ 75c",
-    "demo placed KXNCAAMBGAME-26DEC08UTSASMU-UTSA no x28 @ 95c"
-   ],
-   "markets": 487,
-   "matched": 45,
-   "t": "2026-12-08T03:59:23.884720+00:00"
-  },
   {
    "cash": 915.07,
    "equity": 915.07,
@@ -26642,6 +26627,16 @@
    "markets": 568,
    "matched": 57,
    "t": "2026-12-21T15:57:25.763537+00:00"
+  },
+  {
+   "cash": 4456.15,
+   "equity": 4684.56,
+   "events": [
+    "cancelled KXNCAAWBGAME-26DEC21DSUHOF-DSU no (not filled before start)"
+   ],
+   "markets": 566,
+   "matched": 56,
+   "t": "2026-12-21T16:24:59.791253+00:00"
   }
  ],
  "peak": 5145.18,
