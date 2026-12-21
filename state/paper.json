@@ -20662,7 +20662,7 @@
    "fair": null,
    "fee": 0.24,
    "id": "202612202101-KXNCAAWBGAME-26DEC20DUKEUSC-USC-no",
-   "last_seen": 0.29,
+   "last_seen": 0.265,
    "league": "",
    "limit": null,
    "payout": null,
@@ -20686,7 +20686,7 @@
    "fair": 0.725,
    "fee": 0.11,
    "id": "202612210012-KXNCAAMBGAME-26DEC21GBSDST-SDST-yes",
-   "last_seen": 0.695,
+   "last_seen": 0.685,
    "league": "NCAAMB",
    "limit": 0.7,
    "payout": null,
@@ -20726,24 +20726,34 @@
    "strategy": "no-longshot",
    "team": "West Georgia",
    "ticker": "KXNCAAWBGAME-26DEC21UWGAGT-UWGA"
+  },
+  {
+   "close": null,
+   "cost": 0.0,
+   "event": "KXNCAAMBGAME-26DEC21EKYAFA",
+   "fair": 0.7417,
+   "fee": 0.0,
+   "id": "202612210257-KXNCAAMBGAME-26DEC21EKYAFA-AFA-yes",
+   "last_seen": 0.72,
+   "league": "NCAAMB",
+   "limit": 0.72,
+   "payout": null,
+   "placed": "2026-12-21T02:57:58.723203+00:00",
+   "pnl": null,
+   "price": null,
+   "qty": 27,
+   "reason": "Favorite, limit 0.72 (bid 0.71, ask 0.73), sportsbook 0.742",
+   "settled": null,
+   "side": "yes",
+   "start": "2026-12-21T20:00:00+00:00",
+   "status": "pending",
+   "strategy": "fav-maker",
+   "team": "Air Force",
+   "ticker": "KXNCAAMBGAME-26DEC21EKYAFA-AFA"
   }
  ],
  "cash": 4595.85,
  "log": [
-  {
-   "cash": 835.29,
-   "equity": 888.99,
-   "events": [
-    "cancelled KXNCAAWBGAME-26DEC06FSUND-FSU no (not filled before start)",
-    "new fav-maker KXNFLGAME-26DEC07DALSEA-SEA yes x24 @ 0.73",
-    "new fav-maker KXNHLGAME-26DEC07WSHVAN-WSH yes x3 @ 0.71",
-    "demo placed KXNFLGAME-26DEC07DALSEA-SEA yes x24 @ 73c",
-    "demo placed KXNHLGAME-26DEC07WSHVAN-WSH yes x3 @ 71c"
-   ],
-   "markets": 479,
-   "matched": 59,
-   "t": "2026-12-06T17:43:09.970993+00:00"
-  },
   {
    "cash": 817.77,
    "equity": 888.99,
@@ -26097,6 +26107,18 @@
    "markets": 594,
    "matched": 40,
    "t": "2026-12-21T02:30:29.195722+00:00"
+  },
+  {
+   "cash": 4595.85,
+   "equity": 4680.5,
+   "events": [
+    "new fav-maker KXNCAAMBGAME-26DEC21EKYAFA-AFA yes x27 @ 0.72",
+    "demo placed (retry 1) KXNCAAWBGAME-26DEC21UWGAGT-UWGA no x41 @ 96c",
+    "demo placed KXNCAAMBGAME-26DEC21EKYAFA-AFA yes x27 @ 72c"
+   ],
+   "markets": 588,
+   "matched": 40,
+   "t": "2026-12-21T02:57:58.723203+00:00"
   }
  ],
  "peak": 5145.18,
