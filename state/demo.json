@@ -40,8 +40,8 @@
   "2026-12-20": 179.9,
   "2026-12-21": 78.4
  },
- "last_balance": 2369.54,
- "last_check": "2026-12-21T02:57:58.723203+00:00",
+ "last_balance": 2428.34,
+ "last_check": "2026-12-21T03:27:58.233358+00:00",
  "orders": [
   {
    "bet": "202611131951-KXNCAAFGAME-26NOV14STANVT-VT-yes",
@@ -3250,7 +3250,44 @@
    "resp": "01a29689-d0c0-7554-b84a-24d50ebddcc2",
    "retry": 0,
    "t": "2026-12-21T02:57:58.723203+00:00"
+  },
+  {
+   "bet": "202612210327-KXNCAAMBGAME-26DEC21UNCAUAB-UAB-yes",
+   "ok": false,
+   "price": 0.87,
+   "qty": 22,
+   "resp": "{\"error\":{\"code\":\"Trading_is_not_currently_allowed_in_Washington_on_markets_in_Sports,_Elections,_Politics,_Culture,_Tech_and_Science,_and_Mentions.\",\"message\":\"Trading is not currently allowed in Washington on markets in Sports, Elections, Politics, Culture, Tech and Science, and Mentions.\"}}",
+   "retry": 0,
+   "t": "2026-12-21T03:27:58.233358+00:00"
   }
  ],
- "retry": []
+ "retry": [
+  {
+   "bet": {
+    "close": null,
+    "cost": 0.0,
+    "event": "KXNCAAMBGAME-26DEC21UNCAUAB",
+    "fair": 0.9019,
+    "fee": 0.0,
+    "id": "202612210327-KXNCAAMBGAME-26DEC21UNCAUAB-UAB-yes",
+    "last_seen": 0.87,
+    "league": "NCAAMB",
+    "limit": 0.87,
+    "payout": null,
+    "placed": "2026-12-21T03:27:58.233358+00:00",
+    "pnl": null,
+    "price": null,
+    "qty": 22,
+    "reason": "Favorite, limit 0.87 (bid 0.87, ask 0.88), sportsbook 0.902",
+    "settled": null,
+    "side": "yes",
+    "start": "2026-12-21T20:00:00+00:00",
+    "status": "pending",
+    "strategy": "fav-maker",
+    "team": "UAB",
+    "ticker": "KXNCAAMBGAME-26DEC21UNCAUAB-UAB"
+   },
+   "tries": 0
+  }
+ ]
 }
