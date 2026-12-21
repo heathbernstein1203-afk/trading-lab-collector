@@ -253,7 +253,7 @@ def test_sec_run(tmp_path, monkeypatch):
     now = dt.datetime(2026, 12, 20, 12, tzinfo=dt.timezone.utc)
     knowledge.run(now, cfg)
     st = json.load(open(tmp_path / "k" / "state.json"))
-    assert st["sec_cik"] == {"NVDA": 1045810, "SPY": 884394}
+    assert st["sec_cik"] == {"NVDA": 1045810, "SPY": 884394, "AAPL": 320193}  # AAPL from the built-in list
     assert st["last_counts"]["sec_symbols"] == 2 and st["last_counts"]["sec_new_reports"] == 0  # baseline
     assert st["sec"]["SPY"]["fund"] is True and st["sec"]["NVDA"]["fund"] is False
     assert not [u for u in calls if "CIK0000884394/us-gaap" in u]  # no EPS lookup for a fund
@@ -298,3 +298,23 @@ def test_off_does_nothing(tmp_path, monkeypatch):
     monkeypatch.setattr(knowledge, "KDIR", str(tmp_path))
     assert knowledge.run(NOW, {"knowledge": {"on": False}}) == []
     assert not os.listdir(tmp_path)
+
+
+def test_sec_ticker_list_blocked_uses_built_in(tmp_path, monkeypatch):
+    monkeypatch.setattr(knowledge, "KDIR", str(tmp_path / "k"))
+    monkeypatch.setattr(col, "DATA", str(tmp_path / "d"))
+    monkeypatch.setattr(col, "get_json", lambda url, tries=3, headers=None: None)
+    monkeypatch.setattr(knowledge, "_get_text", lambda url, timeout=20, headers=None: None)
+    calls = []
+
+    def fake_fetch(url, headers=None, timeout=10):
+        calls.append(url)
+        return SUBS if "submissions/CIK0001045810" in url else (EPS if "EarningsPerShare" in url else None)
+
+    monkeypatch.setattr(knowledge, "_fetch_json", fake_fetch)
+    knowledge.run(NOW, {"knowledge": {"stock_symbols": ["SPY", "NVDA"]}})
+    st = json.load(open(tmp_path / "k" / "state.json"))
+    assert st["sec_cik"] == {"NVDA": 1045810} and st["last_counts"]["sec_symbols"] == 1
+    calls.clear()
+    knowledge.run(NOW + dt.timedelta(minutes=30), {"knowledge": {"stock_symbols": ["SPY", "NVDA"]}})
+    assert not [u for u in calls if "company_tickers" in u]  # blocked list is not retried every run

@@ -16,6 +16,7 @@ the bot, and the whole module stops after a time budget so a slow site can't hol
 """
 import csv
 import datetime as dt
+import gzip
 import hashlib
 import json
 import os
@@ -23,6 +24,7 @@ import time
 import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
+import zlib
 
 import collector as col
 
@@ -50,8 +52,15 @@ NASDAQ_EARNINGS = "https://api.nasdaq.com/api/calendar/earnings?date={date}"
 SEC_TICKERS = "https://www.sec.gov/files/company_tickers.json"
 SEC_SUBMISSIONS = "https://data.sec.gov/submissions/CIK{cik:010d}.json"
 SEC_EPS = "https://data.sec.gov/api/xbrl/companyconcept/CIK{cik:010d}/us-gaap/EarningsPerShareDiluted.json"
-SEC_HDR = {"User-Agent": "TradingLab paper-trading research bot heathbernstein1203-afk@users.noreply.github.com",
-           "Accept": "application/json"}
+SEC_HDR = {"User-Agent": "TradingLab research heathbernstein1203-afk@users.noreply.github.com",
+           "Accept-Encoding": "gzip, deflate"}
+# SEC company ids (CIK) for our stocks, from www.sec.gov/files/company_tickers.json on Dec 20. That file
+# answered 403 from GitHub's servers, so these are built in; the weekly refresh only adds or updates ids.
+SEC_CIK = {"AAPL": 320193, "MSFT": 789019, "NVDA": 1045810, "AMZN": 1018724, "GOOGL": 1652044, "META": 1326801,
+           "TSLA": 1318605, "AMD": 2488, "AVGO": 1730168, "JPM": 19617, "COST": 909832, "NFLX": 1065280,
+           "DIS": 1744489, "NKE": 320187, "PLTR": 1321655, "UBER": 1543151, "DKNG": 1883685, "SPOT": 1639920,
+           "COIN": 1679788, "HOOD": 1783879, "RKLB": 1819994, "MSTR": 1050446, "SOFI": 1818874, "IONQ": 1824920,
+           "AFRM": 1820953, "CVNA": 1690820, "SMCI": 1375365, "UPST": 1647639, "GME": 1326380}
 NASDAQ_HDR = {**col.BROWSER_UA, "Accept-Language": "en-US,en;q=0.9", "Accept": "application/json, text/plain, */*",
               "Origin": "https://www.nasdaq.com", "Referer": "https://www.nasdaq.com/"}
 
@@ -87,7 +96,13 @@ def _get_text(url, timeout=20, headers=None):
     try:
         req = urllib.request.Request(url, headers=headers or col.BROWSER_UA)
         with urllib.request.urlopen(req, timeout=timeout) as r:
-            return r.read().decode("utf-8", "replace")
+            raw = r.read()
+            enc = (r.headers.get("Content-Encoding") or "").lower()
+            if enc == "gzip":
+                raw = gzip.decompress(raw)
+            elif enc == "deflate":
+                raw = zlib.decompress(raw)
+            return raw.decode("utf-8", "replace")
     except Exception as e:
         print(f"knowledge: FAILED {urllib.parse.urlsplit(url).netloc}: {type(e).__name__} {getattr(e, 'code', '')}")
         col.ERRORS.append(f"{urllib.parse.urlsplit(url).netloc}: {type(e).__name__} {getattr(e, 'code', '')}".strip())
@@ -567,11 +582,12 @@ def run(now, cfg):
     sec = st.get("sec", {})
     if not st.get("sec_cik_at") or (now - dt.datetime.fromisoformat(st["sec_cik_at"])).days >= 7:
         tick = _fetch_json(SEC_TICKERS, SEC_HDR, 20)
+        ciks = {}
         if tick:
             ciks = {v.get("ticker"): v.get("cik_str") for v in tick.values() if isinstance(v, dict)}
-            st["sec_cik"] = {s_: ciks[s_] for s_ in syms if ciks.get(s_)}
-            st["sec_cik_at"] = seen
-    cikmap = st.get("sec_cik", {})
+        st["sec_cik"] = {s_: ciks.get(s_) or SEC_CIK.get(s_) for s_ in syms if ciks.get(s_) or SEC_CIK.get(s_)}
+        st["sec_cik_at"] = seen
+    cikmap = st.get("sec_cik") or {s_: SEC_CIK[s_] for s_ in syms if s_ in SEC_CIK}
     order = [s_ for s_ in syms if s_ in cikmap]
     new_reports, sec_n = [], 0
     if order:
