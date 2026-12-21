@@ -20866,7 +20866,7 @@
    "settled": null,
    "side": "no",
    "start": "2026-12-21T23:30:00+00:00",
-   "status": "pending",
+   "status": "cancelled",
    "strategy": "no-longshot",
    "team": "Bellarmine",
    "ticker": "KXNCAAWBGAME-26DEC21EKYBELL-BELL"
@@ -21352,7 +21352,7 @@
    "ticker": "KXNFLGAME-26DEC21NEKC-KC"
   },
   {
-   "close": null,
+   "close": 0.235,
    "cost": 4.83,
    "event": "KXNCAAWBGAME-26DEC21MTUUSF",
    "fair": null,
@@ -21478,7 +21478,7 @@
    "fair": null,
    "fee": 0.27,
    "id": "202612212006-KXNCAAWBGAME-26DEC21UNAWFLA-UNA-no",
-   "last_seen": 0.245,
+   "last_seen": 0.235,
    "league": "",
    "limit": null,
    "payout": null,
@@ -21666,18 +21666,6 @@
  ],
  "cash": 4370.65,
  "log": [
-  {
-   "cash": 849.74,
-   "equity": 888.47,
-   "events": [
-    "lost KXUCLGAME-26DEC08BMUSLA-SLA no pnl -26.6",
-    "new fav-maker KXNCAAMBGAME-26DEC08BELUAB-UAB yes x21 @ 0.73",
-    "demo placed KXNCAAMBGAME-26DEC08BELUAB-UAB yes x21 @ 73c"
-   ],
-   "markets": 526,
-   "matched": 54,
-   "t": "2026-12-08T21:54:36.202067+00:00"
-  },
   {
    "cash": 849.74,
    "equity": 888.47,
@@ -27004,6 +26992,16 @@
    "markets": 468,
    "matched": 67,
    "t": "2026-12-21T23:19:39.202199+00:00"
+  },
+  {
+   "cash": 4370.65,
+   "equity": 4675.8,
+   "events": [
+    "cancelled KXNCAAWBGAME-26DEC21EKYBELL-BELL no (not filled before start)"
+   ],
+   "markets": 468,
+   "matched": 66,
+   "t": "2026-12-21T23:47:12.557603+00:00"
   }
  ],
  "peak": 5145.18,
