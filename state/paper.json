@@ -20870,18 +20870,58 @@
    "strategy": "no-longshot",
    "team": "Bellarmine",
    "ticker": "KXNCAAWBGAME-26DEC21EKYBELL-BELL"
+  },
+  {
+   "close": null,
+   "cost": 0.0,
+   "event": "KXNCAAFGAME-26DEC22TOLGASO",
+   "fair": 0.7949,
+   "fee": 0.0,
+   "id": "202612211026-KXNCAAFGAME-26DEC22TOLGASO-GASO-yes",
+   "last_seen": 0.76,
+   "league": "CFB",
+   "limit": 0.76,
+   "payout": null,
+   "placed": "2026-12-21T10:26:47.580015+00:00",
+   "pnl": null,
+   "price": null,
+   "qty": 26,
+   "reason": "Favorite, limit 0.76 (bid 0.76, ask 0.77), sportsbook 0.795",
+   "settled": null,
+   "side": "yes",
+   "start": "2026-12-22T22:00:00+00:00",
+   "status": "pending",
+   "strategy": "fav-maker",
+   "team": "Georgia Southern",
+   "ticker": "KXNCAAFGAME-26DEC22TOLGASO-GASO"
+  },
+  {
+   "close": null,
+   "cost": 4.93,
+   "event": "KXNCAAWBGAME-26DEC21HCWSU",
+   "fair": null,
+   "fee": 0.25,
+   "id": "202612211026-KXNCAAWBGAME-26DEC21HCWSU-WSU-no",
+   "last_seen": 0.29,
+   "league": "",
+   "limit": null,
+   "payout": null,
+   "placed": "2026-12-21T10:26:47.580015+00:00",
+   "pnl": null,
+   "price": 0.29,
+   "qty": 17,
+   "reason": "Women's college favorite at 0.72 (60-80c): testing whether these are overpriced",
+   "settled": null,
+   "side": "no",
+   "start": "2026-12-21T16:00:00+00:00",
+   "status": "open",
+   "strategy": "wcbb-fade",
+   "team": "Washington St.",
+   "ticker": "KXNCAAWBGAME-26DEC21HCWSU-WSU"
   }
  ],
- "cash": 4626.12,
+ "cash": 4620.94,
  "log": [
-  {
-   "cash": 733.07,
-   "equity": 893.93,
-   "events": [],
-   "markets": 331,
-   "matched": 23,
-   "t": "2026-12-07T13:55:01.360936+00:00"
-  },
   {
    "cash": 733.07,
    "equity": 893.93,
@@ -26183,6 +26223,18 @@
    "markets": 572,
    "matched": 56,
    "t": "2026-12-21T09:59:01.415583+00:00"
+  },
+  {
+   "cash": 4620.94,
+   "equity": 4684.56,
+   "events": [
+    "new fav-maker KXNCAAFGAME-26DEC22TOLGASO-GASO yes x26 @ 0.76",
+    "new wcbb-fade KXNCAAWBGAME-26DEC21HCWSU-WSU no x17 @ 0.29",
+    "demo placed KXNCAAWBGAME-26DEC21HCWSU-WSU no x2 @ 29c"
+   ],
+   "markets": 568,
+   "matched": 56,
+   "t": "2026-12-21T10:26:47.580015+00:00"
   }
  ],
  "peak": 5145.18,
