@@ -125257,7 +125257,7 @@
    "fair": null,
    "fee": 0.19,
    "id": "202612210135-KXT20MATCH-26DEC210130PHITHA-PHI-yes",
-   "last_seen": 0.42,
+   "last_seen": 0.395,
    "league": "",
    "mid": 0.4,
    "payout": null,
@@ -125324,9 +125324,34 @@
    "team": "Brisbane Heat",
    "ticker": "KXT20MATCH-26DEC210315BHMS-BH",
    "volume": 3962
+  },
+  {
+   "close": null,
+   "cost": 4.48,
+   "event": "KXT20MATCH-26DEC210130SLKBSNISL",
+   "fair": null,
+   "fee": 0.12,
+   "id": "202612210643-KXT20MATCH-26DEC210130SLKBSNISL-SLKBSN-yes",
+   "last_seen": 0.535,
+   "league": "",
+   "mid": 0.535,
+   "payout": null,
+   "placed": "2026-12-21T06:43:12.718468+00:00",
+   "pnl": null,
+   "price": 0.64,
+   "qty": 7,
+   "series": "KXT20MATCH",
+   "settled": null,
+   "side": "yes",
+   "spread": 0.21,
+   "start": "2026-12-21T07:30:00+00:00",
+   "status": "open",
+   "team": "Sialkot Bisons",
+   "ticker": "KXT20MATCH-26DEC210130SLKBSNISL-SLKBSN",
+   "volume": 114
   }
  ],
- "cash": 4827.05,
+ "cash": 4822.45,
  "refills": [
   {
    "added": 635.09,
@@ -125340,7 +125365,6 @@
   }
  ],
  "seen_events": [
-  "KXAHLGAME-26DEC051705BELROC",
   "KXAHLGAME-26DEC051800COLCHA",
   "KXAHLGAME-26DEC051900LEHHER",
   "KXAHLGAME-26DEC051900MANMIL",
@@ -129735,6 +129759,7 @@
   "KXT20MATCH-26DEC201800MLBWLVAMLBUTD",
   "KXT20MATCH-26DEC202145MELTUSMELPIR",
   "KXT20MATCH-26DEC210130PHITHA",
+  "KXT20MATCH-26DEC210130SLKBSNISL",
   "KXT20MATCH-26DEC210315BHMS",
   "KXT20MATCH-26NOV132230MUMHYD",
   "KXT20MATCH-26NOV140030APTPURA",
@@ -131333,5 +131358,5 @@
    "won": 12
   }
  },
- "updated": "2026-12-21T06:15:48.533351+00:00"
+ "updated": "2026-12-21T06:43:12.718468+00:00"
 }

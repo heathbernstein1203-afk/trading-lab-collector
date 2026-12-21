@@ -20734,7 +20734,7 @@
    "fair": 0.7417,
    "fee": 0.1,
    "id": "202612210257-KXNCAAMBGAME-26DEC21EKYAFA-AFA-yes",
-   "last_seen": 0.69,
+   "last_seen": 0.685,
    "league": "NCAAMB",
    "limit": 0.72,
    "payout": null,
@@ -20874,22 +20874,6 @@
  ],
  "cash": 4626.12,
  "log": [
-  {
-   "cash": 834.33,
-   "equity": 887.49,
-   "events": [
-    "cancelled KXNBAGAME-26DEC06SACDEN-DEN yes (not filled before start)",
-    "lost KXNBAGAME-26DEC06WASNYK-NYK yes pnl -5.67",
-    "won KXNCAAMBGAME-26DEC06TLSAMOSU-TLSA yes pnl 3.52",
-    "new no-longshot KXNCAAWBGAME-26DEC07PVLAM-PV no x28 @ 0.95",
-    "new fav-maker KXNCAAMBGAME-26DEC07FGCULMU-LMU yes x32 @ 0.78",
-    "demo placed KXNCAAWBGAME-26DEC07PVLAM-PV no x28 @ 95c",
-    "demo placed KXNCAAMBGAME-26DEC07FGCULMU-LMU yes x32 @ 78c"
-   ],
-   "markets": 331,
-   "matched": 16,
-   "t": "2026-12-07T02:20:14.816773+00:00"
-  },
   {
    "cash": 782.17,
    "equity": 892.25,
@@ -26213,6 +26197,14 @@
    "markets": 572,
    "matched": 48,
    "t": "2026-12-21T06:15:48.533351+00:00"
+  },
+  {
+   "cash": 4626.12,
+   "equity": 4684.56,
+   "events": [],
+   "markets": 572,
+   "matched": 48,
+   "t": "2026-12-21T06:43:12.718468+00:00"
   }
  ],
  "peak": 5145.18,
