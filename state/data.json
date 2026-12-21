@@ -125332,7 +125332,7 @@
    "fair": null,
    "fee": 0.12,
    "id": "202612210643-KXT20MATCH-26DEC210130SLKBSNISL-SLKBSN-yes",
-   "last_seen": 0.535,
+   "last_seen": 0.605,
    "league": "",
    "mid": 0.535,
    "payout": null,
@@ -125349,9 +125349,59 @@
    "team": "Sialkot Bisons",
    "ticker": "KXT20MATCH-26DEC210130SLKBSNISL-SLKBSN",
    "volume": 114
+  },
+  {
+   "close": null,
+   "cost": 4.8,
+   "event": "KXT20MATCH-26DEC210130QTABRSHYDHWK",
+   "fair": null,
+   "fee": 0.26,
+   "id": "202612210710-KXT20MATCH-26DEC210130QTABRSHYDHWK-QTABRS-yes",
+   "last_seen": 0.185,
+   "league": "",
+   "mid": 0.185,
+   "payout": null,
+   "placed": "2026-12-21T07:10:47.777275+00:00",
+   "pnl": null,
+   "price": 0.24,
+   "qty": 20,
+   "series": "KXT20MATCH",
+   "settled": null,
+   "side": "yes",
+   "spread": 0.11,
+   "start": "2026-12-21T07:30:00+00:00",
+   "status": "open",
+   "team": "Quetta Bears",
+   "ticker": "KXT20MATCH-26DEC210130QTABRSHYDHWK-QTABRS",
+   "volume": 279
+  },
+  {
+   "close": null,
+   "cost": 4.76,
+   "event": "KXT20MATCH-26DEC210130RWLRMSPSHMRK",
+   "fair": null,
+   "fee": 0.11,
+   "id": "202612210710-KXT20MATCH-26DEC210130RWLRMSPSHMRK-RWLRMS-yes",
+   "last_seen": 0.655,
+   "league": "",
+   "mid": 0.655,
+   "payout": null,
+   "placed": "2026-12-21T07:10:47.777275+00:00",
+   "pnl": null,
+   "price": 0.68,
+   "qty": 7,
+   "series": "KXT20MATCH",
+   "settled": null,
+   "side": "yes",
+   "spread": 0.05,
+   "start": "2026-12-21T07:30:00+00:00",
+   "status": "open",
+   "team": "Rawalpindi Rams",
+   "ticker": "KXT20MATCH-26DEC210130RWLRMSPSHMRK-RWLRMS",
+   "volume": 1478
   }
  ],
- "cash": 4822.45,
+ "cash": 4812.52,
  "refills": [
   {
    "added": 635.09,
@@ -125365,8 +125415,6 @@
   }
  ],
  "seen_events": [
-  "KXAHLGAME-26DEC051800COLCHA",
-  "KXAHLGAME-26DEC051900LEHHER",
   "KXAHLGAME-26DEC051900MANMIL",
   "KXAHLGAME-26DEC051905HARPRO",
   "KXAHLGAME-26DEC052100TUCSAN",
@@ -129759,6 +129807,8 @@
   "KXT20MATCH-26DEC201800MLBWLVAMLBUTD",
   "KXT20MATCH-26DEC202145MELTUSMELPIR",
   "KXT20MATCH-26DEC210130PHITHA",
+  "KXT20MATCH-26DEC210130QTABRSHYDHWK",
+  "KXT20MATCH-26DEC210130RWLRMSPSHMRK",
   "KXT20MATCH-26DEC210130SLKBSNISL",
   "KXT20MATCH-26DEC210315BHMS",
   "KXT20MATCH-26NOV132230MUMHYD",
@@ -131358,5 +131408,5 @@
    "won": 12
   }
  },
- "updated": "2026-12-21T06:43:12.718468+00:00"
+ "updated": "2026-12-21T07:10:47.777275+00:00"
 }
