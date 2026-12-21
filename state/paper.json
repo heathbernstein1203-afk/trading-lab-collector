@@ -20662,7 +20662,7 @@
    "fair": null,
    "fee": 0.24,
    "id": "202612202101-KXNCAAWBGAME-26DEC20DUKEUSC-USC-no",
-   "last_seen": 0.295,
+   "last_seen": 0.29,
    "league": "",
    "limit": null,
    "payout": null,
@@ -20681,41 +20681,55 @@
   },
   {
    "close": null,
-   "cost": 0.0,
+   "cost": 19.6,
    "event": "KXNCAAMBGAME-26DEC21GBSDST",
    "fair": 0.725,
-   "fee": 0.0,
+   "fee": 0.11,
    "id": "202612210012-KXNCAAMBGAME-26DEC21GBSDST-SDST-yes",
-   "last_seen": 0.7,
+   "last_seen": 0.695,
    "league": "NCAAMB",
    "limit": 0.7,
    "payout": null,
    "placed": "2026-12-21T00:12:36.732781+00:00",
    "pnl": null,
-   "price": null,
+   "price": 0.7,
    "qty": 28,
    "reason": "Favorite, limit 0.70 (bid 0.70, ask 0.71), sportsbook 0.725",
    "settled": null,
    "side": "yes",
    "start": "2026-12-22T01:00:00+00:00",
-   "status": "pending",
+   "status": "open",
    "strategy": "fav-maker",
    "team": "South Dakota St.",
    "ticker": "KXNCAAMBGAME-26DEC21GBSDST-SDST"
+  },
+  {
+   "close": null,
+   "cost": 0.0,
+   "event": "KXNCAAWBGAME-26DEC21UWGAGT",
+   "fair": null,
+   "fee": 0.0,
+   "id": "202612210230-KXNCAAWBGAME-26DEC21UWGAGT-UWGA-no",
+   "last_seen": 0.96,
+   "league": "",
+   "limit": 0.96,
+   "payout": null,
+   "placed": "2026-12-21T02:30:29.195722+00:00",
+   "pnl": null,
+   "price": null,
+   "qty": 41,
+   "reason": "YES at 0.05: fading the longshot with a NO limit at 0.96",
+   "settled": null,
+   "side": "no",
+   "start": "2026-12-21T18:00:00+00:00",
+   "status": "pending",
+   "strategy": "no-longshot",
+   "team": "West Georgia",
+   "ticker": "KXNCAAWBGAME-26DEC21UWGAGT-UWGA"
   }
  ],
- "cash": 4615.56,
+ "cash": 4595.85,
  "log": [
-  {
-   "cash": 835.29,
-   "equity": 888.99,
-   "events": [
-    "filled KXNCAAMBGAME-26DEC06MDOSU-OSU yes at 0.74"
-   ],
-   "markets": 482,
-   "matched": 58,
-   "t": "2026-12-06T16:45:12.190258+00:00"
-  },
   {
    "cash": 835.29,
    "equity": 888.99,
@@ -26071,6 +26085,18 @@
    "markets": 600,
    "matched": 33,
    "t": "2026-12-21T02:02:51.771926+00:00"
+  },
+  {
+   "cash": 4595.85,
+   "equity": 4680.5,
+   "events": [
+    "filled KXNCAAMBGAME-26DEC21GBSDST-SDST yes at 0.7",
+    "new no-longshot KXNCAAWBGAME-26DEC21UWGAGT-UWGA no x41 @ 0.96",
+    "demo FAILED KXNCAAWBGAME-26DEC21UWGAGT-UWGA no x41 @ 96c - refused, will retry"
+   ],
+   "markets": 594,
+   "matched": 40,
+   "t": "2026-12-21T02:30:29.195722+00:00"
   }
  ],
  "peak": 5145.18,
