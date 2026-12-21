@@ -20665,16 +20665,16 @@
    "last_seen": 0.265,
    "league": "",
    "limit": null,
-   "payout": null,
+   "payout": 0.0,
    "placed": "2026-12-20T21:01:47.482133+00:00",
-   "pnl": null,
+   "pnl": -5.19,
    "price": 0.33,
    "qty": 15,
    "reason": "Women's college favorite at 0.68 (60-80c): testing whether these are overpriced",
-   "settled": null,
+   "settled": "2026-12-21T05:21:00.617936+00:00",
    "side": "no",
    "start": "2026-12-21T03:00:00+00:00",
-   "status": "open",
+   "status": "lost",
    "strategy": "wcbb-fade",
    "team": "USC",
    "ticker": "KXNCAAWBGAME-26DEC20DUKEUSC-USC"
@@ -20826,20 +20826,6 @@
  ],
  "cash": 4645.31,
  "log": [
-  {
-   "cash": 792.25,
-   "equity": 879.05,
-   "events": [
-    "filled KXNBAGAME-26DEC06LACMIN-MIN yes at 0.72",
-    "filled KXNCAAMBGAME-26DEC06TLSAMOSU-TLSA yes at 0.84",
-    "won KXNCAAMBGAME-26DEC06BUTUNC-UNC yes pnl 0.84",
-    "won KXNCAAMBGAME-26DEC06UALRARST-ARST yes pnl 2.24",
-    "new no-longshot KXNCAAWBGAME-26DEC06DAVNCST-DAV no x20 @ 0.96"
-   ],
-   "markets": 285,
-   "matched": 19,
-   "t": "2026-12-06T22:44:34.962511+00:00"
-  },
   {
    "cash": 824.25,
    "equity": 882.29,
@@ -26174,6 +26160,16 @@
    "markets": 578,
    "matched": 47,
    "t": "2026-12-21T04:53:22.426240+00:00"
+  },
+  {
+   "cash": 4645.31,
+   "equity": 4684.56,
+   "events": [
+    "lost KXNCAAWBGAME-26DEC20DUKEUSC-USC no pnl -5.19"
+   ],
+   "markets": 576,
+   "matched": 47,
+   "t": "2026-12-21T05:21:00.617936+00:00"
   }
  ],
  "peak": 5145.18,

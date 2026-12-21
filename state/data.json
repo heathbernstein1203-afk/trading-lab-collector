@@ -125135,17 +125135,17 @@
    "last_seen": 0.47,
    "league": "NCAAMB",
    "mid": 0.475,
-   "payout": null,
+   "payout": 10.0,
    "placed": "2026-12-20T21:01:47.482133+00:00",
-   "pnl": null,
+   "pnl": 5.02,
    "price": 0.48,
    "qty": 10,
    "series": "KXNCAAMBGAME",
-   "settled": null,
+   "settled": "2026-12-21T05:21:00.617936+00:00",
    "side": "yes",
    "spread": 0.01,
    "start": "2026-12-21T03:00:00+00:00",
-   "status": "open",
+   "status": "won",
    "team": "UC Irvine",
    "ticker": "KXNCAAMBGAME-26DEC20UCIHAW-UCI",
    "volume": 8026
@@ -125160,17 +125160,17 @@
    "last_seen": 0.735,
    "league": "",
    "mid": 0.675,
-   "payout": null,
+   "payout": 7.0,
    "placed": "2026-12-20T21:01:47.482133+00:00",
-   "pnl": null,
+   "pnl": 2.13,
    "price": 0.68,
    "qty": 7,
    "series": "KXNCAAWBGAME",
-   "settled": null,
+   "settled": "2026-12-21T05:21:00.617936+00:00",
    "side": "yes",
    "spread": 0.01,
    "start": "2026-12-21T03:00:00+00:00",
-   "status": "open",
+   "status": "won",
    "team": "USC",
    "ticker": "KXNCAAWBGAME-26DEC20DUKEUSC-USC",
    "volume": 29405
@@ -125326,7 +125326,7 @@
    "volume": 3962
   }
  ],
- "cash": 4794.05,
+ "cash": 4811.05,
  "refills": [
   {
    "added": 635.09,
@@ -130789,8 +130789,8 @@
      60
     ],
     "40-50c": [
-     172,
-     92
+     173,
+     93
     ],
     "50-60c": [
      215,
@@ -130813,16 +130813,16 @@
      321
     ]
    },
-   "clv_n": 1491,
-   "n": 1492,
-   "pnl": -2.55,
-   "roi": -0.001,
-   "staked": 3366.55,
+   "clv_n": 1492,
+   "n": 1493,
+   "pnl": 2.47,
+   "roi": 0.001,
+   "staked": 3371.53,
    "win_rate": 0.623,
-   "won": 929
+   "won": 930
   },
   "KXNCAAWBGAME": {
-   "avg_clv": -0.0099,
+   "avg_clv": -0.0098,
    "avg_price": 0.637,
    "buckets": {
     "00-10c": [
@@ -130850,8 +130850,8 @@
      63
     ],
     "60-70c": [
-     92,
-     48
+     93,
+     49
     ],
     "70-80c": [
      108,
@@ -130866,13 +130866,13 @@
      364
     ]
    },
-   "clv_n": 1252,
-   "n": 1277,
-   "pnl": -349.03,
-   "roi": -0.118,
-   "staked": 2953.03,
-   "win_rate": 0.601,
-   "won": 768
+   "clv_n": 1253,
+   "n": 1278,
+   "pnl": -346.9,
+   "roi": -0.117,
+   "staked": 2957.9,
+   "win_rate": 0.602,
+   "won": 769
   },
   "KXNFLGAME": {
    "avg_clv": -0.0041,
@@ -131333,5 +131333,5 @@
    "won": 12
   }
  },
- "updated": "2026-12-21T04:53:22.426240+00:00"
+ "updated": "2026-12-21T05:21:00.617936+00:00"
 }
