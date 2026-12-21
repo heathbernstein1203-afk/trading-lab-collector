@@ -20506,7 +20506,7 @@
    "settled": null,
    "side": "yes",
    "start": "2026-12-21T19:30:00+00:00",
-   "status": "pending",
+   "status": "cancelled",
    "strategy": "fav-maker",
    "team": "Texas St.",
    "ticker": "KXNCAAFGAME-26DEC21WMUTXST-TXST"
@@ -21450,14 +21450,6 @@
  ],
  "cash": 4445.92,
  "log": [
-  {
-   "cash": 865.58,
-   "equity": 915.07,
-   "events": [],
-   "markets": 483,
-   "matched": 46,
-   "t": "2026-12-08T11:59:50.245924+00:00"
-  },
   {
    "cash": 865.58,
    "equity": 915.07,
@@ -26760,6 +26752,16 @@
    "markets": 560,
    "matched": 61,
    "t": "2026-12-21T19:10:35.970908+00:00"
+  },
+  {
+   "cash": 4445.92,
+   "equity": 4674.28,
+   "events": [
+    "cancelled KXNCAAFGAME-26DEC21WMUTXST-TXST yes (not filled before start)"
+   ],
+   "markets": 554,
+   "matched": 60,
+   "t": "2026-12-21T19:38:43.571997+00:00"
   }
  ],
  "peak": 5145.18,
