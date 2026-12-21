@@ -20926,7 +20926,7 @@
    "fair": null,
    "fee": 0.27,
    "id": "202612211216-KXNCAAWBGAME-26DEC21FGCUAC-AC-no",
-   "last_seen": 0.205,
+   "last_seen": 0.195,
    "league": "",
    "limit": null,
    "payout": null,
@@ -21046,7 +21046,7 @@
    "fair": null,
    "fee": 0.2,
    "id": "202612211311-KXNCAAWBGAME-26DEC21LONGCOOK-LONG-no",
-   "last_seen": 0.345,
+   "last_seen": 0.34,
    "league": "",
    "limit": null,
    "payout": null,
@@ -21118,7 +21118,7 @@
    "fair": null,
    "fee": 0.25,
    "id": "202612211311-KXNCAAWBGAME-26DEC21WINECU-ECU-no",
-   "last_seen": 0.26,
+   "last_seen": 0.265,
    "league": "",
    "limit": null,
    "payout": null,
@@ -21326,20 +21326,34 @@
    "strategy": "no-longshot",
    "team": "Eastern Illinois",
    "ticker": "KXNCAAWBGAME-26DEC21EIUNW-EIU"
+  },
+  {
+   "close": null,
+   "cost": 0.0,
+   "event": "KXNFLGAME-26DEC21NEKC",
+   "fair": 0.8502,
+   "fee": 0.0,
+   "id": "202612211747-KXNFLGAME-26DEC21NEKC-KC-yes",
+   "last_seen": 0.83,
+   "league": "NFL",
+   "limit": 0.83,
+   "payout": null,
+   "placed": "2026-12-21T17:47:46.359727+00:00",
+   "pnl": null,
+   "price": null,
+   "qty": 24,
+   "reason": "Favorite, limit 0.83 (bid 0.83, ask 0.84), sportsbook 0.850",
+   "settled": null,
+   "side": "yes",
+   "start": "2026-12-22T01:15:00+00:00",
+   "status": "pending",
+   "strategy": "fav-maker",
+   "team": "Kansas City",
+   "ticker": "KXNFLGAME-26DEC21NEKC-KC"
   }
  ],
  "cash": 4456.15,
  "log": [
-  {
-   "cash": 865.58,
-   "equity": 915.07,
-   "events": [
-    "filled KXNCAAMBGAME-26DEC08USCUSD-USC yes at 0.84"
-   ],
-   "markets": 481,
-   "matched": 45,
-   "t": "2026-12-08T07:13:15.237705+00:00"
-  },
   {
    "cash": 865.58,
    "equity": 915.07,
@@ -26630,6 +26644,16 @@
    "markets": 583,
    "matched": 56,
    "t": "2026-12-21T17:20:10.942769+00:00"
+  },
+  {
+   "cash": 4456.15,
+   "equity": 4684.56,
+   "events": [
+    "new fav-maker KXNFLGAME-26DEC21NEKC-KC yes x24 @ 0.83"
+   ],
+   "markets": 581,
+   "matched": 63,
+   "t": "2026-12-21T17:47:46.359727+00:00"
   }
  ],
  "peak": 5145.18,
