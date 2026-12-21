@@ -1,73 +1,139 @@
 {
  "inj_missing": {
   "NBA": {
+   "Detroit Pistons|Javonte Green": [
+    "Out",
+    "G",
+    "Green (adductor) is questionable for Sunday's game against the Celtics.",
+    1
+   ],
+   "Detroit Pistons|Paul Reed": [
+    "Out",
+    "F",
+    "Reed (ankle) is questionable to face the Celtics on Sunday.",
+    1
+   ],
    "New Orleans Pelicans|Bryce McGowens": [
     "Day-To-Day",
     "G",
     "McGowens (illness) is probable to face the Spurs on Sunday.",
-    2
+    3
    ],
    "Philadelphia 76ers|Jabari Walker": [
     "Day-To-Day",
     "F",
     "Walker (illness) is out Thursday against Dallas.",
-    3
+    4
    ]
   },
   "NFL": {
+   "Arizona Cardinals|Chad Ryland": [
+    "Active",
+    "PK",
+    "Ryland made all four field-goal attempts and all three extra-point tries in Sunday's 39-38 win over Philadelphia.",
+    1
+   ],
+   "Arizona Cardinals|Elijah Higgins": [
+    "Active",
+    "TE",
+    "Higgins didn't receive a target or a touch in Sunday's 39-38 victory over Philadelphia.",
+    1
+   ],
    "Arizona Cardinals|Harrison Wallace III": [
     "Active",
     "WR",
     "Wallace secured all 10 targets for 114 yards in the Cardinals' 39-38 win over the Eagles on Sunday.",
-    2
+    3
    ],
    "Arizona Cardinals|Reggie Virgil": [
     "Active",
     "WR",
     "Virgil brought in both of his targets for 114 yards with two touchdowns in the Cardinals' 39-38 win over the Eagles on Sunday.",
-    5
+    6
+   ],
+   "Arizona Cardinals|Simi Fehoko": [
+    "Active",
+    "WR",
+    "Fehoko played 53 of the Cardinals' 70 offensive snaps and hauled in his lone target for a six-yard reception in Sunday's 39-38 win over the Eagles.",
+    1
    ],
    "Atlanta Falcons|Gervon Dexter Sr.": [
     "Active",
     "DT",
     "",
-    1
+    2
    ],
    "Baltimore Ravens|Chandler Rivers": [
     "Active",
     "CB",
     "",
-    2
+    3
    ],
    "Baltimore Ravens|Mark Andrews": [
     "Active",
     "TE",
     "Andrews caught both of his targets for 19 yards during Sunday's 33-32 loss to the Buccaneers.",
-    5
+    6
    ],
    "Dallas Cowboys|Tyler Booker": [
     "Active",
     "G",
     "Booker (ankle) is active for Monday's game against the Seahawks, Patrik Walker of the Cowboys' official site reports.",
-    1
+    2
    ],
    "Denver Broncos|Tyler Badie": [
     "Active",
     "RB",
     "Badie turned eight carries into 24 yards and recorded one solo tackle on special teams during the Broncos' 41-10 win over the Dolphins on Sunday.",
-    3
+    4
+   ],
+   "Green Bay Packers|Jonnu Smith": [
+    "Active",
+    "TE",
+    "Smith failed to reel in his lone target while playing 37 of the Packers' 63 snaps on offense in Sunday's 40-37 loss to the Bills.",
+    1
    ],
    "Houston Texans|Nico Collins": [
     "Active",
     "WR",
     "Collins caught seven of nine targets for 83 yards in Sunday's 22-19 overtime loss to the Commanders.",
-    5
+    6
+   ],
+   "Las Vegas Raiders|Tonka Hemingway": [
+    "Active",
+    "DT",
+    "Hemingway (stinger) was a full participant in Wednesday's practice, Paul Gutierrez of the Raiders' official site reports.",
+    1
+   ],
+   "Minnesota Vikings|Joe Huber": [
+    "Active",
+    "G",
+    "",
+    1
+   ],
+   "Minnesota Vikings|Jordan Mason": [
+    "Active",
+    "RB",
+    "Mason rushed 12 times for 38 yards and a touchdown and brought in his only target for two yards in the Vikings' 10-9 win over the Patriots on Thursday.",
+    1
+   ],
+   "Minnesota Vikings|Justin Jefferson": [
+    "Active",
+    "WR",
+    "Jefferson brought in seven of 14 targets for 83 yards in the Vikings' 10-9 win over the Patriots on Thursday.",
+    1
    ],
    "New York Jets|Anez Cooper": [
     "Injured Reserve",
     "G",
     "The Jets didn't activate Cooper (shoulder) from injured reserve Saturday.",
-    4
+    5
+   ],
+   "Washington Commanders|Austin Ekeler": [
+    "Active",
+    "RB",
+    "Ekeler turned five carries into 26 yards and a touchdown and brought in his lone target for two yards during the Commanders' 22-19 overtime win over the Texans on Sunday. He also returned one kickoff for 24 yards.",
+    1
    ]
   },
   "NHL": {
@@ -75,31 +141,31 @@
     "Day-To-Day",
     "D",
     "Lundkvist left Saturday's game against the Jets due to an illness, per Mike Heika of the Stars' official site.",
-    3
+    4
    ],
    "Detroit Red Wings|Nate Danielson": [
     "Day-To-Day",
     "C",
     "day-to-day",
-    3
+    4
    ],
    "New Jersey Devils|Cody Glass": [
     "Injured Reserve",
     "C",
     "ir",
-    3
+    4
    ],
    "New York Rangers|Sean Durzi": [
     "Day-To-Day",
     "D",
     "Durzi (undisclosed) is considered a game-time decision for Sunday's road contest against the Islanders, per Vince Z. Mercogliano of The Athletic.",
-    1
+    2
    ],
    "Winnipeg Jets|Stuart Skinner": [
     "Day-To-Day",
     "G",
     "Skinner didn't complete Saturday's game against Dallas because he was dealing with an illness, per Mike McIntyre of the Winnipeg Free Press.",
-    4
+    5
    ]
   }
  },
@@ -219,16 +285,6 @@
     "Out",
     "C",
     "Duren (hamstring) has been ruled out for Sunday's game against the Celtics."
-   ],
-   "Detroit Pistons|Javonte Green": [
-    "Out",
-    "G",
-    "Green (adductor) is questionable for Sunday's game against the Celtics."
-   ],
-   "Detroit Pistons|Paul Reed": [
-    "Out",
-    "F",
-    "Reed (ankle) is questionable to face the Celtics on Sunday."
    ],
    "Detroit Pistons|Taurean Prince": [
     "Out",
@@ -416,9 +472,9 @@
     "Ament (back) has been ruled out for Sunday's game against Golden State."
    ],
    "Milwaukee Bucks|Tyler Herro": [
-    "Day-To-Day",
+    "Out",
     "G",
-    "Herro (back) is listed as questionable for Sunday's game versus the Warriors."
+    "Herro (back) is listed as out for Sunday's game against the Warriors."
    ],
    "Minnesota Timberwolves|Anthony Edwards": [
     "Out",
@@ -702,11 +758,6 @@
     "QB",
     "Beck (back) is listed as active Sunday versus the Jets, Darren Urban of the Cardinals' official site reports."
    ],
-   "Arizona Cardinals|Chad Ryland": [
-    "Active",
-    "PK",
-    "Ryland made all four field-goal attempts and all three extra-point tries in Sunday's 39-38 win over Philadelphia."
-   ],
    "Arizona Cardinals|Cody Simon": [
     "Active",
     "LB",
@@ -716,11 +767,6 @@
     "Active",
     "LB",
     "Leota (ribs) does not carry an official injury designation ahead of Sunday's game versus the Jets, Zach Gershman of the Cardinals' official site reports."
-   ],
-   "Arizona Cardinals|Elijah Higgins": [
-    "Active",
-    "TE",
-    "Higgins didn't receive a target or a touch in Sunday's 39-38 victory over Philadelphia."
    ],
    "Arizona Cardinals|Evan Hull": [
     "Active",
@@ -736,6 +782,11 @@
     "Questionable",
     "C",
     "Froholdt (knee) has been ruled out for the remainder of Sunday's game against the Jets."
+   ],
+   "Arizona Cardinals|Isaac Seumalo": [
+    "Questionable",
+    "G",
+    "questionable"
    ],
    "Arizona Cardinals|Jared Harrison-Hunte": [
     "Out",
@@ -767,10 +818,20 @@
     "QB",
     "Johnson (coach's decision) is inactive and serving as Arizona's emergency third quarterback Sunday versus the Jets, Darren Urban of the Cardinals' official site reports."
    ],
+   "Arizona Cardinals|Karson Sharar": [
+    "Questionable",
+    "LB",
+    "questionable"
+   ],
    "Arizona Cardinals|Kedon Slovis": [
     "Out",
     "QB",
     "Slovis (abdomen) has been ruled out for the rest of Sunday's game versus the Jets, Josh Weinfuss of ESPN.com reports."
+   ],
+   "Arizona Cardinals|L.J. Collier": [
+    "Questionable",
+    "DE",
+    "Collier (knee) has been ruled out for the remainder of Sunday's contest against the Jets, Darren Urban of the Cardinals' official site reports."
    ],
    "Arizona Cardinals|Mack Wilson Sr.": [
     "Active",
@@ -796,11 +857,6 @@
     "Active",
     "TE",
     "The Cardinals elevated Bowman from the practice squad to the active roster Saturday."
-   ],
-   "Arizona Cardinals|Simi Fehoko": [
-    "Active",
-    "WR",
-    "Fehoko played 53 of the Cardinals' 70 offensive snaps and hauled in his lone target for a six-yard reception in Sunday's 39-38 win over the Eagles."
    ],
    "Arizona Cardinals|Teagan Quitoriano": [
     "Out",
@@ -1195,7 +1251,7 @@
    "Carolina Panthers|Bryce Young": [
     "Active",
     "QB",
-    "Young completed 23 of 30 passes for 312 yards and four touchdowns in Sunday's 52-35 win over the Saints."
+    "Young completed 23 of 31 passes for 340 yards with four touchdowns and no interceptions and rushed once for nine yards in the Panthers' 45-20 win over the Bengals on Sunday."
    ],
    "Carolina Panthers|Brycen Tremayne": [
     "Active",
@@ -1205,7 +1261,7 @@
    "Carolina Panthers|Chuba Hubbard": [
     "Active",
     "RB",
-    "Hubbard carried the ball 31 times for 174 yards and three touchdowns in Sunday's 52-35 win over New Orleans. He also caught both his targets for 21 yards."
+    "Hubbard rushed 19 times for 100 yards and two touchdowns and brought in three of five targets for 10 yards in the Panthers' 45-20 win over the Bengals on Sunday."
    ],
    "Carolina Panthers|Damien Lewis": [
     "Active",
@@ -1500,7 +1556,7 @@
    "Cincinnati Bengals|Ja'Marr Chase": [
     "Active",
     "WR",
-    "Chase brought in seven of eight targets for 80 yards in the Bengals' 30-20 win over the Chiefs on Sunday."
+    "Chase brought in nine of 16 targets for 121 yards and a touchdown in the Bengals' 45-20 loss to the Panthers on Sunday."
    ],
    "Cincinnati Bengals|Jack Endries": [
     "Active",
@@ -1565,7 +1621,7 @@
    "Cincinnati Bengals|Tee Higgins": [
     "Active",
     "WR",
-    "Higgins secured three of six targets for 46 yards in the Bengals' 30-20 win over the Chiefs on Sunday."
+    "Higgins brought in six of eight targets for 96 yards and a touchdown in the Bengals' 45-20 loss to the Panthers on Sunday."
    ],
    "Cleveland Browns|Andre Szmyt": [
     "Active",
@@ -1725,7 +1781,7 @@
    "Dallas Cowboys|Cobie Durant": [
     "Questionable",
     "CB",
-    "questionable"
+    "Durant (concussion) has been ruled out for the remainder of Sunday's game against the Rams."
    ],
    "Dallas Cowboys|Dak Prescott": [
     "Active",
@@ -1823,9 +1879,9 @@
     "Trautman caught all three of his targets for 29 yards during Sunday's 24-22 win over the Jets."
    ],
    "Denver Broncos|Alex Singleton": [
-    "Active",
+    "Questionable",
     "LB",
-    "Singleton (ankle) is questionable to return to Sunday's game against the Raiders, Mike Klis of 9News Denver reports."
+    "Singleton (ankle) has been ruled out for the remainder of Sunday's game versus the Raiders, Parker Gabriel of The Denver Post reports."
    ],
    "Denver Broncos|Bo Nix": [
     "Active",
@@ -1950,7 +2006,7 @@
    "Detroit Lions|Blake Miller": [
     "Out",
     "OT",
-    "Miller (knee) is expected to miss roughly six weeks of action, Eric Woodyard of ESPN.com reports."
+    "inactive"
    ],
    "Detroit Lions|Bobby Wagner": [
     "Active",
@@ -1970,7 +2026,7 @@
    "Detroit Lions|DeAndre Carter": [
     "Out",
     "WR",
-    "Carter (abdomen) has been downgraded to out for Sunday's Week 15 clash versus the Vikings."
+    "inactive"
    ],
    "Detroit Lions|Derrick Moore": [
     "Active",
@@ -1980,12 +2036,12 @@
    "Detroit Lions|Devin Cochran": [
     "Out",
     "OT",
-    "Cochran (knee) suffered a torn meniscus in Sunday's win over the Titans, Jeremy Reisman of SBnation reports."
+    "inactive"
    ],
    "Detroit Lions|Ennis Rakestraw Jr.": [
-    "Questionable",
+    "Out",
     "CB",
-    "Rakestraw (shoulder) is officially listed as questionable for Sunday's game against the Vikings, Eric Woodyard of ESPN.com reports."
+    "Rakestraw (shoulder) is inactive for Sunday night's game against the Vikings."
    ],
    "Detroit Lions|Giovanni Manu": [
     "Out",
@@ -2000,7 +2056,7 @@
    "Detroit Lions|Isiah Pacheco": [
     "Out",
     "RB",
-    "Pacheco (ankle) and Sione Vaki (concussion) have been ruled out for Sunday's game at Minnesota, while starter Jahmyr Gibbs (ankle) has been cleared to play, Eric Woodyard of ESPN.com reports."
+    "inactive"
    ],
    "Detroit Lions|Jabari Small": [
     "Active",
@@ -2055,7 +2111,7 @@
    "Detroit Lions|Sione Vaki": [
     "Out",
     "RB",
-    "Vaki (concussion) and Isiah Pacheco (ankle) have been ruled out for Sunday's game at Minnesota, while starter Jahmyr Gibbs (ankle) has been cleared to play, Eric Woodyard of ESPN.com reports."
+    "inactive"
    ],
    "Detroit Lions|Thomas Harper": [
     "Injured Reserve",
@@ -2065,7 +2121,7 @@
    "Detroit Lions|Tyler Lacy": [
     "Out",
     "DT",
-    "Lacy (shoulder) is officially listed as out for Sunday's game against the Vikings, Eric Woodyard of ESPN.com reports."
+    "inactive"
    ],
    "Green Bay Packers|Aaron Banks": [
     "Out",
@@ -2106,11 +2162,6 @@
     "Out",
     "C",
     "inactive"
-   ],
-   "Green Bay Packers|Jonnu Smith": [
-    "Active",
-    "TE",
-    "Smith failed to reel in his lone target while playing 37 of the Packers' 63 snaps on offense in Sunday's 40-37 loss to the Bills."
    ],
    "Green Bay Packers|Jordan Love": [
     "Active",
@@ -2156,6 +2207,11 @@
     "Active",
     "TE",
     "Redman hauled in his lone target for a 12-yard reception while playing 23 of the Packers' 63 snaps on offense in Sunday's 40-37 loss to the Bills."
+   ],
+   "Green Bay Packers|Matthew Golden": [
+    "Active",
+    "WR",
+    "Golden caught all four of his targets for 38 yards and rushed once for six yards in Sunday's 28-7 win over the Dolphins."
    ],
    "Green Bay Packers|Micah Parsons": [
     "Active",
@@ -2707,6 +2763,11 @@
     "TE",
     "Bowers (ankle) doesn't carry an injury designation for Sunday's game against the Broncos, Sam Warren of The Athletic reports."
    ],
+   "Las Vegas Raiders|Bryce Cabeldue": [
+    "Questionable",
+    "G",
+    "questionable"
+   ],
    "Las Vegas Raiders|Carter Runyon": [
     "Out",
     "TE",
@@ -2778,9 +2839,9 @@
     "Gay went 4-for-5 on field-goal attempts during Sunday's 41-18 loss to the Chargers."
    ],
    "Las Vegas Raiders|Maxx Crosby": [
-    "Active",
+    "Questionable",
     "DE",
-    "Crosby (back) does not have an injury designation for Sunday's game against the Chargers, Sam Warren of The Athletic reports."
+    "Crosby (shoulder) is questionable to return to Sunday's contest against the Broncos, Mike Garafolo of NFL Network reports."
    ],
    "Las Vegas Raiders|Michael Mayer": [
     "Active",
@@ -2801,11 +2862,6 @@
     "Active",
     "DT",
     ""
-   ],
-   "Las Vegas Raiders|Tonka Hemingway": [
-    "Active",
-    "DT",
-    "Hemingway (stinger) was a full participant in Wednesday's practice, Paul Gutierrez of the Raiders' official site reports."
    ],
    "Las Vegas Raiders|Tre Tucker": [
     "Active",
@@ -3125,7 +3181,7 @@
    "Miami Dolphins|Jaylen Wright": [
     "Active",
     "RB",
-    "Wright (shoulder) has returned to Sunday's game against the Packers, David Furones of the South Florida Sun Sentinel reports."
+    "Wright rushed 11 times for 36 yards and wasn't targeted in Sunday's 28-7 loss to the Packers."
    ],
    "Miami Dolphins|Jaylin Simpson": [
     "Active",
@@ -3165,7 +3221,7 @@
    "Miami Dolphins|Malik Willis": [
     "Active",
     "QB",
-    "Willis (groin) is officially listed as active for Sunday's game against the Packers."
+    "Willis (groin) completed nine of 15 passes for 110 yards and a touchdown while rushing five times for 38 yards in Sunday's 28-7 loss to the Packers."
    ],
    "Miami Dolphins|Marcellas Dial Jr.": [
     "Out",
@@ -3248,39 +3304,39 @@
     "Pace logged eight tackles (four solo) during the Vikings' 10-9 win over the Patriots on Thursday."
    ],
    "Minnesota Vikings|Jakobe Thomas": [
-    "Active",
+    "Out",
     "S",
-    ""
+    "inactive"
    ],
    "Minnesota Vikings|Jalen Redmond": [
     "Active",
     "DT",
     "Redmond registered six tackles (four solo), including 0.5 sacks, and one pass defense during Minnesota's 10-9 win over New England on Thursday."
    ],
-   "Minnesota Vikings|Joe Huber": [
-    "Active",
-    "G",
-    ""
+   "Minnesota Vikings|Jeshaun Jones": [
+    "Out",
+    "WR",
+    "inactive"
    ],
    "Minnesota Vikings|Jordan Addison": [
     "Active",
     "WR",
     "Addison brought in four of five targets for 60 yards and rushed once for no gain in the Vikings' 10-9 win over the Patriots on Thursday."
    ],
-   "Minnesota Vikings|Jordan Mason": [
-    "Active",
-    "RB",
-    "Mason rushed 12 times for 38 yards and a touchdown and brought in his only target for two yards in the Vikings' 10-9 win over the Patriots on Thursday."
-   ],
    "Minnesota Vikings|Josh Oliver": [
     "Injured Reserve",
     "TE",
     "Oliver (biceps) will have a follow-up meeting with a surgeon to determine whether he has progressed enough in his recovery to return by the end of the season, Kevin Seifert of ESPN.com reports."
    ],
-   "Minnesota Vikings|Justin Jefferson": [
-    "Active",
-    "WR",
-    "Jefferson brought in seven of 14 targets for 83 yards in the Vikings' 10-9 win over the Patriots on Thursday."
+   "Minnesota Vikings|Josh Ross": [
+    "Out",
+    "LB",
+    "inactive"
+   ],
+   "Minnesota Vikings|Keshawn Banks": [
+    "Out",
+    "DE",
+    "inactive"
    ],
    "Minnesota Vikings|Kirk Cousins": [
     "Active",
@@ -3293,9 +3349,9 @@
     "Murray was active as Minnesota's backup quarterback but didn't play any snaps during the Vikings' 10-9 win over the Patriots on Thursday night."
    ],
    "Minnesota Vikings|Max Brosmer": [
-    "Active",
+    "Out",
     "QB",
-    ""
+    "inactive"
    ],
    "Minnesota Vikings|Myles Price": [
     "Active",
@@ -3303,9 +3359,9 @@
     "Price (groin) does not have an injury designation for Sunday's game against the Lions, Craig Peters of the Vikings' official site reports."
    ],
    "Minnesota Vikings|T.J. Hockenson": [
-    "Questionable",
+    "Active",
     "TE",
-    "Hockenson (chest/illness) is expected to play Sunday night against the Lions, Tom Pelissero of Netflix reports."
+    "Hockenson (chest/illness) is active for Sunday's game versus the Lions, Kevin Seifert of ESPN.com reports."
    ],
    "Minnesota Vikings|Tai Felton": [
     "Active",
@@ -4575,17 +4631,12 @@
    "Washington Commanders|Antonio Williams": [
     "Active",
     "WR",
-    "Williams (knee) is considered \"likely to play\" Sunday against the Falcons, according to  Ian Rapoport of NFL Network."
+    "Williams caught four of five targets for 46 yards and a touchdown in Sunday's 22-21 loss to the Falcons."
    ],
    "Washington Commanders|Athan Kaliakmanis": [
     "Out",
     "QB",
     "Kaliakmanis (coach's decision) is inactive but will operate as the Commanders' emergency third quarterback against the Falcons on Sunday."
-   ],
-   "Washington Commanders|Austin Ekeler": [
-    "Active",
-    "RB",
-    "Ekeler turned five carries into 26 yards and a touchdown and brought in his lone target for two yards during the Commanders' 22-19 overtime win over the Texans on Sunday. He also returned one kickoff for 24 yards."
    ],
    "Washington Commanders|Ben Sinnott": [
     "Active",
@@ -4676,6 +4727,11 @@
     "Active",
     "G",
     "Cosmi (ankle) is active for Sunday's game versus the Falcons."
+   ],
+   "Washington Commanders|Stefon Diggs": [
+    "Active",
+    "WR",
+    "Diggs caught five of six targets for 74 yards in Sunday's 22-21 loss to the Falcons."
    ],
    "Washington Commanders|Tanoa Togiai": [
     "Out",
@@ -4855,9 +4911,9 @@
     "Janmark (undisclosed) was recalled from his conditioning loan Thursday but will remain on long-term injured reserve."
    ],
    "Edmonton Oilers|Shakir Mukhamadullin": [
-    "Day-To-Day",
+    "Out",
     "D",
-    "day-to-day"
+    "out"
    ],
    "Edmonton Oilers|Trent Frederic": [
     "Injured Reserve",
@@ -4922,7 +4978,7 @@
    "New York Islanders|Bo Horvat": [
     "Out",
     "C",
-    "out"
+    "Horvat (lower body) will be out for 4-6 weeks, the Islanders announced Sunday."
    ],
    "New York Islanders|Kyle Palmieri": [
     "Injured Reserve",
@@ -4932,7 +4988,7 @@
    "New York Islanders|Mitchell Chaffee": [
     "Out",
     "RW",
-    "out"
+    "Chaffee (lower body) will miss 1-2 weeks, the Islanders announced Sunday."
    ],
    "New York Islanders|Ryan Pulock": [
     "Injured Reserve",
@@ -5222,14 +5278,14 @@
   }
  },
  "last_counts": {
-  "big_trades": 95,
-  "injury_changes": 6,
-  "sports_news": 12,
-  "stock_news": 20,
-  "world_news": 13
+  "big_trades": 221,
+  "injury_changes": 17,
+  "sports_news": 13,
+  "stock_news": 47,
+  "world_news": 23
  },
- "last_run": "2026-12-20T23:44:45+00:00",
- "seconds": 5.8,
+ "last_run": "2026-12-21T00:12:36+00:00",
+ "seconds": 5.6,
  "seen_ids": [
   "095b2c90c7c3",
   "3a3dda5162b7",
@@ -10648,9 +10704,92 @@
   "7df46acec46e",
   "f797109a0fb2",
   "24507b9a3abc",
-  "b41f9862f37f"
+  "b41f9862f37f",
+  "4f113db5ed44",
+  "a38827eece62",
+  "a202a5f4593a",
+  "5240abbdfc3d",
+  "df3b7a18c524",
+  "8315c206ba27",
+  "b42b67f106d5",
+  "df06e6a830e5",
+  "2b750df9a8d2",
+  "bd788c8149d3",
+  "7c1a8673bd3a",
+  "7fe88ce5c41c",
+  "f83d9e35c93b",
+  "590e52f6a549",
+  "81a9b1088096",
+  "cc3c69e24863",
+  "d185584b5475",
+  "9acb8cc9694b",
+  "60ea504f35fd",
+  "4f4b60b20b25",
+  "70d45b888c6f",
+  "8bc97a11e93b",
+  "2de41215ac1a",
+  "1c1e9db24709",
+  "a0c2dc46241a",
+  "e68402cd793f",
+  "0c1faf445772",
+  "1d50d7782774",
+  "5ac920a2bb1f",
+  "1c23f22b6563",
+  "4bad8c232a3e",
+  "b214e56f0ae5",
+  "b36c7e7fdc14",
+  "ed57ff367566",
+  "9ee9f337d67e",
+  "d0ccc3b31e78",
+  "474d0d3c291e",
+  "cd4d72b5d122",
+  "1867ac9b39c0",
+  "bec3e453c3b4",
+  "c20118efb0fd",
+  "5eec988f804e",
+  "fd9b1317f989",
+  "bcd1d5e09138",
+  "e38f536e755f",
+  "242f91217c06",
+  "a4233bb64de2",
+  "2e70e420e57e",
+  "5c4e289a114e",
+  "8e7e075d1c0f",
+  "569921a0c61f",
+  "532581d20471",
+  "07c79058b26b",
+  "73b204f1c0d4",
+  "29f7fc1bfa2b",
+  "bab89afd87c5",
+  "4f4153af9c8c",
+  "b623498e4af2",
+  "86e10dc80a29",
+  "6cf5380aeca5",
+  "70790e5fbc81",
+  "e4a039bb9451",
+  "1166dc749292",
+  "9a3f3458afcf",
+  "beffcb954039",
+  "e559de4f27e5",
+  "0eca1970db90",
+  "8b1e808f76e6",
+  "685c630b0173",
+  "33e172d4929e",
+  "569eb4eae47f",
+  "eb48fa24da32",
+  "abd9a69a150d",
+  "046300c07d5c",
+  "98e0d32a151c",
+  "797fd9e26245",
+  "52e6ff6b18a7",
+  "c3fae180f3c1",
+  "c16e74fef207",
+  "d58defbf1f97",
+  "0258d7bc14d2",
+  "05edc7394c06",
+  "6e491d0faa37"
  ],
  "standings_at": "2026-12-20T17:48:55+00:00",
- "stock_cursor": 12,
- "trades_since": "2026-12-20T23:46:13.116763Z"
+ "stock_cursor": 24,
+ "trades_since": "2026-12-21T00:14:02.290227Z"
 }

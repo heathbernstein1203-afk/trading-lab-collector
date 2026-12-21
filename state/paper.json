@@ -19342,7 +19342,7 @@
    "fair": null,
    "fee": 0.04,
    "id": "202612191234-KXNCAAMBGAME-26DEC20ILLMIZZ-MIZZ-no",
-   "last_seen": 0.945,
+   "last_seen": 0.955,
    "league": "NCAAMB",
    "limit": 0.95,
    "payout": null,
@@ -20089,16 +20089,16 @@
    "last_seen": 0.895,
    "league": "NCAAMB",
    "limit": 0.9,
-   "payout": null,
+   "payout": 44.0,
    "placed": "2026-12-20T11:25:54.140865+00:00",
-   "pnl": null,
+   "pnl": 4.33,
    "price": 0.9,
    "qty": 44,
    "reason": "YES at 0.10: fading the longshot with a NO limit at 0.90",
-   "settled": null,
+   "settled": "2026-12-21T00:12:36.732781+00:00",
    "side": "no",
    "start": "2026-12-20T21:30:00+00:00",
-   "status": "open",
+   "status": "won",
    "strategy": "no-longshot",
    "team": "Portland St.",
    "ticker": "KXNCAAMBGAME-26DEC20PRSTORE-PRST"
@@ -20410,7 +20410,7 @@
    "settled": null,
    "side": "yes",
    "start": "2026-12-21T00:00:00+00:00",
-   "status": "pending",
+   "status": "cancelled",
    "strategy": "fav-maker",
    "team": "Kent St.",
    "ticker": "KXNCAAMBGAME-26DEC20KENTNEOM-KENT"
@@ -20678,18 +20678,34 @@
    "strategy": "wcbb-fade",
    "team": "USC",
    "ticker": "KXNCAAWBGAME-26DEC20DUKEUSC-USC"
+  },
+  {
+   "close": null,
+   "cost": 0.0,
+   "event": "KXNCAAMBGAME-26DEC21GBSDST",
+   "fair": 0.725,
+   "fee": 0.0,
+   "id": "202612210012-KXNCAAMBGAME-26DEC21GBSDST-SDST-yes",
+   "last_seen": 0.7,
+   "league": "NCAAMB",
+   "limit": 0.7,
+   "payout": null,
+   "placed": "2026-12-21T00:12:36.732781+00:00",
+   "pnl": null,
+   "price": null,
+   "qty": 28,
+   "reason": "Favorite, limit 0.70 (bid 0.70, ask 0.71), sportsbook 0.725",
+   "settled": null,
+   "side": "yes",
+   "start": "2026-12-22T01:00:00+00:00",
+   "status": "pending",
+   "strategy": "fav-maker",
+   "team": "South Dakota St.",
+   "ticker": "KXNCAAMBGAME-26DEC21GBSDST-SDST"
   }
  ],
- "cash": 4571.56,
+ "cash": 4615.56,
  "log": [
-  {
-   "cash": 857.91,
-   "equity": 888.99,
-   "events": [],
-   "markets": 501,
-   "matched": 57,
-   "t": "2026-12-06T11:45:51.517350+00:00"
-  },
   {
    "cash": 854.95,
    "equity": 888.99,
@@ -26042,6 +26058,19 @@
    "markets": 540,
    "matched": 26,
    "t": "2026-12-20T23:44:45.053821+00:00"
+  },
+  {
+   "cash": 4615.56,
+   "equity": 4719.7,
+   "events": [
+    "cancelled KXNCAAMBGAME-26DEC20KENTNEOM-KENT yes (not filled before start)",
+    "won KXNCAAMBGAME-26DEC20PRSTORE-PRST no pnl 4.33",
+    "new fav-maker KXNCAAMBGAME-26DEC21GBSDST-SDST yes x28 @ 0.7",
+    "demo placed KXNCAAMBGAME-26DEC21GBSDST-SDST yes x28 @ 70c"
+   ],
+   "markets": 586,
+   "matched": 33,
+   "t": "2026-12-21T00:12:36.732781+00:00"
   }
  ],
  "peak": 5145.18,

@@ -124060,17 +124060,17 @@
    "last_seen": 0.895,
    "league": "NCAAMB",
    "mid": 0.905,
-   "payout": null,
+   "payout": 5.0,
    "placed": "2026-12-20T15:31:56.487728+00:00",
-   "pnl": null,
+   "pnl": 0.42,
    "price": 0.91,
    "qty": 5,
    "series": "KXNCAAMBGAME",
-   "settled": null,
+   "settled": "2026-12-21T00:12:36.732781+00:00",
    "side": "no",
    "spread": 0.01,
    "start": "2026-12-20T21:30:00+00:00",
-   "status": "open",
+   "status": "won",
    "team": "Portland St.",
    "ticker": "KXNCAAMBGAME-26DEC20PRSTORE-PRST",
    "volume": 2028
@@ -124210,17 +124210,17 @@
    "last_seen": 0.785,
    "league": "NCAAMB",
    "mid": 0.795,
-   "payout": null,
+   "payout": 6.0,
    "placed": "2026-12-20T16:26:41.756896+00:00",
-   "pnl": null,
+   "pnl": 1.13,
    "price": 0.8,
    "qty": 6,
    "series": "KXNCAAMBGAME",
-   "settled": null,
+   "settled": "2026-12-21T00:12:36.732781+00:00",
    "side": "yes",
    "spread": 0.01,
    "start": "2026-12-20T22:00:00+00:00",
-   "status": "open",
+   "status": "won",
    "team": "Cal State Fullerton",
    "ticker": "KXNCAAMBGAME-26DEC20UTUCSF-CSF",
    "volume": 7069
@@ -124235,17 +124235,17 @@
    "last_seen": 0.195,
    "league": "",
    "mid": 0.195,
-   "payout": null,
+   "payout": 0.0,
    "placed": "2026-12-20T16:26:41.756896+00:00",
-   "pnl": null,
+   "pnl": -5.07,
    "price": 0.2,
    "qty": 24,
    "series": "KXNCAAWBGAME",
-   "settled": null,
+   "settled": "2026-12-21T00:12:36.732781+00:00",
    "side": "yes",
    "spread": 0.01,
    "start": "2026-12-20T22:00:00+00:00",
-   "status": "open",
+   "status": "lost",
    "team": "UCLA",
    "ticker": "KXNCAAWBGAME-26DEC20TEXUCLA-UCLA",
    "volume": 1054
@@ -124551,7 +124551,7 @@
    "volume": 874
   },
   {
-   "close": null,
+   "close": 0.5,
    "cost": 4.9,
    "event": "KXNBAGAME-26DEC20OKCATL",
    "fair": 0.4789,
@@ -124576,7 +124576,7 @@
    "volume": 203114
   },
   {
-   "close": null,
+   "close": 0.795,
    "cost": 4.8,
    "event": "KXNBAGAME-26DEC20SASNOP",
    "fair": 0.7994,
@@ -124601,7 +124601,7 @@
    "volume": 58338
   },
   {
-   "close": null,
+   "close": 0.815,
    "cost": 4.92,
    "event": "KXNCAAMBGAME-26DEC20KENTNEOM",
    "fair": 0.8304,
@@ -124626,7 +124626,7 @@
    "volume": 5516
   },
   {
-   "close": null,
+   "close": 0.885,
    "cost": 4.5,
    "event": "KXNCAAMBGAME-26DEC20USDASU",
    "fair": 0.8982,
@@ -124676,7 +124676,7 @@
    "volume": 176
   },
   {
-   "close": null,
+   "close": 0.545,
    "cost": 4.64,
    "event": "KXNHLGAME-26DEC20ANAEDM",
    "fair": 0.5674,
@@ -124701,7 +124701,7 @@
    "volume": 16764
   },
   {
-   "close": null,
+   "close": 0.415,
    "cost": 4.62,
    "event": "KXNHLGAME-26DEC20NSHNJ",
    "fair": 0.4007,
@@ -124726,7 +124726,7 @@
    "volume": 4087
   },
   {
-   "close": null,
+   "close": 0.505,
    "cost": 4.86,
    "event": "KXNHLGAME-26DEC20NYRNYI",
    "fair": 0.5232,
@@ -124757,7 +124757,7 @@
    "fair": 0.9613,
    "fee": 0.02,
    "id": "202612201843-KXNCAAMBGAME-26DEC20ILLMIZZ-MIZZ-no",
-   "last_seen": 0.945,
+   "last_seen": 0.955,
    "league": "NCAAMB",
    "mid": 0.955,
    "payout": null,
@@ -124832,7 +124832,7 @@
    "fair": 0.4108,
    "fee": 0.19,
    "id": "202612201911-KXNBAGAME-26DEC20GSWMIL-MIL-yes",
-   "last_seen": 0.305,
+   "last_seen": 0.285,
    "league": "NBA",
    "mid": 0.415,
    "payout": null,
@@ -125032,7 +125032,7 @@
    "fair": null,
    "fee": 0.19,
    "id": "202612202034-KXAHLGAME-26DEC202000ONTHEN-ONT-yes",
-   "last_seen": 0.42,
+   "last_seen": 0.415,
    "league": "",
    "mid": 0.425,
    "payout": null,
@@ -125201,7 +125201,7 @@
    "volume": 289
   },
   {
-   "close": null,
+   "close": 0.78,
    "cost": 4.41,
    "event": "KXT20MATCH-26DEC201800MLBWLVAMLBUTD",
    "fair": null,
@@ -125224,9 +125224,34 @@
    "team": "Auscon Melbourne United",
    "ticker": "KXT20MATCH-26DEC201800MLBWLVAMLBUTD-AMLBUTD",
    "volume": 168
+  },
+  {
+   "close": null,
+   "cost": 4.41,
+   "event": "KXVALORANTGAME-26DEC201900FNC100T",
+   "fair": null,
+   "fee": 0.12,
+   "id": "202612210012-KXVALORANTGAME-26DEC201900FNC100T-100T-yes",
+   "last_seen": 0.615,
+   "league": "",
+   "mid": 0.615,
+   "payout": null,
+   "placed": "2026-12-21T00:12:36.732781+00:00",
+   "pnl": null,
+   "price": 0.63,
+   "qty": 7,
+   "series": "KXVALORANTGAME",
+   "settled": null,
+   "side": "yes",
+   "spread": 0.03,
+   "start": "2026-12-21T01:00:00+00:00",
+   "status": "open",
+   "team": "100 Thieves",
+   "ticker": "KXVALORANTGAME-26DEC201900FNC100T-100T",
+   "volume": 6499
   }
  ],
- "cash": 4609.45,
+ "cash": 4615.92,
  "refills": [
   {
    "added": 635.09,
@@ -125240,7 +125265,6 @@
   }
  ],
  "seen_events": [
-  "KXAHLGAME-26DEC041905PROSPR",
   "KXAHLGAME-26DEC042000MANROC",
   "KXAHLGAME-26DEC042200CALCOA",
   "KXAHLGAME-26DEC042200TUCSAN",
@@ -130057,6 +130081,7 @@
   "KXVALORANTGAME-26DEC200300SPEMEA",
   "KXVALORANTGAME-26DEC201000PCFICTT",
   "KXVALORANTGAME-26DEC201100SGEGM",
+  "KXVALORANTGAME-26DEC201900FNC100T",
   "KXVALORANTGAME-26DEC201900FNCSEN",
   "KXVALORANTGAME-26NOV140000ZFAC",
   "KXVALORANTGAME-26NOV140100LNGKBG",
@@ -130701,25 +130726,25 @@
      93
     ],
     "70-80c": [
-     132,
-     101
+     133,
+     102
     ],
     "80-90c": [
      122,
      99
     ],
     "90-100c": [
-     327,
-     319
+     328,
+     320
     ]
    },
-   "clv_n": 1482,
-   "n": 1483,
-   "pnl": -5.17,
-   "roi": -0.002,
-   "staked": 3324.17,
-   "win_rate": 0.621,
-   "won": 921
+   "clv_n": 1484,
+   "n": 1485,
+   "pnl": -3.62,
+   "roi": -0.001,
+   "staked": 3333.62,
+   "win_rate": 0.622,
+   "won": 923
   },
   "KXNCAAWBGAME": {
    "avg_clv": -0.0099,
@@ -130730,7 +130755,7 @@
      0
     ],
     "10-20c": [
-     134,
+     135,
      13
     ],
     "20-30c": [
@@ -130766,11 +130791,11 @@
      362
     ]
    },
-   "clv_n": 1244,
-   "n": 1269,
-   "pnl": -336.41,
-   "roi": -0.115,
-   "staked": 2913.41,
+   "clv_n": 1245,
+   "n": 1270,
+   "pnl": -341.48,
+   "roi": -0.117,
+   "staked": 2918.48,
    "win_rate": 0.602,
    "won": 764
   },
@@ -131233,5 +131258,5 @@
    "won": 12
   }
  },
- "updated": "2026-12-20T23:44:45.053821+00:00"
+ "updated": "2026-12-21T00:12:36.732781+00:00"
 }
