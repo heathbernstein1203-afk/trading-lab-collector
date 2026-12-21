@@ -20875,16 +20875,6 @@
  "cash": 4626.12,
  "log": [
   {
-   "cash": 738.73,
-   "equity": 892.25,
-   "events": [
-    "filled KXNCAAWBGAME-26DEC07CHSOGASO-CHSO no at 0.96"
-   ],
-   "markets": 327,
-   "matched": 23,
-   "t": "2026-12-07T06:09:46.584557+00:00"
-  },
-  {
    "cash": 733.07,
    "equity": 893.93,
    "events": [
@@ -26190,6 +26180,14 @@
    "markets": 574,
    "matched": 48,
    "t": "2026-12-21T07:38:13.937808+00:00"
+  },
+  {
+   "cash": 4626.12,
+   "equity": 4684.56,
+   "events": [],
+   "markets": 576,
+   "matched": 48,
+   "t": "2026-12-21T08:06:05.004219+00:00"
   }
  ],
  "peak": 5145.18,
