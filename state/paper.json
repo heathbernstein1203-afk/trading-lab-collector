@@ -20926,7 +20926,7 @@
    "fair": null,
    "fee": 0.27,
    "id": "202612211216-KXNCAAWBGAME-26DEC21FGCUAC-AC-no",
-   "last_seen": 0.23,
+   "last_seen": 0.225,
    "league": "",
    "limit": null,
    "payout": null,
@@ -20950,7 +20950,7 @@
    "fair": null,
    "fee": 0.26,
    "id": "202612211216-KXNCAAWBGAME-26DEC21JOESLIB-JOES-no",
-   "last_seen": 0.26,
+   "last_seen": 0.25,
    "league": "",
    "limit": null,
    "payout": null,
@@ -20970,21 +20970,6 @@
  ],
  "cash": 4570.7,
  "log": [
-  {
-   "cash": 788.07,
-   "equity": 896.41,
-   "events": [
-    "won KXNCAAWBGAME-26DEC07PVLAM-PV no pnl 1.4",
-    "won KXNCAAWBGAME-26DEC07CHSOGASO-CHSO no pnl 1.08",
-    "new fav-maker KXNBAGAME-26DEC08SASMEM-SAS yes x11 @ 0.73",
-    "new no-longshot KXUCLGAME-26DEC08BMUSLA-SLA no x28 @ 0.95",
-    "demo placed KXNBAGAME-26DEC08SASMEM-SAS yes x11 @ 73c",
-    "demo placed KXUCLGAME-26DEC08BMUSLA-SLA no x28 @ 95c"
-   ],
-   "markets": 371,
-   "matched": 32,
-   "t": "2026-12-07T19:04:19.948317+00:00"
-  },
   {
    "cash": 788.07,
    "equity": 896.41,
@@ -26285,6 +26270,14 @@
    "markets": 566,
    "matched": 56,
    "t": "2026-12-21T12:16:47.876661+00:00"
+  },
+  {
+   "cash": 4570.7,
+   "equity": 4684.56,
+   "events": [],
+   "markets": 566,
+   "matched": 56,
+   "t": "2026-12-21T12:44:30.461473+00:00"
   }
  ],
  "peak": 5145.18,
