@@ -20686,7 +20686,7 @@
    "fair": 0.725,
    "fee": 0.11,
    "id": "202612210012-KXNCAAMBGAME-26DEC21GBSDST-SDST-yes",
-   "last_seen": 0.685,
+   "last_seen": 0.68,
    "league": "NCAAMB",
    "limit": 0.7,
    "payout": null,
@@ -20774,20 +20774,58 @@
    "strategy": "fav-maker",
    "team": "UAB",
    "ticker": "KXNCAAMBGAME-26DEC21UNCAUAB-UAB"
+  },
+  {
+   "close": null,
+   "cost": 0.0,
+   "event": "KXNCAAMBGAME-26DEC21JVSTWICH",
+   "fair": 0.9435,
+   "fee": 0.0,
+   "id": "202612210425-KXNCAAMBGAME-26DEC21JVSTWICH-JVST-no",
+   "last_seen": 0.93,
+   "league": "NCAAMB",
+   "limit": 0.93,
+   "payout": null,
+   "placed": "2026-12-21T04:25:56.520449+00:00",
+   "pnl": null,
+   "price": null,
+   "qty": 43,
+   "reason": "YES at 0.07: fading the longshot with a NO limit at 0.93",
+   "settled": null,
+   "side": "no",
+   "start": "2026-12-22T00:00:00+00:00",
+   "status": "pending",
+   "strategy": "no-longshot",
+   "team": "Jacksonville St.",
+   "ticker": "KXNCAAMBGAME-26DEC21JVSTWICH-JVST"
+  },
+  {
+   "close": null,
+   "cost": 0.0,
+   "event": "KXNCAAMBGAME-26DEC21LINWKSU",
+   "fair": 0.9504,
+   "fee": 0.0,
+   "id": "202612210425-KXNCAAMBGAME-26DEC21LINWKSU-LINW-no",
+   "last_seen": 0.95,
+   "league": "NCAAMB",
+   "limit": 0.95,
+   "payout": null,
+   "placed": "2026-12-21T04:25:56.520449+00:00",
+   "pnl": null,
+   "price": null,
+   "qty": 42,
+   "reason": "YES at 0.05: fading the longshot with a NO limit at 0.95",
+   "settled": null,
+   "side": "no",
+   "start": "2026-12-22T01:00:00+00:00",
+   "status": "pending",
+   "strategy": "no-longshot",
+   "team": "Lindenwood",
+   "ticker": "KXNCAAMBGAME-26DEC21LINWKSU-LINW"
   }
  ],
  "cash": 4618.31,
  "log": [
-  {
-   "cash": 798.37,
-   "equity": 874.93,
-   "events": [
-    "filled KXNCAAMBGAME-26DEC06MVSUUNT-MVSU no at 0.97"
-   ],
-   "markets": 422,
-   "matched": 32,
-   "t": "2026-12-06T20:47:10.887801+00:00"
-  },
   {
    "cash": 802.37,
    "equity": 875.97,
@@ -26131,6 +26169,19 @@
    "markets": 584,
    "matched": 45,
    "t": "2026-12-21T03:58:16.854714+00:00"
+  },
+  {
+   "cash": 4618.31,
+   "equity": 4682.56,
+   "events": [
+    "new no-longshot KXNCAAMBGAME-26DEC21JVSTWICH-JVST no x43 @ 0.93",
+    "new no-longshot KXNCAAMBGAME-26DEC21LINWKSU-LINW no x42 @ 0.95",
+    "demo placed KXNCAAMBGAME-26DEC21JVSTWICH-JVST no x43 @ 93c",
+    "demo placed KXNCAAMBGAME-26DEC21LINWKSU-LINW no x42 @ 95c"
+   ],
+   "markets": 578,
+   "matched": 46,
+   "t": "2026-12-21T04:25:56.520449+00:00"
   }
  ],
  "peak": 5145.18,
