@@ -20458,7 +20458,7 @@
    "settled": null,
    "side": "no",
    "start": "2026-12-21T01:30:00+00:00",
-   "status": "pending",
+   "status": "cancelled",
    "strategy": "no-longshot",
    "team": "Stanford",
    "ticker": "KXNCAAWBGAME-26DEC20OSUSTAN-STAN"
@@ -20662,7 +20662,7 @@
    "fair": null,
    "fee": 0.24,
    "id": "202612202101-KXNCAAWBGAME-26DEC20DUKEUSC-USC-no",
-   "last_seen": 0.315,
+   "last_seen": 0.305,
    "league": "",
    "limit": null,
    "payout": null,
@@ -20706,14 +20706,6 @@
  ],
  "cash": 4615.56,
  "log": [
-  {
-   "cash": 854.95,
-   "equity": 888.99,
-   "events": [],
-   "markets": 488,
-   "matched": 58,
-   "t": "2026-12-06T14:47:08.570076+00:00"
-  },
   {
    "cash": 849.35,
    "equity": 888.99,
@@ -26071,6 +26063,16 @@
    "markets": 592,
    "matched": 33,
    "t": "2026-12-21T01:07:29.233057+00:00"
+  },
+  {
+   "cash": 4615.56,
+   "equity": 4680.5,
+   "events": [
+    "cancelled KXNCAAWBGAME-26DEC20OSUSTAN-STAN no (not filled before start)"
+   ],
+   "markets": 598,
+   "matched": 29,
+   "t": "2026-12-21T01:35:01.181183+00:00"
   }
  ],
  "peak": 5145.18,
