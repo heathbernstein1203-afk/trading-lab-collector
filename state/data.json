@@ -125482,7 +125482,7 @@
    "fair": null,
    "fee": 0.02,
    "id": "202612211026-KXNCAAWBGAME-26DEC21DSUHOF-HOF-yes",
-   "last_seen": 0.945,
+   "last_seen": 0.95,
    "league": "",
    "mid": 0.945,
    "payout": null,
@@ -125582,7 +125582,7 @@
    "fair": null,
    "fee": 0.2,
    "id": "202612211054-KXLIIGAGAME-26DEC211130TAPVAA-VAA-yes",
-   "last_seen": 0.385,
+   "last_seen": 0.38,
    "league": "",
    "mid": 0.385,
    "payout": null,
@@ -125649,9 +125649,59 @@
    "team": "Stetson",
    "ticker": "KXNCAAWBGAME-26DEC21TOWSSTET-STET",
    "volume": 263
+  },
+  {
+   "close": null,
+   "cost": 4.95,
+   "event": "KXNCAAMBGAME-26DEC21UNOIW",
+   "fair": null,
+   "fee": 0.16,
+   "id": "202612211121-KXNCAAMBGAME-26DEC21UNOIW-IW-yes",
+   "last_seen": 0.545,
+   "league": "",
+   "mid": 0.545,
+   "payout": null,
+   "placed": "2026-12-21T11:21:45.603020+00:00",
+   "pnl": null,
+   "price": 0.55,
+   "qty": 9,
+   "series": "KXNCAAMBGAME",
+   "settled": null,
+   "side": "yes",
+   "spread": 0.01,
+   "start": "2026-12-21T17:00:00+00:00",
+   "status": "open",
+   "team": "Incarnate Word",
+   "ticker": "KXNCAAMBGAME-26DEC21UNOIW-IW",
+   "volume": 3655
+  },
+  {
+   "close": null,
+   "cost": 4.75,
+   "event": "KXNCAAWBGAME-26DEC21AMERUMBC",
+   "fair": null,
+   "fee": 0.02,
+   "id": "202612211121-KXNCAAWBGAME-26DEC21AMERUMBC-UMBC-yes",
+   "last_seen": 0.94,
+   "league": "",
+   "mid": 0.94,
+   "payout": null,
+   "placed": "2026-12-21T11:21:45.603020+00:00",
+   "pnl": null,
+   "price": 0.95,
+   "qty": 5,
+   "series": "KXNCAAWBGAME",
+   "settled": null,
+   "side": "yes",
+   "spread": 0.02,
+   "start": "2026-12-21T17:00:00+00:00",
+   "status": "open",
+   "team": "UMBC",
+   "ticker": "KXNCAAWBGAME-26DEC21AMERUMBC-UMBC",
+   "volume": 116
   }
  ],
- "cash": 4763.35,
+ "cash": 4753.47,
  "refills": [
   {
    "added": 635.09,
@@ -125665,8 +125715,6 @@
   }
  ],
  "seen_events": [
-  "KXAHLGAME-26DEC081030WILCHA",
-  "KXAHLGAME-26DEC082000MANROC",
   "KXAHLGAME-26DEC082200CALCOA",
   "KXAHLGAME-26DEC091900CLETOR",
   "KXAHLGAME-26DEC091900UTILAV",
@@ -127420,6 +127468,7 @@
   "KXNCAAMBGAME-26DEC20UTUCSF",
   "KXNCAAMBGAME-26DEC20UVACONN",
   "KXNCAAMBGAME-26DEC20UVMRMU",
+  "KXNCAAMBGAME-26DEC21UNOIW",
   "KXNCAAMBGAME-26NOV13ALCNTARL",
   "KXNCAAMBGAME-26NOV13AMCCFSU",
   "KXNCAAMBGAME-26NOV13APPCHAR",
@@ -128798,6 +128847,7 @@
   "KXNCAAWBGAME-26DEC20WICHSHSU",
   "KXNCAAWBGAME-26DEC20WSULIB",
   "KXNCAAWBGAME-26DEC20WVUUCF",
+  "KXNCAAWBGAME-26DEC21AMERUMBC",
   "KXNCAAWBGAME-26DEC21DSUHOF",
   "KXNCAAWBGAME-26DEC21HCWSU",
   "KXNCAAWBGAME-26DEC21NDSUTEM",
@@ -131658,5 +131708,5 @@
    "won": 12
   }
  },
- "updated": "2026-12-21T10:54:18.948106+00:00"
+ "updated": "2026-12-21T11:21:45.603020+00:00"
 }
