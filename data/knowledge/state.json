@@ -181,23 +181,29 @@
  "inj_missing": {
   "NBA": {},
   "NFL": {
+   "Carolina Panthers|Ja'Tavion Sanders": [
+    "Active",
+    "TE",
+    "Sanders is active for Sunday's game against the Saints, Alex Zietlow of The Charlotte Observer reports.",
+    1
+   ],
    "New York Giants|Colton Hood": [
     "Active",
     "CB",
     "Hood (concussion) no longer has an injury designation for Sunday's game against the Seahawks, Matt Citak of the Giants' official site reports.",
-    2
+    3
    ],
    "New York Jets|Malachi Moore": [
     "Active",
     "S",
     "Moore (knee) is active for Sunday's game against the Broncos.",
-    1
+    2
    ],
    "Washington Commanders|Chig Okonkwo": [
     "Active",
     "TE",
     "Okonkwo caught three of six passes for 12 yards during the Commanders' 22-19 overtime win over the Texans on Sunday.",
-    1
+    2
    ]
   },
   "NHL": {
@@ -205,7 +211,7 @@
     "Injured Reserve",
     "D",
     "Tucker (knee) was assigned to AHL Springfield on Thursday for conditioning purposes.",
-    1
+    2
    ]
   }
  },
@@ -242,7 +248,7 @@
     "Atlanta recalled Gueye (foot) from the G League's College Park Skyhawks on Tuesday."
    ],
    "Boston Celtics|Neemias Queta": [
-    "Out",
+    "Day-To-Day",
     "C",
     "Queta (knee) is out for Sunday's game against the Pistons, Jack Simone of BostonSportsJournal.com reports."
    ],
@@ -337,7 +343,7 @@
     "Melton (knee) is listed as out for Sunday's game versus Milwaukee."
    ],
    "Golden State Warriors|Draymond Green": [
-    "Out",
+    "Day-To-Day",
     "F",
     "Green (abdomen) has been ruled out for Sunday's game against the Bucks."
    ],
@@ -372,7 +378,7 @@
     "Head coach Rick Carlise confirmed Sheppard will miss \"months\" after undergoing surgery to repair a torn meniscus in his left knee, Tony East of Forbes.com reports."
    ],
    "Indiana Pacers|Braden Smith": [
-    "Out",
+    "Day-To-Day",
     "G",
     "Smith (shoulder) is listed as out for Sunday's game versus the Clippers."
    ],
@@ -457,12 +463,12 @@
     "Jerome will miss at least three weeks due to a moderate right hamstring strain, NBA reporter Marc Stein reports."
    ],
    "Miami Heat|Andrew Wiggins": [
-    "Out",
+    "Day-To-Day",
     "F",
     "Wiggins (back) has been ruled out for Sunday's game against the Kings."
    ],
    "Milwaukee Bucks|Caris LeVert": [
-    "Out",
+    "Day-To-Day",
     "G",
     "LeVert (knee) has been ruled out for Sunday's game against the Warriors."
    ],
@@ -482,7 +488,7 @@
     "Ament (back) has been ruled out for Sunday's game against Golden State."
    ],
    "Milwaukee Bucks|Tyler Herro": [
-    "Out",
+    "Day-To-Day",
     "G",
     "Herro (back) is listed as out for Sunday's game against the Warriors."
    ],
@@ -527,7 +533,7 @@
     "Matkovic (Achilles) has been ruled out for Sunday's game versus the Spurs."
    ],
    "New Orleans Pelicans|Trendon Watford": [
-    "Out",
+    "Day-To-Day",
     "F",
     "Watford (ankle) has been ruled out for Sunday's game against the Spurs, Jim Eichenhofer of the Pelicans' official site reports."
    ],
@@ -647,7 +653,7 @@
     "Gillespie (ankle) has been ruled out for Sunday's game against Memphis."
    ],
    "Phoenix Suns|Dillon Brooks": [
-    "Out",
+    "Day-To-Day",
     "F",
     "Brooks (knee) is listed as out for Sunday's game in Memphis, Duane Rankin of The Arizona Republic reports."
    ],
@@ -747,7 +753,7 @@
     "Champagnie (foot) is expected to miss several months, per Josh Robbins of The Athletic."
    ],
    "Washington Wizards|Tre Johnson": [
-    "Out",
+    "Day-To-Day",
     "G",
     "Johnson (knee) has been ruled out for Sunday's game against the Nets."
    ],
@@ -1313,11 +1319,6 @@
     "OT",
     "Ekwonu (knee) was not activated from the reserve/PUP list Saturday and has been ruled out for Sunday's game against Cincinnati, Joe Person of The Athletic reports."
    ],
-   "Carolina Panthers|Ja'Tavion Sanders": [
-    "Active",
-    "TE",
-    "Sanders is active for Sunday's game against the Saints, Alex Zietlow of The Charlotte Observer reports."
-   ],
    "Carolina Panthers|Jalen Coker": [
     "Active",
     "WR",
@@ -1337,6 +1338,11 @@
     "Active",
     "RB",
     "Brooks rushed 10 times for 45 yards during Sunday's 45-20 win over the Bengals."
+   ],
+   "Carolina Panthers|Kenny Pickett": [
+    "Active",
+    "QB",
+    "Pickett took the field for the Panthers' final eight offensive snaps of Sunday's 45-20 win over the Bengals, completing his lone pass attempt for 17 yards while losing two yards on two kneeldowns."
    ],
    "Carolina Panthers|Mitchell Evans": [
     "Active",
@@ -3486,7 +3492,7 @@
    "New England Patriots|Rhamondre Stevenson": [
     "Active",
     "RB",
-    "With TreVeyon Henderson (illness) ruled out for Monday's matchup against Kansas City, Stevenson will likely continue to log a heavy share of the work out of New England's backfield."
+    "Stevenson remains on track to handle the bulk of the snaps and touches out of the New England backfield Monday against Kansas City after the Patriots ruled out TreVeyon Henderson (illness) for Week 15."
    ],
    "New England Patriots|Robert Spillane": [
     "Active",
@@ -3496,12 +3502,12 @@
    "New England Patriots|Tommy DeVito": [
     "Questionable",
     "QB",
-    "DeVito (chest/ribs) is expected to play Monday night against the Chiefs, Ian Rapoport of NFL Network reports."
+    "DeVito (chest) remains listed as questionable but is expected to play in Monday's game against the Chiefs, Ian Rapoport of NFL Network reports."
    ],
    "New England Patriots|TreVeyon Henderson": [
     "Injured Reserve",
     "RB",
-    "Henderson (illness) has been downgraded to out for Monday night's game against the Chiefs."
+    "Henderson (illness) has been downgraded to out for Monday's game against the Chiefs."
    ],
    "New England Patriots|Will Campbell": [
     "Active",
@@ -4521,7 +4527,7 @@
    "Tennessee Titans|Carnell Tate": [
     "Questionable",
     "WR",
-    "Head coach Robert Saleh said after Sunday's 20-14 win over the Colts that he's hopeful Tate is dealing with only a low-ankle sprain and didn't suffer any broken bones during the contest, Jim Wyatt of the team's official site reports. Tate recorded three catches for 21 yards on three targets prior to"
+    "Tate was diagnosed Monday with a low-grade ankle sprain and is expected to be viewed as week-to-week, Adam Schefter of ESPN reports."
    ],
    "Tennessee Titans|Chandler Zavala": [
     "Out",
@@ -5101,9 +5107,9 @@
     "The Penguins announced Wednesday that Chinakhov (lower body) is considered week-to-week and will be re-evaluated after Christmas."
    ],
    "Pittsburgh Penguins|Evgeni Malkin": [
-    "Out",
+    "Day-To-Day",
     "C",
-    "out"
+    "day-to-day"
    ],
    "Pittsburgh Penguins|Owen Pickering": [
     "Out",
@@ -5328,17 +5334,17 @@
   }
  },
  "last_counts": {
-  "big_trades": 20,
+  "big_trades": 44,
   "box_score_rows": 0,
   "game_injury_rows": 0,
-  "injury_changes": 9,
+  "injury_changes": 11,
   "sec_new_reports": 0,
   "sec_symbols": 0,
-  "sports_news": 2,
-  "stock_news": 19,
-  "world_news": 11
+  "sports_news": 3,
+  "stock_news": 32,
+  "world_news": 29
  },
- "last_run": "2026-12-21T15:29:49+00:00",
+ "last_run": "2026-12-21T15:57:25+00:00",
  "sec": {},
  "sec_cik": {
   "AAPL": 320193,
@@ -5373,7 +5379,7 @@
  },
  "sec_cik_at": "2026-12-21T04:25:56+00:00",
  "sec_cursor": 6,
- "seconds": 9.3,
+ "seconds": 9.1,
  "seen_ids": [
   "095b2c90c7c3",
   "3a3dda5162b7",
@@ -12381,9 +12387,73 @@
   "d2dbe8254a0d",
   "90bed40671fa",
   "ff737c517403",
-  "f52a7694d60c"
+  "f52a7694d60c",
+  "de594359ab4d",
+  "5d57ffe64609",
+  "11a10d246a9c",
+  "aff0f6bb491d",
+  "518abbd26208",
+  "33e19536cf99",
+  "35ace3f7ba05",
+  "15f53baf3685",
+  "f4c3a4d0b445",
+  "b10e896933f8",
+  "1c6f99dc25bb",
+  "9cd3c8076a9c",
+  "5b5d00554b8a",
+  "338386bf6ce7",
+  "aa858d11a2ff",
+  "f7d0d5d24d2a",
+  "63fbb3a3395a",
+  "6b10cee3b8ec",
+  "12f74293ca5f",
+  "c3a63f6950bf",
+  "d223b91a2020",
+  "f8142532824b",
+  "7d15d44b29a2",
+  "b5ba9daa6141",
+  "4cc441f58d8e",
+  "87fcdfea2216",
+  "a1b8ae0566ef",
+  "b8797af27e70",
+  "202f113e5d0c",
+  "e0207857ee30",
+  "93dada4ad7b7",
+  "5f354317b54e",
+  "d1b2e78858ca",
+  "bbc3a0a04dca",
+  "de2ea13c7404",
+  "11447f4de5e6",
+  "7878e33c0979",
+  "d3090bfc9984",
+  "b9bb645c71cc",
+  "5d80a839271a",
+  "62e762029b26",
+  "923b78e5cc01",
+  "22b589290ef0",
+  "2f725dcbc186",
+  "7bf9d45e25b3",
+  "7832c570d9dc",
+  "51d7f0622504",
+  "10196f0ab178",
+  "034a57831df7",
+  "40f4f1c5a225",
+  "23937a7829df",
+  "565416f2a877",
+  "3f25dc892772",
+  "cc0dd9d37bae",
+  "de897b3580c9",
+  "1af6b5e01794",
+  "0bb5358ca5d2",
+  "28bac291022f",
+  "4223f9574af2",
+  "1b415eebfb43",
+  "131dbe99c5ff",
+  "5ff72b4fe113",
+  "834a4fe7475e",
+  "e5961a8cef91"
  ],
  "standings_at": "2026-12-21T06:15:48+00:00",
- "stock_cursor": 36,
- "trades_since": "2026-12-21T15:31:22.543779Z"
+ "stock_cursor": 0,
+ "trades_since": "2026-12-21T15:58:58.236849Z"
 }
