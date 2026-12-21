@@ -125301,7 +125301,7 @@
    "volume": 126
   },
   {
-   "close": null,
+   "close": 0.575,
    "cost": 4.95,
    "event": "KXT20MATCH-26DEC210315BHMS",
    "fair": null,
@@ -125424,9 +125424,34 @@
    "team": "Al Hilal",
    "ticker": "KXSAUDIPLGAME-26DEC21RIYHIL-HIL",
    "volume": 28513
+  },
+  {
+   "close": null,
+   "cost": 4.73,
+   "event": "KXVALORANTGAME-26DEC210930BBLFUT",
+   "fair": null,
+   "fee": 0.19,
+   "id": "202612210931-KXVALORANTGAME-26DEC210930BBLFUT-BBL-yes",
+   "last_seen": 0.425,
+   "league": "",
+   "mid": 0.425,
+   "payout": null,
+   "placed": "2026-12-21T09:31:08.804635+00:00",
+   "pnl": null,
+   "price": 0.43,
+   "qty": 11,
+   "series": "KXVALORANTGAME",
+   "settled": null,
+   "side": "yes",
+   "spread": 0.01,
+   "start": "2026-12-21T15:30:00+00:00",
+   "status": "open",
+   "team": "BBL Esports",
+   "ticker": "KXVALORANTGAME-26DEC210930BBLFUT-BBL",
+   "volume": 10410
   }
  ],
- "cash": 4807.89,
+ "cash": 4802.97,
  "refills": [
   {
    "added": 635.09,
@@ -125440,7 +125465,6 @@
   }
  ],
  "seen_events": [
-  "KXAHLGAME-26DEC051905HARPRO",
   "KXAHLGAME-26DEC052100TUCSAN",
   "KXAHLGAME-26DEC052210ONTBAK",
   "KXAHLGAME-26DEC061505HERLEH",
@@ -130258,6 +130282,7 @@
   "KXVALORANTGAME-26DEC201100SGEGM",
   "KXVALORANTGAME-26DEC201900FNC100T",
   "KXVALORANTGAME-26DEC201900FNCSEN",
+  "KXVALORANTGAME-26DEC210930BBLFUT",
   "KXVALORANTGAME-26NOV140000ZFAC",
   "KXVALORANTGAME-26NOV140100LNGKBG",
   "KXVALORANTGAME-26NOV140330FPXYOU",
@@ -131433,5 +131458,5 @@
    "won": 12
   }
  },
- "updated": "2026-12-21T09:03:22.201424+00:00"
+ "updated": "2026-12-21T09:31:08.804635+00:00"
 }
