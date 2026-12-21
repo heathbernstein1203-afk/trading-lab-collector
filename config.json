@@ -14,6 +14,7 @@
   "drawdown_brake": 0.2,
   "min_volume": 100,
   "horizon_hours": 12,
+  "stale_limit": 0.03,
   "strategies": {
     "line-edge": {
       "on": true,

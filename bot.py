@@ -245,8 +245,12 @@ def place(state, cfg, m, side, strategy, price, qty, fair, reason, now, limit=Fa
     return bet
 
 
-def manage_book(state, markets, now):
-    """Fill/cancel limit orders, track closing prices."""
+def manage_book(state, markets, now, stale=0.03):
+    """Fill/cancel limit orders, track closing prices.
+
+    A pending limit whose side can now be bought `stale` or more below the limit is cancelled, not filled:
+    the market has moved away from the price we posted, and a resting order would only be filled by sellers
+    who know more than we do (Dec 21: Rockford IceHogs NO limit 0.91 filled while NO traded near 0.57)."""
     events = []
     for b in state["bets"]:
         m = markets.get(b["ticker"])
@@ -259,6 +263,11 @@ def manage_book(state, markets, now):
                 continue
             if m:
                 ask, _ = side_prices(m, b["side"])
+                if stale and ask is not None and ask <= b["limit"] - stale + 1e-9:
+                    b["status"] = "cancelled"
+                    b["cancel_reason"] = f"stale: ask {ask:.2f} is {(b['limit'] - ask) * 100:.0f}c under the limit {b['limit']:.2f}"
+                    events.append(f"cancelled {b['ticker']} {b['side']} ({b['cancel_reason']})")
+                    continue
                 if ask is not None and ask <= b["limit"]:
                     cost = round(b["qty"] * b["limit"], 2)
                     fee = maker_fee(b["qty"], b["limit"])  # charged from Dec 16 on; older fills stay fee-free
@@ -590,7 +599,7 @@ def run(now, kalshi_rows, espn_rows):
     state = load(STATE, {"cash": cfg["bankroll_start"], "peak": cfg["bankroll_start"], "bets": [], "log": []})
     markets = kalshi_markets(kalshi_rows)
     matched = attach_fair(markets, espn_games(espn_rows))
-    events = manage_book(state, markets, now)
+    events = manage_book(state, markets, now, cfg.get("stale_limit", 0.03))
     events += settle(state, now)
     new = find_bets(state, cfg, markets, now)
     try:  # live in-game bets; a failure here never stops the main bot
