@@ -13,7 +13,7 @@
   "max_open_bets": 60,
   "drawdown_brake": 0.2,
   "min_volume": 100,
-  "horizon_hours": 36,
+  "horizon_hours": 12,
   "strategies": {
     "line-edge": {
       "on": true,
