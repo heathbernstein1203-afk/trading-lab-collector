@@ -20998,7 +20998,7 @@
    "fair": null,
    "fee": 0.07,
    "id": "202612211311-KXNCAAMBGAME-26DEC22TXSORICE-TXSO-no",
-   "last_seen": 0.905,
+   "last_seen": 0.915,
    "league": "NCAAMB",
    "limit": 0.91,
    "payout": null,
@@ -21358,7 +21358,7 @@
    "fair": null,
    "fee": 0.27,
    "id": "202612211815-KXNCAAWBGAME-26DEC21MTUUSF-USF-no",
-   "last_seen": 0.23,
+   "last_seen": 0.235,
    "league": "",
    "limit": null,
    "payout": null,
@@ -21616,7 +21616,7 @@
    "ticker": "KXNCAAWBGAME-26DEC21NAULBSU-NAU"
   },
   {
-   "close": null,
+   "close": 0.355,
    "cost": 139.49,
    "event": "KXNCAAMBGAME-26DEC21BSUSCU",
    "fair": 0.6318,
@@ -21638,18 +21638,34 @@
    "strategy": "line-edge",
    "team": "Santa Clara",
    "ticker": "KXNCAAMBGAME-26DEC21BSUSCU-SCU"
+  },
+  {
+   "close": null,
+   "cost": 0.0,
+   "event": "KXNCAAWBGAME-26DEC21NWSTLAM",
+   "fair": null,
+   "fee": 0.0,
+   "id": "202612212251-KXNCAAWBGAME-26DEC21NWSTLAM-NWST-no",
+   "last_seen": 0.9,
+   "league": "",
+   "limit": 0.9,
+   "payout": null,
+   "placed": "2026-12-21T22:51:59.751577+00:00",
+   "pnl": null,
+   "price": null,
+   "qty": 44,
+   "reason": "YES at 0.10: fading the longshot with a NO limit at 0.90",
+   "settled": null,
+   "side": "no",
+   "start": "2026-12-22T00:30:00+00:00",
+   "status": "pending",
+   "strategy": "no-longshot",
+   "team": "Northwestern St.",
+   "ticker": "KXNCAAWBGAME-26DEC21NWSTLAM-NWST"
   }
  ],
  "cash": 4352.65,
  "log": [
-  {
-   "cash": 849.74,
-   "equity": 915.07,
-   "events": [],
-   "markets": 542,
-   "matched": 50,
-   "t": "2026-12-08T20:03:19.961438+00:00"
-  },
   {
    "cash": 849.74,
    "equity": 915.07,
@@ -26974,6 +26990,16 @@
    "markets": 480,
    "matched": 58,
    "t": "2026-12-21T22:24:19.473836+00:00"
+  },
+  {
+   "cash": 4352.65,
+   "equity": 4668.04,
+   "events": [
+    "new no-longshot KXNCAAWBGAME-26DEC21NWSTLAM-NWST no x44 @ 0.9"
+   ],
+   "markets": 474,
+   "matched": 61,
+   "t": "2026-12-21T22:51:59.751577+00:00"
   }
  ],
  "peak": 5145.18,
