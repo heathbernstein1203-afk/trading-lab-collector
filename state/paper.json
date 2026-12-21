@@ -20902,7 +20902,7 @@
    "fair": null,
    "fee": 0.25,
    "id": "202612211026-KXNCAAWBGAME-26DEC21HCWSU-WSU-no",
-   "last_seen": 0.25,
+   "last_seen": 0.255,
    "league": "",
    "limit": null,
    "payout": null,
@@ -20974,7 +20974,7 @@
    "fair": null,
    "fee": 0.25,
    "id": "202612211311-KXNCAAWBGAME-26DEC21PORTUNM-PORT-no",
-   "last_seen": 0.275,
+   "last_seen": 0.285,
    "league": "",
    "limit": null,
    "payout": null,
@@ -21046,7 +21046,7 @@
    "fair": null,
    "fee": 0.2,
    "id": "202612211311-KXNCAAWBGAME-26DEC21LONGCOOK-LONG-no",
-   "last_seen": 0.395,
+   "last_seen": 0.365,
    "league": "",
    "limit": null,
    "payout": null,
@@ -21094,7 +21094,7 @@
    "fair": null,
    "fee": 0.2,
    "id": "202612211311-KXNCAAWBGAME-26DEC21DELBUCK-BUCK-no",
-   "last_seen": 0.39,
+   "last_seen": 0.385,
    "league": "",
    "limit": null,
    "payout": null,
@@ -21118,7 +21118,7 @@
    "fair": null,
    "fee": 0.25,
    "id": "202612211311-KXNCAAWBGAME-26DEC21WINECU-ECU-no",
-   "last_seen": 0.265,
+   "last_seen": 0.26,
    "league": "",
    "limit": null,
    "payout": null,
@@ -21142,7 +21142,7 @@
    "fair": null,
    "fee": 0.27,
    "id": "202612211339-KXNCAAWBGAME-26DEC21TOWSSTET-TOWS-no",
-   "last_seen": 0.22,
+   "last_seen": 0.215,
    "league": "",
    "limit": null,
    "payout": null,
@@ -21258,14 +21258,6 @@
  ],
  "cash": 4456.15,
  "log": [
-  {
-   "cash": 788.07,
-   "equity": 896.41,
-   "events": [],
-   "markets": 505,
-   "matched": 36,
-   "t": "2026-12-08T01:54:01.486660+00:00"
-  },
   {
    "cash": 871.07,
    "equity": 908.19,
@@ -26577,6 +26569,14 @@
    "markets": 568,
    "matched": 57,
    "t": "2026-12-21T15:02:11.595044+00:00"
+  },
+  {
+   "cash": 4456.15,
+   "equity": 4684.56,
+   "events": [],
+   "markets": 568,
+   "matched": 57,
+   "t": "2026-12-21T15:29:49.655051+00:00"
   }
  ],
  "peak": 5145.18,
