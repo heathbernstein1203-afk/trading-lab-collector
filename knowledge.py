@@ -60,7 +60,7 @@ EARN_RESULT_HDR = ["seen"] + EARN_HDR[:-1]
 
 DEFAULTS = {"on": True, "budget_seconds": 150, "standings_every_hours": 12, "trade_pages": 5,
             "big_trade_dollars": 500, "stock_symbols": None, "stocks_per_run": 10,
-            "remove_after_runs": 12, "box_per_run": 30, "earnings_every_hours": 12,
+            "remove_after_runs": 12, "box_per_run": 20, "box_seconds": 75, "earnings_every_hours": 12,
             "earnings_days_back": 3, "earnings_days_ahead": 21}
 
 
@@ -434,29 +434,7 @@ def run(now, cfg):
         st["trades_since"] = newest
     counts["big_trades"] = _append(os.path.join(KDIR, "big_trades", f"{_month(now)}.csv"), TRADE_HDR, big)
 
-    # 6) box scores and game injury lists for finished games: who played, how much, who sat
-    done = st.get("box_done", [])
-    done_set = set(done)
-    box_n = inj_n = 0
-    for lg, eid, date, home in finished_games(col.DATA, now, BOX_LEAGUES, done_set, int(d["box_per_run"])):
-        if out_of_time():
-            break
-        js = col.get_json(f"{ESPN}/{BOX_LEAGUES[lg]}/summary?event={eid}", tries=1)
-        if not js:
-            continue
-        rows = parse_boxscore(js, lg, eid, date, home)
-        if not rows:
-            continue  # summary without a box score yet: try again next run
-        month = (date or f"{now:%Y-%m}")[:7]
-        box_n += _append(os.path.join(KDIR, "box_scores", lg, f"{month}.csv"), BOX_HDR, rows)
-        inj_n += _append(os.path.join(KDIR, "game_injuries", f"{month}.csv"), GAMEINJ_HDR,
-                         parse_game_injuries(js, lg, eid, date))
-        done.append(eid)
-    st["box_done"] = done[-5000:]
-    counts["box_score_rows"] = box_n
-    counts["game_injury_rows"] = inj_n
-
-    # 7) earnings calendar and results (Nasdaq), twice a day: dates, consensus, actual EPS, surprise
+    # 6) earnings calendar and results (Nasdaq), twice a day: dates, consensus, actual EPS, surprise
     last = st.get("earnings_at")
     if not last or (now - dt.datetime.fromisoformat(last)).total_seconds() > d["earnings_every_hours"] * 3600:
         cal = st.get("earnings", {})  # "date|SYM" -> row
@@ -490,6 +468,30 @@ def run(now, cfg):
                     w.writerow([cal[k].get(h, "") for h in EARN_HDR])
         counts["earnings_days"] = ok
         counts["earnings_results"] = _append(os.path.join(KDIR, "earnings", "results.csv"), EARN_RESULT_HDR, fresh)
+
+    # 7) box scores and game injury lists for finished games: who played, how much, who sat.
+    #    Each ESPN game summary is large (~1 MB), so box scores get their own time cap and run last.
+    t_box = time.time()
+    done = st.get("box_done", [])
+    done_set = set(done)
+    box_n = inj_n = 0
+    for lg, eid, date, home in finished_games(col.DATA, now, BOX_LEAGUES, done_set, int(d["box_per_run"])):
+        if out_of_time() or time.time() - t_box > d["box_seconds"]:
+            break
+        js = col.get_json(f"{ESPN}/{BOX_LEAGUES[lg]}/summary?event={eid}", tries=1)
+        if not js:
+            continue
+        rows = parse_boxscore(js, lg, eid, date, home)
+        if not rows:
+            continue  # summary without a box score yet: try again next run
+        month = (date or f"{now:%Y-%m}")[:7]
+        box_n += _append(os.path.join(KDIR, "box_scores", lg, f"{month}.csv"), BOX_HDR, rows)
+        inj_n += _append(os.path.join(KDIR, "game_injuries", f"{month}.csv"), GAMEINJ_HDR,
+                         parse_game_injuries(js, lg, eid, date))
+        done.append(eid)
+    st["box_done"] = done[-5000:]
+    counts["box_score_rows"] = box_n
+    counts["game_injury_rows"] = inj_n
 
     st["seen_ids"] = list(seen_ids)[-15000:]
     st["last_run"] = seen
