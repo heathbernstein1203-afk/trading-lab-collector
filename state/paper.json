@@ -20977,16 +20977,16 @@
    "last_seen": 0.28,
    "league": "",
    "limit": null,
-   "payout": null,
+   "payout": 0.0,
    "placed": "2026-12-21T13:11:56.042691+00:00",
-   "pnl": null,
+   "pnl": -5.18,
    "price": 0.29,
    "qty": 17,
    "reason": "Women's college favorite at 0.72 (60-80c): testing whether these are overpriced",
-   "settled": null,
+   "settled": "2026-12-21T21:29:01.026680+00:00",
    "side": "no",
    "start": "2026-12-21T19:00:00+00:00",
-   "status": "open",
+   "status": "lost",
    "strategy": "wcbb-fade",
    "team": "Portland",
    "ticker": "KXNCAAWBGAME-26DEC21PORTUNM-PORT"
@@ -20998,7 +20998,7 @@
    "fair": null,
    "fee": 0.07,
    "id": "202612211311-KXNCAAMBGAME-26DEC22TXSORICE-TXSO-no",
-   "last_seen": 0.905,
+   "last_seen": 0.91,
    "league": "NCAAMB",
    "limit": 0.91,
    "payout": null,
@@ -21049,16 +21049,16 @@
    "last_seen": 0.345,
    "league": "",
    "limit": null,
-   "payout": null,
+   "payout": 12.0,
    "placed": "2026-12-21T13:11:56.042691+00:00",
-   "pnl": null,
+   "pnl": 7.12,
    "price": 0.39,
    "qty": 12,
    "reason": "Women's college favorite at 0.62 (60-80c): testing whether these are overpriced",
-   "settled": null,
+   "settled": "2026-12-21T21:29:01.026680+00:00",
    "side": "no",
    "start": "2026-12-21T19:00:00+00:00",
-   "status": "open",
+   "status": "won",
    "strategy": "wcbb-fade",
    "team": "Longwood",
    "ticker": "KXNCAAWBGAME-26DEC21LONGCOOK-LONG"
@@ -21358,7 +21358,7 @@
    "fair": null,
    "fee": 0.27,
    "id": "202612211815-KXNCAAWBGAME-26DEC21MTUUSF-USF-no",
-   "last_seen": 0.225,
+   "last_seen": 0.23,
    "league": "",
    "limit": null,
    "payout": null,
@@ -21574,7 +21574,7 @@
    "fair": null,
    "fee": 0.24,
    "id": "202612212033-KXNCAAWBGAME-26DEC21BRWNBRY-BRY-no",
-   "last_seen": 0.295,
+   "last_seen": 0.3,
    "league": "",
    "limit": null,
    "payout": null,
@@ -21598,7 +21598,7 @@
    "fair": null,
    "fee": 0.26,
    "id": "202612212101-KXNCAAWBGAME-26DEC21NAULBSU-NAU-no",
-   "last_seen": 0.26,
+   "last_seen": 0.255,
    "league": "",
    "limit": null,
    "payout": null,
@@ -21616,16 +21616,8 @@
    "ticker": "KXNCAAWBGAME-26DEC21NAULBSU-NAU"
   }
  ],
- "cash": 4437.3,
+ "cash": 4449.3,
  "log": [
-  {
-   "cash": 849.74,
-   "equity": 915.07,
-   "events": [],
-   "markets": 500,
-   "matched": 49,
-   "t": "2026-12-08T17:06:45.792401+00:00"
-  },
   {
    "cash": 849.74,
    "equity": 915.07,
@@ -26943,6 +26935,17 @@
    "markets": 518,
    "matched": 56,
    "t": "2026-12-21T21:01:33.739869+00:00"
+  },
+  {
+   "cash": 4449.3,
+   "equity": 4662.88,
+   "events": [
+    "lost KXNCAAWBGAME-26DEC21PORTUNM-PORT no pnl -5.18",
+    "won KXNCAAWBGAME-26DEC21LONGCOOK-LONG no pnl 7.12"
+   ],
+   "markets": 502,
+   "matched": 56,
+   "t": "2026-12-21T21:29:01.026680+00:00"
   }
  ],
  "peak": 5145.18,
