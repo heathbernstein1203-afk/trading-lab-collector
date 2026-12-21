@@ -100,7 +100,7 @@ def test_run_offline(tmp_path, monkeypatch):
         return None
 
     monkeypatch.setattr(col, "get_json", fake_json)
-    monkeypatch.setattr(knowledge, "_get_text", lambda url, timeout=20: RSS)
+    monkeypatch.setattr(knowledge, "_get_text", lambda url, timeout=20, headers=None: RSS)
     cfg = {"knowledge": {"on": True}}
     ev = knowledge.run(NOW, cfg)
     assert ev and ev[0].startswith("knowledge:")
@@ -169,12 +169,17 @@ def test_box_scores_and_earnings_run(tmp_path, monkeypatch):
         seen_urls.append(url)
         if "/summary" in url:
             return SUMMARY
+        return None
+
+    def fake_fetch(url, headers=None, timeout=10):
+        seen_urls.append(url)
         if "nasdaq" in url:
-            assert headers and "Referer" in headers
+            assert headers and "Referer" in headers and timeout <= 10
             return EARN if "2026-12-18" in url else {"data": {"rows": []}}
         return None
 
     monkeypatch.setattr(col, "get_json", fake_json)
+    monkeypatch.setattr(knowledge, "_fetch_json", fake_fetch)
     monkeypatch.setattr(knowledge, "_get_text", lambda url, timeout=20: None)
     cfg = {"knowledge": {"stock_symbols": ["AMZN", "NVDA"]}}
     knowledge.run(NOW, cfg)
@@ -197,6 +202,96 @@ def test_box_scores_and_earnings_run(tmp_path, monkeypatch):
     knowledge.run(NOW + dt.timedelta(hours=13), cfg)
     st3 = json.load(open(kdir / "state.json"))
     assert st3["last_counts"]["earnings_results"] == 0 and st3["last_counts"]["earnings_days"] > 0
+
+
+SUBS = {"filings": {"recent": {
+    "form": ["8-K", "10-Q", "8-K", "8-K", "8-K", "8-K"],
+    "items": ["2.02,9.01", "", "5.02", "2.02,9.01", "2.02,9.01", "2.02,9.01"],
+    "filingDate": ["2026-11-17", "2026-11-20", "2026-10-01", "2026-08-26", "2026-05-20", "2026-02-25"],
+    "acceptanceDateTime": ["2026-11-17T21:20:51.000Z", "", "", "2026-08-26T12:05:00.000Z", "2026-05-20T20:21:19.000Z", ""]}}}
+EPS = {"units": {"USD/shares": [
+    {"start": "2025-01-27", "end": "2026-01-25", "val": 4.9, "fy": 2026, "fp": "FY", "form": "10-K", "filed": "2026-02-25"},
+    {"start": "2026-01-26", "end": "2026-07-26", "val": 4.85, "fy": 2027, "fp": "Q2", "form": "10-Q", "filed": "2026-08-26"},
+    {"start": "2026-07-27", "end": "2026-10-25", "val": 2.7, "fy": 2027, "fp": "Q3", "form": "10-Q", "filed": "2026-12-09"},
+    {"start": "2026-07-27", "end": "2026-10-25", "val": 2.7, "fy": 2027, "fp": "Q3", "form": "10-Q", "filed": "2026-12-09"}]}}
+
+
+def test_sec_parsers():
+    reps = knowledge.parse_sec_reports(SUBS, "NVDA", "2026-01-01")
+    assert [r["filed"] for r in reps] == ["2026-11-17", "2026-08-26", "2026-05-20", "2026-02-25"]
+    assert reps[0]["session"] == "after-close" and reps[1]["session"] == "before-open"  # 4:20 PM EST, 8:05 AM EDT
+    assert reps[2]["session"] == "after-close" and reps[3]["session"] == ""
+    assert reps[0]["next_estimate"] == "2027-02-09"  # median gap 84 days
+    eps = knowledge.parse_sec_eps(EPS, "NVDA")
+    assert [(e["fp"], e["eps_diluted"]) for e in eps] == [("FY", 4.9), ("Q3", 2.7)]  # 6-month Q2 total skipped
+    assert knowledge.parse_sec_reports(None, "X", "2026-01-01") == [] and knowledge.parse_sec_eps(None, "X") == []
+
+
+def test_sec_run(tmp_path, monkeypatch):
+    monkeypatch.setattr(knowledge, "KDIR", str(tmp_path / "k"))
+    monkeypatch.setattr(col, "DATA", str(tmp_path / "d"))
+    monkeypatch.setattr(col, "get_json", lambda url, tries=3, headers=None: None)
+    monkeypatch.setattr(knowledge, "_get_text", lambda url, timeout=20, headers=None: None)
+    subs = {"v": SUBS}
+    calls = []
+
+    def fake_fetch(url, headers=None, timeout=10):
+        calls.append(url)
+        if "company_tickers" in url:
+            assert "noreply" in headers["User-Agent"]
+            return {"0": {"cik_str": 1045810, "ticker": "NVDA"}, "1": {"cik_str": 884394, "ticker": "SPY"}}
+        if "submissions/CIK0001045810" in url:
+            return subs["v"]
+        if "submissions/CIK0000884394" in url:
+            return {"filings": {"recent": {"form": ["N-CSR"], "items": [""], "filingDate": ["2026-12-01"]}}}
+        if "EarningsPerShareDiluted" in url:
+            return EPS
+        return None
+
+    monkeypatch.setattr(knowledge, "_fetch_json", fake_fetch)
+    cfg = {"knowledge": {"stock_symbols": ["NVDA", "SPY", "AAPL"]}}
+    now = dt.datetime(2026, 12, 20, 12, tzinfo=dt.timezone.utc)
+    knowledge.run(now, cfg)
+    st = json.load(open(tmp_path / "k" / "state.json"))
+    assert st["sec_cik"] == {"NVDA": 1045810, "SPY": 884394}
+    assert st["last_counts"]["sec_symbols"] == 2 and st["last_counts"]["sec_new_reports"] == 0  # baseline
+    assert st["sec"]["SPY"]["fund"] is True and st["sec"]["NVDA"]["fund"] is False
+    assert not [u for u in calls if "CIK0000884394/us-gaap" in u]  # no EPS lookup for a fund
+    with open(tmp_path / "k" / "earnings" / "sec_eps.csv") as f:
+        assert len(list(csv.reader(f))) == 3
+    # a new earnings release appears: logged once, with the latest quarter's EPS
+    new = json.loads(json.dumps(SUBS))
+    for k, v in [("form", "8-K"), ("items", "2.02"), ("filingDate", "2026-12-20"), ("acceptanceDateTime", "2026-12-20T13:00:00.000Z")]:
+        new["filings"]["recent"][k].insert(0, v)
+    subs["v"] = new
+    calls.clear()
+    knowledge.run(now + dt.timedelta(minutes=30), cfg)
+    st2 = json.load(open(tmp_path / "k" / "state.json"))
+    assert st2["last_counts"]["sec_new_reports"] == 1
+    assert not [u for u in calls if "company_tickers" in u]  # ticker map cached for a week
+    assert not [u for u in calls if "CIK0000884394" in u]  # fund re-checked only weekly
+    with open(tmp_path / "k" / "earnings" / "sec_new_reports.csv") as f:
+        rows = list(csv.reader(f))
+    assert rows[1][1:5] == ["NVDA", "2026-12-20", "2026-12-20T13:00:00.000Z", "before-open"] and rows[1][6] == "2.7"
+    knowledge.run(now + dt.timedelta(minutes=60), cfg)
+    assert json.load(open(tmp_path / "k" / "state.json"))["last_counts"]["sec_new_reports"] == 0
+
+
+def test_nasdaq_failure_backs_off(tmp_path, monkeypatch):
+    monkeypatch.setattr(knowledge, "KDIR", str(tmp_path / "k"))
+    monkeypatch.setattr(col, "DATA", str(tmp_path / "d"))
+    monkeypatch.setattr(col, "get_json", lambda url, tries=3, headers=None: None)
+    calls = []
+    monkeypatch.setattr(knowledge, "_fetch_json", lambda url, headers=None, timeout=10: calls.append(url))
+    monkeypatch.setattr(knowledge, "_get_text", lambda url, timeout=20, headers=None: None)
+    cfg = {"knowledge": {"stock_symbols": ["NVDA"]}}
+    knowledge.run(NOW, cfg)
+    assert len([u for u in calls if "nasdaq" in u]) == 1  # stops at the first failure
+    calls.clear()
+    knowledge.run(NOW + dt.timedelta(hours=1), cfg)
+    assert not [u for u in calls if "nasdaq" in u]
+    knowledge.run(NOW + dt.timedelta(hours=6, minutes=5), cfg)
+    assert len([u for u in calls if "nasdaq" in u]) == 1  # retried after 6 hours
 
 
 def test_off_does_nothing(tmp_path, monkeypatch):

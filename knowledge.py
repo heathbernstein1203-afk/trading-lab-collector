@@ -45,7 +45,14 @@ WORLD_TOPICS = ["WORLD", "NATION", "BUSINESS", "TECHNOLOGY", "SPORTS"]
 BOX_LEAGUES = {"NBA": "basketball/nba", "NFL": "football/nfl", "NHL": "hockey/nhl",
                "CFB": "football/college-football", "NCAAMB": "basketball/mens-college-basketball"}
 NASDAQ_EARNINGS = "https://api.nasdaq.com/api/calendar/earnings?date={date}"
-NASDAQ_HDR = {**col.BROWSER_UA, "Accept": "application/json, text/plain, */*",
+# SEC EDGAR (public, keyless; SEC asks for a descriptive User-Agent with a contact address):
+# earnings release dates (8-K item 2.02, with the time filed) and reported diluted EPS by quarter.
+SEC_TICKERS = "https://www.sec.gov/files/company_tickers.json"
+SEC_SUBMISSIONS = "https://data.sec.gov/submissions/CIK{cik:010d}.json"
+SEC_EPS = "https://data.sec.gov/api/xbrl/companyconcept/CIK{cik:010d}/us-gaap/EarningsPerShareDiluted.json"
+SEC_HDR = {"User-Agent": "TradingLab paper-trading research bot heathbernstein1203-afk@users.noreply.github.com",
+           "Accept": "application/json"}
+NASDAQ_HDR = {**col.BROWSER_UA, "Accept-Language": "en-US,en;q=0.9", "Accept": "application/json, text/plain, */*",
               "Origin": "https://www.nasdaq.com", "Referer": "https://www.nasdaq.com/"}
 
 NEWS_HDR = ["seen", "published", "source", "league", "id", "headline", "description", "teams", "athletes", "link"]
@@ -57,11 +64,15 @@ GAMEINJ_HDR = ["date", "league", "event_id", "team", "player", "status", "injury
 EARN_HDR = ["date", "symbol", "name", "time", "fiscal_quarter", "eps_forecast", "eps", "surprise_pct",
             "num_ests", "market_cap", "last_year_eps", "updated"]
 EARN_RESULT_HDR = ["seen"] + EARN_HDR[:-1]
+SEC_REPORT_HDR = ["symbol", "filed", "accepted_utc", "session", "next_estimate"]
+SEC_EPS_HDR = ["symbol", "period_start", "period_end", "fy", "fp", "form", "filed", "eps_diluted"]
+SEC_NEW_HDR = ["seen", "symbol", "filed", "accepted_utc", "session", "latest_quarter_end", "latest_quarter_eps"]
 
 DEFAULTS = {"on": True, "budget_seconds": 150, "standings_every_hours": 12, "trade_pages": 5,
             "big_trade_dollars": 500, "stock_symbols": None, "stocks_per_run": 10,
             "remove_after_runs": 12, "box_per_run": 20, "box_seconds": 75, "earnings_every_hours": 12,
-            "earnings_days_back": 3, "earnings_days_ahead": 21}
+            "earnings_days_back": 3, "earnings_days_ahead": 21, "nasdaq_timeout": 8,
+            "nasdaq_retry_hours": 6, "sec_per_run": 6, "sec_seconds": 30}
 
 
 def _num(x):
@@ -71,15 +82,26 @@ def _num(x):
         return None
 
 
-def _get_text(url, timeout=20):
+def _get_text(url, timeout=20, headers=None):
     """One try only: news can wait for the next run."""
     try:
-        req = urllib.request.Request(url, headers=col.BROWSER_UA)
+        req = urllib.request.Request(url, headers=headers or col.BROWSER_UA)
         with urllib.request.urlopen(req, timeout=timeout) as r:
             return r.read().decode("utf-8", "replace")
     except Exception as e:
         print(f"knowledge: FAILED {urllib.parse.urlsplit(url).netloc}: {type(e).__name__} {getattr(e, 'code', '')}")
         col.ERRORS.append(f"{urllib.parse.urlsplit(url).netloc}: {type(e).__name__} {getattr(e, 'code', '')}".strip())
+        return None
+
+
+def _fetch_json(url, headers=None, timeout=10):
+    """One try with a short timeout (a site that hangs must not eat the run's time budget)."""
+    txt = _get_text(url, timeout=timeout, headers=headers)
+    if not txt:
+        return None
+    try:
+        return json.loads(txt)
+    except ValueError:
         return None
 
 
@@ -287,6 +309,74 @@ def parse_earnings(js, date, symbols=None):
     return rows
 
 
+def _session(accepted_utc):
+    """Before the open / during / after the close, in New York time (EST/EDT by US rules)."""
+    try:
+        t = dt.datetime.fromisoformat(accepted_utc.replace("Z", "+00:00"))
+    except (AttributeError, ValueError):
+        return ""
+    y = t.year
+    dst_start = dt.datetime(y, 3, 8 + (6 - dt.date(y, 3, 8).weekday()) % 7, 7, tzinfo=dt.timezone.utc)
+    dst_end = dt.datetime(y, 11, 1 + (6 - dt.date(y, 11, 1).weekday()) % 7, 6, tzinfo=dt.timezone.utc)
+    et = t - dt.timedelta(hours=4 if dst_start <= t < dst_end else 5)
+    mins = et.hour * 60 + et.minute
+    return "before-open" if mins < 9 * 60 + 30 else ("after-close" if mins >= 16 * 60 else "during-market")
+
+
+def parse_sec_reports(js, symbol, since):
+    """SEC submissions JSON -> earnings releases (8-K with item 2.02) filed on or after `since`, newest first,
+    plus an estimate of the next one (last release + median gap between releases)."""
+    r = (((js or {}).get("filings") or {}).get("recent")) or {}
+    forms, items = r.get("form") or [], r.get("items") or []
+    out = []
+    for i, f in enumerate(forms):
+        if f != "8-K" or "2.02" not in (items[i] if i < len(items) else "") or (r["filingDate"][i] or "") < since:
+            continue
+        acc = (r.get("acceptanceDateTime") or [""] * len(forms))[i] or ""
+        out.append({"symbol": symbol, "filed": r["filingDate"][i], "accepted_utc": acc, "session": _session(acc)})
+    out.sort(key=lambda x: x["filed"], reverse=True)
+    dates = sorted({x["filed"] for x in out})
+    gaps = sorted((dt.date.fromisoformat(b) - dt.date.fromisoformat(a)).days for a, b in zip(dates, dates[1:]))
+    gaps = [g for g in gaps if 45 <= g <= 140]
+    nxt = ""
+    if out and gaps:
+        nxt = (dt.date.fromisoformat(out[0]["filed"]) + dt.timedelta(days=gaps[len(gaps) // 2])).isoformat()
+    for x in out:
+        x["next_estimate"] = nxt
+    return out
+
+
+def parse_sec_eps(js, symbol, keep=8):
+    """SEC companyconcept EarningsPerShareDiluted -> the latest quarterly (about 3-month) and full-year values."""
+    rows, seen_keys = [], set()
+    for unit, vals in (((js or {}).get("units")) or {}).items():
+        for v in vals or []:
+            try:
+                days = (dt.date.fromisoformat(v["end"]) - dt.date.fromisoformat(v["start"])).days
+            except (KeyError, ValueError, TypeError):
+                continue
+            if not (80 <= days <= 100 or 350 <= days <= 380) or v.get("form") not in ("10-Q", "10-K"):
+                continue
+            k = (v["start"], v["end"])
+            if k in seen_keys:
+                continue
+            seen_keys.add(k)
+            rows.append({"symbol": symbol, "period_start": v["start"], "period_end": v["end"], "fy": v.get("fy") or "",
+                         "fp": v.get("fp") or "", "form": v.get("form") or "", "filed": v.get("filed") or "",
+                         "eps_diluted": v.get("val")})
+    rows.sort(key=lambda x: (x["period_end"], x["period_start"]))
+    return rows[-keep:]
+
+
+def _write_csv(path, header, rows):
+    os.makedirs(os.path.dirname(path), exist_ok=True)
+    with open(path, "w", newline="") as f:
+        w = csv.writer(f)
+        w.writerow(header)
+        for r in rows:
+            w.writerow([r.get(h, "") for h in header])
+
+
 def finished_games(data_dir, now, leagues, done, limit):
     """Finished games (state 'post') from the bot's ESPN snapshots for today and yesterday (UTC),
     pro leagues first, skipping ones already fetched."""
@@ -445,9 +535,9 @@ def run(now, cfg):
             day = (now + dt.timedelta(days=k)).date()
             if day.weekday() >= 5:
                 continue
-            js = col.get_json(NASDAQ_EARNINGS.format(date=day.isoformat()), tries=1, headers=NASDAQ_HDR)
+            js = _fetch_json(NASDAQ_EARNINGS.format(date=day.isoformat()), NASDAQ_HDR, d["nasdaq_timeout"])
             if js is None:
-                continue
+                break  # Nasdaq hangs from some cloud servers: stop at the first failure, retry later
             ok += 1
             for r in parse_earnings(js, day.isoformat(), syms):
                 key = f"{r['date']}|{r['symbol']}"
@@ -457,6 +547,8 @@ def run(now, cfg):
         cutoff = (now - dt.timedelta(days=120)).date().isoformat()
         cal = {k: v for k, v in cal.items() if v["date"] >= cutoff}
         st["earnings"] = cal
+        if not ok:  # try again in nasdaq_retry_hours instead of every run
+            st["earnings_at"] = (now - dt.timedelta(hours=d["earnings_every_hours"] - d["nasdaq_retry_hours"])).isoformat(timespec="seconds")
         if ok:
             st["earnings_at"] = seen
             p = os.path.join(KDIR, "earnings", "calendar.csv")
@@ -468,6 +560,55 @@ def run(now, cfg):
                     w.writerow([cal[k].get(h, "") for h in EARN_HDR])
         counts["earnings_days"] = ok
         counts["earnings_results"] = _append(os.path.join(KDIR, "earnings", "results.csv"), EARN_RESULT_HDR, fresh)
+
+    # 6b) SEC filings: earnings release dates (with before-open / after-close) and reported EPS,
+    #     a few symbols per run in rotation; funds with no EPS are re-checked only once a week.
+    t_sec = time.time()
+    sec = st.get("sec", {})
+    if not st.get("sec_cik_at") or (now - dt.datetime.fromisoformat(st["sec_cik_at"])).days >= 7:
+        tick = _fetch_json(SEC_TICKERS, SEC_HDR, 20)
+        if tick:
+            ciks = {v.get("ticker"): v.get("cik_str") for v in tick.values() if isinstance(v, dict)}
+            st["sec_cik"] = {s_: ciks[s_] for s_ in syms if ciks.get(s_)}
+            st["sec_cik_at"] = seen
+    cikmap = st.get("sec_cik", {})
+    order = [s_ for s_ in syms if s_ in cikmap]
+    new_reports, sec_n = [], 0
+    if order:
+        start = st.get("sec_cursor", 0) % len(order)
+        todo = (order[start:] + order[:start])[:int(d["sec_per_run"])]
+        n_done = 0
+        for sym in todo:
+            if out_of_time() or time.time() - t_sec > d["sec_seconds"]:
+                break
+            n_done += 1
+            info = sec.get(sym, {})
+            if info.get("fund") and info.get("checked", "") > (now - dt.timedelta(days=7)).isoformat():
+                continue
+            since = (now - dt.timedelta(days=730)).date().isoformat()
+            subs = _fetch_json(SEC_SUBMISSIONS.format(cik=int(cikmap[sym])), SEC_HDR, 15)
+            if subs is None:
+                continue
+            reps = parse_sec_reports(subs, sym, since)
+            eps = parse_sec_eps(_fetch_json(SEC_EPS.format(cik=int(cikmap[sym])), SEC_HDR, 15), sym) if reps else []
+            old = {r["filed"] for r in info.get("reports", [])}
+            if info.get("reports") is not None:  # first sight of a symbol only sets the baseline
+                for r in reps:
+                    if r["filed"] not in old:
+                        q = eps[-1] if eps else {}
+                        new_reports.append([seen, sym, r["filed"], r["accepted_utc"], r["session"],
+                                            q.get("period_end", ""), q.get("eps_diluted", "")])
+            sec[sym] = {"reports": reps[:8], "eps": eps, "checked": seen, "fund": not reps}
+            sec_n += 1
+        st["sec_cursor"] = (start + n_done) % len(order)
+    st["sec"] = sec
+    if sec_n:
+        _write_csv(os.path.join(KDIR, "earnings", "sec_reports.csv"), SEC_REPORT_HDR,
+                   [r for k in sorted(sec) for r in sec[k].get("reports", [])])
+        _write_csv(os.path.join(KDIR, "earnings", "sec_eps.csv"), SEC_EPS_HDR,
+                   [r for k in sorted(sec) for r in sec[k].get("eps", [])])
+    counts["sec_symbols"] = sec_n
+    counts["sec_new_reports"] = _append(os.path.join(KDIR, "earnings", "sec_new_reports.csv"), SEC_NEW_HDR, new_reports)
 
     # 7) box scores and game injury lists for finished games: who played, how much, who sat.
     #    Each ESPN game summary is large (~1 MB), so box scores get their own time cap and run last.
