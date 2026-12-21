@@ -19954,7 +19954,7 @@
    "settled": null,
    "side": "no",
    "start": "2026-12-21T14:45:00+00:00",
-   "status": "pending",
+   "status": "cancelled",
    "strategy": "no-longshot",
    "team": "Al-Riyadh",
    "ticker": "KXSAUDIPLGAME-26DEC21RIYHIL-RIY"
@@ -20950,7 +20950,7 @@
    "fair": null,
    "fee": 0.26,
    "id": "202612211216-KXNCAAWBGAME-26DEC21JOESLIB-JOES-no",
-   "last_seen": 0.22,
+   "last_seen": 0.225,
    "league": "",
    "limit": null,
    "payout": null,
@@ -20974,7 +20974,7 @@
    "fair": null,
    "fee": 0.25,
    "id": "202612211311-KXNCAAWBGAME-26DEC21PORTUNM-PORT-no",
-   "last_seen": 0.28,
+   "last_seen": 0.275,
    "league": "",
    "limit": null,
    "payout": null,
@@ -21070,7 +21070,7 @@
    "fair": null,
    "fee": 0.22,
    "id": "202612211311-KXNCAAWBGAME-26DEC21CANMSM-CAN-no",
-   "last_seen": 0.33,
+   "last_seen": 0.335,
    "league": "",
    "limit": null,
    "payout": null,
@@ -21230,22 +21230,34 @@
    "strategy": "no-longshot",
    "team": "University at Albany",
    "ticker": "KXNCAAWBGAME-26DEC21ALBYMASS-ALBY"
+  },
+  {
+   "close": null,
+   "cost": 0.0,
+   "event": "KXNCAAFGAME-26DEC22ASUWASH",
+   "fair": 0.7644,
+   "fee": 0.0,
+   "id": "202612211502-KXNCAAFGAME-26DEC22ASUWASH-WASH-yes",
+   "last_seen": 0.74,
+   "league": "CFB",
+   "limit": 0.74,
+   "payout": null,
+   "placed": "2026-12-21T15:02:11.595044+00:00",
+   "pnl": null,
+   "price": null,
+   "qty": 27,
+   "reason": "Favorite, limit 0.74 (bid 0.74, ask 0.75), sportsbook 0.764",
+   "settled": null,
+   "side": "yes",
+   "start": "2026-12-23T01:30:00+00:00",
+   "status": "pending",
+   "strategy": "fav-maker",
+   "team": "Washington",
+   "ticker": "KXNCAAFGAME-26DEC22ASUWASH-WASH"
   }
  ],
  "cash": 4456.15,
  "log": [
-  {
-   "cash": 788.07,
-   "equity": 896.41,
-   "events": [
-    "cancelled KXNCAAMBGAME-26DEC07FDUFOR-FOR yes (not filled before start)",
-    "new fav-maker KXNCAAMBGAME-26DEC08HOUALA-HOU yes x32 @ 0.82",
-    "demo placed KXNCAAMBGAME-26DEC08HOUALA-HOU yes x32 @ 82c"
-   ],
-   "markets": 471,
-   "matched": 43,
-   "t": "2026-12-08T00:22:11.939908+00:00"
-  },
   {
    "cash": 788.07,
    "equity": 896.41,
@@ -26554,6 +26566,17 @@
    "markets": 568,
    "matched": 57,
    "t": "2026-12-21T14:34:35.554752+00:00"
+  },
+  {
+   "cash": 4456.15,
+   "equity": 4684.56,
+   "events": [
+    "cancelled KXSAUDIPLGAME-26DEC21RIYHIL-RIY no (not filled before start)",
+    "new fav-maker KXNCAAFGAME-26DEC22ASUWASH-WASH yes x27 @ 0.74"
+   ],
+   "markets": 568,
+   "matched": 57,
+   "t": "2026-12-21T15:02:11.595044+00:00"
   }
  ],
  "peak": 5145.18,

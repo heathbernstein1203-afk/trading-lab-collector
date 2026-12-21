@@ -180,85 +180,92 @@
  "earnings_at": "2026-12-21T03:59:01+00:00",
  "inj_missing": {
   "NBA": {},
-  "NFL": {},
+  "NFL": {
+   "New York Giants|Colton Hood": [
+    "Active",
+    "CB",
+    "Hood (concussion) no longer has an injury designation for Sunday's game against the Seahawks, Matt Citak of the Giants' official site reports.",
+    1
+   ]
+  },
   "NHL": {
    "Buffalo Sabres|Matt Grzelcyk": [
     "Injured Reserve",
     "D",
     "Grzelcyk (lower body) suffered a \"flare-up\" and could be out for at least \"a few days,\" head coach Lindy Ruff told Rachel Lenzi of The Buffalo News on Tuesday.",
-    1
+    2
    ],
    "Florida Panthers|Jonah Gadjovich": [
     "Injured Reserve",
     "LW",
     "Gadjovich (neck) took the ice Thursday in a non-contact sweater, George Richards of Florida Hockey Now reports.",
-    1
+    2
    ],
    "New York Islanders|Alexander Romanov": [
     "Injured Reserve",
     "D",
     "ir",
-    1
+    2
    ],
    "New York Rangers|Igor Shesterkin": [
     "Injured Reserve",
     "G",
     "Shesterkin will require surgery and a lengthy rehab process to address his season-ending right knee injury, Vince Z. Mercogliano of The Athletic reports Sunday.",
-    1
+    2
    ],
    "New York Rangers|Joe Veleno": [
     "Injured Reserve",
     "C",
     "Veleno (lower body) skated on his own before Friday's practice session, Colin Stephenson of Newsday reports.",
-    1
+    2
    ],
    "New York Rangers|Oliver Bjorkstrand": [
     "Injured Reserve",
     "RW",
     "Bjorkstrand (upper body) is expected to be sidelined for 2-3 months, Peter Baugh of The Athletic reports Saturday.",
-    1
+    2
    ],
    "Philadelphia Flyers|Nikita Grebenkin": [
     "Injured Reserve",
     "RW",
     "Grebenkin (back) underwent successful surgery and is expected to miss at least four months.",
-    1
+    2
    ],
    "Pittsburgh Penguins|Ryan Graves": [
     "Injured Reserve",
     "D",
     "Graves (lower body) is out indefinitely and was placed on injured reserve Sunday.",
-    1
+    2
    ],
    "St. Louis Blues|Torey Krug": [
     "Injured Reserve",
     "D",
     "Krug (ankle) was placed on long-term injured reserve by the Blues on Monday, per PuckPedia.",
-    1
+    2
    ],
    "Toronto Maple Leafs|Max Domi": [
     "Injured Reserve",
     "C",
     "Domi (back) was transferred from the non-roster list to long-term injured reserve Wednesday, per PuckPedia.",
-    1
+    2
    ],
    "Toronto Maple Leafs|Miles Wood": [
     "Injured Reserve",
     "LW",
     "Wood (undisclosed) was transferred to long-term injured reserve Wednesday, David Alter of The Hockey News reports.",
-    1
+    2
    ],
    "Vancouver Canucks|Thatcher Demko": [
     "Injured Reserve",
     "G",
     "Co-president of hockey operations Henrik Sedin said Monday that he hopes Demko (hip) will be ready to return before Christmas, Kevin Woodley of NHL.com reports.",
-    1
+    2
    ],
    "Winnipeg Jets|Nick Bjugstad": [
     "Injured Reserve",
     "C",
     "Bjugstad (pectoral), Dawson Mercer, Nico Daws, Alexander Command and a pair of draft picks were traded to the Jets from the Devils on Friday in exchange for Connor Hellebuyck.",
-    1
+    2
    ]
   }
  },
@@ -3716,11 +3723,6 @@
     "DE",
     "Golston was ruled out for the season after sustaining a neck injury in the Giants' Week 4 win over the Cardinals, Jordan Raanan of ESPN.com reports."
    ],
-   "New York Giants|Colton Hood": [
-    "Active",
-    "CB",
-    "Hood (concussion) no longer has an injury designation for Sunday's game against the Seahawks, Matt Citak of the Giants' official site reports."
-   ],
    "New York Giants|Darnell Mooney": [
     "Out",
     "WR",
@@ -3770,6 +3772,11 @@
     "Active",
     "S",
     "Holland (shoulder) has returned to Sunday's game against the Browns, Charlotte Carroll of The Athletic reports."
+   ],
+   "New York Giants|Jon Runyan": [
+    "Questionable",
+    "G",
+    "questionable"
    ],
    "New York Giants|Korie Black": [
     "Injured Reserve",
@@ -4574,7 +4581,7 @@
    "Tennessee Titans|Carnell Tate": [
     "Questionable",
     "WR",
-    "Following Sunday's 20-14 win over the Colts, coach Robert Saleh said that the Titans are hopeful Tate is dealing with a low-ankle sprain and didn't suffer any broken bones during the contest, Jim Wyatt of the team's official site reports."
+    "Head coach Robert Saleh said after Sunday's 20-14 win over the Colts that he's hopeful Tate is dealing with only a low-ankle sprain and didn't suffer any broken bones during the contest, Jim Wyatt of the team's official site reports. Tate recorded three catches for 21 yards on three targets prior to"
    ],
    "Tennessee Titans|Chandler Zavala": [
     "Out",
@@ -5316,17 +5323,17 @@
   }
  },
  "last_counts": {
-  "big_trades": 13,
+  "big_trades": 31,
   "box_score_rows": 0,
   "game_injury_rows": 0,
   "injury_changes": 1,
   "sec_new_reports": 0,
   "sec_symbols": 0,
-  "sports_news": 1,
-  "stock_news": 25,
-  "world_news": 23
+  "sports_news": 3,
+  "stock_news": 41,
+  "world_news": 28
  },
- "last_run": "2026-12-21T14:34:35+00:00",
+ "last_run": "2026-12-21T15:02:11+00:00",
  "sec": {},
  "sec_cik": {
   "AAPL": 320193,
@@ -5361,7 +5368,7 @@
  },
  "sec_cik_at": "2026-12-21T04:25:56+00:00",
  "sec_cursor": 6,
- "seconds": 6.9,
+ "seconds": 7.6,
  "seen_ids": [
   "095b2c90c7c3",
   "3a3dda5162b7",
@@ -12265,9 +12272,81 @@
   "0010e94309a4",
   "29f561bf1663",
   "0a3f7474ced3",
-  "57b7ba2e8431"
+  "57b7ba2e8431",
+  "3a6209d097e7",
+  "0a0fd518a07f",
+  "2871e9659774",
+  "1f8fd5fafdb6",
+  "3dc5bbfde19a",
+  "a353753cbff2",
+  "f29f2cce9fb8",
+  "188009a6518a",
+  "39194ad48757",
+  "901ae31be9bf",
+  "5f68151c4e64",
+  "ce7018189740",
+  "9b694b730221",
+  "d5aef9dc68a7",
+  "e981ab9f0437",
+  "35a38d760252",
+  "28d926473aeb",
+  "dfca9ec2426c",
+  "7cb5dd0ab70e",
+  "5a36134a119a",
+  "dbd789f152fe",
+  "3a614b4f3f8f",
+  "5a464bafeaff",
+  "24a6d6045bba",
+  "38dddd1dd941",
+  "896890502c7b",
+  "e08f266936ea",
+  "e8808e3747c6",
+  "85f42b92709a",
+  "c66f2d0a1b30",
+  "bd909c267419",
+  "5b8707270ba2",
+  "5510a36f2857",
+  "96e53a74af2b",
+  "eb5f2261859a",
+  "7938c1d19852",
+  "349eed598e2b",
+  "ddc80ee4bb07",
+  "601f3c57f341",
+  "c76e8915a907",
+  "eb82f1f35151",
+  "8390e0fa3cf9",
+  "fb0c28927221",
+  "5c20dd53c52e",
+  "dfa425d44c7e",
+  "5ef34850e9dd",
+  "e082d33e2932",
+  "6d0435d88949",
+  "a5988e31369e",
+  "4e9f0a054cf4",
+  "42bb260631c6",
+  "5e6e93e0f54a",
+  "0777346479cf",
+  "de6606553242",
+  "028c24d04bf4",
+  "f8fbbec3f0af",
+  "4faada3e60dc",
+  "035adee802ee",
+  "80c7877ba0c3",
+  "9d6d5fb9270e",
+  "eb2441b55e2f",
+  "afa6f09cdd7b",
+  "41b61d0ba2e6",
+  "cd1a143f153c",
+  "7e7e954b2a43",
+  "fb8ab5fb3b1c",
+  "fddf38801403",
+  "3fecf13cdac9",
+  "a025cc0c13f4",
+  "e81e94cda259",
+  "9415111bbdf6",
+  "23bcc8ac105f"
  ],
  "standings_at": "2026-12-21T06:15:48+00:00",
- "stock_cursor": 12,
- "trades_since": "2026-12-21T14:36:07.642396Z"
+ "stock_cursor": 24,
+ "trades_since": "2026-12-21T15:03:44.985586Z"
 }
