@@ -21136,7 +21136,7 @@
    "ticker": "KXNCAAWBGAME-26DEC21WINECU-ECU"
   },
   {
-   "close": null,
+   "close": 0.22,
    "cost": 4.83,
    "event": "KXNCAAWBGAME-26DEC21TOWSSTET",
    "fair": null,
@@ -21330,20 +21330,6 @@
  ],
  "cash": 4456.15,
  "log": [
-  {
-   "cash": 915.07,
-   "equity": 915.07,
-   "events": [
-    "won KXNFLGAME-26DEC07DALSEA-SEA yes pnl 6.48",
-    "new fav-maker KXNCAAMBGAME-26DEC08USCUSD-USC yes x6 @ 0.84",
-    "new fav-maker KXNCAAMBGAME-26DEC08LBSUSJSU-SJSU yes x14 @ 0.81",
-    "demo placed KXNCAAMBGAME-26DEC08USCUSD-USC yes x6 @ 84c",
-    "demo placed KXNCAAMBGAME-26DEC08LBSUSJSU-SJSU yes x14 @ 81c"
-   ],
-   "markets": 483,
-   "matched": 45,
-   "t": "2026-12-08T05:03:52.374684+00:00"
-  },
   {
    "cash": 870.62,
    "equity": 915.07,
@@ -26637,6 +26623,14 @@
    "markets": 566,
    "matched": 56,
    "t": "2026-12-21T16:24:59.791253+00:00"
+  },
+  {
+   "cash": 4456.15,
+   "equity": 4684.56,
+   "events": [],
+   "markets": 563,
+   "matched": 56,
+   "t": "2026-12-21T16:52:42.978797+00:00"
   }
  ],
  "peak": 5145.18,
