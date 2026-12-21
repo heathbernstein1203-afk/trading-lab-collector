@@ -19249,16 +19249,16 @@
    "last_seen": 0.565,
    "league": "",
    "limit": 0.91,
-   "payout": null,
+   "payout": 0.0,
    "placed": "2026-12-19T10:17:46.625621+00:00",
-   "pnl": null,
+   "pnl": -39.2,
    "price": 0.91,
    "qty": 43,
    "reason": "YES at 0.10: fading the longshot with a NO limit at 0.91",
-   "settled": null,
+   "settled": "2026-12-21T00:39:59.856554+00:00",
    "side": "no",
    "start": "2026-12-20T22:00:00+00:00",
-   "status": "open",
+   "status": "lost",
    "strategy": "no-longshot",
    "team": "Rockford Icehogs",
    "ticker": "KXAHLGAME-26DEC201700GRAROC-ROC"
@@ -19336,7 +19336,7 @@
    "ticker": "KXNCAAWBGAME-26DEC19WKUYALE-YALE"
   },
   {
-   "close": null,
+   "close": 0.955,
    "cost": 39.9,
    "event": "KXNCAAMBGAME-26DEC20ILLMIZZ",
    "fair": null,
@@ -20278,7 +20278,7 @@
    "fair": 0.761,
    "fee": 0.1,
    "id": "202612201437-KXNCAAMBGAME-26DEC20HOWUTEP-UTEP-yes",
-   "last_seen": 0.735,
+   "last_seen": 0.715,
    "league": "NCAAMB",
    "limit": 0.73,
    "payout": null,
@@ -20706,16 +20706,6 @@
  ],
  "cash": 4615.56,
  "log": [
-  {
-   "cash": 854.95,
-   "equity": 888.99,
-   "events": [
-    "filled KXNFLGAME-26DEC06DETATL-DET yes at 0.74"
-   ],
-   "markets": 499,
-   "matched": 57,
-   "t": "2026-12-06T12:54:08.217460+00:00"
-  },
   {
    "cash": 854.95,
    "equity": 888.99,
@@ -26071,6 +26061,16 @@
    "markets": 586,
    "matched": 33,
    "t": "2026-12-21T00:12:36.732781+00:00"
+  },
+  {
+   "cash": 4615.56,
+   "equity": 4680.5,
+   "events": [
+    "lost KXAHLGAME-26DEC201700GRAROC-ROC no pnl -39.2"
+   ],
+   "markets": 580,
+   "matched": 32,
+   "t": "2026-12-21T00:39:59.856554+00:00"
   }
  ],
  "peak": 5145.18,
