@@ -175,7 +175,10 @@
   "401911236",
   "401930158",
   "401929008",
-  "401911060"
+  "401911060",
+  "401924996",
+  "401926185",
+  "401925715"
  ],
  "earnings": {},
  "earnings_at": "2026-12-21T10:24:59+00:00",
@@ -185,7 +188,7 @@
     "Day-To-Day",
     "G",
     "New Orleans recalled Johnson from the G League's Laketown Squadron on Wednesday.",
-    6
+    7
    ]
   },
   "NFL": {
@@ -193,79 +196,79 @@
     "Active",
     "OT",
     "Edoga (knee) does not carry an official injury designation ahead of Sunday's game at Pittsburgh.",
-    3
+    4
    ],
    "Baltimore Ravens|Nnamdi Madubuike": [
     "Active",
     "DT",
     "Madubuike (hamstring) does not carry an injury designation into Sunday's game against the Steelers.",
-    4
+    5
    ],
    "Baltimore Ravens|Olaivavega Ioane": [
     "Active",
     "G",
     "Ioane (hand) was a full participant at practice Wednesday.",
-    6
+    7
    ],
    "Baltimore Ravens|Trey Hendrickson": [
     "Injured Reserve",
     "LB",
     "The Ravens placed Hendrickson (elbow) on injured reserve Friday.",
-    6
+    7
    ],
    "Carolina Panthers|Ja'Tavion Sanders": [
     "Active",
     "TE",
     "Sanders is active for Sunday's game against the Saints, Alex Zietlow of The Charlotte Observer reports.",
-    7
+    8
    ],
    "Cleveland Browns|Jerry Jeudy": [
     "Active",
     "WR",
     "Jeudy caught all four of his targets for 18 yards and lost a fumble during the Browns' 27-13 win over the Falcons on Sunday.",
-    4
+    5
    ],
    "Los Angeles Chargers|Travis Burke": [
     "Active",
     "OT",
     "",
-    3
+    4
    ],
    "Miami Dolphins|Jalen Tolbert": [
     "Active",
     "WR",
     "Tolbert caught three of six targets for 66 yards during Sunday's 29-23 loss to the Bears.",
-    6
+    7
    ],
    "New York Giants|Colton Hood": [
     "Active",
     "CB",
     "Hood (concussion) no longer has an injury designation for Sunday's game against the Seahawks, Matt Citak of the Giants' official site reports.",
-    9
+    10
    ],
    "New York Jets|Malachi Moore": [
     "Active",
     "S",
     "Moore (knee) is active for Sunday's game against the Broncos.",
-    8
+    9
    ],
    "San Francisco 49ers|Dominick Puni": [
     "Active",
     "G",
     "Puni (knee) is active for Thursday night's matchup against the Chargers, Brooke Evans of the 49ers' official website reports.",
-    2
+    3
    ],
    "Tampa Bay Buccaneers|Billy Schrauth": [
     "Active",
     "G",
     "",
-    3
+    4
    ],
    "Washington Commanders|Chig Okonkwo": [
     "Active",
     "TE",
     "Okonkwo caught three of six passes for 12 yards during the Commanders' 22-19 overtime win over the Texans on Sunday.",
-    8
+    9
    ]
   },
   "NHL": {
@@ -273,25 +276,25 @@
     "Injured Reserve",
     "C",
     "Janmark (undisclosed) was recalled from his conditioning loan Thursday but will remain on long-term injured reserve.",
-    6
+    7
    ],
    "Edmonton Oilers|Tristan Jarry": [
     "Injured Reserve",
     "G",
     "ir-nr",
-    5
+    6
    ],
    "St. Louis Blues|Pavel Buchnevich": [
     "Day-To-Day",
     "LW",
     "day-to-day",
-    3
+    4
    ],
    "St. Louis Blues|Tyler Tucker": [
     "Injured Reserve",
     "D",
     "Tucker (knee) was assigned to AHL Springfield on Thursday for conditioning purposes.",
-    8
+    9
    ]
   }
  },
@@ -761,6 +764,11 @@
     "Day-To-Day",
     "F",
     "Brooks (knee) is listed as out for Sunday's game in Memphis, Duane Rankin of The Arizona Republic reports."
+   ],
+   "Phoenix Suns|Jordan Goodwin": [
+    "Day-To-Day",
+    "G",
+    "Goodwin registered 12 points (4-7 FG, 4-6 3Pt), two rebounds, two assists, one block and two steals in 20 minutes during Sunday's 105-96 win over Memphis."
    ],
    "Phoenix Suns|Koa Peat": [
     "Out",
@@ -1842,7 +1850,7 @@
    "Cleveland Browns|Quinshon Judkins": [
     "Out",
     "RB",
-    "out"
+    "Browns coach Todd Monken said Monday that he expects Judkins (concussion) to practice this week, Scott Petrak of the Elyria Chronicle-Telegram reports."
    ],
    "Cleveland Browns|Raheim Sanders": [
     "Active",
@@ -5434,18 +5442,17 @@
   }
  },
  "last_counts": {
-  "big_trades": 66,
-  "box_score_rows": 0,
+  "big_trades": 35,
+  "box_score_rows": 99,
   "game_injury_rows": 0,
-  "injury_changes": 6,
+  "injury_changes": 1,
   "sec_new_reports": 0,
   "sec_symbols": 0,
-  "sports_news": 6,
-  "standings_teams": 114,
-  "stock_news": 32,
-  "world_news": 34
+  "sports_news": 8,
+  "stock_news": 38,
+  "world_news": 33
  },
- "last_run": "2026-12-21T18:42:59+00:00",
+ "last_run": "2026-12-21T19:10:35+00:00",
  "sec": {},
  "sec_cik": {
   "AAPL": 320193,
@@ -5480,7 +5487,7 @@
  },
  "sec_cik_at": "2026-12-21T04:25:56+00:00",
  "sec_cursor": 6,
- "seconds": 7.8,
+ "seconds": 10.9,
  "seen_ids": [
   "095b2c90c7c3",
   "3a3dda5162b7",
@@ -12989,9 +12996,88 @@
   "003f07d6ce34",
   "a3378ca24a4b",
   "ef8a36027b80",
-  "00339a0317c6"
+  "00339a0317c6",
+  "e2710ef304bc",
+  "9ae87668134d",
+  "210f49856152",
+  "37e2dfbb08a9",
+  "a2235ee94051",
+  "64d144f9c7a7",
+  "ff607c116dc5",
+  "b3069a09294b",
+  "6c048ab10ddb",
+  "1a9c1673b979",
+  "21be750a6b1e",
+  "faa02c0935ed",
+  "10d918b0e0d5",
+  "1c4be5c0207a",
+  "16becd467aa5",
+  "ec9a2a6c8c8c",
+  "4dd2ea80477f",
+  "94fd9705658d",
+  "84219538d7e3",
+  "32e4515d494c",
+  "5397954308ee",
+  "3ac0c20756a4",
+  "5c6f4cb0b3f4",
+  "9a92145c46d1",
+  "4b339ab8b9cd",
+  "2184c7066cbe",
+  "99aae6d0151c",
+  "445bb1e8eed6",
+  "0d2124ca043f",
+  "3da7f7e55cb4",
+  "56bf018a733a",
+  "e1be1fc2ac35",
+  "8f0dffc40705",
+  "3dfce2d097a8",
+  "ad367f459f94",
+  "cd03dae4520a",
+  "2048f13993ef",
+  "5d63a429bfc2",
+  "3ac60d3d8783",
+  "4a74b2e0dec5",
+  "3eb6a82c7afd",
+  "d5207b86384b",
+  "26962c36daf8",
+  "d22687534058",
+  "d323f87bfda7",
+  "d5c39c3b8d17",
+  "5f3bd613545a",
+  "ad039f821aff",
+  "c0411d858970",
+  "549182c1fe22",
+  "495a3bbacc15",
+  "adc0547ae1f7",
+  "b8a8860ecea2",
+  "ea3a88a57426",
+  "48c87f301d71",
+  "16b4a80201fd",
+  "d12ed9c06baa",
+  "e33a6fc1864a",
+  "e60a9a0cc528",
+  "26ac1a11a50a",
+  "6d7744bff9ce",
+  "0c0f7286803d",
+  "9ff9f488c288",
+  "1c7a34416386",
+  "b38c60328301",
+  "ebb339015dbe",
+  "6fcebda842a9",
+  "6d5574db72a0",
+  "0ebdea21ad40",
+  "eba21575b120",
+  "9a1bdf540640",
+  "340171b01198",
+  "bbd5e1d69d51",
+  "a8738847480f",
+  "76e1da37dd87",
+  "0ebc5694581b",
+  "d0179041a3b1",
+  "99551a3bfdf7",
+  "4630ebabcbe3"
  ],
  "standings_at": "2026-12-21T18:42:59+00:00",
- "stock_cursor": 24,
- "trades_since": "2026-12-21T18:44:31.148678Z"
+ "stock_cursor": 36,
+ "trades_since": "2026-12-21T19:12:12.203877Z"
 }

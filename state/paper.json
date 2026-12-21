@@ -20758,7 +20758,7 @@
    "fair": 0.9019,
    "fee": 0.05,
    "id": "202612210327-KXNCAAMBGAME-26DEC21UNCAUAB-UAB-yes",
-   "last_seen": 0.845,
+   "last_seen": 0.835,
    "league": "NCAAMB",
    "limit": 0.87,
    "payout": null,
@@ -20968,7 +20968,7 @@
    "ticker": "KXNCAAWBGAME-26DEC21JOESLIB-JOES"
   },
   {
-   "close": null,
+   "close": 0.28,
    "cost": 4.93,
    "event": "KXNCAAWBGAME-26DEC21PORTUNM",
    "fair": null,
@@ -21040,7 +21040,7 @@
    "ticker": "KXNCAAMBGAME-26DEC22PFWWIS-PFW"
   },
   {
-   "close": null,
+   "close": 0.345,
    "cost": 4.68,
    "event": "KXNCAAWBGAME-26DEC21LONGCOOK",
    "fair": null,
@@ -21088,7 +21088,7 @@
    "ticker": "KXNCAAWBGAME-26DEC21CANMSM-CAN"
   },
   {
-   "close": null,
+   "close": 0.375,
    "cost": 4.68,
    "event": "KXNCAAWBGAME-26DEC21DELBUCK",
    "fair": null,
@@ -21202,7 +21202,7 @@
    "settled": null,
    "side": "yes",
    "start": "2026-12-21T19:00:00+00:00",
-   "status": "pending",
+   "status": "cancelled",
    "strategy": "fav-maker",
    "team": "Merrimack",
    "ticker": "KXNCAAMBGAME-26DEC21MRMKME-MRMK"
@@ -21394,7 +21394,7 @@
    "settled": null,
    "side": "no",
    "start": "2026-12-21T19:00:00+00:00",
-   "status": "pending",
+   "status": "cancelled",
    "strategy": "no-longshot",
    "team": "Southeast Missouri St.",
    "ticker": "KXNCAAWBGAME-26DEC21SEMOCARK-SEMO"
@@ -21406,7 +21406,7 @@
    "fair": null,
    "fee": 0.23,
    "id": "202612211842-KXNCAAWBGAME-26DEC21MTSTSCU-MTST-no",
-   "last_seen": 0.35,
+   "last_seen": 0.345,
    "league": "",
    "limit": null,
    "payout": null,
@@ -21422,21 +21422,34 @@
    "strategy": "wcbb-fade",
    "team": "Montana St.",
    "ticker": "KXNCAAWBGAME-26DEC21MTSTSCU-MTST"
+  },
+  {
+   "close": null,
+   "cost": 0.0,
+   "event": "KXNCAAWBGAME-26DEC21SEAIDHO",
+   "fair": null,
+   "fee": 0.0,
+   "id": "202612211910-KXNCAAWBGAME-26DEC21SEAIDHO-SEA-no",
+   "last_seen": 0.92,
+   "league": "",
+   "limit": 0.92,
+   "payout": null,
+   "placed": "2026-12-21T19:10:35.970908+00:00",
+   "pnl": null,
+   "price": null,
+   "qty": 43,
+   "reason": "YES at 0.08: fading the longshot with a NO limit at 0.92",
+   "settled": null,
+   "side": "no",
+   "start": "2026-12-21T22:00:00+00:00",
+   "status": "pending",
+   "strategy": "no-longshot",
+   "team": "Seattle",
+   "ticker": "KXNCAAWBGAME-26DEC21SEAIDHO-SEA"
   }
  ],
  "cash": 4445.92,
  "log": [
-  {
-   "cash": 865.58,
-   "equity": 915.07,
-   "events": [
-    "new fav-maker KXNCAAMBGAME-26DEC08UTRGVTXST-TXST yes x5 @ 0.9",
-    "demo placed KXNCAAMBGAME-26DEC08UTRGVTXST-TXST yes x5 @ 90c"
-   ],
-   "markets": 487,
-   "matched": 46,
-   "t": "2026-12-08T11:02:05.538680+00:00"
-  },
   {
    "cash": 865.58,
    "equity": 915.07,
@@ -26735,6 +26748,18 @@
    "markets": 573,
    "matched": 66,
    "t": "2026-12-21T18:42:59.581457+00:00"
+  },
+  {
+   "cash": 4445.92,
+   "equity": 4674.28,
+   "events": [
+    "cancelled KXNCAAMBGAME-26DEC21MRMKME-MRMK yes (not filled before start)",
+    "cancelled KXNCAAWBGAME-26DEC21SEMOCARK-SEMO no (not filled before start)",
+    "new no-longshot KXNCAAWBGAME-26DEC21SEAIDHO-SEA no x43 @ 0.92"
+   ],
+   "markets": 560,
+   "matched": 61,
+   "t": "2026-12-21T19:10:35.970908+00:00"
   }
  ],
  "peak": 5145.18,
