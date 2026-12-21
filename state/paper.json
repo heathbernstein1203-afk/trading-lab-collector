@@ -20822,24 +20822,34 @@
    "strategy": "no-longshot",
    "team": "Lindenwood",
    "ticker": "KXNCAAMBGAME-26DEC21LINWKSU-LINW"
+  },
+  {
+   "close": null,
+   "cost": 0.0,
+   "event": "KXNCAAWBGAME-26DEC21DSUHOF",
+   "fair": null,
+   "fee": 0.0,
+   "id": "202612210548-KXNCAAWBGAME-26DEC21DSUHOF-DSU-no",
+   "last_seen": 0.93,
+   "league": "",
+   "limit": 0.93,
+   "payout": null,
+   "placed": "2026-12-21T05:48:25.780328+00:00",
+   "pnl": null,
+   "price": null,
+   "qty": 43,
+   "reason": "YES at 0.08: fading the longshot with a NO limit at 0.93",
+   "settled": null,
+   "side": "no",
+   "start": "2026-12-21T16:00:00+00:00",
+   "status": "pending",
+   "strategy": "no-longshot",
+   "team": "Delaware St.",
+   "ticker": "KXNCAAWBGAME-26DEC21DSUHOF-DSU"
   }
  ],
  "cash": 4645.31,
  "log": [
-  {
-   "cash": 824.25,
-   "equity": 882.29,
-   "events": [
-    "cancelled KXNCAAWBGAME-26DEC06SHSUMSST-SHSU no (not filled before start)",
-    "cancelled KXNCAAWBGAME-26DEC06DAVNCST-DAV no (not filled before start)",
-    "won KXNBAGAME-26DEC06PHXHOU-HOU yes pnl 2.64",
-    "won KXNCAAMBGAME-26DEC06MVSUUNT-MVSU no pnl 0.6",
-    "new no-longshot KXT20MATCH-26DEC062230BAHMDV-MDV no x21 @ 0.92"
-   ],
-   "markets": 278,
-   "matched": 17,
-   "t": "2026-12-06T23:41:43.942033+00:00"
-  },
   {
    "cash": 812.33,
    "equity": 889.64,
@@ -26170,6 +26180,17 @@
    "markets": 576,
    "matched": 47,
    "t": "2026-12-21T05:21:00.617936+00:00"
+  },
+  {
+   "cash": 4645.31,
+   "equity": 4684.56,
+   "events": [
+    "new no-longshot KXNCAAWBGAME-26DEC21DSUHOF-DSU no x43 @ 0.93",
+    "demo placed KXNCAAWBGAME-26DEC21DSUHOF-DSU no x2 @ 93c"
+   ],
+   "markets": 572,
+   "matched": 48,
+   "t": "2026-12-21T05:48:25.780328+00:00"
   }
  ],
  "peak": 5145.18,
