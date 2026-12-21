@@ -84,6 +84,7 @@ def test_injury_flap_is_not_logged():
 
 def test_run_offline(tmp_path, monkeypatch):
     monkeypatch.setattr(knowledge, "KDIR", str(tmp_path))
+    monkeypatch.setattr(col, "DATA", str(tmp_path / "nodata"))
     calls = {"inj": 0}
 
     def fake_json(url, tries=3, headers=None):
@@ -116,6 +117,86 @@ def test_run_offline(tmp_path, monkeypatch):
     assert "standings_teams" not in st2["last_counts"]
     with open(tmp_path / "injury_changes" / "2026-12.csv") as f:
         assert len(list(csv.reader(f))) == 7
+
+
+SUMMARY = {"boxscore": {"players": [
+    {"team": {"abbreviation": "SA"}, "statistics": [{"labels": ["MIN", "PTS", "+/-"], "athletes": [
+        {"athlete": {"displayName": "Julian Champagnie", "id": "1", "position": {"abbreviation": "F"}},
+         "starter": True, "didNotPlay": False, "reason": "COACH'S DECISION", "stats": ["33", "24", "-3"]},
+        {"athlete": {"displayName": "Bench Guy", "id": "2", "position": {"abbreviation": "G"}},
+         "starter": False, "didNotPlay": True, "reason": "COACH'S DECISION", "stats": []}]}]},
+    {"team": {"abbreviation": "NO"}, "statistics": [{"name": "passing", "labels": ["C/ATT", "YDS"], "athletes": [
+        {"athlete": {"displayName": "QB One", "id": "3"}, "stats": ["18/23", "261"]}]}]}]},
+    "injuries": [{"team": {"abbreviation": "NO"}, "injuries": [
+        {"status": "Out", "athlete": {"displayName": "Trendon Watford"},
+         "details": {"type": "Ankle", "detail": "Sprain", "side": "Right", "returnDate": "2026-12-21"}}]}]}
+EARN = {"data": {"rows": [
+    {"symbol": "AMZN", "name": "Amazon.com, Inc.", "time": "time-after-hours", "eps": "$1.89", "surprise": "-5.97",
+     "epsForecast": "$2.01", "fiscalQuarterEnding": "Sep/2026", "noOfEsts": "14", "marketCap": "$2,805"},
+    {"symbol": "LLY", "name": "Eli Lilly", "eps": "$7.48"}]}}
+
+
+def test_box_and_earnings_parsers():
+    rows = knowledge.parse_boxscore(SUMMARY, "NBA", "401", "2026-12-21", home="NO")
+    assert rows[0][:7] == ["2026-12-21", "NBA", "401", "SA", "NO", "away", "Julian Champagnie"]
+    assert rows[0][-1] == "MIN=33;PTS=24;+/-=-3" and rows[0][10] == 1 and rows[0][12] == ""
+    assert rows[1][11] == 1 and rows[1][12] == "COACH'S DECISION" and rows[1][-1] == ""
+    assert rows[2][3] == "NO" and rows[2][5] == "home" and rows[2][9] == "passing" and rows[2][-1] == "C/ATT=18/23;YDS=261"
+    inj = knowledge.parse_game_injuries(SUMMARY, "NBA", "401", "2026-12-21")
+    assert inj == [["2026-12-21", "NBA", "401", "NO", "Trendon Watford", "Out", "Right Ankle Sprain", "2026-12-21"]]
+    e = knowledge.parse_earnings(EARN, "2026-10-29", ["AMZN", "NVDA"])
+    assert len(e) == 1 and e[0]["eps"] == "$1.89" and e[0]["time"] == "after-hours" and e[0]["surprise_pct"] == "-5.97"
+    assert len(knowledge.parse_earnings(EARN, "2026-10-29")) == 2
+    assert knowledge.parse_earnings(None, "2026-10-29") == [] and knowledge.parse_boxscore({}, "NBA", "1", "d") == []
+
+
+def test_box_scores_and_earnings_run(tmp_path, monkeypatch):
+    kdir, ddir = tmp_path / "k", tmp_path / "d"
+    monkeypatch.setattr(knowledge, "KDIR", str(kdir))
+    monkeypatch.setattr(col, "DATA", str(ddir))
+    os.makedirs(ddir / "espn")
+    with open(ddir / "espn" / "2026-12-19.csv", "w", newline="") as f:
+        w = csv.writer(f)
+        w.writerow(col.ESPN_HDR)
+        base = ["2026-12-19T02:00:00Z"]
+        w.writerow(base + ["NCAAMB", "900", "2026-12-18T23:00Z", "post", "A", "A", "B", "B"] + [""] * 9)
+        w.writerow(base + ["NBA", "401", "2026-12-19T00:00Z", "post", "SA", "SA", "NO", "NO"] + [""] * 9)
+        w.writerow(base + ["NBA", "402", "2026-12-19T03:00Z", "in", "X", "X", "Y", "Y"] + [""] * 9)
+        w.writerow(base + ["EPL", "403", "2026-12-19T03:00Z", "post", "X", "X", "Y", "Y"] + [""] * 9)
+    seen_urls = []
+
+    def fake_json(url, tries=3, headers=None):
+        seen_urls.append(url)
+        if "/summary" in url:
+            return SUMMARY
+        if "nasdaq" in url:
+            assert headers and "Referer" in headers
+            return EARN if "2026-12-18" in url else {"data": {"rows": []}}
+        return None
+
+    monkeypatch.setattr(col, "get_json", fake_json)
+    monkeypatch.setattr(knowledge, "_get_text", lambda url, timeout=20: None)
+    cfg = {"knowledge": {"stock_symbols": ["AMZN", "NVDA"]}}
+    knowledge.run(NOW, cfg)
+    st = json.load(open(kdir / "state.json"))
+    summaries = [u for u in seen_urls if "/summary" in u]
+    assert "basketball/nba/summary?event=401" in summaries[0]  # pro leagues first
+    assert len(summaries) == 2  # 402 still in progress, EPL not a box-score league
+    assert st["last_counts"]["box_score_rows"] == 6 and st["last_counts"]["game_injury_rows"] == 2
+    assert os.path.exists(kdir / "box_scores" / "NBA" / "2026-12.csv")
+    assert st["last_counts"]["earnings_results"] == 1  # AMZN reported (Dec 18 is a Friday)
+    with open(kdir / "earnings" / "calendar.csv") as f:
+        cal = list(csv.DictReader(f))
+    assert [(r["date"], r["symbol"], r["eps"]) for r in cal] == [("2026-12-18", "AMZN", "$1.89")]
+    # next run: nothing fetched twice, results not logged twice
+    seen_urls.clear()
+    knowledge.run(NOW + dt.timedelta(minutes=30), cfg)
+    st2 = json.load(open(kdir / "state.json"))
+    assert not [u for u in seen_urls if "/summary" in u or "nasdaq" in u]
+    assert st2["last_counts"]["box_score_rows"] == 0 and "earnings_results" not in st2["last_counts"]
+    knowledge.run(NOW + dt.timedelta(hours=13), cfg)
+    st3 = json.load(open(kdir / "state.json"))
+    assert st3["last_counts"]["earnings_results"] == 0 and st3["last_counts"]["earnings_days"] > 0
 
 
 def test_off_does_nothing(tmp_path, monkeypatch):

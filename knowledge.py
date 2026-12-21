@@ -6,6 +6,11 @@ every auto-bot run (about every 30 minutes) and saves what it reads to data/know
 daily review can learn from it (for example: did an injury report move the Kalshi price, and how
 fast; which teams are in the news; what big traders bought and whether they won).
 
+Dec 20 (Heath: learn in depth, who the players are and how much each one matters, and what is
+going on with each company): box scores and per-game injury lists for finished NBA, NFL, NHL,
+college football and men's college basketball games (ESPN game summary), and the earnings
+calendar with consensus and reported EPS for our stock symbols (Nasdaq's public calendar).
+
 Read-only, public pages, no keys, no trading. Standard library only. A failure here never stops
 the bot, and the whole module stops after a time budget so a slow site can't hold up a run.
 """
@@ -36,14 +41,27 @@ NEWS_LEAGUES = {  # ESPN news feeds
 INJURY_LEAGUES = {"NFL": "football/nfl", "NBA": "basketball/nba", "NHL": "hockey/nhl"}
 STANDING_LEAGUES = {"NFL": "football/nfl", "NBA": "basketball/nba", "NHL": "hockey/nhl", "EPL": "soccer/eng.1"}
 WORLD_TOPICS = ["WORLD", "NATION", "BUSINESS", "TECHNOLOGY", "SPORTS"]
+# Box scores (Dec 20, Heath: know the players, how much each one matters): pro leagues first.
+BOX_LEAGUES = {"NBA": "basketball/nba", "NFL": "football/nfl", "NHL": "hockey/nhl",
+               "CFB": "football/college-football", "NCAAMB": "basketball/mens-college-basketball"}
+NASDAQ_EARNINGS = "https://api.nasdaq.com/api/calendar/earnings?date={date}"
+NASDAQ_HDR = {**col.BROWSER_UA, "Accept": "application/json, text/plain, */*",
+              "Origin": "https://www.nasdaq.com", "Referer": "https://www.nasdaq.com/"}
 
 NEWS_HDR = ["seen", "published", "source", "league", "id", "headline", "description", "teams", "athletes", "link"]
 INJ_HDR = ["seen", "league", "team", "player", "position", "change", "status", "before", "detail"]
 TRADE_HDR = ["seen", "created", "ticker", "taker_side", "count", "yes_price", "dollars", "trade_id"]
+BOX_HDR = ["date", "league", "event_id", "team", "opponent", "home_away", "athlete", "athlete_id", "position",
+           "group", "starter", "did_not_play", "reason", "stats"]
+GAMEINJ_HDR = ["date", "league", "event_id", "team", "player", "status", "injury", "return_date"]
+EARN_HDR = ["date", "symbol", "name", "time", "fiscal_quarter", "eps_forecast", "eps", "surprise_pct",
+            "num_ests", "market_cap", "last_year_eps", "updated"]
+EARN_RESULT_HDR = ["seen"] + EARN_HDR[:-1]
 
 DEFAULTS = {"on": True, "budget_seconds": 150, "standings_every_hours": 12, "trade_pages": 5,
             "big_trade_dollars": 500, "stock_symbols": None, "stocks_per_run": 10,
-            "remove_after_runs": 12}
+            "remove_after_runs": 12, "box_per_run": 30, "earnings_every_hours": 12,
+            "earnings_days_back": 3, "earnings_days_ahead": 21}
 
 
 def _num(x):
@@ -210,6 +228,83 @@ def parse_trades(js, min_dollars):
     return out
 
 
+def parse_boxscore(js, league, event_id, date, home=""):
+    """ESPN game summary -> one row per player per stat group (NBA: one group; NFL: passing,
+    rushing, receiving, defensive...; NHL: forwards, defense, goalies). Stats are kept as
+    LABEL=value pairs so every sport fits one file. Players who did not play are kept too
+    (with ESPN's reason), because who sat matters as much as who played."""
+    rows = []
+    teams = [((t.get("team") or {}).get("abbreviation") or "") for t in ((js or {}).get("boxscore") or {}).get("players", []) or []]
+    for t in ((js or {}).get("boxscore") or {}).get("players", []) or []:
+        team = (t.get("team") or {}).get("abbreviation") or ""
+        opp = next((x for x in teams if x != team), "")
+        ha = "" if not home else ("home" if team == home else "away")
+        for g in t.get("statistics", []) or []:
+            labels = g.get("labels") or g.get("keys") or []
+            group = g.get("name") or g.get("type") or ""
+            for a in g.get("athletes", []) or []:
+                ath = a.get("athlete") or {}
+                name = ath.get("displayName") or ""
+                if not name:
+                    continue
+                stats = ";".join(f"{l}={v}" for l, v in zip(labels, a.get("stats") or []) if v not in ("", None))
+                rows.append([date, league, event_id, team, opp, ha, name, ath.get("id") or "",
+                             (ath.get("position") or {}).get("abbreviation") or "", group,
+                             1 if a.get("starter") else 0, 1 if a.get("didNotPlay") else 0,
+                             (a.get("reason") or "") if a.get("didNotPlay") else "", stats])
+    return rows
+
+
+def parse_game_injuries(js, league, event_id, date):
+    """Who was listed injured for one game (ESPN game summary), with injury type and return date."""
+    rows = []
+    for t in (js or {}).get("injuries", []) or []:
+        team = (t.get("team") or {}).get("abbreviation") or ""
+        for i in t.get("injuries", []) or []:
+            ath = i.get("athlete") or {}
+            det = i.get("details") or {}
+            kind = " ".join(x for x in [det.get("side") or "", det.get("type") or "", det.get("detail") or ""] if x)
+            rows.append([date, league, event_id, team, ath.get("displayName") or "", i.get("status") or "",
+                         kind, det.get("returnDate") or ""])
+    return rows
+
+
+def parse_earnings(js, date, symbols=None):
+    """Nasdaq earnings calendar for one day -> rows for our symbols (all rows if symbols is None).
+    Past days carry the reported EPS and % surprise; future days carry the consensus forecast."""
+    rows = []
+    want = set(symbols) if symbols else None
+    for r in (((js or {}).get("data") or {}).get("rows") or []):
+        sym = (r.get("symbol") or "").strip().upper()
+        if not sym or (want is not None and sym not in want):
+            continue
+        rows.append({"date": date, "symbol": sym, "name": r.get("name") or "",
+                     "time": (r.get("time") or "").replace("time-", ""),
+                     "fiscal_quarter": r.get("fiscalQuarterEnding") or "", "eps_forecast": r.get("epsForecast") or "",
+                     "eps": r.get("eps") or "", "surprise_pct": r.get("surprise") or "",
+                     "num_ests": r.get("noOfEsts") or "", "market_cap": r.get("marketCap") or "",
+                     "last_year_eps": r.get("lastYearEPS") or ""})
+    return rows
+
+
+def finished_games(data_dir, now, leagues, done, limit):
+    """Finished games (state 'post') from the bot's ESPN snapshots for today and yesterday (UTC),
+    pro leagues first, skipping ones already fetched."""
+    found = {}
+    for day in [now - dt.timedelta(days=1), now]:
+        p = os.path.join(data_dir, "espn", f"{day:%Y-%m-%d}.csv")
+        if not os.path.exists(p):
+            continue
+        with open(p, newline="") as f:
+            for r in csv.DictReader(f):
+                lg, eid = r.get("league"), r.get("event_id")
+                if lg in leagues and eid and r.get("state") == "post" and eid not in done:
+                    found[(lg, eid)] = ((r.get("start") or "")[:10], r.get("home") or "")
+    order = list(leagues)
+    keys = sorted(found, key=lambda k: (order.index(k[0]), found[k][0]))
+    return [(lg, eid, *found[(lg, eid)]) for lg, eid in keys[:limit]]
+
+
 # ---------- collectors ----------
 
 def _key(s):
@@ -338,6 +433,63 @@ def run(now, cfg):
     if newest:
         st["trades_since"] = newest
     counts["big_trades"] = _append(os.path.join(KDIR, "big_trades", f"{_month(now)}.csv"), TRADE_HDR, big)
+
+    # 6) box scores and game injury lists for finished games: who played, how much, who sat
+    done = st.get("box_done", [])
+    done_set = set(done)
+    box_n = inj_n = 0
+    for lg, eid, date, home in finished_games(col.DATA, now, BOX_LEAGUES, done_set, int(d["box_per_run"])):
+        if out_of_time():
+            break
+        js = col.get_json(f"{ESPN}/{BOX_LEAGUES[lg]}/summary?event={eid}", tries=1)
+        if not js:
+            continue
+        rows = parse_boxscore(js, lg, eid, date, home)
+        if not rows:
+            continue  # summary without a box score yet: try again next run
+        month = (date or f"{now:%Y-%m}")[:7]
+        box_n += _append(os.path.join(KDIR, "box_scores", lg, f"{month}.csv"), BOX_HDR, rows)
+        inj_n += _append(os.path.join(KDIR, "game_injuries", f"{month}.csv"), GAMEINJ_HDR,
+                         parse_game_injuries(js, lg, eid, date))
+        done.append(eid)
+    st["box_done"] = done[-5000:]
+    counts["box_score_rows"] = box_n
+    counts["game_injury_rows"] = inj_n
+
+    # 7) earnings calendar and results (Nasdaq), twice a day: dates, consensus, actual EPS, surprise
+    last = st.get("earnings_at")
+    if not last or (now - dt.datetime.fromisoformat(last)).total_seconds() > d["earnings_every_hours"] * 3600:
+        cal = st.get("earnings", {})  # "date|SYM" -> row
+        fresh, ok = [], 0
+        for k in range(-int(d["earnings_days_back"]), int(d["earnings_days_ahead"]) + 1):
+            if out_of_time():
+                break
+            day = (now + dt.timedelta(days=k)).date()
+            if day.weekday() >= 5:
+                continue
+            js = col.get_json(NASDAQ_EARNINGS.format(date=day.isoformat()), tries=1, headers=NASDAQ_HDR)
+            if js is None:
+                continue
+            ok += 1
+            for r in parse_earnings(js, day.isoformat(), syms):
+                key = f"{r['date']}|{r['symbol']}"
+                if r["eps"] and not (cal.get(key) or {}).get("eps"):
+                    fresh.append([seen] + [r[h] for h in EARN_HDR[:-1]])
+                cal[key] = {**r, "updated": seen}
+        cutoff = (now - dt.timedelta(days=120)).date().isoformat()
+        cal = {k: v for k, v in cal.items() if v["date"] >= cutoff}
+        st["earnings"] = cal
+        if ok:
+            st["earnings_at"] = seen
+            p = os.path.join(KDIR, "earnings", "calendar.csv")
+            os.makedirs(os.path.dirname(p), exist_ok=True)
+            with open(p, "w", newline="") as f:
+                w = csv.writer(f)
+                w.writerow(EARN_HDR)
+                for k in sorted(cal):
+                    w.writerow([cal[k].get(h, "") for h in EARN_HDR])
+        counts["earnings_days"] = ok
+        counts["earnings_results"] = _append(os.path.join(KDIR, "earnings", "results.csv"), EARN_RESULT_HDR, fresh)
 
     st["seen_ids"] = list(seen_ids)[-15000:]
     st["last_run"] = seen
