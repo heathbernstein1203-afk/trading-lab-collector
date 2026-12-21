@@ -20281,16 +20281,16 @@
    "last_seen": 0.715,
    "league": "NCAAMB",
    "limit": 0.73,
-   "payout": null,
+   "payout": 27.0,
    "placed": "2026-12-20T14:37:32.058361+00:00",
-   "pnl": null,
+   "pnl": 7.19,
    "price": 0.73,
    "qty": 27,
    "reason": "Favorite, limit 0.73 (bid 0.73, ask 0.74), sportsbook 0.761",
-   "settled": null,
+   "settled": "2026-12-21T04:53:22.426240+00:00",
    "side": "yes",
    "start": "2026-12-21T02:00:00+00:00",
-   "status": "open",
+   "status": "won",
    "strategy": "fav-maker",
    "team": "UTEP",
    "ticker": "KXNCAAMBGAME-26DEC20HOWUTEP-UTEP"
@@ -20734,7 +20734,7 @@
    "fair": 0.7417,
    "fee": 0.1,
    "id": "202612210257-KXNCAAMBGAME-26DEC21EKYAFA-AFA-yes",
-   "last_seen": 0.715,
+   "last_seen": 0.705,
    "league": "NCAAMB",
    "limit": 0.72,
    "payout": null,
@@ -20824,26 +20824,8 @@
    "ticker": "KXNCAAMBGAME-26DEC21LINWKSU-LINW"
   }
  ],
- "cash": 4618.31,
+ "cash": 4645.31,
  "log": [
-  {
-   "cash": 802.37,
-   "equity": 875.97,
-   "events": [
-    "cancelled KXNFLGAME-26DEC06MIADEN-MIA no (not filled before start)",
-    "cancelled KXNFLGAME-26DEC06BUFNE-BUF yes (not filled before start)",
-    "cancelled KXNCAAMBGAME-26DEC06PACSTAN-STAN yes (not filled before start)",
-    "cancelled KXNCAAMBGAME-26DEC06LONGJMU-JMU yes (not filled before start)",
-    "won KXNFLGAME-26DEC06DETATL-DET yes pnl 1.04",
-    "new no-longshot KXNCAAMBGAME-26DEC07WMMISS-WM no x20 @ 0.98",
-    "new no-longshot KXNCAAMBGAME-26DEC07AAMUMSST-AAMU no x20 @ 0.98",
-    "new no-longshot KXNCAAWBGAME-26DEC06SHSUMSST-SHSU no x20 @ 0.97",
-    "new fav-maker KXNCAAMBGAME-26DEC06TLSAMOSU-TLSA yes x22 @ 0.84"
-   ],
-   "markets": 330,
-   "matched": 22,
-   "t": "2026-12-06T21:45:18.645717+00:00"
-  },
   {
    "cash": 792.25,
    "equity": 879.05,
@@ -26182,6 +26164,16 @@
    "markets": 578,
    "matched": 46,
    "t": "2026-12-21T04:25:56.520449+00:00"
+  },
+  {
+   "cash": 4645.31,
+   "equity": 4689.75,
+   "events": [
+    "won KXNCAAMBGAME-26DEC20HOWUTEP-UTEP yes pnl 7.19"
+   ],
+   "markets": 578,
+   "matched": 47,
+   "t": "2026-12-21T04:53:22.426240+00:00"
   }
  ],
  "peak": 5145.18,

@@ -124985,17 +124985,17 @@
    "last_seen": 0.715,
    "league": "NCAAMB",
    "mid": 0.735,
-   "payout": null,
+   "payout": 6.0,
    "placed": "2026-12-20T20:06:40.651304+00:00",
-   "pnl": null,
+   "pnl": 1.47,
    "price": 0.74,
    "qty": 6,
    "series": "KXNCAAMBGAME",
-   "settled": null,
+   "settled": "2026-12-21T04:53:22.426240+00:00",
    "side": "yes",
    "spread": 0.01,
    "start": "2026-12-21T02:00:00+00:00",
-   "status": "open",
+   "status": "won",
    "team": "UTEP",
    "ticker": "KXNCAAMBGAME-26DEC20HOWUTEP-UTEP",
    "volume": 338
@@ -125257,7 +125257,7 @@
    "fair": null,
    "fee": 0.19,
    "id": "202612210135-KXT20MATCH-26DEC210130PHITHA-PHI-yes",
-   "last_seen": 0.42,
+   "last_seen": 0.415,
    "league": "",
    "mid": 0.4,
    "payout": null,
@@ -125326,7 +125326,7 @@
    "volume": 3962
   }
  ],
- "cash": 4788.05,
+ "cash": 4794.05,
  "refills": [
   {
    "added": 635.09,
@@ -130801,8 +130801,8 @@
      94
     ],
     "70-80c": [
-     133,
-     102
+     134,
+     103
     ],
     "80-90c": [
      125,
@@ -130813,13 +130813,13 @@
      321
     ]
    },
-   "clv_n": 1490,
-   "n": 1491,
-   "pnl": -4.02,
+   "clv_n": 1491,
+   "n": 1492,
+   "pnl": -2.55,
    "roi": -0.001,
-   "staked": 3362.02,
-   "win_rate": 0.622,
-   "won": 928
+   "staked": 3366.55,
+   "win_rate": 0.623,
+   "won": 929
   },
   "KXNCAAWBGAME": {
    "avg_clv": -0.0099,
@@ -131333,5 +131333,5 @@
    "won": 12
   }
  },
- "updated": "2026-12-21T04:25:56.520449+00:00"
+ "updated": "2026-12-21T04:53:22.426240+00:00"
 }
