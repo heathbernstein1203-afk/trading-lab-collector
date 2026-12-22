@@ -128032,7 +128032,7 @@
    "fair": null,
    "fee": 0.24,
    "id": "202612220137-KXT20MATCH-26DEC220130ISLBULLS-BULLS-yes",
-   "last_seen": 0.29,
+   "last_seen": 0.22,
    "league": "",
    "mid": 0.255,
    "payout": null,
@@ -128057,7 +128057,7 @@
    "fair": null,
    "fee": 0.2,
    "id": "202612220137-KXT20MATCH-26DEC220130LAHEAGSLKBSN-SLKBSN-yes",
-   "last_seen": 0.38,
+   "last_seen": 0.345,
    "league": "",
    "mid": 0.43,
    "payout": null,
@@ -128157,7 +128157,7 @@
    "fair": null,
    "fee": 0.16,
    "id": "202612220546-KXT20MATCH-26DEC220530ROMSTAMAJTIT-MAJTIT-yes",
-   "last_seen": 0.51,
+   "last_seen": 0.525,
    "league": "",
    "mid": 0.51,
    "payout": null,
@@ -128174,9 +128174,34 @@
    "team": "Majees Titans",
    "ticker": "KXT20MATCH-26DEC220530ROMSTAMAJTIT-MAJTIT",
    "volume": 191
+  },
+  {
+   "close": null,
+   "cost": 4.56,
+   "event": "KXT20MATCH-26DEC220130HYDHWKRWLRMS",
+   "fair": null,
+   "fee": 0.14,
+   "id": "202612220641-KXT20MATCH-26DEC220130HYDHWKRWLRMS-RWLRMS-yes",
+   "last_seen": 0.565,
+   "league": "",
+   "mid": 0.565,
+   "payout": null,
+   "placed": "2026-12-22T06:41:26.667071+00:00",
+   "pnl": null,
+   "price": 0.57,
+   "qty": 8,
+   "series": "KXT20MATCH",
+   "settled": null,
+   "side": "yes",
+   "spread": 0.01,
+   "start": "2026-12-22T07:30:00+00:00",
+   "status": "open",
+   "team": "Rawalpindi Rams",
+   "ticker": "KXT20MATCH-26DEC220130HYDHWKRWLRMS-RWLRMS",
+   "volume": 3295
   }
  ],
- "cash": 4875.4,
+ "cash": 4870.7,
  "refills": [
   {
    "added": 635.09,
@@ -128190,7 +128215,6 @@
   }
  ],
  "seen_events": [
-  "KXAHLGAME-26NOV291600ONTCAL",
   "KXAHLGAME-26NOV291600TEXCHI",
   "KXATPMATCH-26DEC09CINBLA",
   "KXATPMATCH-26DEC09KOUBAS",
@@ -132579,6 +132603,7 @@
   "KXT20MATCH-26DEC212145KERTGRMELPIR",
   "KXT20MATCH-26DEC212300RMDTNV",
   "KXT20MATCH-26DEC212300THVTPR",
+  "KXT20MATCH-26DEC220130HYDHWKRWLRMS",
   "KXT20MATCH-26DEC220130ISLBULLS",
   "KXT20MATCH-26DEC220130LAHEAGSLKBSN",
   "KXT20MATCH-26DEC220130PHITHA",
@@ -134183,5 +134208,5 @@
    "won": 12
   }
  },
- "updated": "2026-12-22T06:13:44.895547+00:00"
+ "updated": "2026-12-22T06:41:26.667071+00:00"
 }
