@@ -21667,32 +21667,6 @@
  "cash": 4763.65,
  "log": [
   {
-   "cash": 875.74,
-   "equity": 892.12,
-   "events": [
-    "cancelled KXNCAAMBGAME-26DEC08MERASU-MER no (not filled before start)",
-    "cancelled KXNCAAMBGAME-26DEC08SUUWASH-SUU no (not filled before start)",
-    "won KXNCAAMBGAME-26DEC08UTRGVTXST-TXST yes pnl 0.5",
-    "new no-longshot KXNCAAMBGAME-26DEC09CBUUTAH-CBU no x29 @ 0.9",
-    "new no-longshot KXNCAAMBGAME-26DEC09JACUSF-JAC no x27 @ 0.97",
-    "new fav-maker KXNCAAMBGAME-26DEC09EIUUMKC-UMKC yes x27 @ 0.82",
-    "new fav-maker KXNCAAMBGAME-26DEC09CAMPDAV-DAV yes x21 @ 0.85",
-    "new fav-maker KXNCAAMBGAME-26DEC09NEBC-BC yes x29 @ 0.92",
-    "new fav-maker KXNCAAMBGAME-26DEC09WSUWEB-WSU yes x10 @ 0.74",
-    "new fav-maker KXNCAAMBGAME-26DEC09SHSUDEN-SHSU yes x31 @ 0.72",
-    "demo placed KXNCAAMBGAME-26DEC09CBUUTAH-CBU no x29 @ 90c",
-    "demo placed KXNCAAMBGAME-26DEC09JACUSF-JAC no x27 @ 97c",
-    "demo placed KXNCAAMBGAME-26DEC09EIUUMKC-UMKC yes x27 @ 82c",
-    "demo placed KXNCAAMBGAME-26DEC09CAMPDAV-DAV yes x21 @ 85c",
-    "demo placed KXNCAAMBGAME-26DEC09NEBC-BC yes x29 @ 92c",
-    "demo placed KXNCAAMBGAME-26DEC09WSUWEB-WSU yes x10 @ 74c",
-    "demo placed KXNCAAMBGAME-26DEC09SHSUDEN-SHSU yes x21 @ 72c"
-   ],
-   "markets": 517,
-   "matched": 38,
-   "t": "2026-12-09T04:26:47.396322+00:00"
-  },
-  {
    "cash": 842.74,
    "equity": 895.74,
    "events": [
@@ -26985,6 +26959,14 @@
    "markets": 478,
    "matched": 42,
    "t": "2026-12-22T01:37:42.576264+00:00"
+  },
+  {
+   "cash": 4763.65,
+   "equity": 4907.81,
+   "events": [],
+   "markets": 460,
+   "matched": 44,
+   "t": "2026-12-22T02:05:13.852139+00:00"
   }
  ],
  "peak": 5145.18,
