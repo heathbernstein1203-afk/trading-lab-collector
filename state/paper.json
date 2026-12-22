@@ -20992,7 +20992,7 @@
    "ticker": "KXNCAAWBGAME-26DEC21PORTUNM-PORT"
   },
   {
-   "close": null,
+   "close": 0.895,
    "cost": 39.13,
    "event": "KXNCAAMBGAME-26DEC22TXSORICE",
    "fair": null,
@@ -21842,16 +21842,16 @@
    "last_seen": 0.645,
    "league": "NCAAMB",
    "limit": null,
-   "payout": null,
+   "payout": 270.0,
    "placed": "2026-12-22T09:27:19.361230+00:00",
-   "pnl": null,
+   "pnl": 119.5,
    "price": 0.54,
    "qty": 270,
    "reason": "Sportsbook fair 0.617 vs ask 0.54, edge 6.0c after fees",
-   "settled": null,
+   "settled": "2026-12-22T19:08:36.391954+00:00",
    "side": "yes",
    "start": "2026-12-22T17:00:00+00:00",
-   "status": "open",
+   "status": "won",
    "strategy": "line-edge",
    "team": "IU Indy",
    "ticker": "KXNCAAMBGAME-26DEC22CHSOIUIN-IUIN"
@@ -21890,16 +21890,16 @@
    "last_seen": 0.905,
    "league": "",
    "limit": 0.91,
-   "payout": null,
+   "payout": 43.0,
    "placed": "2026-12-22T10:22:46.947801+00:00",
-   "pnl": null,
+   "pnl": 3.8,
    "price": 0.91,
    "qty": 43,
    "reason": "YES at 0.09: fading the longshot with a NO limit at 0.91",
-   "settled": null,
+   "settled": "2026-12-22T19:08:36.391954+00:00",
    "side": "no",
    "start": "2026-12-22T17:00:00+00:00",
-   "status": "open",
+   "status": "won",
    "strategy": "no-longshot",
    "team": "Tennessee-Martin",
    "ticker": "KXNCAAWBGAME-26DEC22UTMUAB-UTM"
@@ -22115,7 +22115,7 @@
    "settled": null,
    "side": "yes",
    "start": "2026-12-22T19:00:00+00:00",
-   "status": "pending",
+   "status": "cancelled",
    "strategy": "fav-maker",
    "team": "Clemson",
    "ticker": "KXNCAAMBGAME-26DEC22COLGCLEM-CLEM"
@@ -22295,7 +22295,7 @@
    "fair": null,
    "fee": 0.24,
    "id": "202612221404-KXNCAAWBGAME-26DEC22LINWUMKC-UMKC-no",
-   "last_seen": 0.275,
+   "last_seen": 0.265,
    "league": "",
    "limit": null,
    "payout": null,
@@ -22313,7 +22313,7 @@
    "ticker": "KXNCAAWBGAME-26DEC22LINWUMKC-UMKC"
   },
   {
-   "close": null,
+   "close": 0.195,
    "cost": 4.84,
    "event": "KXNCAAWBGAME-26DEC22PEAYMOSU",
    "fair": null,
@@ -22463,7 +22463,7 @@
    "fair": null,
    "fee": 0.26,
    "id": "202612221813-KXNCAAWBGAME-26DEC22SIUUNI-UNI-no",
-   "last_seen": 0.255,
+   "last_seen": 0.245,
    "league": "",
    "limit": null,
    "payout": null,
@@ -22479,18 +22479,34 @@
    "strategy": "wcbb-fade",
    "team": "Northern Iowa",
    "ticker": "KXNCAAWBGAME-26DEC22SIUUNI-UNI"
+  },
+  {
+   "close": null,
+   "cost": 4.9,
+   "event": "KXNCAAWBGAME-26DEC22UNTUNCO",
+   "fair": null,
+   "fee": 0.23,
+   "id": "202612221908-KXNCAAWBGAME-26DEC22UNTUNCO-UNCO-no",
+   "last_seen": 0.35,
+   "league": "",
+   "limit": null,
+   "payout": null,
+   "placed": "2026-12-22T19:08:36.391954+00:00",
+   "pnl": null,
+   "price": 0.35,
+   "qty": 14,
+   "reason": "Women's college favorite at 0.66 (60-80c): testing whether these are overpriced",
+   "settled": null,
+   "side": "no",
+   "start": "2026-12-22T20:00:00+00:00",
+   "status": "open",
+   "strategy": "wcbb-fade",
+   "team": "Northern Colorado",
+   "ticker": "KXNCAAWBGAME-26DEC22UNTUNCO-UNCO"
   }
  ],
- "cash": 4508.8,
+ "cash": 4816.67,
  "log": [
-  {
-   "cash": 824.24,
-   "equity": 890.81,
-   "events": [],
-   "markets": 867,
-   "matched": 50,
-   "t": "2026-12-11T20:46:18.487190+00:00"
-  },
   {
    "cash": 824.24,
    "equity": 890.81,
@@ -27707,6 +27723,19 @@
    "markets": 378,
    "matched": 79,
    "t": "2026-12-22T18:40:52.916022+00:00"
+  },
+  {
+   "cash": 4816.67,
+   "equity": 4991.17,
+   "events": [
+    "cancelled KXNCAAMBGAME-26DEC22COLGCLEM-CLEM yes (not filled before start)",
+    "won KXNCAAMBGAME-26DEC22CHSOIUIN-IUIN yes pnl 119.5",
+    "won KXNCAAWBGAME-26DEC22UTMUAB-UTM no pnl 3.8",
+    "new wcbb-fade KXNCAAWBGAME-26DEC22UNTUNCO-UNCO no x14 @ 0.35"
+   ],
+   "markets": 362,
+   "matched": 76,
+   "t": "2026-12-22T19:08:36.391954+00:00"
   }
  ],
  "peak": 5145.18,
