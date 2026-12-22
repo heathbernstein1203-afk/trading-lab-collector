@@ -21779,7 +21779,7 @@
    "settled": null,
    "side": "no",
    "start": "2026-12-22T20:00:00+00:00",
-   "status": "pending",
+   "status": "cancelled",
    "strategy": "no-longshot",
    "team": "North Dakota",
    "ticker": "KXNCAAMBGAME-26DEC22UNDCOLO-UND"
@@ -21803,7 +21803,7 @@
    "settled": null,
    "side": "no",
    "start": "2026-12-22T20:00:00+00:00",
-   "status": "pending",
+   "status": "cancelled",
    "strategy": "no-longshot",
    "team": "Coppin St.",
    "ticker": "KXNCAAMBGAME-26DEC22COPPJMU-COPP"
@@ -21971,7 +21971,7 @@
    "settled": null,
    "side": "no",
    "start": "2026-12-22T20:00:00+00:00",
-   "status": "pending",
+   "status": "cancelled",
    "strategy": "no-longshot",
    "team": "Southern Utah",
    "ticker": "KXNCAAWBGAME-26DEC22SUUCAL-SUU"
@@ -22082,16 +22082,16 @@
    "last_seen": 0.205,
    "league": "",
    "limit": null,
-   "payout": null,
+   "payout": 0.0,
    "placed": "2026-12-22T12:13:22.677598+00:00",
-   "pnl": null,
+   "pnl": -5.06,
    "price": 0.24,
    "qty": 20,
    "reason": "Women's college favorite at 0.77 (60-80c): testing whether these are overpriced",
-   "settled": null,
+   "settled": "2026-12-22T20:03:58.112506+00:00",
    "side": "no",
    "start": "2026-12-22T18:00:00+00:00",
-   "status": "open",
+   "status": "lost",
    "strategy": "wcbb-fade",
    "team": "Wake Forest",
    "ticker": "KXNCAAWBGAME-26DEC22FURWAKE-WAKE"
@@ -22289,7 +22289,7 @@
    "ticker": "KXNCAAMBGAME-26DEC22HARVSMC-HARV"
   },
   {
-   "close": null,
+   "close": 0.27,
    "cost": 4.76,
    "event": "KXNCAAWBGAME-26DEC22LINWUMKC",
    "fair": null,
@@ -22481,7 +22481,7 @@
    "ticker": "KXNCAAWBGAME-26DEC22SIUUNI-UNI"
   },
   {
-   "close": null,
+   "close": 0.355,
    "cost": 4.9,
    "event": "KXNCAAWBGAME-26DEC22UNTUNCO",
    "fair": null,
@@ -22527,22 +22527,34 @@
    "strategy": "fav-maker",
    "team": "Drexel",
    "ticker": "KXNCAAMBGAME-26DEC22NORFDREX-DREX"
+  },
+  {
+   "close": null,
+   "cost": 0.0,
+   "event": "KXNCAAMBGAME-26DEC22CSBUSD",
+   "fair": 0.8139,
+   "fee": 0.0,
+   "id": "202612222003-KXNCAAMBGAME-26DEC22CSBUSD-USD-yes",
+   "last_seen": 0.79,
+   "league": "NCAAMB",
+   "limit": 0.79,
+   "payout": null,
+   "placed": "2026-12-22T20:03:58.112506+00:00",
+   "pnl": null,
+   "price": null,
+   "qty": 25,
+   "reason": "Favorite, limit 0.79 (bid 0.79, ask 0.80), sportsbook 0.814",
+   "settled": null,
+   "side": "yes",
+   "start": "2026-12-22T21:00:00+00:00",
+   "status": "pending",
+   "strategy": "fav-maker",
+   "team": "San Diego",
+   "ticker": "KXNCAAMBGAME-26DEC22CSBUSD-USD"
   }
  ],
  "cash": 4816.67,
  "log": [
-  {
-   "cash": 824.24,
-   "equity": 890.81,
-   "events": [
-    "cancelled KXNCAAWBGAME-26DEC11MONMCOPP-COPP no (not filled before start)",
-    "new no-longshot KXNCAAMBGAME-26DEC11PVUSD-PV no x28 @ 0.95",
-    "demo placed KXNCAAMBGAME-26DEC11PVUSD-PV no x26 @ 95c"
-   ],
-   "markets": 931,
-   "matched": 78,
-   "t": "2026-12-11T23:05:02.752321+00:00"
-  },
   {
    "cash": 824.24,
    "equity": 890.81,
@@ -27762,6 +27774,20 @@
    "markets": 356,
    "matched": 76,
    "t": "2026-12-22T19:36:13.316264+00:00"
+  },
+  {
+   "cash": 4816.67,
+   "equity": 4986.11,
+   "events": [
+    "cancelled KXNCAAMBGAME-26DEC22UNDCOLO-UND no (not filled before start)",
+    "cancelled KXNCAAMBGAME-26DEC22COPPJMU-COPP no (not filled before start)",
+    "cancelled KXNCAAWBGAME-26DEC22SUUCAL-SUU no (not filled before start)",
+    "lost KXNCAAWBGAME-26DEC22FURWAKE-WAKE no pnl -5.06",
+    "new fav-maker KXNCAAMBGAME-26DEC22CSBUSD-USD yes x25 @ 0.79"
+   ],
+   "markets": 326,
+   "matched": 73,
+   "t": "2026-12-22T20:03:58.112506+00:00"
   }
  ],
  "peak": 5145.18,
