@@ -21831,23 +21831,58 @@
    "strategy": "fav-maker",
    "team": "UCF",
    "ticker": "KXNCAAMBGAME-26DEC22TOWSUCF-UCF"
+  },
+  {
+   "close": null,
+   "cost": 145.8,
+   "event": "KXNCAAMBGAME-26DEC22CHSOIUIN",
+   "fair": 0.6173,
+   "fee": 4.7,
+   "id": "202612220927-KXNCAAMBGAME-26DEC22CHSOIUIN-IUIN-yes",
+   "last_seen": 0.54,
+   "league": "NCAAMB",
+   "limit": null,
+   "payout": null,
+   "placed": "2026-12-22T09:27:19.361230+00:00",
+   "pnl": null,
+   "price": 0.54,
+   "qty": 270,
+   "reason": "Sportsbook fair 0.617 vs ask 0.54, edge 6.0c after fees",
+   "settled": null,
+   "side": "yes",
+   "start": "2026-12-22T17:00:00+00:00",
+   "status": "open",
+   "strategy": "line-edge",
+   "team": "IU Indy",
+   "ticker": "KXNCAAMBGAME-26DEC22CHSOIUIN-IUIN"
+  },
+  {
+   "close": null,
+   "cost": 0.0,
+   "event": "KXNCAAMBGAME-26DEC22PREWAKE",
+   "fair": 0.9557,
+   "fee": 0.0,
+   "id": "202612220927-KXNCAAMBGAME-26DEC22PREWAKE-PRE-no",
+   "last_seen": 0.95,
+   "league": "NCAAMB",
+   "limit": 0.95,
+   "payout": null,
+   "placed": "2026-12-22T09:27:19.361230+00:00",
+   "pnl": null,
+   "price": null,
+   "qty": 42,
+   "reason": "YES at 0.05: fading the longshot with a NO limit at 0.95",
+   "settled": null,
+   "side": "no",
+   "start": "2026-12-22T21:00:00+00:00",
+   "status": "pending",
+   "strategy": "no-longshot",
+   "team": "Presbyterian",
+   "ticker": "KXNCAAMBGAME-26DEC22PREWAKE-PRE"
   }
  ],
- "cash": 4833.65,
+ "cash": 4683.15,
  "log": [
-  {
-   "cash": 869.61,
-   "equity": 884.88,
-   "events": [
-    "filled KXNBAGAME-26DEC10TORMIL-TOR yes at 0.71",
-    "demo placed (retry 1) KXNCAAWBGAME-26DEC10CMUPUR-CMU no x27 @ 97c",
-    "demo placed (retry 1) KXNCAAMBGAME-26DEC10LBSUILST-ILST yes x29 @ 90c",
-    "demo placed (retry 1) KXNCAAMBGAME-26DEC10AFAPEAY-PEAY yes x20 @ 72c"
-   ],
-   "markets": 408,
-   "matched": 37,
-   "t": "2026-12-10T08:45:58.662078+00:00"
-  },
   {
    "cash": 869.61,
    "equity": 884.88,
@@ -27101,6 +27136,18 @@
    "markets": 372,
    "matched": 71,
    "t": "2026-12-22T08:59:48.258726+00:00"
+  },
+  {
+   "cash": 4683.15,
+   "equity": 4872.85,
+   "events": [
+    "new line-edge KXNCAAMBGAME-26DEC22CHSOIUIN-IUIN yes x270 @ 0.54",
+    "new no-longshot KXNCAAMBGAME-26DEC22PREWAKE-PRE no x42 @ 0.95",
+    "demo placed KXNCAAMBGAME-26DEC22CHSOIUIN-IUIN yes x222 @ 54c"
+   ],
+   "markets": 372,
+   "matched": 71,
+   "t": "2026-12-22T09:27:19.361230+00:00"
   }
  ],
  "peak": 5145.18,
