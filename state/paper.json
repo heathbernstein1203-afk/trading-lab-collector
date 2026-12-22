@@ -21839,7 +21839,7 @@
    "fair": 0.6173,
    "fee": 4.7,
    "id": "202612220927-KXNCAAMBGAME-26DEC22CHSOIUIN-IUIN-yes",
-   "last_seen": 0.585,
+   "last_seen": 0.6,
    "league": "NCAAMB",
    "limit": null,
    "payout": null,
@@ -21858,24 +21858,24 @@
   },
   {
    "close": null,
-   "cost": 0.0,
+   "cost": 39.9,
    "event": "KXNCAAMBGAME-26DEC22PREWAKE",
    "fair": 0.9557,
-   "fee": 0.0,
+   "fee": 0.04,
    "id": "202612220927-KXNCAAMBGAME-26DEC22PREWAKE-PRE-no",
-   "last_seen": 0.95,
+   "last_seen": 0.945,
    "league": "NCAAMB",
    "limit": 0.95,
    "payout": null,
    "placed": "2026-12-22T09:27:19.361230+00:00",
    "pnl": null,
-   "price": null,
+   "price": 0.95,
    "qty": 42,
    "reason": "YES at 0.05: fading the longshot with a NO limit at 0.95",
    "settled": null,
    "side": "no",
    "start": "2026-12-22T21:00:00+00:00",
-   "status": "pending",
+   "status": "open",
    "strategy": "no-longshot",
    "team": "Presbyterian",
    "ticker": "KXNCAAMBGAME-26DEC22PREWAKE-PRE"
@@ -21911,7 +21911,7 @@
    "fair": null,
    "fee": 0.22,
    "id": "202612221022-KXNCAAWBGAME-26DEC22MASSLNE-NE-no",
-   "last_seen": 0.34,
+   "last_seen": 0.345,
    "league": "",
    "limit": null,
    "payout": null,
@@ -21975,25 +21975,34 @@
    "strategy": "no-longshot",
    "team": "Southern Utah",
    "ticker": "KXNCAAWBGAME-26DEC22SUUCAL-SUU"
+  },
+  {
+   "close": null,
+   "cost": 0.0,
+   "event": "KXNCAAMBGAME-26DEC22COOKFSU",
+   "fair": 0.9747,
+   "fee": 0.0,
+   "id": "202612221117-KXNCAAMBGAME-26DEC22COOKFSU-COOK-no",
+   "last_seen": 0.97,
+   "league": "NCAAMB",
+   "limit": 0.97,
+   "payout": null,
+   "placed": "2026-12-22T11:17:59.165451+00:00",
+   "pnl": null,
+   "price": null,
+   "qty": 41,
+   "reason": "YES at 0.03: fading the longshot with a NO limit at 0.97",
+   "settled": null,
+   "side": "no",
+   "start": "2026-12-22T23:00:00+00:00",
+   "status": "pending",
+   "strategy": "no-longshot",
+   "team": "Bethune-Cookman",
+   "ticker": "KXNCAAMBGAME-26DEC22COOKFSU-COOK"
   }
  ],
- "cash": 4678.17,
+ "cash": 4638.23,
  "log": [
-  {
-   "cash": 843.29,
-   "equity": 884.88,
-   "events": [
-    "filled KXUECLGAME-26DEC10GETESC-ESC no at 0.94",
-    "cancelled KXNCAAWBGAME-26DEC10CMUPUR-CMU no (not filled before start)",
-    "new fav-maker KXNHLGAME-26DEC10NSHVAN-NSH yes x14 @ 0.71",
-    "new fav-maker KXNHLGAME-26DEC11NYICAR-CAR yes x16 @ 0.77",
-    "demo placed KXNHLGAME-26DEC10NSHVAN-NSH yes x14 @ 71c",
-    "demo placed KXNHLGAME-26DEC11NYICAR-CAR yes x16 @ 77c"
-   ],
-   "markets": 431,
-   "matched": 43,
-   "t": "2026-12-10T16:10:07.389665+00:00"
-  },
   {
    "cash": 843.29,
    "equity": 884.88,
@@ -27238,6 +27247,17 @@
    "markets": 364,
    "matched": 85,
    "t": "2026-12-22T10:50:25.632825+00:00"
+  },
+  {
+   "cash": 4638.23,
+   "equity": 4872.85,
+   "events": [
+    "filled KXNCAAMBGAME-26DEC22PREWAKE-PRE no at 0.95",
+    "new no-longshot KXNCAAMBGAME-26DEC22COOKFSU-COOK no x41 @ 0.97"
+   ],
+   "markets": 364,
+   "matched": 85,
+   "t": "2026-12-22T11:17:59.165451+00:00"
   }
  ],
  "peak": 5145.18,
