@@ -21664,6 +21664,7 @@
    "ticker": "KXNCAAWBGAME-26DEC21NWSTLAM-NWST"
   },
   {
+   "cancel_reason": "stale: ask 0.71 is 20c under the limit 0.91",
    "close": null,
    "cost": 0.0,
    "event": "KXT20MATCH-26DEC220130PHITHA",
@@ -21682,22 +21683,62 @@
    "settled": null,
    "side": "no",
    "start": "2026-12-22T07:30:00+00:00",
-   "status": "pending",
+   "status": "cancelled",
    "strategy": "no-longshot",
    "team": "Thailand",
    "ticker": "KXT20MATCH-26DEC220130PHITHA-THA"
+  },
+  {
+   "close": null,
+   "cost": 0.0,
+   "event": "KXNCAAWBGAME-26DEC22BCMIA",
+   "fair": null,
+   "fee": 0.0,
+   "id": "202612220518-KXNCAAWBGAME-26DEC22BCMIA-BC-no",
+   "last_seen": 0.96,
+   "league": "",
+   "limit": 0.96,
+   "payout": null,
+   "placed": "2026-12-22T05:18:36.612800+00:00",
+   "pnl": null,
+   "price": null,
+   "qty": 41,
+   "reason": "YES at 0.04: fading the longshot with a NO limit at 0.96",
+   "settled": null,
+   "side": "no",
+   "start": "2026-12-22T17:00:00+00:00",
+   "status": "pending",
+   "strategy": "no-longshot",
+   "team": "Boston College",
+   "ticker": "KXNCAAWBGAME-26DEC22BCMIA-BC"
+  },
+  {
+   "close": null,
+   "cost": 0.0,
+   "event": "KXNCAAWBGAME-26DEC22AAMUMARQ",
+   "fair": null,
+   "fee": 0.0,
+   "id": "202612220518-KXNCAAWBGAME-26DEC22AAMUMARQ-AAMU-no",
+   "last_seen": 0.97,
+   "league": "",
+   "limit": 0.97,
+   "payout": null,
+   "placed": "2026-12-22T05:18:36.612800+00:00",
+   "pnl": null,
+   "price": null,
+   "qty": 41,
+   "reason": "YES at 0.03: fading the longshot with a NO limit at 0.97",
+   "settled": null,
+   "side": "no",
+   "start": "2026-12-22T17:00:00+00:00",
+   "status": "pending",
+   "strategy": "no-longshot",
+   "team": "Alabama A&M",
+   "ticker": "KXNCAAWBGAME-26DEC22AAMUMARQ-AAMU"
   }
  ],
  "cash": 4833.65,
  "log": [
-  {
-   "cash": 779.88,
-   "equity": 897.42,
-   "events": [],
-   "markets": 491,
-   "matched": 54,
-   "t": "2026-12-09T17:09:51.925224+00:00"
-  },
   {
    "cash": 779.88,
    "equity": 897.42,
@@ -26983,6 +27024,21 @@
    "markets": 388,
    "matched": 45,
    "t": "2026-12-22T04:51:02.761121+00:00"
+  },
+  {
+   "cash": 4833.65,
+   "equity": 4872.85,
+   "events": [
+    "cancelled KXT20MATCH-26DEC220130PHITHA-THA no (stale: ask 0.71 is 20c under the limit 0.91)",
+    "new no-longshot KXNCAAWBGAME-26DEC22BCMIA-BC no x41 @ 0.96",
+    "new no-longshot KXNCAAWBGAME-26DEC22AAMUMARQ-AAMU no x41 @ 0.97",
+    "demo retry dropped KXT20MATCH-26DEC220130PHITHA-THA: paper bet is cancelled",
+    "demo placed KXNCAAWBGAME-26DEC22BCMIA-BC no x41 @ 96c",
+    "demo placed KXNCAAWBGAME-26DEC22AAMUMARQ-AAMU no x41 @ 97c"
+   ],
+   "markets": 386,
+   "matched": 71,
+   "t": "2026-12-22T05:18:36.612800+00:00"
   }
  ],
  "peak": 5145.18,

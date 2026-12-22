@@ -127810,17 +127810,17 @@
    "last_seen": 0.405,
    "league": "NCAAMB",
    "mid": 0.405,
-   "payout": null,
+   "payout": 12.0,
    "placed": "2026-12-21T20:06:18.586868+00:00",
-   "pnl": null,
+   "pnl": 6.87,
    "price": 0.41,
    "qty": 12,
    "series": "KXNCAAMBGAME",
-   "settled": null,
+   "settled": "2026-12-22T05:18:36.612800+00:00",
    "side": "yes",
    "spread": 0.01,
    "start": "2026-12-22T02:00:00+00:00",
-   "status": "open",
+   "status": "won",
    "team": "Kent St.",
    "ticker": "KXNCAAMBGAME-26DEC21KENTUTEP-KENT",
    "volume": 243
@@ -128001,7 +128001,7 @@
    "volume": 215
   },
   {
-   "close": null,
+   "close": 0.305,
    "cost": 4.84,
    "event": "KXT20MATCH-26DEC212300THVTPR",
    "fair": null,
@@ -128032,7 +128032,7 @@
    "fair": null,
    "fee": 0.24,
    "id": "202612220137-KXT20MATCH-26DEC220130ISLBULLS-BULLS-yes",
-   "last_seen": 0.26,
+   "last_seen": 0.27,
    "league": "",
    "mid": 0.255,
    "payout": null,
@@ -128082,7 +128082,7 @@
    "fair": null,
    "fee": 0.21,
    "id": "202612220137-KXT20MATCH-26DEC220130PHITHA-PHI-yes",
-   "last_seen": 0.92,
+   "last_seen": 0.685,
    "league": "",
    "mid": 0.35,
    "payout": null,
@@ -128101,7 +128101,7 @@
    "volume": 418
   },
   {
-   "close": null,
+   "close": 0.765,
    "cost": 4.88,
    "event": "KXT20MATCH-26DEC212300RMDTNV",
    "fair": null,
@@ -128151,7 +128151,7 @@
    "volume": 17257
   }
  ],
- "cash": 4851.33,
+ "cash": 4863.33,
  "refills": [
   {
    "added": 635.09,
@@ -133614,8 +133614,8 @@
      61
     ],
     "40-50c": [
-     176,
-     94
+     177,
+     95
     ],
     "50-60c": [
      223,
@@ -133638,13 +133638,13 @@
      329
     ]
    },
-   "clv_n": 1530,
-   "n": 1531,
-   "pnl": -10.19,
-   "roi": -0.003,
-   "staked": 3555.19,
+   "clv_n": 1531,
+   "n": 1532,
+   "pnl": -3.32,
+   "roi": -0.001,
+   "staked": 3560.32,
    "win_rate": 0.624,
-   "won": 955
+   "won": 956
   },
   "KXNCAAWBGAME": {
    "avg_clv": -0.0098,
@@ -134158,5 +134158,5 @@
    "won": 12
   }
  },
- "updated": "2026-12-22T04:51:02.761121+00:00"
+ "updated": "2026-12-22T05:18:36.612800+00:00"
 }
