@@ -20776,7 +20776,7 @@
    "ticker": "KXNCAAMBGAME-26DEC21UNCAUAB-UAB"
   },
   {
-   "close": null,
+   "close": 0.925,
    "cost": 39.99,
    "event": "KXNCAAMBGAME-26DEC21JVSTWICH",
    "fair": 0.9435,
@@ -21322,7 +21322,7 @@
    "settled": null,
    "side": "no",
    "start": "2026-12-22T00:00:00+00:00",
-   "status": "pending",
+   "status": "cancelled",
    "strategy": "no-longshot",
    "team": "Eastern Illinois",
    "ticker": "KXNCAAWBGAME-26DEC21EIUNW-EIU"
@@ -21472,7 +21472,7 @@
    "ticker": "KXNCAAMBGAME-26DEC21CBUPUR-CBU"
   },
   {
-   "close": null,
+   "close": 0.235,
    "cost": 5.0,
    "event": "KXNCAAWBGAME-26DEC21UNAWFLA",
    "fair": null,
@@ -21538,7 +21538,7 @@
    "settled": null,
    "side": "no",
    "start": "2026-12-22T00:00:00+00:00",
-   "status": "pending",
+   "status": "cancelled",
    "strategy": "no-longshot",
    "team": "Quinnipiac",
    "ticker": "KXNCAAMBGAME-26DEC21QUINPEPP-QUIN"
@@ -21666,14 +21666,6 @@
  ],
  "cash": 4370.65,
  "log": [
-  {
-   "cash": 849.74,
-   "equity": 888.47,
-   "events": [],
-   "markets": 519,
-   "matched": 54,
-   "t": "2026-12-08T22:56:14.738657+00:00"
-  },
   {
    "cash": 849.74,
    "equity": 888.47,
@@ -27002,6 +26994,17 @@
    "markets": 468,
    "matched": 66,
    "t": "2026-12-21T23:47:12.557603+00:00"
+  },
+  {
+   "cash": 4370.65,
+   "equity": 4675.8,
+   "events": [
+    "cancelled KXNCAAWBGAME-26DEC21EIUNW-EIU no (not filled before start)",
+    "cancelled KXNCAAMBGAME-26DEC21QUINPEPP-QUIN no (not filled before start)"
+   ],
+   "markets": 470,
+   "matched": 49,
+   "t": "2026-12-22T00:14:41.254095+00:00"
   }
  ],
  "peak": 5145.18,
