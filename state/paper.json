@@ -20998,7 +20998,7 @@
    "fair": null,
    "fee": 0.07,
    "id": "202612211311-KXNCAAMBGAME-26DEC22TXSORICE-TXSO-no",
-   "last_seen": 0.92,
+   "last_seen": 0.905,
    "league": "NCAAMB",
    "limit": 0.91,
    "payout": null,
@@ -21882,24 +21882,24 @@
   },
   {
    "close": null,
-   "cost": 0.0,
+   "cost": 39.13,
    "event": "KXNCAAWBGAME-26DEC22UTMUAB",
    "fair": null,
-   "fee": 0.0,
+   "fee": 0.07,
    "id": "202612221022-KXNCAAWBGAME-26DEC22UTMUAB-UTM-no",
-   "last_seen": 0.91,
+   "last_seen": 0.905,
    "league": "",
    "limit": 0.91,
    "payout": null,
    "placed": "2026-12-22T10:22:46.947801+00:00",
    "pnl": null,
-   "price": null,
+   "price": 0.91,
    "qty": 43,
    "reason": "YES at 0.09: fading the longshot with a NO limit at 0.91",
    "settled": null,
    "side": "no",
    "start": "2026-12-22T17:00:00+00:00",
-   "status": "pending",
+   "status": "open",
    "strategy": "no-longshot",
    "team": "Tennessee-Martin",
    "ticker": "KXNCAAWBGAME-26DEC22UTMUAB-UTM"
@@ -21911,7 +21911,7 @@
    "fair": null,
    "fee": 0.22,
    "id": "202612221022-KXNCAAWBGAME-26DEC22MASSLNE-NE-no",
-   "last_seen": 0.325,
+   "last_seen": 0.315,
    "league": "",
    "limit": null,
    "payout": null,
@@ -22295,7 +22295,7 @@
    "fair": null,
    "fee": 0.24,
    "id": "202612221404-KXNCAAWBGAME-26DEC22LINWUMKC-UMKC-no",
-   "last_seen": 0.28,
+   "last_seen": 0.275,
    "league": "",
    "limit": null,
    "payout": null,
@@ -22319,7 +22319,7 @@
    "fair": null,
    "fee": 0.27,
    "id": "202612221404-KXNCAAWBGAME-26DEC22PEAYMOSU-MOSU-no",
-   "last_seen": 0.22,
+   "last_seen": 0.215,
    "league": "",
    "limit": null,
    "payout": null,
@@ -22337,24 +22337,8 @@
    "ticker": "KXNCAAWBGAME-26DEC22PEAYMOSU-MOSU"
   }
  ],
- "cash": 4618.0,
+ "cash": 4578.8,
  "log": [
-  {
-   "cash": 836.24,
-   "equity": 878.49,
-   "events": [
-    "cancelled KXNBAGAME-26DEC10MINSAC-MIN yes (not filled before start)",
-    "cancelled KXNCAAMBGAME-26DEC10SELACAL-SELA no (not filled before start)",
-    "filled KXT20MATCH-26DEC102230MDVNEPA-MDV no at 0.96",
-    "lost KXNBAGAME-26DEC10CHIORL-ORL yes pnl -8.88",
-    "won KXNCAAWBGAME-26DEC10MIZZILL-MIZZ no pnl 0.81",
-    "new no-longshot KXNCAAMBGAME-26DEC11NCCUDRKE-NCCU no x28 @ 0.94",
-    "demo placed KXNCAAMBGAME-26DEC11NCCUDRKE-NCCU no x28 @ 94c"
-   ],
-   "markets": 694,
-   "matched": 17,
-   "t": "2026-12-11T03:14:27.286511+00:00"
-  },
   {
    "cash": 849.62,
    "equity": 885.16,
@@ -27588,6 +27572,16 @@
    "markets": 366,
    "matched": 85,
    "t": "2026-12-22T14:04:09.426715+00:00"
+  },
+  {
+   "cash": 4578.8,
+   "equity": 4872.85,
+   "events": [
+    "filled KXNCAAWBGAME-26DEC22UTMUAB-UTM no at 0.91"
+   ],
+   "markets": 364,
+   "matched": 85,
+   "t": "2026-12-22T14:31:50.285321+00:00"
   }
  ],
  "peak": 5145.18,
