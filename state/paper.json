@@ -22295,7 +22295,7 @@
    "fair": null,
    "fee": 0.24,
    "id": "202612221404-KXNCAAWBGAME-26DEC22LINWUMKC-UMKC-no",
-   "last_seen": 0.265,
+   "last_seen": 0.27,
    "league": "",
    "limit": null,
    "payout": null,
@@ -22463,7 +22463,7 @@
    "fair": null,
    "fee": 0.26,
    "id": "202612221813-KXNCAAWBGAME-26DEC22SIUUNI-UNI-no",
-   "last_seen": 0.245,
+   "last_seen": 0.235,
    "league": "",
    "limit": null,
    "payout": null,
@@ -22487,7 +22487,7 @@
    "fair": null,
    "fee": 0.23,
    "id": "202612221908-KXNCAAWBGAME-26DEC22UNTUNCO-UNCO-no",
-   "last_seen": 0.35,
+   "last_seen": 0.355,
    "league": "",
    "limit": null,
    "payout": null,
@@ -22503,18 +22503,34 @@
    "strategy": "wcbb-fade",
    "team": "Northern Colorado",
    "ticker": "KXNCAAWBGAME-26DEC22UNTUNCO-UNCO"
+  },
+  {
+   "close": null,
+   "cost": 0.0,
+   "event": "KXNCAAMBGAME-26DEC22NORFDREX",
+   "fair": 0.7517,
+   "fee": 0.0,
+   "id": "202612221936-KXNCAAMBGAME-26DEC22NORFDREX-DREX-yes",
+   "last_seen": 0.73,
+   "league": "NCAAMB",
+   "limit": 0.73,
+   "payout": null,
+   "placed": "2026-12-22T19:36:13.316264+00:00",
+   "pnl": null,
+   "price": null,
+   "qty": 27,
+   "reason": "Favorite, limit 0.73 (bid 0.73, ask 0.74), sportsbook 0.752",
+   "settled": null,
+   "side": "yes",
+   "start": "2026-12-22T23:00:00+00:00",
+   "status": "pending",
+   "strategy": "fav-maker",
+   "team": "Drexel",
+   "ticker": "KXNCAAMBGAME-26DEC22NORFDREX-DREX"
   }
  ],
  "cash": 4816.67,
  "log": [
-  {
-   "cash": 824.24,
-   "equity": 890.81,
-   "events": [],
-   "markets": 919,
-   "matched": 52,
-   "t": "2026-12-11T22:03:02.262469+00:00"
-  },
   {
    "cash": 824.24,
    "equity": 890.81,
@@ -27736,6 +27752,16 @@
    "markets": 362,
    "matched": 76,
    "t": "2026-12-22T19:08:36.391954+00:00"
+  },
+  {
+   "cash": 4816.67,
+   "equity": 4991.17,
+   "events": [
+    "new fav-maker KXNCAAMBGAME-26DEC22NORFDREX-DREX yes x27 @ 0.73"
+   ],
+   "markets": 356,
+   "matched": 76,
+   "t": "2026-12-22T19:36:13.316264+00:00"
   }
  ],
  "peak": 5145.18,
