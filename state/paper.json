@@ -20689,16 +20689,16 @@
    "last_seen": 0.675,
    "league": "NCAAMB",
    "limit": 0.7,
-   "payout": null,
+   "payout": 28.0,
    "placed": "2026-12-21T00:12:36.732781+00:00",
-   "pnl": null,
+   "pnl": 8.29,
    "price": 0.7,
    "qty": 28,
    "reason": "Favorite, limit 0.70 (bid 0.70, ask 0.71), sportsbook 0.725",
-   "settled": null,
+   "settled": "2026-12-22T03:28:12.686251+00:00",
    "side": "yes",
    "start": "2026-12-22T01:00:00+00:00",
-   "status": "open",
+   "status": "won",
    "strategy": "fav-maker",
    "team": "South Dakota St.",
    "ticker": "KXNCAAMBGAME-26DEC21GBSDST-SDST"
@@ -20809,16 +20809,16 @@
    "last_seen": 0.945,
    "league": "NCAAMB",
    "limit": 0.95,
-   "payout": null,
+   "payout": 42.0,
    "placed": "2026-12-21T04:25:56.520449+00:00",
-   "pnl": null,
+   "pnl": 2.06,
    "price": 0.95,
    "qty": 42,
    "reason": "YES at 0.05: fading the longshot with a NO limit at 0.95",
-   "settled": null,
+   "settled": "2026-12-22T03:28:12.686251+00:00",
    "side": "no",
    "start": "2026-12-22T01:00:00+00:00",
-   "status": "open",
+   "status": "won",
    "strategy": "no-longshot",
    "team": "Lindenwood",
    "ticker": "KXNCAAMBGAME-26DEC21LINWKSU-LINW"
@@ -21664,18 +21664,8 @@
    "ticker": "KXNCAAWBGAME-26DEC21NWSTLAM-NWST"
   }
  ],
- "cash": 4763.65,
+ "cash": 4833.65,
  "log": [
-  {
-   "cash": 816.55,
-   "equity": 895.74,
-   "events": [
-    "filled KXNCAAMBGAME-26DEC09JACUSF-JAC no at 0.97"
-   ],
-   "markets": 493,
-   "matched": 44,
-   "t": "2026-12-09T10:22:53.607093+00:00"
-  },
   {
    "cash": 844.55,
    "equity": 897.42,
@@ -26963,6 +26953,17 @@
    "markets": 416,
    "matched": 41,
    "t": "2026-12-22T03:00:42.219467+00:00"
+  },
+  {
+   "cash": 4833.65,
+   "equity": 4872.85,
+   "events": [
+    "won KXNCAAMBGAME-26DEC21GBSDST-SDST yes pnl 8.29",
+    "won KXNCAAMBGAME-26DEC21LINWKSU-LINW no pnl 2.06"
+   ],
+   "markets": 396,
+   "matched": 43,
+   "t": "2026-12-22T03:28:12.686251+00:00"
   }
  ],
  "peak": 5145.18,
