@@ -22250,16 +22250,16 @@
    "last_seen": 0.23,
    "league": "",
    "limit": null,
-   "payout": null,
+   "payout": 20.0,
    "placed": "2026-12-22T13:36:18.662956+00:00",
-   "pnl": null,
+   "pnl": 14.94,
    "price": 0.24,
    "qty": 20,
    "reason": "Women's college favorite at 0.77 (60-80c): testing whether these are overpriced",
-   "settled": null,
+   "settled": "2026-12-22T20:31:54.145130+00:00",
    "side": "no",
    "start": "2026-12-22T18:00:00+00:00",
-   "status": "open",
+   "status": "won",
    "strategy": "wcbb-fade",
    "team": "Davidson",
    "ticker": "KXNCAAWBGAME-26DEC22DAVOHIO-DAV"
@@ -22553,27 +22553,8 @@
    "ticker": "KXNCAAMBGAME-26DEC22CSBUSD-USD"
   }
  ],
- "cash": 4816.67,
+ "cash": 4836.67,
  "log": [
-  {
-   "cash": 824.24,
-   "equity": 890.81,
-   "events": [
-    "cancelled KXNHLGAME-26DEC11NYICAR-CAR yes (not filled before start)",
-    "cancelled KXNCAAMBGAME-26DEC11SCSTNKU-NKU yes (not filled before start)",
-    "cancelled KXNCAAMBGAME-26DEC11ARMYCLMB-CLMB yes (not filled before start)",
-    "cancelled KXNCAAMBGAME-26DEC11UNCGNCST-UNCG no (not filled before start)",
-    "new fav-maker KXNBAGAME-26DEC12MILMEM-MEM yes x16 @ 0.76",
-    "new no-longshot KXNCAAMBGAME-26DEC11LAMORST-LAM no x29 @ 0.91",
-    "new fav-maker KXNCAAMBGAME-26DEC12BUTPROV-PROV yes x8 @ 0.73",
-    "demo placed KXNBAGAME-26DEC12MILMEM-MEM yes x16 @ 76c",
-    "demo placed KXNCAAMBGAME-26DEC11LAMORST-LAM no x29 @ 91c",
-    "demo placed KXNCAAMBGAME-26DEC12BUTPROV-PROV yes x8 @ 73c"
-   ],
-   "markets": 937,
-   "matched": 85,
-   "t": "2026-12-12T00:04:53.528311+00:00"
-  },
   {
    "cash": 824.24,
    "equity": 890.81,
@@ -27788,6 +27769,16 @@
    "markets": 326,
    "matched": 73,
    "t": "2026-12-22T20:03:58.112506+00:00"
+  },
+  {
+   "cash": 4836.67,
+   "equity": 5001.05,
+   "events": [
+    "won KXNCAAWBGAME-26DEC22DAVOHIO-DAV no pnl 14.94"
+   ],
+   "markets": 320,
+   "matched": 77,
+   "t": "2026-12-22T20:31:54.145130+00:00"
   }
  ],
  "peak": 5145.18,
