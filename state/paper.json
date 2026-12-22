@@ -21827,7 +21827,7 @@
    "settled": null,
    "side": "yes",
    "start": "2026-12-22T18:00:00+00:00",
-   "status": "pending",
+   "status": "cancelled",
    "strategy": "fav-maker",
    "team": "UCF",
    "ticker": "KXNCAAMBGAME-26DEC22TOWSUCF-UCF"
@@ -21914,16 +21914,16 @@
    "last_seen": 0.335,
    "league": "",
    "limit": null,
-   "payout": null,
+   "payout": 0.0,
    "placed": "2026-12-22T10:22:46.947801+00:00",
-   "pnl": null,
+   "pnl": -4.98,
    "price": 0.34,
    "qty": 14,
    "reason": "Women's college favorite at 0.67 (60-80c): testing whether these are overpriced",
-   "settled": null,
+   "settled": "2026-12-22T18:13:04.395495+00:00",
    "side": "no",
    "start": "2026-12-22T16:00:00+00:00",
-   "status": "open",
+   "status": "lost",
    "strategy": "wcbb-fade",
    "team": "Northeastern",
    "ticker": "KXNCAAWBGAME-26DEC22MASSLNE-NE"
@@ -21947,7 +21947,7 @@
    "settled": null,
    "side": "no",
    "start": "2026-12-22T18:00:00+00:00",
-   "status": "pending",
+   "status": "cancelled",
    "strategy": "no-longshot",
    "team": "Stony Brook",
    "ticker": "KXNCAAWBGAME-26DEC22STONUVA-STON"
@@ -22067,13 +22067,13 @@
    "settled": null,
    "side": "no",
    "start": "2026-12-22T18:00:00+00:00",
-   "status": "pending",
+   "status": "cancelled",
    "strategy": "no-longshot",
    "team": "Valparaiso",
    "ticker": "KXNCAAWBGAME-26DEC22VALPUIC-VALP"
   },
   {
-   "close": null,
+   "close": 0.205,
    "cost": 4.8,
    "event": "KXNCAAWBGAME-26DEC22FURWAKE",
    "fair": null,
@@ -22139,7 +22139,7 @@
    "settled": null,
    "side": "no",
    "start": "2026-12-22T18:00:00+00:00",
-   "status": "pending",
+   "status": "cancelled",
    "strategy": "no-longshot",
    "team": "Oakland",
    "ticker": "KXNCAAWBGAME-26DEC22OAKTOL-OAK"
@@ -22223,7 +22223,7 @@
    "fair": 0.7311,
    "fee": 0.11,
    "id": "202612221336-KXNCAAMBGAME-26DEC22WYOLMU-WYO-yes",
-   "last_seen": 0.705,
+   "last_seen": 0.695,
    "league": "NCAAMB",
    "limit": 0.71,
    "payout": null,
@@ -22241,7 +22241,7 @@
    "ticker": "KXNCAAMBGAME-26DEC22WYOLMU-WYO"
   },
   {
-   "close": null,
+   "close": 0.23,
    "cost": 4.8,
    "event": "KXNCAAWBGAME-26DEC22DAVOHIO",
    "fair": null,
@@ -22455,24 +22455,34 @@
    "strategy": "wcbb-fade",
    "team": "Butler",
    "ticker": "KXNCAAWBGAME-26DEC22BUTCREI-BUT"
+  },
+  {
+   "close": null,
+   "cost": 4.94,
+   "event": "KXNCAAWBGAME-26DEC22SIUUNI",
+   "fair": null,
+   "fee": 0.26,
+   "id": "202612221813-KXNCAAWBGAME-26DEC22SIUUNI-UNI-no",
+   "last_seen": 0.26,
+   "league": "",
+   "limit": null,
+   "payout": null,
+   "placed": "2026-12-22T18:13:04.395495+00:00",
+   "pnl": null,
+   "price": 0.26,
+   "qty": 19,
+   "reason": "Women's college favorite at 0.74 (60-80c): testing whether these are overpriced",
+   "settled": null,
+   "side": "no",
+   "start": "2026-12-23T00:00:00+00:00",
+   "status": "open",
+   "strategy": "wcbb-fade",
+   "team": "Northern Iowa",
+   "ticker": "KXNCAAWBGAME-26DEC22SIUUNI-UNI"
   }
  ],
- "cash": 4514.0,
+ "cash": 4508.8,
  "log": [
-  {
-   "cash": 824.96,
-   "equity": 890.81,
-   "events": [
-    "won KXSAUDIPLGAME-26DEC11AKHHIL-AKH no pnl 1.96",
-    "new no-longshot KXNCAAMBGAME-26DEC11UNCGNCST-UNCG no x27 @ 0.97",
-    "new fav-maker KXNCAAMBGAME-26DEC12OKSTOKLA-OKST yes x1 @ 0.72",
-    "demo placed KXNCAAMBGAME-26DEC11UNCGNCST-UNCG no x27 @ 97c",
-    "demo placed KXNCAAMBGAME-26DEC12OKSTOKLA-OKST yes x1 @ 72c"
-   ],
-   "markets": 716,
-   "matched": 39,
-   "t": "2026-12-11T17:59:18.998141+00:00"
-  },
   {
    "cash": 824.24,
    "equity": 890.81,
@@ -27684,6 +27694,21 @@
    "markets": 382,
    "matched": 82,
    "t": "2026-12-22T17:45:28.113664+00:00"
+  },
+  {
+   "cash": 4508.8,
+   "equity": 4867.87,
+   "events": [
+    "cancelled KXNCAAMBGAME-26DEC22TOWSUCF-UCF yes (not filled before start)",
+    "cancelled KXNCAAWBGAME-26DEC22STONUVA-STON no (not filled before start)",
+    "cancelled KXNCAAWBGAME-26DEC22VALPUIC-VALP no (not filled before start)",
+    "cancelled KXNCAAWBGAME-26DEC22OAKTOL-OAK no (not filled before start)",
+    "lost KXNCAAWBGAME-26DEC22MASSLNE-NE no pnl -4.98",
+    "new wcbb-fade KXNCAAWBGAME-26DEC22SIUUNI-UNI no x19 @ 0.26"
+   ],
+   "markets": 378,
+   "matched": 80,
+   "t": "2026-12-22T18:13:04.395495+00:00"
   }
  ],
  "peak": 5145.18,
