@@ -126535,17 +126535,17 @@
    "last_seen": 0.645,
    "league": "NCAAMB",
    "mid": 0.625,
-   "payout": null,
+   "payout": 0.0,
    "placed": "2026-12-21T16:52:42.978797+00:00",
-   "pnl": null,
+   "pnl": -4.53,
    "price": 0.63,
    "qty": 7,
    "series": "KXNCAAMBGAME",
-   "settled": null,
+   "settled": "2026-12-22T01:09:47.190408+00:00",
    "side": "yes",
    "spread": 0.01,
    "start": "2026-12-21T22:30:00+00:00",
-   "status": "open",
+   "status": "lost",
    "team": "Boise St.",
    "ticker": "KXNCAAMBGAME-26DEC21BSUSCU-BSU",
    "volume": 4717
@@ -126610,17 +126610,17 @@
    "last_seen": 0.985,
    "league": "NCAAMB",
    "mid": 0.985,
-   "payout": null,
+   "payout": 5.0,
    "placed": "2026-12-21T17:20:10.942769+00:00",
-   "pnl": null,
+   "pnl": 0.04,
    "price": 0.99,
    "qty": 5,
    "series": "KXNCAAMBGAME",
-   "settled": null,
+   "settled": "2026-12-22T01:09:47.190408+00:00",
    "side": "yes",
    "spread": 0.01,
    "start": "2026-12-21T23:00:00+00:00",
-   "status": "open",
+   "status": "won",
    "team": "Virginia Tech",
    "ticker": "KXNCAAMBGAME-26DEC21VMIVT-VT",
    "volume": 5504
@@ -127451,7 +127451,7 @@
    "volume": 103
   },
   {
-   "close": null,
+   "close": 0.605,
    "cost": 4.48,
    "event": "KXNBAGAME-26DEC21MEMNOP",
    "fair": 0.6386,
@@ -127476,7 +127476,7 @@
    "volume": 58782
   },
   {
-   "close": null,
+   "close": 0.175,
    "cost": 4.8,
    "event": "KXNBAGAME-26DEC21MILSAS",
    "fair": 0.2247,
@@ -127501,7 +127501,7 @@
    "volume": 331220
   },
   {
-   "close": null,
+   "close": 0.255,
    "cost": 4.86,
    "event": "KXNBAGAME-26DEC21PHXMIN",
    "fair": 0.25,
@@ -127526,7 +127526,7 @@
    "volume": 36891
   },
   {
-   "close": null,
+   "close": 0.985,
    "cost": 4.95,
    "event": "KXNCAAMBGAME-26DEC21CITUNC",
    "fair": 0.9821,
@@ -127551,7 +127551,7 @@
    "volume": 7004
   },
   {
-   "close": null,
+   "close": 0.675,
    "cost": 4.76,
    "event": "KXNCAAMBGAME-26DEC21GBSDST",
    "fair": 0.6755,
@@ -127576,7 +127576,7 @@
    "volume": 1677
   },
   {
-   "close": null,
+   "close": 0.945,
    "cost": 4.75,
    "event": "KXNCAAMBGAME-26DEC21LINWKSU",
    "fair": 0.9506,
@@ -127601,7 +127601,7 @@
    "volume": 1106
   },
   {
-   "close": null,
+   "close": 0.505,
    "cost": 4.59,
    "event": "KXNCAAMBGAME-26DEC21SFAAMCC",
    "fair": null,
@@ -127626,7 +127626,7 @@
    "volume": 6183
   },
   {
-   "close": null,
+   "close": 0.445,
    "cost": 4.7,
    "event": "KXNCAAMBGAME-26DEC21UNMORST",
    "fair": 0.4633,
@@ -127651,7 +127651,7 @@
    "volume": 9682
   },
   {
-   "close": null,
+   "close": 0.935,
    "cost": 4.7,
    "event": "KXNCAAWBGAME-26DEC21BAYHOU",
    "fair": null,
@@ -127757,7 +127757,7 @@
    "fair": 0.1533,
    "fee": 0.29,
    "id": "202612211938-KXNFLGAME-26DEC21NEKC-NE-yes",
-   "last_seen": 0.165,
+   "last_seen": 0.155,
    "league": "NFL",
    "mid": 0.165,
    "payout": null,
@@ -127782,7 +127782,7 @@
    "fair": 0.7637,
    "fee": 0.08,
    "id": "202612212006-KXNCAAMBGAME-26DEC21BELILST-ILST-yes",
-   "last_seen": 0.765,
+   "last_seen": 0.755,
    "league": "NCAAMB",
    "mid": 0.77,
    "payout": null,
@@ -127951,7 +127951,7 @@
    "volume": 73424
   },
   {
-   "close": null,
+   "close": 0.355,
    "cost": 4.68,
    "event": "KXNCAAMBGAME-26DEC21LIPPEAY",
    "fair": 0.3441,
@@ -127974,9 +127974,59 @@
    "team": "Lipscomb",
    "ticker": "KXNCAAMBGAME-26DEC21LIPPEAY-LIP",
    "volume": 106
+  },
+  {
+   "close": null,
+   "cost": 4.84,
+   "event": "KXT20MATCH-26DEC212145KERTGRMELPIR",
+   "fair": null,
+   "fee": 0.19,
+   "id": "202612220109-KXT20MATCH-26DEC212145KERTGRMELPIR-MELPIR-yes",
+   "last_seen": 0.425,
+   "league": "",
+   "mid": 0.425,
+   "payout": null,
+   "placed": "2026-12-22T01:09:47.190408+00:00",
+   "pnl": null,
+   "price": 0.44,
+   "qty": 11,
+   "series": "KXT20MATCH",
+   "settled": null,
+   "side": "yes",
+   "spread": 0.03,
+   "start": "2026-12-22T03:45:00+00:00",
+   "status": "open",
+   "team": "Melbourne Pirates",
+   "ticker": "KXT20MATCH-26DEC212145KERTGRMELPIR-MELPIR",
+   "volume": 215
+  },
+  {
+   "close": null,
+   "cost": 4.84,
+   "event": "KXT20MATCH-26DEC212300THVTPR",
+   "fair": null,
+   "fee": 0.19,
+   "id": "202612220109-KXT20MATCH-26DEC212300THVTPR-THV-yes",
+   "last_seen": 0.405,
+   "league": "",
+   "mid": 0.405,
+   "payout": null,
+   "placed": "2026-12-22T01:09:47.190408+00:00",
+   "pnl": null,
+   "price": 0.44,
+   "qty": 11,
+   "series": "KXT20MATCH",
+   "settled": null,
+   "side": "yes",
+   "spread": 0.07,
+   "start": "2026-12-22T05:00:00+00:00",
+   "status": "open",
+   "team": "Thiruvallur District",
+   "ticker": "KXT20MATCH-26DEC212300THVTPR-THV",
+   "volume": 167
   }
  ],
- "cash": 4604.55,
+ "cash": 4599.49,
  "refills": [
   {
    "added": 635.09,
@@ -127990,8 +128040,6 @@
   }
  ],
  "seen_events": [
-  "KXAHLGAME-26NOV272000MILCHI",
-  "KXAHLGAME-26NOV272200BAKCOA",
   "KXAHLGAME-26NOV281400BELMAN",
   "KXAHLGAME-26NOV281705SANCOL",
   "KXAHLGAME-26NOV281900LAVSYR",
@@ -132384,6 +132432,8 @@
   "KXT20MATCH-26DEC210130SLKBSNISL",
   "KXT20MATCH-26DEC210315BHMS",
   "KXT20MATCH-26DEC211800AMLBUTDVICRYL",
+  "KXT20MATCH-26DEC212145KERTGRMELPIR",
+  "KXT20MATCH-26DEC212300THVTPR",
   "KXT20MATCH-26NOV132230MUMHYD",
   "KXT20MATCH-26NOV140030APTPURA",
   "KXT20MATCH-26NOV140030BIHARSAU",
@@ -133447,7 +133497,7 @@
      114
     ],
     "60-70c": [
-     159,
+     160,
      96
     ],
     "70-80c": [
@@ -133459,17 +133509,17 @@
      103
     ],
     "90-100c": [
-     330,
-     322
+     331,
+     323
     ]
    },
-   "clv_n": 1501,
-   "n": 1502,
-   "pnl": 17.76,
-   "roi": 0.005,
-   "staked": 3415.24,
-   "win_rate": 0.625,
-   "won": 938
+   "clv_n": 1503,
+   "n": 1504,
+   "pnl": 13.27,
+   "roi": 0.004,
+   "staked": 3424.73,
+   "win_rate": 0.624,
+   "won": 939
   },
   "KXNCAAWBGAME": {
    "avg_clv": -0.0098,
@@ -133983,5 +134033,5 @@
    "won": 12
   }
  },
- "updated": "2026-12-22T00:42:19.532917+00:00"
+ "updated": "2026-12-22T01:09:47.190408+00:00"
 }

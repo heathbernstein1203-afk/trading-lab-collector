@@ -20680,7 +20680,7 @@
    "ticker": "KXNCAAWBGAME-26DEC20DUKEUSC-USC"
   },
   {
-   "close": null,
+   "close": 0.675,
    "cost": 19.6,
    "event": "KXNCAAMBGAME-26DEC21GBSDST",
    "fair": 0.725,
@@ -20800,7 +20800,7 @@
    "ticker": "KXNCAAMBGAME-26DEC21JVSTWICH-JVST"
   },
   {
-   "close": null,
+   "close": 0.945,
    "cost": 39.9,
    "event": "KXNCAAMBGAME-26DEC21LINWKSU",
    "fair": 0.9504,
@@ -21514,7 +21514,7 @@
    "settled": null,
    "side": "no",
    "start": "2026-12-22T01:00:00+00:00",
-   "status": "pending",
+   "status": "cancelled",
    "strategy": "no-longshot",
    "team": "Houston",
    "ticker": "KXNCAAWBGAME-26DEC21BAYHOU-HOU"
@@ -21577,16 +21577,16 @@
    "last_seen": 0.285,
    "league": "",
    "limit": null,
-   "payout": null,
+   "payout": 16.0,
    "placed": "2026-12-21T20:33:56.016255+00:00",
-   "pnl": null,
+   "pnl": 10.96,
    "price": 0.3,
    "qty": 16,
    "reason": "Women's college favorite at 0.70 (60-80c): testing whether these are overpriced",
-   "settled": null,
+   "settled": "2026-12-22T01:09:47.190408+00:00",
    "side": "no",
    "start": "2026-12-21T23:00:00+00:00",
-   "status": "open",
+   "status": "won",
    "strategy": "wcbb-fade",
    "team": "Bryant",
    "ticker": "KXNCAAWBGAME-26DEC21BRWNBRY-BRY"
@@ -21625,16 +21625,16 @@
    "last_seen": 0.355,
    "league": "NCAAMB",
    "limit": null,
-   "payout": null,
+   "payout": 377.0,
    "placed": "2026-12-21T21:56:39.140818+00:00",
-   "pnl": null,
+   "pnl": 231.35,
    "price": 0.37,
    "qty": 377,
    "reason": "Sportsbook fair 0.632 vs ask 0.37, edge 24.5c after fees",
-   "settled": null,
+   "settled": "2026-12-22T01:09:47.190408+00:00",
    "side": "yes",
    "start": "2026-12-21T22:30:00+00:00",
-   "status": "open",
+   "status": "won",
    "strategy": "line-edge",
    "team": "Santa Clara",
    "ticker": "KXNCAAMBGAME-26DEC21BSUSCU-SCU"
@@ -21664,31 +21664,8 @@
    "ticker": "KXNCAAWBGAME-26DEC21NWSTLAM-NWST"
   }
  ],
- "cash": 4370.65,
+ "cash": 4763.65,
  "log": [
-  {
-   "cash": 849.74,
-   "equity": 888.47,
-   "events": [
-    "cancelled KXNHLGAME-26DEC08NYRCAR-CAR yes (not filled before start)",
-    "cancelled KXNCAAMBGAME-26DEC08HAMPWAKE-HAMP no (not filled before start)",
-    "cancelled KXNCAAMBGAME-26DEC08FAIRPROV-FAIR no (not filled before start)",
-    "cancelled KXNCAAMBGAME-26DEC08NEBPSU-NEB yes (not filled before start)",
-    "cancelled KXNCAAMBGAME-26DEC08UTSASMU-UTSA no (not filled before start)",
-    "cancelled KXNCAAMBGAME-26DEC08BELUAB-UAB yes (not filled before start)",
-    "new no-longshot KXNCAAMBGAME-26DEC08MERASU-MER no x28 @ 0.95",
-    "new no-longshot KXNCAAMBGAME-26DEC08NWSTGC-NWST no x27 @ 0.97",
-    "new no-longshot KXNCAAMBGAME-26DEC08SUUWASH-SUU no x28 @ 0.95",
-    "new fav-maker KXNCAAMBGAME-26DEC08QUCCSU-CSU yes x31 @ 0.84",
-    "demo placed KXNCAAMBGAME-26DEC08MERASU-MER no x28 @ 95c",
-    "demo placed KXNCAAMBGAME-26DEC08NWSTGC-NWST no x27 @ 97c",
-    "demo placed KXNCAAMBGAME-26DEC08SUUWASH-SUU no x28 @ 95c",
-    "demo placed KXNCAAMBGAME-26DEC08QUCCSU-CSU yes x31 @ 84c"
-   ],
-   "markets": 605,
-   "matched": 22,
-   "t": "2026-12-09T01:14:58.480369+00:00"
-  },
   {
    "cash": 870.74,
    "equity": 891.62,
@@ -27004,6 +26981,18 @@
    "markets": 478,
    "matched": 45,
    "t": "2026-12-22T00:42:19.532917+00:00"
+  },
+  {
+   "cash": 4763.65,
+   "equity": 4912.91,
+   "events": [
+    "cancelled KXNCAAWBGAME-26DEC21BAYHOU-HOU no (not filled before start)",
+    "won KXNCAAWBGAME-26DEC21BRWNBRY-BRY no pnl 10.96",
+    "won KXNCAAMBGAME-26DEC21BSUSCU-SCU yes pnl 231.35"
+   ],
+   "markets": 480,
+   "matched": 46,
+   "t": "2026-12-22T01:09:47.190408+00:00"
   }
  ],
  "peak": 5145.18,
