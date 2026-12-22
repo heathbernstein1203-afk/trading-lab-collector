@@ -21346,7 +21346,7 @@
    "settled": null,
    "side": "yes",
    "start": "2026-12-22T01:15:00+00:00",
-   "status": "pending",
+   "status": "cancelled",
    "strategy": "fav-maker",
    "team": "Kansas City",
    "ticker": "KXNFLGAME-26DEC21NEKC-KC"
@@ -21361,16 +21361,16 @@
    "last_seen": 0.235,
    "league": "",
    "limit": null,
-   "payout": null,
+   "payout": 0.0,
    "placed": "2026-12-21T18:15:24.866058+00:00",
-   "pnl": null,
+   "pnl": -5.1,
    "price": 0.23,
    "qty": 21,
    "reason": "Women's college favorite at 0.78 (60-80c): testing whether these are overpriced",
-   "settled": null,
+   "settled": "2026-12-22T01:37:42.576264+00:00",
    "side": "no",
    "start": "2026-12-21T23:30:00+00:00",
-   "status": "open",
+   "status": "lost",
    "strategy": "wcbb-fade",
    "team": "South Florida",
    "ticker": "KXNCAAWBGAME-26DEC21MTUUSF-USF"
@@ -21666,25 +21666,6 @@
  ],
  "cash": 4763.65,
  "log": [
-  {
-   "cash": 870.74,
-   "equity": 891.62,
-   "events": [
-    "cancelled KXNBAGAME-26DEC08SASMEM-SAS yes (not filled before start)",
-    "cancelled KXNCAAMBGAME-26DEC08UGADUKE-DUKE yes (not filled before start)",
-    "cancelled KXNCAAMBGAME-26DEC08IUINKSU-IUIN no (not filled before start)",
-    "cancelled KXNCAAMBGAME-26DEC08NWSTGC-NWST no (not filled before start)",
-    "cancelled KXNCAAMBGAME-26DEC08QUCCSU-CSU yes (not filled before start)",
-    "won KXNCAAMBGAME-26DEC08ILLMINN-ILL yes pnl 3.15",
-    "new no-longshot KXT20MATCH-26DEC090230MDVNEPA-MDV no x28 @ 0.94",
-    "new no-longshot KXNCAAWBGAME-26DEC09ISUIOWA-ISU no x29 @ 0.92",
-    "demo placed KXT20MATCH-26DEC090230MDVNEPA-MDV no x28 @ 94c",
-    "demo placed KXNCAAWBGAME-26DEC09ISUIOWA-ISU no x29 @ 92c"
-   ],
-   "markets": 561,
-   "matched": 14,
-   "t": "2026-12-09T02:41:41.993015+00:00"
-  },
   {
    "cash": 875.74,
    "equity": 892.12,
@@ -26993,6 +26974,17 @@
    "markets": 480,
    "matched": 46,
    "t": "2026-12-22T01:09:47.190408+00:00"
+  },
+  {
+   "cash": 4763.65,
+   "equity": 4907.81,
+   "events": [
+    "cancelled KXNFLGAME-26DEC21NEKC-KC yes (not filled before start)",
+    "lost KXNCAAWBGAME-26DEC21MTUUSF-USF no pnl -5.1"
+   ],
+   "markets": 478,
+   "matched": 42,
+   "t": "2026-12-22T01:37:42.576264+00:00"
   }
  ],
  "peak": 5145.18,

@@ -126585,17 +126585,17 @@
    "last_seen": 0.975,
    "league": "NCAAMB",
    "mid": 0.985,
-   "payout": null,
+   "payout": 5.0,
    "placed": "2026-12-21T17:20:10.942769+00:00",
-   "pnl": null,
+   "pnl": 0.04,
    "price": 0.99,
    "qty": 5,
    "series": "KXNCAAMBGAME",
-   "settled": null,
+   "settled": "2026-12-22T01:37:42.576264+00:00",
    "side": "no",
    "spread": 0.01,
    "start": "2026-12-21T23:00:00+00:00",
-   "status": "open",
+   "status": "won",
    "team": "California Baptist",
    "ticker": "KXNCAAMBGAME-26DEC21CBUPUR-CBU",
    "volume": 9961
@@ -126660,17 +126660,17 @@
    "last_seen": 0.815,
    "league": "NCAAMB",
    "mid": 0.795,
-   "payout": null,
+   "payout": 0.0,
    "placed": "2026-12-21T17:47:46.359727+00:00",
-   "pnl": null,
+   "pnl": -4.87,
    "price": 0.8,
    "qty": 6,
    "series": "KXNCAAMBGAME",
-   "settled": null,
+   "settled": "2026-12-22T01:37:42.576264+00:00",
    "side": "yes",
    "spread": 0.01,
    "start": "2026-12-21T23:30:00+00:00",
-   "status": "open",
+   "status": "lost",
    "team": "Utah St.",
    "ticker": "KXNCAAMBGAME-26DEC21GWUSU-USU",
    "volume": 21393
@@ -126710,17 +126710,17 @@
    "last_seen": 0.765,
    "league": "",
    "mid": 0.78,
-   "payout": null,
+   "payout": 6.0,
    "placed": "2026-12-21T17:47:46.359727+00:00",
-   "pnl": null,
+   "pnl": 1.19,
    "price": 0.79,
    "qty": 6,
    "series": "KXNCAAWBGAME",
-   "settled": null,
+   "settled": "2026-12-22T01:37:42.576264+00:00",
    "side": "yes",
    "spread": 0.02,
    "start": "2026-12-21T23:30:00+00:00",
-   "status": "open",
+   "status": "won",
    "team": "South Florida",
    "ticker": "KXNCAAWBGAME-26DEC21MTUUSF-USF",
    "volume": 1717
@@ -127751,7 +127751,7 @@
    "volume": 135
   },
   {
-   "close": null,
+   "close": 0.155,
    "cost": 4.93,
    "event": "KXNFLGAME-26DEC21NEKC",
    "fair": 0.1533,
@@ -127882,7 +127882,7 @@
    "fair": 0.2121,
    "fee": 0.27,
    "id": "202612212101-KXNBAGAME-26DEC21INDLAL-IND-yes",
-   "last_seen": 0.215,
+   "last_seen": 0.225,
    "league": "NBA",
    "mid": 0.215,
    "payout": null,
@@ -127932,7 +127932,7 @@
    "fair": 0.8152,
    "fee": 0.07,
    "id": "202612212156-KXNBAGAME-26DEC21DENLAC-DEN-yes",
-   "last_seen": 0.805,
+   "last_seen": 0.795,
    "league": "NBA",
    "mid": 0.805,
    "payout": null,
@@ -127982,7 +127982,7 @@
    "fair": null,
    "fee": 0.19,
    "id": "202612220109-KXT20MATCH-26DEC212145KERTGRMELPIR-MELPIR-yes",
-   "last_seen": 0.425,
+   "last_seen": 0.415,
    "league": "",
    "mid": 0.425,
    "payout": null,
@@ -128007,7 +128007,7 @@
    "fair": null,
    "fee": 0.19,
    "id": "202612220109-KXT20MATCH-26DEC212300THVTPR-THV-yes",
-   "last_seen": 0.405,
+   "last_seen": 0.4,
    "league": "",
    "mid": 0.405,
    "payout": null,
@@ -128024,9 +128024,84 @@
    "team": "Thiruvallur District",
    "ticker": "KXT20MATCH-26DEC212300THVTPR-THV",
    "volume": 167
+  },
+  {
+   "close": null,
+   "cost": 4.76,
+   "event": "KXT20MATCH-26DEC220130ISLBULLS",
+   "fair": null,
+   "fee": 0.24,
+   "id": "202612220137-KXT20MATCH-26DEC220130ISLBULLS-BULLS-yes",
+   "last_seen": 0.255,
+   "league": "",
+   "mid": 0.255,
+   "payout": null,
+   "placed": "2026-12-22T01:37:42.576264+00:00",
+   "pnl": null,
+   "price": 0.28,
+   "qty": 17,
+   "series": "KXT20MATCH",
+   "settled": null,
+   "side": "yes",
+   "spread": 0.05,
+   "start": "2026-12-22T07:30:00+00:00",
+   "status": "open",
+   "team": "Larkana Bulls",
+   "ticker": "KXT20MATCH-26DEC220130ISLBULLS-BULLS",
+   "volume": 403
+  },
+  {
+   "close": null,
+   "cost": 4.95,
+   "event": "KXT20MATCH-26DEC220130LAHEAGSLKBSN",
+   "fair": null,
+   "fee": 0.2,
+   "id": "202612220137-KXT20MATCH-26DEC220130LAHEAGSLKBSN-SLKBSN-yes",
+   "last_seen": 0.43,
+   "league": "",
+   "mid": 0.43,
+   "payout": null,
+   "placed": "2026-12-22T01:37:42.576264+00:00",
+   "pnl": null,
+   "price": 0.45,
+   "qty": 11,
+   "series": "KXT20MATCH",
+   "settled": null,
+   "side": "yes",
+   "spread": 0.04,
+   "start": "2026-12-22T07:30:00+00:00",
+   "status": "open",
+   "team": "Sialkot Bisons",
+   "ticker": "KXT20MATCH-26DEC220130LAHEAGSLKBSN-SLKBSN",
+   "volume": 119
+  },
+  {
+   "close": null,
+   "cost": 4.68,
+   "event": "KXT20MATCH-26DEC220130PHITHA",
+   "fair": null,
+   "fee": 0.21,
+   "id": "202612220137-KXT20MATCH-26DEC220130PHITHA-PHI-yes",
+   "last_seen": 0.35,
+   "league": "",
+   "mid": 0.35,
+   "payout": null,
+   "placed": "2026-12-22T01:37:42.576264+00:00",
+   "pnl": null,
+   "price": 0.36,
+   "qty": 13,
+   "series": "KXT20MATCH",
+   "settled": null,
+   "side": "yes",
+   "spread": 0.02,
+   "start": "2026-12-22T07:30:00+00:00",
+   "status": "open",
+   "team": "Philippines",
+   "ticker": "KXT20MATCH-26DEC220130PHITHA-PHI",
+   "volume": 418
   }
  ],
- "cash": 4599.49,
+ "cash": 4595.45,
  "refills": [
   {
    "added": 635.09,
@@ -128040,9 +128115,6 @@
   }
  ],
  "seen_events": [
-  "KXAHLGAME-26NOV281400BELMAN",
-  "KXAHLGAME-26NOV281705SANCOL",
-  "KXAHLGAME-26NOV281900LAVSYR",
   "KXAHLGAME-26NOV282100HENCOA",
   "KXAHLGAME-26NOV282100SJBTUC",
   "KXAHLGAME-26NOV282210ABBBAK",
@@ -132434,6 +132506,9 @@
   "KXT20MATCH-26DEC211800AMLBUTDVICRYL",
   "KXT20MATCH-26DEC212145KERTGRMELPIR",
   "KXT20MATCH-26DEC212300THVTPR",
+  "KXT20MATCH-26DEC220130ISLBULLS",
+  "KXT20MATCH-26DEC220130LAHEAGSLKBSN",
+  "KXT20MATCH-26DEC220130PHITHA",
   "KXT20MATCH-26NOV132230MUMHYD",
   "KXT20MATCH-26NOV140030APTPURA",
   "KXT20MATCH-26NOV140030BIHARSAU",
@@ -133501,7 +133576,7 @@
      96
     ],
     "70-80c": [
-     136,
+     137,
      105
     ],
     "80-90c": [
@@ -133509,17 +133584,17 @@
      103
     ],
     "90-100c": [
-     331,
-     323
+     332,
+     324
     ]
    },
-   "clv_n": 1503,
-   "n": 1504,
-   "pnl": 13.27,
-   "roi": 0.004,
-   "staked": 3424.73,
+   "clv_n": 1505,
+   "n": 1506,
+   "pnl": 8.44,
+   "roi": 0.002,
+   "staked": 3434.56,
    "win_rate": 0.624,
-   "won": 939
+   "won": 940
   },
   "KXNCAAWBGAME": {
    "avg_clv": -0.0098,
@@ -133554,8 +133629,8 @@
      50
     ],
     "70-80c": [
-     113,
-     78
+     114,
+     79
     ],
     "80-90c": [
      120,
@@ -133566,13 +133641,13 @@
      371
     ]
    },
-   "clv_n": 1283,
-   "n": 1308,
-   "pnl": -322.38,
-   "roi": -0.104,
-   "staked": 3106.38,
-   "win_rate": 0.602,
-   "won": 788
+   "clv_n": 1284,
+   "n": 1309,
+   "pnl": -321.19,
+   "roi": -0.103,
+   "staked": 3111.19,
+   "win_rate": 0.603,
+   "won": 789
   },
   "KXNFLGAME": {
    "avg_clv": -0.0041,
@@ -134033,5 +134108,5 @@
    "won": 12
   }
  },
- "updated": "2026-12-22T01:09:47.190408+00:00"
+ "updated": "2026-12-22T01:37:42.576264+00:00"
 }
