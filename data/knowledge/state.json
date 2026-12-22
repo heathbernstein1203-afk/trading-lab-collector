@@ -267,15 +267,21 @@
     "Active",
     "TE",
     "",
-    4
+    5
    ]
   },
   "NHL": {
+   "Montreal Canadiens|Chris Kreider": [
+    "Injured Reserve",
+    "LW",
+    "Kreider (lower body) participated in Thursday's practice session and will travel with the Canadiens during their upcoming three-game road trip, Eric Engels of Sportsnet reports.",
+    1
+   ],
    "Tampa Bay Lightning|Andrei Vasilevskiy": [
     "Day-To-Day",
     "G",
     "day-to-day",
-    2
+    3
    ]
   }
  },
@@ -786,6 +792,11 @@
     "F",
     "Johnson will miss at least a few weeks due to a right hamstring strain, Shams Charania of ESPN reports."
    ],
+   "San Antonio Spurs|Maliq Brown": [
+    "Day-To-Day",
+    "F",
+    "Brown (back) scored eight points (3-3 FG, 2-2 3Pt) and added a rebound across 10 minutes off the bench in Saturday's 102-98 preseason loss to the Suns."
+   ],
    "San Antonio Spurs|Victor Wembanyama": [
     "Day-To-Day",
     "F",
@@ -1194,9 +1205,9 @@
     "questionable"
    ],
    "Baltimore Ravens|Rashod Bateman": [
-    "Active",
+    "Out",
     "WR",
-    "Bateman was indicted Friday by a Georgia grand jury in a domestic case stemming from a June incident, Jamison Hensley of ESPN.com reports."
+    "The NFL placed Bateman on the Commissioner Exempt List on Tuesday, Adam Schefter of ESPN reports."
    ],
    "Baltimore Ravens|Rayshawn Jenkins": [
     "Active",
@@ -2476,7 +2487,7 @@
    "Indianapolis Colts|Alec Pierce": [
     "Injured Reserve",
     "WR",
-    "Colts head coach Shane Steichen said Wednesday that Pierce (heel) is not in line to practice this week, Kevin Bowen of 107.5 The Fan Indianapolis reports."
+    "Colts head coach Shane Steichen said Tuesday that Pierce (heel) is \"progressing well\" but won't be ready to resume practicing in Week 16, Jake Arthur of Roundtable.io reports."
    ],
    "Indianapolis Colts|Anthony Gould": [
     "Active",
@@ -4920,6 +4931,11 @@
     "C",
     "Ostlund (lower body) remains 7-10 days from returning to the lineup, Joe Yerdon of Bleacher Report reports Friday."
    ],
+   "Buffalo Sabres|Ukko-Pekka Luukkonen": [
+    "Out",
+    "G",
+    "out"
+   ],
    "Calgary Flames|Brennan Othmann": [
     "Injured Reserve",
     "LW",
@@ -5055,11 +5071,6 @@
     "C",
     "Trenin (lower body) is expected to undergo surgery and miss the next 10-12 weeks, Michael Russo of The Athletic reports Saturday."
    ],
-   "Montreal Canadiens|Chris Kreider": [
-    "Injured Reserve",
-    "LW",
-    "Kreider (lower body) participated in Thursday's practice session and will travel with the Canadiens during their upcoming three-game road trip, Eric Engels of Sportsnet reports."
-   ],
    "Montreal Canadiens|Ivan Demidov": [
     "Out",
     "RW",
@@ -5186,9 +5197,9 @@
     "The Penguins announced Wednesday that Chinakhov (lower body) is considered week-to-week and will be re-evaluated after Christmas."
    ],
    "Pittsburgh Penguins|Evgeni Malkin": [
-    "Day-To-Day",
+    "Out",
     "C",
-    "day-to-day"
+    "out"
    ],
    "Pittsburgh Penguins|Owen Pickering": [
     "Out",
@@ -5204,6 +5215,11 @@
     "Injured Reserve",
     "D",
     "Graves (lower body) is out indefinitely and was placed on injured reserve Sunday."
+   ],
+   "Pittsburgh Penguins|Samuel Girard": [
+    "Out",
+    "D",
+    "out"
    ],
    "Pittsburgh Penguins|Trevor van Riemsdyk": [
     "Injured Reserve",
@@ -5398,17 +5414,17 @@
   }
  },
  "last_counts": {
-  "big_trades": 43,
+  "big_trades": 48,
   "box_score_rows": 0,
   "game_injury_rows": 0,
-  "injury_changes": 7,
+  "injury_changes": 5,
   "sec_new_reports": 0,
   "sec_symbols": 0,
-  "sports_news": 4,
-  "stock_news": 39,
-  "world_news": 38
+  "sports_news": 13,
+  "stock_news": 35,
+  "world_news": 28
  },
- "last_run": "2026-12-22T16:22:24+00:00",
+ "last_run": "2026-12-22T16:49:58+00:00",
  "sec": {},
  "sec_cik": {
   "AAPL": 320193,
@@ -5443,7 +5459,7 @@
  },
  "sec_cik_at": "2026-12-21T04:25:56+00:00",
  "sec_cursor": 6,
- "seconds": 7.6,
+ "seconds": 6.9,
  "seen_ids": [
   "095b2c90c7c3",
   "3a3dda5162b7",
@@ -15335,9 +15351,85 @@
   "37730a221bf2",
   "5800286fc678",
   "d673ca71f790",
-  "4055e8f68c7c"
+  "4055e8f68c7c",
+  "b8db628169c4",
+  "761bcfdf19ce",
+  "49b8d878c495",
+  "5a090daac631",
+  "6f79b051d92a",
+  "f76abeed3c04",
+  "416f9bb5d2f2",
+  "7259a6877cdc",
+  "65229ab2aa0b",
+  "9bd78f22ccba",
+  "68fbdf4804ac",
+  "1ffb3866247a",
+  "bd17da29b616",
+  "551572738fc8",
+  "ef8e2242aac1",
+  "17b62b6a4e4d",
+  "daaa678981ba",
+  "2a1894b8fccd",
+  "90ea71c324d7",
+  "8218f8524a2e",
+  "7573fda11242",
+  "a6632016f440",
+  "ae75029a04e6",
+  "aa6a644f000f",
+  "3dafa9725406",
+  "997085d54241",
+  "8dbb8538aae3",
+  "a97db52e4ffe",
+  "e8077038e091",
+  "4076808bfb8a",
+  "87861e09ed5f",
+  "413ce6e718cb",
+  "6652cee21b29",
+  "12b73ed6f6b7",
+  "273dd57ff8cd",
+  "edb87c950362",
+  "d84c30acf9fd",
+  "b0118a17fb31",
+  "42189e870ba9",
+  "0c1edc2b8203",
+  "360fb41ba95b",
+  "c0ba1a0f55e0",
+  "4fb099eb2e17",
+  "95400bab8ada",
+  "f56b4eb4c7ef",
+  "8e34dbacceab",
+  "6f77d3e4e96d",
+  "a5d63533988b",
+  "21b484187e27",
+  "0038631c210c",
+  "7fa7c49be8a1",
+  "1b99f39d9d31",
+  "fb890f420c75",
+  "bdf5cc84383d",
+  "e6fbdeaedcf1",
+  "43392cc0d960",
+  "26e17c7a03a8",
+  "3cd442552f38",
+  "200f036ef245",
+  "40bccfc6d3b9",
+  "2a60faf9d686",
+  "5c2adb55c9b6",
+  "c892a9325a0d",
+  "81ca7eec5982",
+  "1de3d7f7fa21",
+  "327ac151e7e1",
+  "14a02887c501",
+  "1260e28bab1d",
+  "26c9146a86b6",
+  "1efacebc551e",
+  "1915526b3f6e",
+  "12bef8af1019",
+  "19c33efc4c40",
+  "0b04dda319af",
+  "e010baf3356c",
+  "93d47a80f4d6"
  ],
  "standings_at": "2026-12-22T07:08:54+00:00",
- "stock_cursor": 12,
- "trades_since": "2026-12-22T16:23:53.161765Z"
+ "stock_cursor": 24,
+ "trades_since": "2026-12-22T16:51:29.363439Z"
 }
