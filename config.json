@@ -19,6 +19,7 @@
     "line-edge": {
       "on": true,
       "min_edge": 0.03,
+      "max_edge": 0.10,
       "max_stake": 150
     },
     "fav-maker": {

@@ -71,3 +71,19 @@ for order in (0, 1):
     fair = {m["code"]: m.get("fair") for m in ms}
     assert fair == {"UGA": 0.7568, "GT": 0.2432}, fair
 print("georgia/georgia tech ok")
+
+# Dec 21 fix: ESPN swapped home/away of Boise St. @ Santa Clara but not the moneylines. The spread still
+# named Boise the favorite, so the row is a bad feed row and gets no fair price.
+def grow(away, home, fa, fh, spread):
+    return ["T", "NCAAMB", "7", "2026-12-21T22:30Z", "pre", away, away, home, home, "", "", fa, fh, spread, "", "", "", ""]
+bad = bot.espn_games([grow("BOIS", "SCU", 0.3682, 0.6318, "BOIS -3.5")])[0]
+assert bad["fair_home"] is None and bad["fair_away"] is None and bad.get("odds_conflict"), bad
+good = bot.espn_games([grow("SCU", "BOIS", 0.3682, 0.6318, "BOIS -3.5")])[0]
+assert good["fair_home"] == 0.6318 and not good.get("odds_conflict"), good
+for spread in ("", "EVEN", "XYZ -2.5", "BOIS 3.5"):  # unknown team, pick'em or odd format: not checked
+    assert bot.espn_games([grow("BOIS", "SCU", 0.3682, 0.6318, spread)])[0]["fair_home"] == 0.6318, spread
+assert bot.espn_games([grow("BOIS", "SCU", 0.49, 0.51, "BOIS -1")])[0]["fair_home"] == 0.51  # near pick'em
+print("odds conflict ok")
+
+# max_edge: a 24.5c "edge" on line-edge is skipped as bad data.
+assert cfg["strategies"]["line-edge"]["max_edge"] == 0.10

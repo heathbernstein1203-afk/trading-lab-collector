@@ -136,8 +136,32 @@ def espn_games(rows):
         g = dict(zip(col.ESPN_HDR, r))
         g["fair_away"], g["fair_home"] = num(g["fair_away"]), num(g["fair_home"])
         g["start_dt"] = parse_time(g["start"])
+        if odds_conflict(g):
+            g["fair_away"] = g["fair_home"] = None
+            g["odds_conflict"] = True
         games.append(g)
     return games
+
+
+def odds_conflict(g):
+    """True when the moneyline favorite and the spread favorite are different teams: a bad feed row.
+    Dec 21: ESPN swapped home/away of Boise St. @ Santa Clara but not the moneylines, so Santa Clara showed
+    -187 while the spread still said 'BOIS -3.5' and line-edge bought a fake 24.5c edge. Near pick'em games
+    (fair within 3c of 50%) and spreads naming neither team are not checked."""
+    fh, spread = g.get("fair_home"), (g.get("spread") or "").strip()
+    parts = spread.split()
+    if fh is None or len(parts) != 2 or abs(fh - 0.5) < 0.03:
+        return False
+    code, line = parts[0].upper(), num(parts[1])
+    if line is None or line >= 0:
+        return False
+    if code == (g.get("home") or "").upper():
+        spread_home_fav = True
+    elif code == (g.get("away") or "").upper():
+        spread_home_fav = False
+    else:
+        return False
+    return spread_home_fav != (fh > 0.5)
 
 
 SERIES_LEAGUE = {  # Kalshi series -> ESPN league label. Only these series can take an ESPN line.
@@ -360,7 +384,9 @@ def find_bets(state, cfg, markets, now):
                 if ask is None or ask <= 0.10:
                     continue
                 edge = prob - ask - 0.07 * ask * (1 - ask)
-                if edge >= st["min_edge"]:
+                # max_edge: a 10c+ gap on a liquid game has so far always been bad data (Nov 20 Georgia Tech 48c,
+                # Dec 21 Santa Clara 24.5c, CLV -2c), not a real price error.
+                if st["min_edge"] <= edge <= st.get("max_edge", 1.0):
                     stake = kelly_stake(prob, ask, bank, cfg["kelly_fraction"], min(cap, st["max_stake"] * mult))
                     qty = int(stake // ask)
                     if qty >= 1 and room(qty * ask):
