@@ -20890,7 +20890,7 @@
    "settled": null,
    "side": "yes",
    "start": "2026-12-22T22:00:00+00:00",
-   "status": "pending",
+   "status": "cancelled",
    "strategy": "fav-maker",
    "team": "Georgia Southern",
    "ticker": "KXNCAAFGAME-26DEC22TOLGASO-GASO"
@@ -22439,7 +22439,7 @@
    "fair": null,
    "fee": 0.21,
    "id": "202612221717-KXNCAAWBGAME-26DEC22BUTCREI-BUT-no",
-   "last_seen": 0.375,
+   "last_seen": 0.365,
    "league": "",
    "limit": null,
    "payout": null,
@@ -22463,7 +22463,7 @@
    "fair": null,
    "fee": 0.26,
    "id": "202612221813-KXNCAAWBGAME-26DEC22SIUUNI-UNI-no",
-   "last_seen": 0.255,
+   "last_seen": 0.265,
    "league": "",
    "limit": null,
    "payout": null,
@@ -22490,16 +22490,16 @@
    "last_seen": 0.355,
    "league": "",
    "limit": null,
-   "payout": null,
+   "payout": 0.0,
    "placed": "2026-12-22T19:08:36.391954+00:00",
-   "pnl": null,
+   "pnl": -5.13,
    "price": 0.35,
    "qty": 14,
    "reason": "Women's college favorite at 0.66 (60-80c): testing whether these are overpriced",
-   "settled": null,
+   "settled": "2026-12-22T22:23:18.419291+00:00",
    "side": "no",
    "start": "2026-12-22T20:00:00+00:00",
-   "status": "open",
+   "status": "lost",
    "strategy": "wcbb-fade",
    "team": "Northern Colorado",
    "ticker": "KXNCAAWBGAME-26DEC22UNTUNCO-UNCO"
@@ -22571,7 +22571,7 @@
    "settled": null,
    "side": "no",
    "start": "2026-12-22T22:00:00+00:00",
-   "status": "pending",
+   "status": "cancelled",
    "strategy": "no-longshot",
    "team": "Texas A&M-Corpus Christi",
    "ticker": "KXNCAAWBGAME-26DEC22AMCCPAC-AMCC"
@@ -22627,21 +22627,6 @@
  ],
  "cash": 4836.67,
  "log": [
-  {
-   "cash": 771.47,
-   "equity": 881.75,
-   "events": [
-    "filled KXLALIGAGAME-26DEC12MCFBAR-MCF no at 0.95",
-    "filled KXNCAAMBGAME-26DEC12MOSUTARL-TARL yes at 0.76",
-    "filled KXNCAAMBGAME-26DEC12CLEMTCU-TCU yes at 0.83",
-    "won KXNCAAMBGAME-26DEC11UNIUCI-UCI yes pnl 0.56",
-    "new fav-maker KXNCAAMBGAME-26DEC12VCUFAU-VCU yes x4 @ 0.83",
-    "demo placed KXNCAAMBGAME-26DEC12VCUFAU-VCU yes x4 @ 83c"
-   ],
-   "markets": 873,
-   "matched": 112,
-   "t": "2026-12-12T06:04:42.177362+00:00"
-  },
   {
    "cash": 771.47,
    "equity": 881.75,
@@ -27838,6 +27823,18 @@
    "markets": 296,
    "matched": 71,
    "t": "2026-12-22T21:55:31.174491+00:00"
+  },
+  {
+   "cash": 4836.67,
+   "equity": 4951.61,
+   "events": [
+    "cancelled KXNCAAFGAME-26DEC22TOLGASO-GASO yes (not filled before start)",
+    "cancelled KXNCAAWBGAME-26DEC22AMCCPAC-AMCC no (not filled before start)",
+    "lost KXNCAAWBGAME-26DEC22UNTUNCO-UNCO no pnl -5.13"
+   ],
+   "markets": 286,
+   "matched": 71,
+   "t": "2026-12-22T22:23:18.419291+00:00"
   }
  ],
  "peak": 5145.18,
