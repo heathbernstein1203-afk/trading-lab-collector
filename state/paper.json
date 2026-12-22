@@ -20998,7 +20998,7 @@
    "fair": null,
    "fee": 0.07,
    "id": "202612211311-KXNCAAMBGAME-26DEC22TXSORICE-TXSO-no",
-   "last_seen": 0.905,
+   "last_seen": 0.895,
    "league": "NCAAMB",
    "limit": 0.91,
    "payout": null,
@@ -21839,7 +21839,7 @@
    "fair": 0.6173,
    "fee": 4.7,
    "id": "202612220927-KXNCAAMBGAME-26DEC22CHSOIUIN-IUIN-yes",
-   "last_seen": 0.605,
+   "last_seen": 0.635,
    "league": "NCAAMB",
    "limit": null,
    "payout": null,
@@ -22079,7 +22079,7 @@
    "fair": null,
    "fee": 0.26,
    "id": "202612221213-KXNCAAWBGAME-26DEC22FURWAKE-WAKE-no",
-   "last_seen": 0.195,
+   "last_seen": 0.185,
    "league": "",
    "limit": null,
    "payout": null,
@@ -22247,7 +22247,7 @@
    "fair": null,
    "fee": 0.26,
    "id": "202612221336-KXNCAAWBGAME-26DEC22DAVOHIO-DAV-no",
-   "last_seen": 0.235,
+   "last_seen": 0.24,
    "league": "",
    "limit": null,
    "payout": null,
@@ -22319,7 +22319,7 @@
    "fair": null,
    "fee": 0.27,
    "id": "202612221404-KXNCAAWBGAME-26DEC22PEAYMOSU-MOSU-no",
-   "last_seen": 0.215,
+   "last_seen": 0.195,
    "league": "",
    "limit": null,
    "payout": null,
@@ -22335,31 +22335,34 @@
    "strategy": "wcbb-fade",
    "team": "Missouri St.",
    "ticker": "KXNCAAWBGAME-26DEC22PEAYMOSU-MOSU"
+  },
+  {
+   "close": null,
+   "cost": 0.0,
+   "event": "KXNCAAMBGAME-26DEC22LONGGT",
+   "fair": 0.8444,
+   "fee": 0.0,
+   "id": "202612221459-KXNCAAMBGAME-26DEC22LONGGT-GT-yes",
+   "last_seen": 0.81,
+   "league": "NCAAMB",
+   "limit": 0.81,
+   "payout": null,
+   "placed": "2026-12-22T14:59:24.797472+00:00",
+   "pnl": null,
+   "price": null,
+   "qty": 24,
+   "reason": "Favorite, limit 0.81 (bid 0.81, ask 0.82), sportsbook 0.844",
+   "settled": null,
+   "side": "yes",
+   "start": "2026-12-23T00:00:00+00:00",
+   "status": "pending",
+   "strategy": "fav-maker",
+   "team": "Georgia Tech",
+   "ticker": "KXNCAAMBGAME-26DEC22LONGGT-GT"
   }
  ],
  "cash": 4578.8,
  "log": [
-  {
-   "cash": 849.62,
-   "equity": 885.16,
-   "events": [
-    "cancelled KXNBAGAME-26DEC10HOULAC-HOU yes (not filled before start)",
-    "filled KXNCAAMBGAME-26DEC11WICHKSU-WICH yes at 0.74",
-    "won KXNBAGAME-26DEC10TORMIL-TOR yes pnl 2.61",
-    "won KXNHLGAME-26DEC10NSHVAN-NSH yes pnl 4.06",
-    "new no-longshot KXNCAAMBGAME-26DEC12GTFLA-GT no x27 @ 0.97",
-    "new fav-maker KXNCAAMBGAME-26DEC11MTSTSDSU-SDSU yes x29 @ 0.9",
-    "new no-longshot KXNCAAWBGAME-26DEC11MONMCOPP-COPP no x28 @ 0.94",
-    "new fav-maker KXNCAAMBGAME-26DEC11UNIUCI-UCI yes x4 @ 0.86",
-    "demo placed KXNCAAMBGAME-26DEC12GTFLA-GT no x27 @ 97c",
-    "demo placed KXNCAAMBGAME-26DEC11MTSTSDSU-SDSU yes x29 @ 90c",
-    "demo placed KXNCAAWBGAME-26DEC11MONMCOPP-COPP no x28 @ 94c",
-    "demo placed KXNCAAMBGAME-26DEC11UNIUCI-UCI yes x4 @ 86c"
-   ],
-   "markets": 688,
-   "matched": 20,
-   "t": "2026-12-11T05:12:09.925253+00:00"
-  },
   {
    "cash": 850.58,
    "equity": 886.24,
@@ -27582,6 +27585,16 @@
    "markets": 364,
    "matched": 85,
    "t": "2026-12-22T14:31:50.285321+00:00"
+  },
+  {
+   "cash": 4578.8,
+   "equity": 4872.85,
+   "events": [
+    "new fav-maker KXNCAAMBGAME-26DEC22LONGGT-GT yes x24 @ 0.81"
+   ],
+   "markets": 364,
+   "matched": 85,
+   "t": "2026-12-22T14:59:24.797472+00:00"
   }
  ],
  "peak": 5145.18,
