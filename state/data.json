@@ -128751,7 +128751,7 @@
    "volume": 3121
   },
   {
-   "close": null,
+   "close": 0.365,
    "cost": 4.6,
    "event": "KXNCAAFGAME-26DEC22DELMOH",
    "fair": 0.4453,
@@ -129032,7 +129032,7 @@
    "fair": null,
    "fee": 0.18,
    "id": "202612221404-KXNCAAWBGAME-26DEC22WYODEN-WYO-yes",
-   "last_seen": 0.465,
+   "last_seen": 0.455,
    "league": "",
    "mid": 0.47,
    "payout": null,
@@ -129757,7 +129757,7 @@
    "fair": 0.3797,
    "fee": 0.22,
    "id": "202612221813-KXNCAAMBGAME-26DEC22SIUDRKE-SIU-yes",
-   "last_seen": 0.365,
+   "last_seen": 0.375,
    "league": "NCAAMB",
    "mid": 0.365,
    "payout": null,
@@ -130149,9 +130149,59 @@
    "team": "Kerala Tigers",
    "ticker": "KXT20MATCH-26DEC221800KERTGRMELPIR-KERTGR",
    "volume": 165
+  },
+  {
+   "close": null,
+   "cost": 4.5,
+   "event": "KXNCAAMBGAME-26DEC22MERTNTC",
+   "fair": 0.8999,
+   "fee": 0.04,
+   "id": "202612221840-KXNCAAMBGAME-26DEC22MERTNTC-TNTC-yes",
+   "last_seen": 0.895,
+   "league": "NCAAMB",
+   "mid": 0.895,
+   "payout": null,
+   "placed": "2026-12-22T18:40:52.916022+00:00",
+   "pnl": null,
+   "price": 0.9,
+   "qty": 5,
+   "series": "KXNCAAMBGAME",
+   "settled": null,
+   "side": "yes",
+   "spread": 0.01,
+   "start": "2026-12-23T00:30:00+00:00",
+   "status": "open",
+   "team": "Tennessee Tech",
+   "ticker": "KXNCAAMBGAME-26DEC22MERTNTC-TNTC",
+   "volume": 2739
+  },
+  {
+   "close": null,
+   "cost": 4.8,
+   "event": "KXNCAAMBGAME-26DEC22UCSDSJSU",
+   "fair": 0.232,
+   "fee": 0.26,
+   "id": "202612221840-KXNCAAMBGAME-26DEC22UCSDSJSU-UCSD-yes",
+   "last_seen": 0.235,
+   "league": "NCAAMB",
+   "mid": 0.235,
+   "payout": null,
+   "placed": "2026-12-22T18:40:52.916022+00:00",
+   "pnl": null,
+   "price": 0.24,
+   "qty": 20,
+   "series": "KXNCAAMBGAME",
+   "settled": null,
+   "side": "yes",
+   "spread": 0.01,
+   "start": "2026-12-23T00:30:00+00:00",
+   "status": "open",
+   "team": "UC San Diego",
+   "ticker": "KXNCAAMBGAME-26DEC22UCSDSJSU-UCSD",
+   "volume": 333
   }
  ],
- "cash": 4535.18,
+ "cash": 4525.58,
  "refills": [
   {
    "added": 635.09,
@@ -130165,8 +130215,6 @@
   }
  ],
  "seen_events": [
-  "KXEPLGAME-26DEC02BREARS",
-  "KXEPLGAME-26DEC02CFCCRY",
   "KXEPLGAME-26DEC02HULNFO",
   "KXEPLGAME-26DEC02LFCSUN",
   "KXEPLGAME-26DEC02MCILEE",
@@ -131811,6 +131859,7 @@
   "KXNCAAMBGAME-26DEC22JKSTLT",
   "KXNCAAMBGAME-26DEC22JOESPSU",
   "KXNCAAMBGAME-26DEC22LONGGT",
+  "KXNCAAMBGAME-26DEC22MERTNTC",
   "KXNCAAMBGAME-26DEC22NCATCHAR",
   "KXNCAAMBGAME-26DEC22NECAL",
   "KXNCAAMBGAME-26DEC22NORFDREX",
@@ -131825,6 +131874,7 @@
   "KXNCAAMBGAME-26DEC22TOWSUCF",
   "KXNCAAMBGAME-26DEC22TXSORICE",
   "KXNCAAMBGAME-26DEC22UCSBFRES",
+  "KXNCAAMBGAME-26DEC22UCSDSJSU",
   "KXNCAAMBGAME-26DEC22UNDCOLO",
   "KXNCAAMBGAME-26DEC22USFCOFC",
   "KXNCAAMBGAME-26DEC22USMMISS",
@@ -136158,5 +136208,5 @@
    "won": 12
   }
  },
- "updated": "2026-12-22T18:13:04.395495+00:00"
+ "updated": "2026-12-22T18:40:52.916022+00:00"
 }
