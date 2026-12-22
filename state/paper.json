@@ -21857,7 +21857,7 @@
    "ticker": "KXNCAAMBGAME-26DEC22CHSOIUIN-IUIN"
   },
   {
-   "close": null,
+   "close": 0.945,
    "cost": 39.9,
    "event": "KXNCAAMBGAME-26DEC22PREWAKE",
    "fair": 0.9557,
@@ -22439,7 +22439,7 @@
    "fair": null,
    "fee": 0.21,
    "id": "202612221717-KXNCAAWBGAME-26DEC22BUTCREI-BUT-no",
-   "last_seen": 0.395,
+   "last_seen": 0.385,
    "league": "",
    "limit": null,
    "payout": null,
@@ -22463,7 +22463,7 @@
    "fair": null,
    "fee": 0.26,
    "id": "202612221813-KXNCAAWBGAME-26DEC22SIUUNI-UNI-no",
-   "last_seen": 0.245,
+   "last_seen": 0.25,
    "league": "",
    "limit": null,
    "payout": null,
@@ -22547,7 +22547,7 @@
    "settled": null,
    "side": "yes",
    "start": "2026-12-22T21:00:00+00:00",
-   "status": "pending",
+   "status": "cancelled",
    "strategy": "fav-maker",
    "team": "San Diego",
    "ticker": "KXNCAAMBGAME-26DEC22CSBUSD-USD"
@@ -22579,26 +22579,6 @@
  ],
  "cash": 4836.67,
  "log": [
-  {
-   "cash": 824.24,
-   "equity": 890.81,
-   "events": [
-    "cancelled KXNCAAMBGAME-26DEC11MTSTSDSU-SDSU yes (not filled before start)",
-    "cancelled KXNCAAMBGAME-26DEC11PVUSD-PV no (not filled before start)",
-    "cancelled KXNCAAMBGAME-26DEC11LAMORST-LAM no (not filled before start)",
-    "new fav-maker KXNCAAMBGAME-26DEC12UCFIND-IND yes x30 @ 0.88",
-    "new no-longshot KXSERIEAGAME-26DEC13INTTOR-TOR no x29 @ 0.92",
-    "new fav-maker KXNCAAMBGAME-26DEC12CLEMTCU-TCU yes x32 @ 0.83",
-    "demo placed (retry 1) KXLALIGAGAME-26DEC13ATMVCF-VCF no x29 @ 90c",
-    "demo placed (retry 1) KXNCAAMBGAME-26DEC12MOSUTARL-TARL yes x6 @ 76c",
-    "demo placed KXNCAAMBGAME-26DEC12UCFIND-IND yes x30 @ 88c",
-    "demo placed KXSERIEAGAME-26DEC13INTTOR-TOR no x29 @ 92c",
-    "demo placed KXNCAAMBGAME-26DEC12CLEMTCU-TCU yes x32 @ 83c"
-   ],
-   "markets": 911,
-   "matched": 102,
-   "t": "2026-12-12T03:06:24.612934+00:00"
-  },
   {
    "cash": 824.24,
    "equity": 881.19,
@@ -27800,6 +27780,16 @@
    "markets": 312,
    "matched": 77,
    "t": "2026-12-22T20:59:47.025732+00:00"
+  },
+  {
+   "cash": 4836.67,
+   "equity": 4995.94,
+   "events": [
+    "cancelled KXNCAAMBGAME-26DEC22CSBUSD-USD yes (not filled before start)"
+   ],
+   "markets": 308,
+   "matched": 71,
+   "t": "2026-12-22T21:27:53.007520+00:00"
   }
  ],
  "peak": 5145.18,
