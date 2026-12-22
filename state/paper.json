@@ -20785,16 +20785,16 @@
    "last_seen": 0.925,
    "league": "NCAAMB",
    "limit": 0.93,
-   "payout": null,
+   "payout": 0.0,
    "placed": "2026-12-21T04:25:56.520449+00:00",
-   "pnl": null,
+   "pnl": -40.04,
    "price": 0.93,
    "qty": 43,
    "reason": "YES at 0.07: fading the longshot with a NO limit at 0.93",
-   "settled": null,
+   "settled": "2026-12-22T02:32:40.231659+00:00",
    "side": "no",
    "start": "2026-12-22T00:00:00+00:00",
-   "status": "open",
+   "status": "lost",
    "strategy": "no-longshot",
    "team": "Jacksonville St.",
    "ticker": "KXNCAAMBGAME-26DEC21JVSTWICH-JVST"
@@ -21481,16 +21481,16 @@
    "last_seen": 0.235,
    "league": "",
    "limit": null,
-   "payout": null,
+   "payout": 0.0,
    "placed": "2026-12-21T20:06:18.586868+00:00",
-   "pnl": null,
+   "pnl": -5.27,
    "price": 0.25,
    "qty": 20,
    "reason": "Women's college favorite at 0.76 (60-80c): testing whether these are overpriced",
-   "settled": null,
+   "settled": "2026-12-22T02:32:40.231659+00:00",
    "side": "no",
    "start": "2026-12-22T00:00:00+00:00",
-   "status": "open",
+   "status": "lost",
    "strategy": "wcbb-fade",
    "team": "North Alabama",
    "ticker": "KXNCAAWBGAME-26DEC21UNAWFLA-UNA"
@@ -21666,19 +21666,6 @@
  ],
  "cash": 4763.65,
  "log": [
-  {
-   "cash": 842.74,
-   "equity": 895.74,
-   "events": [
-    "filled KXT20MATCH-26DEC090230MDVNEPA-MDV no at 0.94",
-    "filled KXNCAAWBGAME-26DEC09ISUIOWA-ISU no at 0.92",
-    "won KXNCAAMBGAME-26DEC08USCUSD-USC yes pnl 0.96",
-    "won KXNCAAMBGAME-26DEC08LBSUSJSU-SJSU yes pnl 2.66"
-   ],
-   "markets": 499,
-   "matched": 38,
-   "t": "2026-12-09T06:09:12.237919+00:00"
-  },
   {
    "cash": 842.74,
    "equity": 895.74,
@@ -26967,6 +26954,17 @@
    "markets": 460,
    "matched": 44,
    "t": "2026-12-22T02:05:13.852139+00:00"
+  },
+  {
+   "cash": 4763.65,
+   "equity": 4862.5,
+   "events": [
+    "lost KXNCAAMBGAME-26DEC21JVSTWICH-JVST no pnl -40.04",
+    "lost KXNCAAWBGAME-26DEC21UNAWFLA-UNA no pnl -5.27"
+   ],
+   "markets": 428,
+   "matched": 41,
+   "t": "2026-12-22T02:32:40.231659+00:00"
   }
  ],
  "peak": 5145.18,
