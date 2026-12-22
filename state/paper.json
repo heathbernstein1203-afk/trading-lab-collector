@@ -21977,7 +21977,7 @@
    "ticker": "KXNCAAWBGAME-26DEC22SUUCAL-SUU"
   },
   {
-   "close": null,
+   "close": 0.965,
    "cost": 39.77,
    "event": "KXNCAAMBGAME-26DEC22COOKFSU",
    "fair": 0.9747,
@@ -22217,7 +22217,7 @@
    "ticker": "KXNCAAMBGAME-26DEC22BRYGMU-BRY"
   },
   {
-   "close": null,
+   "close": 0.695,
    "cost": 19.88,
    "event": "KXNCAAMBGAME-26DEC22WYOLMU",
    "fair": 0.7311,
@@ -22403,7 +22403,7 @@
    "settled": null,
    "side": "no",
    "start": "2026-12-22T23:00:00+00:00",
-   "status": "pending",
+   "status": "cancelled",
    "strategy": "no-longshot",
    "team": "North Carolina A&T",
    "ticker": "KXNCAAMBGAME-26DEC22NCATCHAR-NCAT"
@@ -22433,7 +22433,7 @@
    "ticker": "KXNCAAMBGAME-26DEC23ALSTHAW-ALST"
   },
   {
-   "close": null,
+   "close": 0.365,
    "cost": 4.8,
    "event": "KXNCAAWBGAME-26DEC22BUTCREI",
    "fair": null,
@@ -22523,7 +22523,7 @@
    "settled": null,
    "side": "yes",
    "start": "2026-12-22T23:00:00+00:00",
-   "status": "pending",
+   "status": "cancelled",
    "strategy": "fav-maker",
    "team": "Drexel",
    "ticker": "KXNCAAMBGAME-26DEC22NORFDREX-DREX"
@@ -22595,7 +22595,7 @@
    "settled": null,
    "side": "no",
    "start": "2026-12-22T23:00:00+00:00",
-   "status": "pending",
+   "status": "cancelled",
    "strategy": "no-longshot",
    "team": "Northeastern",
    "ticker": "KXNCAAMBGAME-26DEC22NECAL-NE"
@@ -22651,14 +22651,6 @@
  ],
  "cash": 4797.28,
  "log": [
-  {
-   "cash": 771.47,
-   "equity": 881.75,
-   "events": [],
-   "markets": 875,
-   "matched": 113,
-   "t": "2026-12-12T09:00:06.335019+00:00"
-  },
   {
    "cash": 771.47,
    "equity": 881.75,
@@ -27863,6 +27855,18 @@
    "markets": 280,
    "matched": 73,
    "t": "2026-12-22T22:50:54.291031+00:00"
+  },
+  {
+   "cash": 4797.28,
+   "equity": 4946.61,
+   "events": [
+    "cancelled KXNCAAMBGAME-26DEC22NCATCHAR-NCAT no (not filled before start)",
+    "cancelled KXNCAAMBGAME-26DEC22NORFDREX-DREX yes (not filled before start)",
+    "cancelled KXNCAAMBGAME-26DEC22NECAL-NE no (not filled before start)"
+   ],
+   "markets": 266,
+   "matched": 67,
+   "t": "2026-12-22T23:18:34.008407+00:00"
   }
  ],
  "peak": 5145.18,
