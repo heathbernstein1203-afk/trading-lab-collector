@@ -127760,17 +127760,17 @@
    "last_seen": 0.155,
    "league": "NFL",
    "mid": 0.165,
-   "payout": null,
+   "payout": 29.0,
    "placed": "2026-12-21T19:38:43.571997+00:00",
-   "pnl": null,
+   "pnl": 23.78,
    "price": 0.17,
    "qty": 29,
    "series": "KXNFLGAME",
-   "settled": null,
+   "settled": "2026-12-22T04:23:27.030303+00:00",
    "side": "yes",
    "spread": 0.01,
    "start": "2026-12-22T01:15:00+00:00",
-   "status": "open",
+   "status": "won",
    "team": "New England",
    "ticker": "KXNFLGAME-26DEC21NEKC-NE",
    "volume": 1844982
@@ -127785,17 +127785,17 @@
    "last_seen": 0.755,
    "league": "NCAAMB",
    "mid": 0.77,
-   "payout": null,
+   "payout": 6.0,
    "placed": "2026-12-21T20:06:18.586868+00:00",
-   "pnl": null,
+   "pnl": 1.24,
    "price": 0.78,
    "qty": 6,
    "series": "KXNCAAMBGAME",
-   "settled": null,
+   "settled": "2026-12-22T04:23:27.030303+00:00",
    "side": "yes",
    "spread": 0.02,
    "start": "2026-12-22T02:00:00+00:00",
-   "status": "open",
+   "status": "won",
    "team": "Illinois St.",
    "ticker": "KXNCAAMBGAME-26DEC21BELILST-ILST",
    "volume": 1138
@@ -127835,17 +127835,17 @@
    "last_seen": 0.985,
    "league": "NCAAMB",
    "mid": 0.985,
-   "payout": null,
+   "payout": 5.0,
    "placed": "2026-12-21T20:06:18.586868+00:00",
-   "pnl": null,
+   "pnl": 0.04,
    "price": 0.99,
    "qty": 5,
    "series": "KXNCAAMBGAME",
-   "settled": null,
+   "settled": "2026-12-22T04:23:27.030303+00:00",
    "side": "no",
    "spread": 0.01,
    "start": "2026-12-22T02:00:00+00:00",
-   "status": "open",
+   "status": "won",
    "team": "Northern Illinois",
    "ticker": "KXNCAAMBGAME-26DEC21NIUARIZ-NIU",
    "volume": 5978
@@ -128007,7 +128007,7 @@
    "fair": null,
    "fee": 0.19,
    "id": "202612220109-KXT20MATCH-26DEC212300THVTPR-THV-yes",
-   "last_seen": 0.35,
+   "last_seen": 0.4,
    "league": "",
    "mid": 0.405,
    "payout": null,
@@ -128032,7 +128032,7 @@
    "fair": null,
    "fee": 0.24,
    "id": "202612220137-KXT20MATCH-26DEC220130ISLBULLS-BULLS-yes",
-   "last_seen": 0.255,
+   "last_seen": 0.25,
    "league": "",
    "mid": 0.255,
    "payout": null,
@@ -128082,7 +128082,7 @@
    "fair": null,
    "fee": 0.21,
    "id": "202612220137-KXT20MATCH-26DEC220130PHITHA-PHI-yes",
-   "last_seen": 0.265,
+   "last_seen": 0.25,
    "league": "",
    "mid": 0.35,
    "payout": null,
@@ -128107,7 +128107,7 @@
    "fair": null,
    "fee": 0.14,
    "id": "202612220232-KXT20MATCH-26DEC212300RMDTNV-TNV-yes",
-   "last_seen": 0.585,
+   "last_seen": 0.645,
    "league": "",
    "mid": 0.59,
    "payout": null,
@@ -128132,7 +128132,7 @@
    "fair": null,
    "fee": 0.14,
    "id": "202612220328-KXT20MATCH-26DEC220315MRSS-SS-yes",
-   "last_seen": 0.615,
+   "last_seen": 0.61,
    "league": "",
    "mid": 0.615,
    "payout": null,
@@ -128151,7 +128151,7 @@
    "volume": 17257
   }
  ],
- "cash": 4794.33,
+ "cash": 4834.33,
  "refills": [
   {
    "added": 635.09,
@@ -133626,25 +133626,25 @@
      98
     ],
     "70-80c": [
-     138,
-     105
+     139,
+     106
     ],
     "80-90c": [
      127,
      104
     ],
     "90-100c": [
-     337,
-     328
+     338,
+     329
     ]
    },
-   "clv_n": 1528,
-   "n": 1529,
-   "pnl": -11.47,
+   "clv_n": 1530,
+   "n": 1531,
+   "pnl": -10.19,
    "roi": -0.003,
-   "staked": 3545.47,
-   "win_rate": 0.623,
-   "won": 953
+   "staked": 3555.19,
+   "win_rate": 0.624,
+   "won": 955
   },
   "KXNCAAWBGAME": {
    "avg_clv": -0.0098,
@@ -133700,12 +133700,12 @@
    "won": 795
   },
   "KXNFLGAME": {
-   "avg_clv": -0.0041,
-   "avg_price": 0.538,
+   "avg_clv": -0.0042,
+   "avg_price": 0.534,
    "buckets": {
     "10-20c": [
-     4,
-     0
+     5,
+     1
     ],
     "20-30c": [
      10,
@@ -133740,13 +133740,13 @@
      4
     ]
    },
-   "clv_n": 85,
-   "n": 85,
-   "pnl": -43.96,
-   "roi": -0.209,
-   "staked": 209.96,
-   "win_rate": 0.482,
-   "won": 41
+   "clv_n": 86,
+   "n": 86,
+   "pnl": -20.18,
+   "roi": -0.094,
+   "staked": 215.18,
+   "win_rate": 0.488,
+   "won": 42
   },
   "KXNHLGAME": {
    "avg_clv": -0.0041,
@@ -134158,5 +134158,5 @@
    "won": 12
   }
  },
- "updated": "2026-12-22T03:55:45.699307+00:00"
+ "updated": "2026-12-22T04:23:27.030303+00:00"
 }
