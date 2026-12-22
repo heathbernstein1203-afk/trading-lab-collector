@@ -128010,23 +128010,23 @@
    "last_seen": 0.305,
    "league": "",
    "mid": 0.405,
-   "payout": null,
+   "payout": 0.0,
    "placed": "2026-12-22T01:09:47.190408+00:00",
-   "pnl": null,
+   "pnl": -5.03,
    "price": 0.44,
    "qty": 11,
    "series": "KXT20MATCH",
-   "settled": null,
+   "settled": "2026-12-22T07:36:30.367930+00:00",
    "side": "yes",
    "spread": 0.07,
    "start": "2026-12-22T05:00:00+00:00",
-   "status": "open",
+   "status": "lost",
    "team": "Thiruvallur District",
    "ticker": "KXT20MATCH-26DEC212300THVTPR-THV",
    "volume": 167
   },
   {
-   "close": null,
+   "close": 0.16,
    "cost": 4.76,
    "event": "KXT20MATCH-26DEC220130ISLBULLS",
    "fair": null,
@@ -128051,7 +128051,7 @@
    "volume": 403
   },
   {
-   "close": null,
+   "close": 0.28,
    "cost": 4.95,
    "event": "KXT20MATCH-26DEC220130LAHEAGSLKBSN",
    "fair": null,
@@ -128110,17 +128110,17 @@
    "last_seen": 0.765,
    "league": "",
    "mid": 0.59,
-   "payout": null,
+   "payout": 8.0,
    "placed": "2026-12-22T02:32:40.231659+00:00",
-   "pnl": null,
+   "pnl": 2.98,
    "price": 0.61,
    "qty": 8,
    "series": "KXT20MATCH",
-   "settled": null,
+   "settled": "2026-12-22T07:36:30.367930+00:00",
    "side": "yes",
    "spread": 0.04,
    "start": "2026-12-22T05:00:00+00:00",
-   "status": "open",
+   "status": "won",
    "team": "Tirunelveli District",
    "ticker": "KXT20MATCH-26DEC212300RMDTNV-TNV",
    "volume": 139
@@ -128176,7 +128176,7 @@
    "volume": 191
   },
   {
-   "close": null,
+   "close": 0.615,
    "cost": 4.56,
    "event": "KXT20MATCH-26DEC220130HYDHWKRWLRMS",
    "fair": null,
@@ -128201,7 +128201,7 @@
    "volume": 3295
   },
   {
-   "close": null,
+   "close": 0.695,
    "cost": 4.38,
    "event": "KXT20MATCH-26DEC220130QTABRSDMJIBX",
    "fair": null,
@@ -128226,7 +128226,7 @@
    "volume": 242
   }
  ],
- "cash": 4866.23,
+ "cash": 4874.23,
  "refills": [
   {
    "added": 635.09,
@@ -133955,7 +133955,7 @@
    "won": 21
   },
   "KXT20MATCH": {
-   "avg_clv": -0.0138,
+   "avg_clv": -0.0136,
    "avg_price": 0.526,
    "buckets": {
     "10-20c": [
@@ -133971,12 +133971,12 @@
      9
     ],
     "40-50c": [
-     60,
+     61,
      30
     ],
     "50-60c": [
-     59,
-     35
+     60,
+     36
     ],
     "60-70c": [
      33,
@@ -133995,13 +133995,13 @@
      13
     ]
    },
-   "clv_n": 268,
-   "n": 271,
-   "pnl": -59.14,
-   "roi": -0.089,
-   "staked": 666.14,
+   "clv_n": 270,
+   "n": 273,
+   "pnl": -61.19,
+   "roi": -0.09,
+   "staked": 676.19,
    "win_rate": 0.509,
-   "won": 138
+   "won": 139
   },
   "KXUCLGAME": {
    "avg_clv": -0.005,
@@ -134233,5 +134233,5 @@
    "won": 12
   }
  },
- "updated": "2026-12-22T07:08:54.346951+00:00"
+ "updated": "2026-12-22T07:36:30.367930+00:00"
 }
