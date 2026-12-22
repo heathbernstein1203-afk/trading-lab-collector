@@ -128132,7 +128132,7 @@
    "fair": null,
    "fee": 0.14,
    "id": "202612220328-KXT20MATCH-26DEC220315MRSS-SS-yes",
-   "last_seen": 0.645,
+   "last_seen": 0.475,
    "league": "",
    "mid": 0.615,
    "payout": null,
@@ -128224,9 +128224,34 @@
    "team": "Quetta Bears",
    "ticker": "KXT20MATCH-26DEC220130QTABRSDMJIBX-QTABRS",
    "volume": 242
+  },
+  {
+   "close": null,
+   "cost": 4.68,
+   "event": "KXT20MATCH-26DEC220830SRIIND",
+   "fair": null,
+   "fee": 0.08,
+   "id": "202612220832-KXT20MATCH-26DEC220830SRIIND-IND-yes",
+   "last_seen": 0.775,
+   "league": "",
+   "mid": 0.775,
+   "payout": null,
+   "placed": "2026-12-22T08:32:18.144457+00:00",
+   "pnl": null,
+   "price": 0.78,
+   "qty": 6,
+   "series": "KXT20MATCH",
+   "settled": null,
+   "side": "yes",
+   "spread": 0.01,
+   "start": "2026-12-22T14:30:00+00:00",
+   "status": "open",
+   "team": "India",
+   "ticker": "KXT20MATCH-26DEC220830SRIIND-IND",
+   "volume": 67234
   }
  ],
- "cash": 4874.23,
+ "cash": 4869.47,
  "refills": [
   {
    "added": 635.09,
@@ -128240,7 +128265,6 @@
   }
  ],
  "seen_events": [
-  "KXATPMATCH-26DEC09CINBLA",
   "KXATPMATCH-26DEC09KOUBAS",
   "KXATPMATCH-26DEC09LANSCH",
   "KXATPMATCH-26DEC09SAKKUM",
@@ -132634,6 +132658,7 @@
   "KXT20MATCH-26DEC220130QTABRSDMJIBX",
   "KXT20MATCH-26DEC220315MRSS",
   "KXT20MATCH-26DEC220530ROMSTAMAJTIT",
+  "KXT20MATCH-26DEC220830SRIIND",
   "KXT20MATCH-26NOV132230MUMHYD",
   "KXT20MATCH-26NOV140030APTPURA",
   "KXT20MATCH-26NOV140030BIHARSAU",
@@ -134233,5 +134258,5 @@
    "won": 12
   }
  },
- "updated": "2026-12-22T08:04:15.537184+00:00"
+ "updated": "2026-12-22T08:32:18.144457+00:00"
 }

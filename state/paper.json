@@ -21783,34 +21783,58 @@
    "strategy": "no-longshot",
    "team": "North Dakota",
    "ticker": "KXNCAAMBGAME-26DEC22UNDCOLO-UND"
+  },
+  {
+   "close": null,
+   "cost": 0.0,
+   "event": "KXNCAAMBGAME-26DEC22COPPJMU",
+   "fair": 0.9602,
+   "fee": 0.0,
+   "id": "202612220832-KXNCAAMBGAME-26DEC22COPPJMU-COPP-no",
+   "last_seen": 0.96,
+   "league": "NCAAMB",
+   "limit": 0.96,
+   "payout": null,
+   "placed": "2026-12-22T08:32:18.144457+00:00",
+   "pnl": null,
+   "price": null,
+   "qty": 41,
+   "reason": "YES at 0.04: fading the longshot with a NO limit at 0.96",
+   "settled": null,
+   "side": "no",
+   "start": "2026-12-22T20:00:00+00:00",
+   "status": "pending",
+   "strategy": "no-longshot",
+   "team": "Coppin St.",
+   "ticker": "KXNCAAMBGAME-26DEC22COPPJMU-COPP"
+  },
+  {
+   "close": null,
+   "cost": 0.0,
+   "event": "KXNCAAMBGAME-26DEC22TOWSUCF",
+   "fair": 0.8304,
+   "fee": 0.0,
+   "id": "202612220832-KXNCAAMBGAME-26DEC22TOWSUCF-UCF-yes",
+   "last_seen": 0.81,
+   "league": "NCAAMB",
+   "limit": 0.81,
+   "payout": null,
+   "placed": "2026-12-22T08:32:18.144457+00:00",
+   "pnl": null,
+   "price": null,
+   "qty": 24,
+   "reason": "Favorite, limit 0.81 (bid 0.81, ask 0.82), sportsbook 0.830",
+   "settled": null,
+   "side": "yes",
+   "start": "2026-12-22T18:00:00+00:00",
+   "status": "pending",
+   "strategy": "fav-maker",
+   "team": "UCF",
+   "ticker": "KXNCAAMBGAME-26DEC22TOWSUCF-UCF"
   }
  ],
  "cash": 4833.65,
  "log": [
-  {
-   "cash": 876.0,
-   "equity": 884.88,
-   "events": [
-    "cancelled KXNCAAMBGAME-26DEC09PVPEPP-PV no (not filled before start)",
-    "cancelled KXNCAAMBGAME-26DEC09LMUNEV-NEV yes (not filled before start)",
-    "won KXNCAAWBGAME-26DEC09ISUIOWA-ISU no pnl 2.32",
-    "lost KXNCAAMBGAME-26DEC09CBUUTAH-CBU no pnl -26.1",
-    "won KXNCAAMBGAME-26DEC09JACUSF-JAC no pnl 0.81",
-    "won KXNCAAMBGAME-26DEC09CAMPDAV-DAV yes pnl 3.15",
-    "won KXNCAAMBGAME-26DEC09UTASFA-SFA yes pnl 7.28",
-    "new fav-maker KXNBAGAME-26DEC10MINSAC-MIN yes x19 @ 0.78",
-    "new no-longshot KXNCAAMBGAME-26DEC10SELACAL-SELA no x27 @ 0.95",
-    "new no-longshot KXUECLGAME-26DEC10LINFCM-LIN no x29 @ 0.91",
-    "new no-longshot KXVALORANTGAME-26DEC100400TELEV-TE no x27 @ 0.96",
-    "demo placed KXNBAGAME-26DEC10MINSAC-MIN yes x19 @ 78c",
-    "demo placed KXNCAAMBGAME-26DEC10SELACAL-SELA no x27 @ 95c",
-    "demo placed KXUECLGAME-26DEC10LINFCM-LIN no x29 @ 91c",
-    "demo placed KXVALORANTGAME-26DEC100400TELEV-TE no x27 @ 96c"
-   ],
-   "markets": 428,
-   "matched": 37,
-   "t": "2026-12-10T04:13:03.882764+00:00"
-  },
   {
    "cash": 876.0,
    "equity": 884.88,
@@ -27071,6 +27095,19 @@
    "markets": 372,
    "matched": 71,
    "t": "2026-12-22T08:04:15.537184+00:00"
+  },
+  {
+   "cash": 4833.65,
+   "equity": 4872.85,
+   "events": [
+    "new no-longshot KXNCAAMBGAME-26DEC22COPPJMU-COPP no x41 @ 0.96",
+    "new fav-maker KXNCAAMBGAME-26DEC22TOWSUCF-UCF yes x24 @ 0.81",
+    "demo placed KXNCAAMBGAME-26DEC22COPPJMU-COPP no x21 @ 96c",
+    "demo placed KXNCAAMBGAME-26DEC22TOWSUCF-UCF yes x1 @ 81c"
+   ],
+   "markets": 372,
+   "matched": 71,
+   "t": "2026-12-22T08:32:18.144457+00:00"
   }
  ],
  "peak": 5145.18,
