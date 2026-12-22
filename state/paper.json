@@ -21836,21 +21836,6 @@
  "cash": 4833.65,
  "log": [
   {
-   "cash": 876.0,
-   "equity": 884.88,
-   "events": [
-    "new no-longshot KXNCAAWBGAME-26DEC10CMUPUR-CMU no x27 @ 0.97",
-    "new fav-maker KXNCAAMBGAME-26DEC10LBSUILST-ILST yes x29 @ 0.9",
-    "new fav-maker KXNCAAMBGAME-26DEC10AFAPEAY-PEAY yes x20 @ 0.72",
-    "demo FAILED KXNCAAWBGAME-26DEC10CMUPUR-CMU no x27 @ 97c - geo-blocked, will retry",
-    "demo FAILED KXNCAAMBGAME-26DEC10LBSUILST-ILST yes x29 @ 90c - geo-blocked, will retry",
-    "demo FAILED KXNCAAMBGAME-26DEC10AFAPEAY-PEAY yes x20 @ 72c - geo-blocked, will retry"
-   ],
-   "markets": 410,
-   "matched": 37,
-   "t": "2026-12-10T06:18:05.717112+00:00"
-  },
-  {
    "cash": 869.61,
    "equity": 884.88,
    "events": [
@@ -27108,6 +27093,14 @@
    "markets": 372,
    "matched": 71,
    "t": "2026-12-22T08:32:18.144457+00:00"
+  },
+  {
+   "cash": 4833.65,
+   "equity": 4872.85,
+   "events": [],
+   "markets": 372,
+   "matched": 71,
+   "t": "2026-12-22T08:59:48.258726+00:00"
   }
  ],
  "peak": 5145.18,
