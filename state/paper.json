@@ -21742,14 +21742,6 @@
   {
    "cash": 779.88,
    "equity": 897.42,
-   "events": [],
-   "markets": 490,
-   "matched": 56,
-   "t": "2026-12-09T18:39:11.737112+00:00"
-  },
-  {
-   "cash": 779.88,
-   "equity": 897.42,
    "events": [
     "cancelled KXNCAAMBGAME-26DEC09WSUWEB-WSU yes (not filled before start)",
     "new fav-maker KXNBAGAME-26DEC10HOULAC-HOU yes x4 @ 0.78"
@@ -27039,6 +27031,14 @@
    "markets": 386,
    "matched": 71,
    "t": "2026-12-22T05:18:36.612800+00:00"
+  },
+  {
+   "cash": 4833.65,
+   "equity": 4872.85,
+   "events": [],
+   "markets": 382,
+   "matched": 71,
+   "t": "2026-12-22T05:46:20.052310+00:00"
   }
  ],
  "peak": 5145.18,
