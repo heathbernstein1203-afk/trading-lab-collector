@@ -21707,7 +21707,7 @@
    "settled": null,
    "side": "no",
    "start": "2026-12-22T17:00:00+00:00",
-   "status": "pending",
+   "status": "cancelled",
    "strategy": "no-longshot",
    "team": "Boston College",
    "ticker": "KXNCAAWBGAME-26DEC22BCMIA-BC"
@@ -21731,7 +21731,7 @@
    "settled": null,
    "side": "no",
    "start": "2026-12-22T17:00:00+00:00",
-   "status": "pending",
+   "status": "cancelled",
    "strategy": "no-longshot",
    "team": "Alabama A&M",
    "ticker": "KXNCAAWBGAME-26DEC22AAMUMARQ-AAMU"
@@ -21755,7 +21755,7 @@
    "settled": null,
    "side": "no",
    "start": "2026-12-22T17:00:00+00:00",
-   "status": "pending",
+   "status": "cancelled",
    "strategy": "no-longshot",
    "team": "Western Michigan",
    "ticker": "KXNCAAWBGAME-26DEC22WMUPUR-WMU"
@@ -21833,7 +21833,7 @@
    "ticker": "KXNCAAMBGAME-26DEC22TOWSUCF-UCF"
   },
   {
-   "close": null,
+   "close": 0.645,
    "cost": 145.8,
    "event": "KXNCAAMBGAME-26DEC22CHSOIUIN",
    "fair": 0.6173,
@@ -21863,7 +21863,7 @@
    "fair": 0.9557,
    "fee": 0.04,
    "id": "202612220927-KXNCAAMBGAME-26DEC22PREWAKE-PRE-no",
-   "last_seen": 0.945,
+   "last_seen": 0.955,
    "league": "NCAAMB",
    "limit": 0.95,
    "payout": null,
@@ -21881,7 +21881,7 @@
    "ticker": "KXNCAAMBGAME-26DEC22PREWAKE-PRE"
   },
   {
-   "close": null,
+   "close": 0.905,
    "cost": 39.13,
    "event": "KXNCAAWBGAME-26DEC22UTMUAB",
    "fair": null,
@@ -22043,7 +22043,7 @@
    "settled": null,
    "side": "no",
    "start": "2026-12-22T17:00:00+00:00",
-   "status": "pending",
+   "status": "cancelled",
    "strategy": "no-longshot",
    "team": "Georgia Southern",
    "ticker": "KXNCAAWBGAME-26DEC22GASOJMU-GASO"
@@ -22407,24 +22407,58 @@
    "strategy": "no-longshot",
    "team": "North Carolina A&T",
    "ticker": "KXNCAAMBGAME-26DEC22NCATCHAR-NCAT"
+  },
+  {
+   "close": null,
+   "cost": 0.0,
+   "event": "KXNCAAMBGAME-26DEC23ALSTHAW",
+   "fair": 0.9801,
+   "fee": 0.0,
+   "id": "202612221717-KXNCAAMBGAME-26DEC23ALSTHAW-ALST-no",
+   "last_seen": 0.97,
+   "league": "NCAAMB",
+   "limit": 0.97,
+   "payout": null,
+   "placed": "2026-12-22T17:17:48.110249+00:00",
+   "pnl": null,
+   "price": null,
+   "qty": 41,
+   "reason": "YES at 0.03: fading the longshot with a NO limit at 0.97",
+   "settled": null,
+   "side": "no",
+   "start": "2026-12-23T04:59:00+00:00",
+   "status": "pending",
+   "strategy": "no-longshot",
+   "team": "Alabama St.",
+   "ticker": "KXNCAAMBGAME-26DEC23ALSTHAW-ALST"
+  },
+  {
+   "close": null,
+   "cost": 4.8,
+   "event": "KXNCAAWBGAME-26DEC22BUTCREI",
+   "fair": null,
+   "fee": 0.21,
+   "id": "202612221717-KXNCAAWBGAME-26DEC22BUTCREI-BUT-no",
+   "last_seen": 0.4,
+   "league": "",
+   "limit": null,
+   "payout": null,
+   "placed": "2026-12-22T17:17:48.110249+00:00",
+   "pnl": null,
+   "price": 0.4,
+   "qty": 12,
+   "reason": "Women's college favorite at 0.60 (60-80c): testing whether these are overpriced",
+   "settled": null,
+   "side": "no",
+   "start": "2026-12-22T23:00:00+00:00",
+   "status": "open",
+   "strategy": "wcbb-fade",
+   "team": "Butler",
+   "ticker": "KXNCAAWBGAME-26DEC22BUTCREI-BUT"
   }
  ],
- "cash": 4539.0,
+ "cash": 4533.99,
  "log": [
-  {
-   "cash": 823.56,
-   "equity": 888.85,
-   "events": [
-    "won KXSAUDIPLGAME-26DEC11QADFAT-FAT no pnl 2.61",
-    "new no-longshot KXNCAAWBGAME-26DEC12TXAMNEB-TXAM no x28 @ 0.95",
-    "new fav-maker KXNCAAMBGAME-26DEC11ARMYCLMB-CLMB yes x1 @ 0.84",
-    "demo placed KXNCAAWBGAME-26DEC12TXAMNEB-TXAM no x28 @ 95c",
-    "demo placed KXNCAAMBGAME-26DEC11ARMYCLMB-CLMB yes x1 @ 84c"
-   ],
-   "markets": 683,
-   "matched": 25,
-   "t": "2026-12-11T14:47:58.506921+00:00"
-  },
   {
    "cash": 796.96,
    "equity": 888.85,
@@ -27635,6 +27669,21 @@
    "markets": 360,
    "matched": 85,
    "t": "2026-12-22T16:49:58.635243+00:00"
+  },
+  {
+   "cash": 4533.99,
+   "equity": 4872.85,
+   "events": [
+    "cancelled KXNCAAWBGAME-26DEC22BCMIA-BC no (not filled before start)",
+    "cancelled KXNCAAWBGAME-26DEC22AAMUMARQ-AAMU no (not filled before start)",
+    "cancelled KXNCAAWBGAME-26DEC22WMUPUR-WMU no (not filled before start)",
+    "cancelled KXNCAAWBGAME-26DEC22GASOJMU-GASO no (not filled before start)",
+    "new no-longshot KXNCAAMBGAME-26DEC23ALSTHAW-ALST no x41 @ 0.97",
+    "new wcbb-fade KXNCAAWBGAME-26DEC22BUTCREI-BUT no x12 @ 0.4"
+   ],
+   "markets": 382,
+   "matched": 82,
+   "t": "2026-12-22T17:17:48.110249+00:00"
   }
  ],
  "peak": 5145.18,

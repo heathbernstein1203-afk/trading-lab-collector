@@ -263,11 +263,17 @@
  "inj_missing": {
   "NBA": {},
   "NFL": {
+   "New York Giants|Chauncey Golston": [
+    "Injured Reserve",
+    "DE",
+    "Golston was ruled out for the season after sustaining a neck injury in the Giants' Week 4 win over the Cardinals, Jordan Raanan of ESPN.com reports.",
+    1
+   ],
    "Washington Commanders|Colson Yankoff": [
     "Active",
     "TE",
     "",
-    5
+    6
    ]
   },
   "NHL": {
@@ -275,13 +281,13 @@
     "Injured Reserve",
     "LW",
     "Kreider (lower body) participated in Thursday's practice session and will travel with the Canadiens during their upcoming three-game road trip, Eric Engels of Sportsnet reports.",
-    1
+    2
    ],
    "Tampa Bay Lightning|Andrei Vasilevskiy": [
     "Day-To-Day",
     "G",
     "day-to-day",
-    3
+    4
    ]
   }
  },
@@ -987,7 +993,7 @@
    "Atlanta Falcons|Andy Dalton": [
     "Active",
     "QB",
-    "Dalton completed 24 of 37 passes for 309 yards and three touchdowns with one interception in Sunday's 22-21 win over the Commanders. He also threw a two-point conversion."
+    "Dalton will move into a backup role for Sunday's game against the Buccaneers, as the Falcons plan to promote Daniel Jones from the practice squad to serve as their starting quarterback in Week 16, Adam Schefter of ESPN reports."
    ],
    "Atlanta Falcons|Bijan Robinson": [
     "Questionable",
@@ -1422,7 +1428,7 @@
    "Carolina Panthers|Jaycee Horn": [
     "Injured Reserve",
     "CB",
-    "Head coach Dave Canales said Monday that Horn (quadriceps) looks ready to return, Mike Kaye of ESPN.com reports."
+    "Head coach Dave Canales said Monday that Horn (quadriceps) looks ready to return in Week 16, Mike Kaye of ESPN.com reports."
    ],
    "Carolina Panthers|John Metchie III": [
     "Active",
@@ -2762,7 +2768,7 @@
    "Kansas City Chiefs|Garrett Nussmeier": [
     "Active",
     "QB",
-    ""
+    "Nussmeier (coach's decision) is inactive but will serve as the Chiefs' emergency third quarterback for Monday's game versus the Patriots."
    ],
    "Kansas City Chiefs|Harrison Butker": [
     "Active",
@@ -2832,7 +2838,7 @@
    "Kansas City Chiefs|Omarr Norman-Lott": [
     "Questionable",
     "DT",
-    "questionable"
+    "Norman-Lott (knee) is inactive for Monday night's game against the Patriots."
    ],
    "Kansas City Chiefs|Patrick Mahomes": [
     "Active",
@@ -3527,7 +3533,7 @@
    "New England Patriots|Drake Maye": [
     "Out",
     "QB",
-    "out"
+    "Head coach Mike Vrabel said Tuesday that Maye (fibula) won't practice in Week 16 and will remain sidelined for Sunday's game against the Jets, Evan Lazar of the Patriots' official site reports."
    ],
    "New England Patriots|Eli Raridon": [
     "Active",
@@ -3759,11 +3765,6 @@
     "RB",
     "Skattebo rushed 18 times for 117 yards and a touchdown and brought in his only target for five yards in the Giants' 21-13 win over the Browns on Sunday."
    ],
-   "New York Giants|Chauncey Golston": [
-    "Injured Reserve",
-    "DE",
-    "Golston was ruled out for the season after sustaining a neck injury in the Giants' Week 4 win over the Cardinals, Jordan Raanan of ESPN.com reports."
-   ],
    "New York Giants|Darnell Mooney": [
     "Questionable",
     "WR",
@@ -3833,6 +3834,11 @@
     "Active",
     "WR",
     "Nabers brought in six of eight targets for 94 yards and a touchdown in the Giants' 21-13 win over the Browns on Sunday."
+   ],
+   "New York Giants|Paulson Adebo": [
+    "Questionable",
+    "CB",
+    "questionable"
    ],
    "New York Giants|Tavierre Thomas": [
     "Active",
@@ -4007,7 +4013,7 @@
    "Philadelphia Eagles|Darius Cooper": [
     "Questionable",
     "WR",
-    "questionable"
+    "Cooper (knee) was estimated as DNP on Monday's practice report."
    ],
    "Philadelphia Eagles|DeVonta Smith": [
     "Questionable",
@@ -4602,7 +4608,7 @@
    "Tampa Bay Buccaneers|Tristan Wirfs": [
     "Questionable",
     "OT",
-    "Head coach Todd Bowles said Monday that Wirfs (knee) is \"sore\" and will be evaluated more in the practice week to determine his availability in Week 16, Greg Auman of Fox Sports reports."
+    "Head coach Todd Bowles said Monday that Wirfs (knee) is \"sore\" and will be evaluated further during the practice week to determine his availability in Week 16, Greg Auman of Fox Sports reports."
    ],
    "Tampa Bay Buccaneers|Tykee Smith": [
     "Active",
@@ -5199,7 +5205,7 @@
    "Pittsburgh Penguins|Evgeni Malkin": [
     "Out",
     "C",
-    "out"
+    "Malkin (upper body) won't play against Buffalo on Tuesday, per Michelle Crechiolo of the Penguins' official site."
    ],
    "Pittsburgh Penguins|Owen Pickering": [
     "Out",
@@ -5219,7 +5225,7 @@
    "Pittsburgh Penguins|Samuel Girard": [
     "Out",
     "D",
-    "out"
+    "Girard (lower body) won't play against Buffalo on Tuesday, Michelle Crechiolo of the Penguins' official site reports."
    ],
    "Pittsburgh Penguins|Trevor van Riemsdyk": [
     "Injured Reserve",
@@ -5414,17 +5420,17 @@
   }
  },
  "last_counts": {
-  "big_trades": 48,
+  "big_trades": 34,
   "box_score_rows": 0,
   "game_injury_rows": 0,
-  "injury_changes": 5,
+  "injury_changes": 1,
   "sec_new_reports": 0,
   "sec_symbols": 0,
-  "sports_news": 13,
-  "stock_news": 35,
-  "world_news": 28
+  "sports_news": 7,
+  "stock_news": 33,
+  "world_news": 41
  },
- "last_run": "2026-12-22T16:49:58+00:00",
+ "last_run": "2026-12-22T17:17:48+00:00",
  "sec": {},
  "sec_cik": {
   "AAPL": 320193,
@@ -5459,7 +5465,7 @@
  },
  "sec_cik_at": "2026-12-21T04:25:56+00:00",
  "sec_cursor": 6,
- "seconds": 6.9,
+ "seconds": 9.4,
  "seen_ids": [
   "095b2c90c7c3",
   "3a3dda5162b7",
@@ -15427,9 +15433,90 @@
   "19c33efc4c40",
   "0b04dda319af",
   "e010baf3356c",
-  "93d47a80f4d6"
+  "93d47a80f4d6",
+  "9c888b92f1de",
+  "cff2628cf8ef",
+  "a79f3c5d4b86",
+  "2829b4deabf5",
+  "359ef908b760",
+  "d6d8833c6184",
+  "25c388a8bed7",
+  "87c8ca89447f",
+  "01dc09917f99",
+  "952d545a5e96",
+  "613f128ff947",
+  "9967f2b2fff6",
+  "cd7551df6ebb",
+  "e0a30c796ea9",
+  "d715c7c6dde4",
+  "01b0ac07ffef",
+  "1b13d28368db",
+  "3c0c1cf579ce",
+  "abef7d400b28",
+  "0c118c615a2c",
+  "4b1447b5cae1",
+  "4653179bfa61",
+  "d9ef6bc5f3f6",
+  "918321339cbd",
+  "ac1b8bdd06ff",
+  "d6ec2c1e264e",
+  "6c71e478f7fb",
+  "ca75512fe806",
+  "5388afb92633",
+  "699074e3c59d",
+  "5d579b165421",
+  "d088ceb96c49",
+  "d34a59b596a2",
+  "104d256e4264",
+  "c7af68bb6159",
+  "434ed0e3beb0",
+  "c077868959d1",
+  "7a5da3cf251c",
+  "94c50d451cf8",
+  "52209d15cf25",
+  "8b0535d2f0b7",
+  "8f650911020d",
+  "06ee627a690d",
+  "001ee54c3317",
+  "1e38244cd7fe",
+  "d6ff751ec8cc",
+  "337337e494c0",
+  "ffd0cfb70657",
+  "ade4a8ff585b",
+  "0a738c7a5540",
+  "b616c9ac6aad",
+  "bd88ba064a9b",
+  "94de727d5628",
+  "4ab52c00ebf9",
+  "5c1a5e3145bc",
+  "391b7c7455e1",
+  "ed6ba2c8ce10",
+  "fbef968cfdbc",
+  "93980566fb9f",
+  "eff5797382da",
+  "5c42dce0d656",
+  "ff2b9e5bde77",
+  "78eba4a71958",
+  "bf2d2ac8c284",
+  "626bdc4cb045",
+  "57e36f396b81",
+  "ee71adf72b26",
+  "ec201acc4313",
+  "b73901881e5d",
+  "1342a98ef8d7",
+  "37b456971179",
+  "f67081cc1e39",
+  "d84b31873fff",
+  "b633a3547798",
+  "9b0cebc55134",
+  "5f5ba9499fda",
+  "fc44c2ed8329",
+  "5b05160ca1df",
+  "35b6fee11027",
+  "3cdca271e736",
+  "814e09d177c3"
  ],
  "standings_at": "2026-12-22T07:08:54+00:00",
- "stock_cursor": 24,
- "trades_since": "2026-12-22T16:51:29.363439Z"
+ "stock_cursor": 36,
+ "trades_since": "2026-12-22T17:19:21.636629Z"
 }
