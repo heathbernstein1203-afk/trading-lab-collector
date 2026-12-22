@@ -280,35 +280,43 @@
   "401925885",
   "401920295",
   "401874409",
-  "401921040"
+  "401921040",
+  "401925844",
+  "401916323"
  ],
  "earnings": {},
  "earnings_at": "2026-12-22T12:13:04+00:00",
  "inj_missing": {
   "NBA": {
-   "Houston Rockets|Steven Adams": [
+   "Brooklyn Nets|Mikel Brown Jr.": [
     "Day-To-Day",
-    "C",
-    "Adams (back) won't play Sunday in Toronto.",
-    11
+    "G",
+    "Brown (back/rest) has been ruled out for Monday's game against the Trail Blazers.",
+    1
+   ],
+   "Brooklyn Nets|Trey Murphy III": [
+    "Day-To-Day",
+    "F",
+    "Murphy (knees/rest) has been ruled out for Monday's game against the Trail Blazers.",
+    1
    ],
    "San Antonio Spurs|Devin Vassell": [
     "Day-To-Day",
     "G",
     "Vassell (hip) will not play in Monday's game against Milwaukee due to right hip tightness, Don Harris of News 4 San Antonio reports.",
-    4
+    5
    ],
    "San Antonio Spurs|Victor Wembanyama": [
     "Day-To-Day",
     "F",
     "Wembanyama (rest) has been ruled out for Monday's game against the Bucks, Don Harris of News 4 San Antonio reports.",
-    4
+    5
    ],
    "Washington Wizards|Will Riley": [
     "Day-To-Day",
     "G",
     "Riley (toe) is listed as questionable for Tuesday's game against the Raptors.",
-    7
+    8
    ]
   },
   "NFL": {
@@ -316,42 +324,60 @@
     "Injured Reserve",
     "TE",
     "Kmet (knee) is walking around as his recovery progresses, Chris Emma of 104.3 The Score Chicago reports.",
-    4
+    5
    ],
    "Chicago Bears|Stephen Carlson": [
     "Injured Reserve",
     "TE",
     "The Bears placed Carlson (knee) on injured reserve Tuesday, Larry Mayer of the Bears' official site reports.",
-    5
+    6
    ],
    "Cincinnati Bengals|Barrett Carter": [
     "Active",
     "LB",
     "Carter logged seven tackles (two solo), including a tackle for loss, in the Bengals' 27-10 loss to the Browns on Sunday.",
-    7
+    8
    ],
    "Detroit Lions|DeAndre Carter": [
     "Questionable",
     "WR",
     "questionable",
+    2
+   ],
+   "Detroit Lions|Tay Martin": [
+    "Active",
+    "WR",
+    "Martin went without a target while playing seven of the Lions' 64 snaps on offense in Sunday's 20-12 win over the Falcons.",
     1
    ],
    "Houston Texans|Jawhar Jordan": [
     "Active",
     "RB",
     "The Texans elevated Jordan from the practice squad to the active roster Saturday.",
-    4
+    5
+   ],
+   "Los Angeles Rams|Emmanuel Forbes Jr.": [
+    "Active",
+    "CB",
+    "",
+    1
    ],
    "Miami Dolphins|Justin Joly": [
     "Active",
     "TE",
     "Joly played eight snaps on special teams and didn't show up in the box score otherwise during the Dolphins' 29-23 loss to the Bears on Sunday.",
-    2
+    3
    ],
    "Minnesota Vikings|Blake Cashman": [
     "Active",
     "LB",
     "Cashman recorded eight tackles (four solo), including 1.0 sacks, and two pass defenses during the Vikings' 10-9 win over the Patriots on Thursday.",
+    2
+   ],
+   "New York Giants|Tavierre Thomas": [
+    "Active",
+    "S",
+    "",
     1
    ]
   },
@@ -360,31 +386,25 @@
     "Day-To-Day",
     "C",
     "day-to-day",
-    8
+    9
    ],
    "Buffalo Sabres|Beck Malenstyn": [
     "Day-To-Day",
     "LW",
     "Malenstyn is dealing with an illness, according to Joe Yerdon of Bleacher Report on Sunday.",
-    8
+    9
    ],
    "Columbus Blue Jackets|Adam Fantilli": [
     "Out",
     "C",
     "out",
-    1
-   ],
-   "Dallas Stars|Tyler Myers": [
-    "Day-To-Day",
-    "D",
-    "day-to-day",
-    11
+    2
    ],
    "Winnipeg Jets|Kyle Connor": [
     "Day-To-Day",
     "LW",
     "Connor (undisclosed) exited Sunday's 5-3 loss to the Stars late in the third period, and there was no update on his status after the game, according to Ken Wiebe of The Winnipeg Free Press.",
-    9
+    10
    ]
   }
  },
@@ -428,22 +448,12 @@
    "Brooklyn Nets|Day'Ron Sharpe": [
     "Day-To-Day",
     "C",
-    "Sharpe (hip) has been ruled out for Monday's game against the Trail Blazers."
-   ],
-   "Brooklyn Nets|Mikel Brown Jr.": [
-    "Day-To-Day",
-    "G",
-    "Brown (back/rest) has been ruled out for Monday's game against the Trail Blazers."
+    "Sharpe (hip) is listed as questionable for Wednesday's game against the Spurs."
    ],
    "Brooklyn Nets|Nolan Traore": [
     "Out",
     "G",
     "Traore will be re-evaluated in approximately 8-10 weeks due to a right hamstring strain, Michael Scotto of HoopsHype.com reports."
-   ],
-   "Brooklyn Nets|Trey Murphy III": [
-    "Day-To-Day",
-    "F",
-    "Murphy (knees/rest) has been ruled out for Monday's game against the Trail Blazers."
    ],
    "Charlotte Hornets|Kon Knueppel": [
     "Out",
@@ -743,7 +753,7 @@
    "New Orleans Pelicans|Karlo Matkovic": [
     "Out",
     "F",
-    "Matkovic (Achilles) has been ruled out for Sunday's game versus the Spurs."
+    "Matkovic (Achilles) is listed as questionable for Wednesday's game against the Thunder."
    ],
    "New York Knicks|Jalen Brunson": [
     "Day-To-Day",
@@ -758,12 +768,12 @@
    "New York Knicks|Landry Shamet": [
     "Out",
     "G",
-    "Shamet (calf) is out for Monday's game against the Cavaliers."
+    "Shamet (calf) has been ruled out for Wednesday's game against the Jazz."
    ],
    "New York Knicks|Miles McBride": [
     "Out",
     "G",
-    "McBride (groin) is listed as out for Monday's game versus Cleveland, Stefan Bondy of The New York Post reports."
+    "McBride (groin) won't play in Wednesday's game against the Jazz."
    ],
    "New York Knicks|Mohamed Diawara": [
     "Out",
@@ -848,12 +858,12 @@
    "Philadelphia 76ers|LeBron James": [
     "Out",
     "F",
-    "James amassed 21 points (8-16 FG, 5-10 3Pt), nine assists, five rebounds and one steal over 34 minutes during Monday's 107-96 loss to the Hornets."
+    "James (back) won't play in Wednesday's game against the Rockets."
    ],
    "Philadelphia 76ers|Rayan Rupert": [
     "Day-To-Day",
     "G",
-    "Rupert (personal) has been ruled out for Monday's game against Charlotte."
+    "Rupert (personal) is doubtful to play Wednesday against the Rockets."
    ],
    "Phoenix Suns|Collin Gillespie": [
     "Out",
@@ -883,12 +893,12 @@
    "Portland Trail Blazers|Ja Morant": [
     "Day-To-Day",
     "G",
-    "Morant (nose) won't return to Monday's game versus the Nets."
+    "Morant (nose) is doubtful for Wednesday's game against the Celtics."
    ],
    "Portland Trail Blazers|Robert Williams III": [
     "Day-To-Day",
     "C",
-    "Williams (knee) has been ruled out for the remainder of Monday's game against Brooklyn."
+    "Williams (knee) is questionable for Wednesday's game in Boston."
    ],
    "Portland Trail Blazers|Shaedon Sharpe": [
     "Out",
@@ -931,9 +941,9 @@
     "Brown (back) scored eight points (3-3 FG, 2-2 3Pt) and added a rebound across 10 minutes off the bench in Saturday's 102-98 preseason loss to the Suns."
    ],
    "Toronto Raptors|Jakob Poeltl": [
-    "Day-To-Day",
+    "Out",
     "C",
-    "Poeltl (oblique) is questionable for Tuesday's game against the Wizards, Blake Murphy of Sportsnet.ca reports."
+    "Poeltl (oblique) has been ruled out for Tuesday's game against the Wizards, Blake Murphy of Sportsnet.ca reports."
    ],
    "Toronto Raptors|Kawhi Leonard": [
     "Out",
@@ -2337,15 +2347,15 @@
     "TE",
     "LaPorta caught five of eight targets for 13 yards in Sunday's 27-24 win over the Vikings."
    ],
+   "Detroit Lions|Seth McLaughlin": [
+    "Active",
+    "C",
+    "McLaughlin (back) does not carry an official injury designation ahead of Sunday's game at Minnesota, Eric Woodyard of ESPN.com reports."
+   ],
    "Detroit Lions|Sione Vaki": [
     "Active",
     "RB",
     "Lions head coach Dan Campbell said Tuesday that Vaki has cleared concussion protocol, Dave Birkett of the Detroit Free Press reports."
-   ],
-   "Detroit Lions|Tay Martin": [
-    "Active",
-    "WR",
-    "Martin went without a target while playing seven of the Lions' 64 snaps on offense in Sunday's 20-12 win over the Falcons."
    ],
    "Detroit Lions|Thomas Harper": [
     "Injured Reserve",
@@ -2855,7 +2865,7 @@
    "Jacksonville Jaguars|Trevor Lawrence": [
     "Questionable",
     "QB",
-    "questionable"
+    "The Jaguars \"believe and are excited about\" Lawrence (concussion) being back on the field for practice this week and are optimistic that he'll be available to play Sunday at Dallas, Ian Rapoport of NFL Network reports."
    ],
    "Kansas City Chiefs|Bryson Eason": [
     "Questionable",
@@ -3267,11 +3277,6 @@
     "DE",
     ""
    ],
-   "Los Angeles Rams|Emmanuel Forbes Jr.": [
-    "Active",
-    "CB",
-    ""
-   ],
    "Los Angeles Rams|Josh Wallace": [
     "Questionable",
     "CB",
@@ -3280,6 +3285,11 @@
    "Los Angeles Rams|Keagen Trost": [
     "Active",
     "OT",
+    ""
+   ],
+   "Los Angeles Rams|Keir Thomas II": [
+    "Active",
+    "LB",
     ""
    ],
    "Los Angeles Rams|Konata Mumpfield": [
@@ -3882,6 +3892,11 @@
     "RB",
     "Skattebo rushed 18 times for 117 yards and a touchdown and brought in his only target for five yards in the Giants' 21-13 win over the Browns on Sunday."
    ],
+   "New York Giants|Chauncey Golston": [
+    "Injured Reserve",
+    "DE",
+    "Golston was ruled out for the season after sustaining a neck injury in the Giants' Week 4 win over the Cardinals, Jordan Raanan of ESPN.com reports."
+   ],
    "New York Giants|Darnell Mooney": [
     "Questionable",
     "WR",
@@ -3956,11 +3971,6 @@
     "Questionable",
     "CB",
     "Dan Duggan of The AthleticAdebo sustained a shoulder injury in Sunday's win over the Browns, making his status for Week 16 uncertain, Dan Duggan reports."
-   ],
-   "New York Giants|Tavierre Thomas": [
-    "Active",
-    "S",
-    ""
    ],
    "New York Giants|Theo Johnson": [
     "Active",
@@ -4968,9 +4978,9 @@
     "Styles registered a career-high 20 tackles (eight solo) -- including two for loss -- and recovered a fumble that he returned 58 yards for a touchdown during Sunday's 22-21 loss to the Falcons."
    ],
    "Washington Commanders|Stefon Diggs": [
-    "Active",
+    "Questionable",
     "WR",
-    "Diggs caught five of six targets for 74 yards in Sunday's 22-21 loss to the Falcons."
+    "Diggs was listed as a non-participant in Tuesday's walkthrough due to knee and foot injuries."
    ],
    "Washington Commanders|Tanoa Togiai": [
     "Active",
@@ -5527,17 +5537,17 @@
   }
  },
  "last_counts": {
-  "big_trades": 81,
-  "box_score_rows": 107,
+  "big_trades": 52,
+  "box_score_rows": 58,
   "game_injury_rows": 0,
-  "injury_changes": 12,
+  "injury_changes": 7,
   "sec_new_reports": 0,
   "sec_symbols": 0,
-  "sports_news": 9,
-  "stock_news": 22,
-  "world_news": 29
+  "sports_news": 7,
+  "stock_news": 17,
+  "world_news": 26
  },
- "last_run": "2026-12-22T22:23:18+00:00",
+ "last_run": "2026-12-22T22:50:54+00:00",
  "sec": {},
  "sec_cik": {
   "AAPL": 320193,
@@ -5572,7 +5582,7 @@
  },
  "sec_cik_at": "2026-12-21T04:25:56+00:00",
  "sec_cursor": 6,
- "seconds": 6.4,
+ "seconds": 9.2,
  "seen_ids": [
   "095b2c90c7c3",
   "3a3dda5162b7",
@@ -16181,9 +16191,59 @@
   "540621aee808",
   "c95101730810",
   "58b56148a47d",
-  "bf09b5907f0c"
+  "bf09b5907f0c",
+  "ec6dde3fed54",
+  "7ff97e2ed3b2",
+  "5474fe1bfe33",
+  "19e28c3ae00e",
+  "3da5113966f6",
+  "219c7d028b2f",
+  "aaf91ad5e864",
+  "fae07b0bba5a",
+  "f521c09dc87d",
+  "8376efe59ab6",
+  "af2cc17e7970",
+  "e2d2558bdbf9",
+  "b77a5e998eda",
+  "b641418d50ea",
+  "480b7dfd958c",
+  "110606dd4793",
+  "ef96e7e650e8",
+  "17b5dcb98bb0",
+  "16c8972b2d57",
+  "78cf4cab8a43",
+  "924ecac08e30",
+  "e9539e8d1a4a",
+  "3ba35fac1aac",
+  "001489bf077a",
+  "4fad30c3a5d6",
+  "886d4f273513",
+  "a58bbe572924",
+  "5e970b256fcc",
+  "244a1119316f",
+  "75d8f4ccdf3c",
+  "44d0bec514b9",
+  "bab994d5f0e9",
+  "06f53cec6303",
+  "88d90872ff2e",
+  "6404de23ad8e",
+  "9bc6023e3b4a",
+  "8bbb050c5d21",
+  "cf5320428a3d",
+  "fc4e462d5d47",
+  "08ad235aeaf6",
+  "45cb052d6550",
+  "bbe406ed9527",
+  "4b7985f4614d",
+  "7d7a6fbacbbc",
+  "2ed9b0f8116a",
+  "e6ccca15ccd1",
+  "821e01684fb2",
+  "2c2f7803d990",
+  "9433a8909204",
+  "e643cdd4f932"
  ],
  "standings_at": "2026-12-22T19:36:13+00:00",
- "stock_cursor": 24,
- "trades_since": "2026-12-22T22:24:48.073625Z"
+ "stock_cursor": 36,
+ "trades_since": "2026-12-22T22:52:26.536627Z"
 }
