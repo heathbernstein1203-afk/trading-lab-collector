@@ -127935,17 +127935,17 @@
    "last_seen": 0.795,
    "league": "NBA",
    "mid": 0.805,
-   "payout": null,
+   "payout": 6.0,
    "placed": "2026-12-21T21:56:39.140818+00:00",
-   "pnl": null,
+   "pnl": 1.07,
    "price": 0.81,
    "qty": 6,
    "series": "KXNBAGAME",
-   "settled": null,
+   "settled": "2026-12-22T06:13:44.895547+00:00",
    "side": "yes",
    "spread": 0.01,
    "start": "2026-12-22T03:30:00+00:00",
-   "status": "open",
+   "status": "won",
    "team": "Denver",
    "ticker": "KXNBAGAME-26DEC21DENLAC-DEN",
    "volume": 73424
@@ -127985,17 +127985,17 @@
    "last_seen": 0.44,
    "league": "",
    "mid": 0.425,
-   "payout": null,
+   "payout": 11.0,
    "placed": "2026-12-22T01:09:47.190408+00:00",
-   "pnl": null,
+   "pnl": 5.97,
    "price": 0.44,
    "qty": 11,
    "series": "KXT20MATCH",
-   "settled": null,
+   "settled": "2026-12-22T06:13:44.895547+00:00",
    "side": "yes",
    "spread": 0.03,
    "start": "2026-12-22T03:45:00+00:00",
-   "status": "open",
+   "status": "won",
    "team": "Melbourne Pirates",
    "ticker": "KXT20MATCH-26DEC212145KERTGRMELPIR-MELPIR",
    "volume": 215
@@ -128032,7 +128032,7 @@
    "fair": null,
    "fee": 0.24,
    "id": "202612220137-KXT20MATCH-26DEC220130ISLBULLS-BULLS-yes",
-   "last_seen": 0.27,
+   "last_seen": 0.29,
    "league": "",
    "mid": 0.255,
    "payout": null,
@@ -128057,7 +128057,7 @@
    "fair": null,
    "fee": 0.2,
    "id": "202612220137-KXT20MATCH-26DEC220130LAHEAGSLKBSN-SLKBSN-yes",
-   "last_seen": 0.41,
+   "last_seen": 0.38,
    "league": "",
    "mid": 0.43,
    "payout": null,
@@ -128085,17 +128085,17 @@
    "last_seen": 0.005,
    "league": "",
    "mid": 0.35,
-   "payout": null,
+   "payout": 0.0,
    "placed": "2026-12-22T01:37:42.576264+00:00",
-   "pnl": null,
+   "pnl": -4.89,
    "price": 0.36,
    "qty": 13,
    "series": "KXT20MATCH",
-   "settled": null,
+   "settled": "2026-12-22T06:13:44.895547+00:00",
    "side": "yes",
    "spread": 0.02,
    "start": "2026-12-22T07:30:00+00:00",
-   "status": "open",
+   "status": "lost",
    "team": "Philippines",
    "ticker": "KXT20MATCH-26DEC220130PHITHA-PHI",
    "volume": 418
@@ -128176,7 +128176,7 @@
    "volume": 191
   }
  ],
- "cash": 4858.4,
+ "cash": 4875.4,
  "refills": [
   {
    "added": 635.09,
@@ -133526,7 +133526,7 @@
   },
   "KXNBAGAME": {
    "avg_clv": -0.0057,
-   "avg_price": 0.508,
+   "avg_price": 0.509,
    "buckets": {
     "10-20c": [
      16,
@@ -133557,21 +133557,21 @@
      23
     ],
     "80-90c": [
-     16,
-     14
+     17,
+     15
     ],
     "90-100c": [
      3,
      3
     ]
    },
-   "clv_n": 260,
-   "n": 260,
-   "pnl": 7.37,
-   "roi": 0.011,
-   "staked": 653.63,
-   "win_rate": 0.496,
-   "won": 129
+   "clv_n": 261,
+   "n": 261,
+   "pnl": 8.44,
+   "roi": 0.013,
+   "staked": 658.56,
+   "win_rate": 0.498,
+   "won": 130
   },
   "KXNCAAFGAME": {
    "avg_clv": -0.0053,
@@ -133906,7 +133906,7 @@
   },
   "KXT20MATCH": {
    "avg_clv": -0.0138,
-   "avg_price": 0.527,
+   "avg_price": 0.526,
    "buckets": {
     "10-20c": [
      18,
@@ -133917,12 +133917,12 @@
      8
     ],
     "30-40c": [
-     36,
+     37,
      9
     ],
     "40-50c": [
-     59,
-     29
+     60,
+     30
     ],
     "50-60c": [
      59,
@@ -133945,13 +133945,13 @@
      13
     ]
    },
-   "clv_n": 267,
-   "n": 269,
-   "pnl": -60.22,
-   "roi": -0.092,
-   "staked": 656.22,
+   "clv_n": 268,
+   "n": 271,
+   "pnl": -59.14,
+   "roi": -0.089,
+   "staked": 666.14,
    "win_rate": 0.509,
-   "won": 137
+   "won": 138
   },
   "KXUCLGAME": {
    "avg_clv": -0.005,
@@ -134183,5 +134183,5 @@
    "won": 12
   }
  },
- "updated": "2026-12-22T05:46:20.052310+00:00"
+ "updated": "2026-12-22T06:13:44.895547+00:00"
 }
