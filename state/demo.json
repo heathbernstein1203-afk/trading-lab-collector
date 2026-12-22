@@ -42,7 +42,7 @@
   "2026-12-22": 0.0
  },
  "last_balance": 2635.55,
- "last_check": "2026-12-22T04:23:27.030303+00:00",
+ "last_check": "2026-12-22T04:51:02.761121+00:00",
  "orders": [
   {
    "bet": "202611131951-KXNCAAFGAME-26NOV14STANVT-VT-yes",
@@ -3314,7 +3314,44 @@
    "resp": "01a29a9c-6718-7aa2-bc78-b05b362f83e1",
    "retry": 0,
    "t": "2026-12-21T21:56:39.140818+00:00"
+  },
+  {
+   "bet": "202612220451-KXT20MATCH-26DEC220130PHITHA-THA-no",
+   "ok": false,
+   "price": 0.91,
+   "qty": 43,
+   "resp": "{\"error\":{\"code\":\"Trading_is_not_currently_allowed_in_Washington_on_markets_in_Sports,_Elections,_Politics,_Culture,_Tech_and_Science,_and_Mentions.\",\"message\":\"Trading is not currently allowed in Washington on markets in Sports, Elections, Politics, Culture, Tech and Science, and Mentions.\"}}",
+   "retry": 0,
+   "t": "2026-12-22T04:51:02.761121+00:00"
   }
  ],
- "retry": []
+ "retry": [
+  {
+   "bet": {
+    "close": null,
+    "cost": 0.0,
+    "event": "KXT20MATCH-26DEC220130PHITHA",
+    "fair": null,
+    "fee": 0.0,
+    "id": "202612220451-KXT20MATCH-26DEC220130PHITHA-THA-no",
+    "last_seen": 0.91,
+    "league": "",
+    "limit": 0.91,
+    "payout": null,
+    "placed": "2026-12-22T04:51:02.761121+00:00",
+    "pnl": null,
+    "price": null,
+    "qty": 43,
+    "reason": "YES at 0.09: fading the longshot with a NO limit at 0.91",
+    "settled": null,
+    "side": "no",
+    "start": "2026-12-22T07:30:00+00:00",
+    "status": "pending",
+    "strategy": "no-longshot",
+    "team": "Thailand",
+    "ticker": "KXT20MATCH-26DEC220130PHITHA-THA"
+   },
+   "tries": 0
+  }
+ ]
 }

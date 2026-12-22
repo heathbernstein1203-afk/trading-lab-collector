@@ -127860,17 +127860,17 @@
    "last_seen": 0.275,
    "league": "NHL",
    "mid": 0.285,
-   "payout": null,
+   "payout": 17.0,
    "placed": "2026-12-21T20:06:18.586868+00:00",
-   "pnl": null,
+   "pnl": 11.82,
    "price": 0.29,
    "qty": 17,
    "series": "KXNHLGAME",
-   "settled": null,
+   "settled": "2026-12-22T04:51:02.761121+00:00",
    "side": "yes",
    "spread": 0.01,
    "start": "2026-12-22T02:00:00+00:00",
-   "status": "open",
+   "status": "won",
    "team": "Vancouver",
    "ticker": "KXNHLGAME-26DEC21UTAVAN-VAN",
    "volume": 3032
@@ -128007,7 +128007,7 @@
    "fair": null,
    "fee": 0.19,
    "id": "202612220109-KXT20MATCH-26DEC212300THVTPR-THV-yes",
-   "last_seen": 0.4,
+   "last_seen": 0.305,
    "league": "",
    "mid": 0.405,
    "payout": null,
@@ -128032,7 +128032,7 @@
    "fair": null,
    "fee": 0.24,
    "id": "202612220137-KXT20MATCH-26DEC220130ISLBULLS-BULLS-yes",
-   "last_seen": 0.25,
+   "last_seen": 0.26,
    "league": "",
    "mid": 0.255,
    "payout": null,
@@ -128082,7 +128082,7 @@
    "fair": null,
    "fee": 0.21,
    "id": "202612220137-KXT20MATCH-26DEC220130PHITHA-PHI-yes",
-   "last_seen": 0.25,
+   "last_seen": 0.92,
    "league": "",
    "mid": 0.35,
    "payout": null,
@@ -128107,7 +128107,7 @@
    "fair": null,
    "fee": 0.14,
    "id": "202612220232-KXT20MATCH-26DEC212300RMDTNV-TNV-yes",
-   "last_seen": 0.645,
+   "last_seen": 0.765,
    "league": "",
    "mid": 0.59,
    "payout": null,
@@ -128132,7 +128132,7 @@
    "fair": null,
    "fee": 0.14,
    "id": "202612220328-KXT20MATCH-26DEC220315MRSS-SS-yes",
-   "last_seen": 0.61,
+   "last_seen": 0.615,
    "league": "",
    "mid": 0.615,
    "payout": null,
@@ -128151,7 +128151,7 @@
    "volume": 17257
   }
  ],
- "cash": 4834.33,
+ "cash": 4851.33,
  "refills": [
   {
    "added": 635.09,
@@ -133750,11 +133750,11 @@
   },
   "KXNHLGAME": {
    "avg_clv": -0.0041,
-   "avg_price": 0.501,
+   "avg_price": 0.5,
    "buckets": {
     "20-30c": [
-     14,
-     3
+     15,
+     4
     ],
     "30-40c": [
      45,
@@ -133777,13 +133777,13 @@
      6
     ]
    },
-   "clv_n": 278,
-   "n": 278,
-   "pnl": 17.83,
-   "roi": 0.027,
-   "staked": 651.17,
-   "win_rate": 0.54,
-   "won": 150
+   "clv_n": 279,
+   "n": 279,
+   "pnl": 29.65,
+   "roi": 0.045,
+   "staked": 656.35,
+   "win_rate": 0.541,
+   "won": 151
   },
   "KXSAUDIPLGAME": {
    "avg_clv": -0.0075,
@@ -134158,5 +134158,5 @@
    "won": 12
   }
  },
- "updated": "2026-12-22T04:23:27.030303+00:00"
+ "updated": "2026-12-22T04:51:02.761121+00:00"
 }
