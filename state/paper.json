@@ -22218,24 +22218,24 @@
   },
   {
    "close": null,
-   "cost": 0.0,
+   "cost": 19.88,
    "event": "KXNCAAMBGAME-26DEC22WYOLMU",
    "fair": 0.7311,
-   "fee": 0.0,
+   "fee": 0.11,
    "id": "202612221336-KXNCAAMBGAME-26DEC22WYOLMU-WYO-yes",
-   "last_seen": 0.71,
+   "last_seen": 0.705,
    "league": "NCAAMB",
    "limit": 0.71,
    "payout": null,
    "placed": "2026-12-22T13:36:18.662956+00:00",
    "pnl": null,
-   "price": null,
+   "price": 0.71,
    "qty": 28,
    "reason": "Favorite, limit 0.71 (bid 0.71, ask 0.72), sportsbook 0.731",
    "settled": null,
    "side": "yes",
    "start": "2026-12-22T23:00:00+00:00",
-   "status": "pending",
+   "status": "open",
    "strategy": "fav-maker",
    "team": "Wyoming",
    "ticker": "KXNCAAMBGAME-26DEC22WYOLMU-WYO"
@@ -22439,7 +22439,7 @@
    "fair": null,
    "fee": 0.21,
    "id": "202612221717-KXNCAAWBGAME-26DEC22BUTCREI-BUT-no",
-   "last_seen": 0.4,
+   "last_seen": 0.395,
    "league": "",
    "limit": null,
    "payout": null,
@@ -22457,18 +22457,8 @@
    "ticker": "KXNCAAWBGAME-26DEC22BUTCREI-BUT"
   }
  ],
- "cash": 4533.99,
+ "cash": 4514.0,
  "log": [
-  {
-   "cash": 796.96,
-   "equity": 888.85,
-   "events": [
-    "filled KXNCAAWBGAME-26DEC12TXAMNEB-TXAM no at 0.95"
-   ],
-   "markets": 695,
-   "matched": 37,
-   "t": "2026-12-11T16:31:42.510376+00:00"
-  },
   {
    "cash": 824.96,
    "equity": 890.81,
@@ -27684,6 +27674,16 @@
    "markets": 382,
    "matched": 82,
    "t": "2026-12-22T17:17:48.110249+00:00"
+  },
+  {
+   "cash": 4514.0,
+   "equity": 4872.85,
+   "events": [
+    "filled KXNCAAMBGAME-26DEC22WYOLMU-WYO yes at 0.71"
+   ],
+   "markets": 382,
+   "matched": 82,
+   "t": "2026-12-22T17:45:28.113664+00:00"
   }
  ],
  "peak": 5145.18,

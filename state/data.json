@@ -128607,7 +128607,7 @@
    "fair": null,
    "fee": 0.26,
    "id": "202612221213-KXNCAAWBGAME-26DEC22FURWAKE-FUR-yes",
-   "last_seen": 0.205,
+   "last_seen": 0.215,
    "league": "",
    "mid": 0.23,
    "payout": null,
@@ -128657,7 +128657,7 @@
    "fair": null,
    "fee": 0.19,
    "id": "202612221213-KXNCAAWBGAME-26DEC22QUCNCCU-NCCU-yes",
-   "last_seen": 0.42,
+   "last_seen": 0.425,
    "league": "",
    "mid": 0.42,
    "payout": null,
@@ -128757,7 +128757,7 @@
    "fair": 0.4453,
    "fee": 0.18,
    "id": "202612221241-KXNCAAFGAME-26DEC22DELMOH-MOH-yes",
-   "last_seen": 0.405,
+   "last_seen": 0.385,
    "league": "CFB",
    "mid": 0.455,
    "payout": null,
@@ -129032,7 +129032,7 @@
    "fair": null,
    "fee": 0.18,
    "id": "202612221404-KXNCAAWBGAME-26DEC22WYODEN-WYO-yes",
-   "last_seen": 0.445,
+   "last_seen": 0.465,
    "league": "",
    "mid": 0.47,
    "payout": null,
@@ -129482,7 +129482,7 @@
    "fair": 0.7311,
    "fee": 0.09,
    "id": "202612221717-KXNCAAMBGAME-26DEC22WYOLMU-WYO-yes",
-   "last_seen": 0.725,
+   "last_seen": 0.705,
    "league": "NCAAMB",
    "mid": 0.725,
    "payout": null,
@@ -129549,9 +129549,34 @@
    "team": "Arkansas St.",
    "ticker": "KXNCAAWBGAME-26DEC22USIARST-ARST",
    "volume": 406
+  },
+  {
+   "close": null,
+   "cost": 4.95,
+   "event": "KXNCAAMBGAME-26DEC22PROVVILL",
+   "fair": 0.5243,
+   "fee": 0.16,
+   "id": "202612221745-KXNCAAMBGAME-26DEC22PROVVILL-VILL-yes",
+   "last_seen": 0.545,
+   "league": "NCAAMB",
+   "mid": 0.545,
+   "payout": null,
+   "placed": "2026-12-22T17:45:28.113664+00:00",
+   "pnl": null,
+   "price": 0.55,
+   "qty": 9,
+   "series": "KXNCAAMBGAME",
+   "settled": null,
+   "side": "yes",
+   "spread": 0.01,
+   "start": "2026-12-22T23:30:00+00:00",
+   "status": "open",
+   "team": "Villanova",
+   "ticker": "KXNCAAMBGAME-26DEC22PROVVILL-VILL",
+   "volume": 44567
   }
  ],
- "cash": 4646.11,
+ "cash": 4641.0,
  "refills": [
   {
    "added": 635.09,
@@ -129565,7 +129590,6 @@
   }
  ],
  "seen_events": [
-  "KXBUNDESLIGAGAME-26DEC20SCFVFB",
   "KXBUNDESLIGAGAME-26DEC20SCHBMG",
   "KXBUNDESLIGAGAME-26DEC20UNITSG",
   "KXBUNDESLIGAGAME-26NOV20BMUKOE",
@@ -131234,6 +131258,7 @@
   "KXNCAAMBGAME-26DEC22NORFDREX",
   "KXNCAAMBGAME-26DEC22PORTLBSU",
   "KXNCAAMBGAME-26DEC22PREWAKE",
+  "KXNCAAMBGAME-26DEC22PROVVILL",
   "KXNCAAMBGAME-26DEC22STONBRWN",
   "KXNCAAMBGAME-26DEC22TOWSUCF",
   "KXNCAAMBGAME-26DEC22TXSORICE",
@@ -135558,5 +135583,5 @@
    "won": 12
   }
  },
- "updated": "2026-12-22T17:17:48.110249+00:00"
+ "updated": "2026-12-22T17:45:28.113664+00:00"
 }
