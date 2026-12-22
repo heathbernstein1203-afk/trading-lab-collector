@@ -21866,16 +21866,16 @@
    "last_seen": 0.945,
    "league": "NCAAMB",
    "limit": 0.95,
-   "payout": null,
+   "payout": 42.0,
    "placed": "2026-12-22T09:27:19.361230+00:00",
-   "pnl": null,
+   "pnl": 2.06,
    "price": 0.95,
    "qty": 42,
    "reason": "YES at 0.05: fading the longshot with a NO limit at 0.95",
-   "settled": null,
+   "settled": "2026-12-22T23:46:05.046279+00:00",
    "side": "no",
    "start": "2026-12-22T21:00:00+00:00",
-   "status": "open",
+   "status": "won",
    "strategy": "no-longshot",
    "team": "Presbyterian",
    "ticker": "KXNCAAMBGAME-26DEC22PREWAKE-PRE"
@@ -22647,18 +22647,34 @@
    "strategy": "no-longshot",
    "team": "Houston Christian",
    "ticker": "KXNCAAMBGAME-26DEC22HCUTCU-HCU"
+  },
+  {
+   "close": null,
+   "cost": 0.0,
+   "event": "KXNCAAMBGAME-26DEC22SUUUTAH",
+   "fair": 0.9325,
+   "fee": 0.0,
+   "id": "202612222346-KXNCAAMBGAME-26DEC22SUUUTAH-SUU-no",
+   "last_seen": 0.92,
+   "league": "NCAAMB",
+   "limit": 0.92,
+   "payout": null,
+   "placed": "2026-12-22T23:46:05.046279+00:00",
+   "pnl": null,
+   "price": null,
+   "qty": 43,
+   "reason": "YES at 0.08: fading the longshot with a NO limit at 0.92",
+   "settled": null,
+   "side": "no",
+   "start": "2026-12-23T02:00:00+00:00",
+   "status": "pending",
+   "strategy": "no-longshot",
+   "team": "Southern Utah",
+   "ticker": "KXNCAAMBGAME-26DEC22SUUUTAH-SUU"
   }
  ],
- "cash": 4797.28,
+ "cash": 4839.28,
  "log": [
-  {
-   "cash": 771.47,
-   "equity": 881.75,
-   "events": [],
-   "markets": 873,
-   "matched": 113,
-   "t": "2026-12-12T10:17:59.000240+00:00"
-  },
   {
    "cash": 771.47,
    "equity": 881.75,
@@ -27867,6 +27883,17 @@
    "markets": 266,
    "matched": 67,
    "t": "2026-12-22T23:18:34.008407+00:00"
+  },
+  {
+   "cash": 4839.28,
+   "equity": 4948.67,
+   "events": [
+    "won KXNCAAMBGAME-26DEC22PREWAKE-PRE no pnl 2.06",
+    "new no-longshot KXNCAAMBGAME-26DEC22SUUUTAH-SUU no x43 @ 0.92"
+   ],
+   "markets": 262,
+   "matched": 67,
+   "t": "2026-12-22T23:46:05.046279+00:00"
   }
  ],
  "peak": 5145.18,

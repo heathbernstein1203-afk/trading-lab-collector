@@ -129135,17 +129135,17 @@
    "last_seen": 0.945,
    "league": "NCAAMB",
    "mid": 0.955,
-   "payout": null,
+   "payout": 5.0,
    "placed": "2026-12-22T15:27:06.938149+00:00",
-   "pnl": null,
+   "pnl": 0.18,
    "price": 0.96,
    "qty": 5,
    "series": "KXNCAAMBGAME",
-   "settled": null,
+   "settled": "2026-12-22T23:46:05.046279+00:00",
    "side": "yes",
    "spread": 0.01,
    "start": "2026-12-22T21:00:00+00:00",
-   "status": "open",
+   "status": "won",
    "team": "Wake Forest",
    "ticker": "KXNCAAMBGAME-26DEC22PREWAKE-WAKE",
    "volume": 1717
@@ -129160,17 +129160,17 @@
    "last_seen": 0.315,
    "league": "NCAAMB",
    "mid": 0.315,
-   "payout": null,
+   "payout": 15.0,
    "placed": "2026-12-22T15:27:06.938149+00:00",
-   "pnl": null,
+   "pnl": 9.97,
    "price": 0.32,
    "qty": 15,
    "series": "KXNCAAMBGAME",
-   "settled": null,
+   "settled": "2026-12-22T23:46:05.046279+00:00",
    "side": "yes",
    "spread": 0.01,
    "start": "2026-12-22T21:00:00+00:00",
-   "status": "open",
+   "status": "won",
    "team": "Brown",
    "ticker": "KXNCAAMBGAME-26DEC22STONBRWN-BRWN",
    "volume": 892
@@ -129551,7 +129551,7 @@
    "volume": 406
   },
   {
-   "close": null,
+   "close": 0.525,
    "cost": 4.95,
    "event": "KXNCAAMBGAME-26DEC22PROVVILL",
    "fair": 0.5243,
@@ -129832,7 +129832,7 @@
    "fair": 0.6728,
    "fee": 0.11,
    "id": "202612221813-KXNCAAMBGAME-26DEC22UCSBFRES-UCSB-yes",
-   "last_seen": 0.665,
+   "last_seen": 0.675,
    "league": "NCAAMB",
    "mid": 0.675,
    "payout": null,
@@ -129857,7 +129857,7 @@
    "fair": 0.5839,
    "fee": 0.14,
    "id": "202612221813-KXNCAAMBGAME-26DEC22USFCOFC-USF-yes",
-   "last_seen": 0.585,
+   "last_seen": 0.595,
    "league": "NCAAMB",
    "mid": 0.575,
    "payout": null,
@@ -129982,7 +129982,7 @@
    "fair": 0.5116,
    "fee": 0.16,
    "id": "202612221813-KXNHLGAME-26DEC22BOSNYI-BOS-yes",
-   "last_seen": 0.52,
+   "last_seen": 0.525,
    "league": "NHL",
    "mid": 0.505,
    "payout": null,
@@ -130057,7 +130057,7 @@
    "fair": 0.4007,
    "fee": 0.21,
    "id": "202612221813-KXNHLGAME-26DEC22NJNYR-NYR-yes",
-   "last_seen": 0.415,
+   "last_seen": 0.405,
    "league": "NHL",
    "mid": 0.405,
    "payout": null,
@@ -130107,7 +130107,7 @@
    "fair": 0.5883,
    "fee": 0.14,
    "id": "202612221813-KXNHLGAME-26DEC22TORDET-DET-yes",
-   "last_seen": 0.585,
+   "last_seen": 0.595,
    "league": "NHL",
    "mid": 0.595,
    "payout": null,
@@ -130132,7 +130132,7 @@
    "fair": null,
    "fee": 0.16,
    "id": "202612221813-KXT20MATCH-26DEC221800KERTGRMELPIR-KERTGR-yes",
-   "last_seen": 0.48,
+   "last_seen": 0.47,
    "league": "",
    "mid": 0.51,
    "payout": null,
@@ -130207,7 +130207,7 @@
    "fair": 0.4789,
    "fee": 0.18,
    "id": "202612221908-KXNBAGAME-26DEC22DETOKC-DET-yes",
-   "last_seen": 0.475,
+   "last_seen": 0.49,
    "league": "NBA",
    "mid": 0.475,
    "payout": null,
@@ -130407,7 +130407,7 @@
    "fair": 0.3943,
    "fee": 0.21,
    "id": "202612221908-KXNHLGAME-26DEC22WPGNSH-WPG-yes",
-   "last_seen": 0.415,
+   "last_seen": 0.405,
    "league": "NHL",
    "mid": 0.395,
    "payout": null,
@@ -130482,7 +130482,7 @@
    "fair": 0.6049,
    "fee": 0.14,
    "id": "202612221936-KXNCAAMBGAME-26DEC22OKLASMU-SMU-yes",
-   "last_seen": 0.585,
+   "last_seen": 0.595,
    "league": "NCAAMB",
    "mid": 0.595,
    "payout": null,
@@ -130926,7 +130926,7 @@
    "volume": 6799
   }
  ],
- "cash": 4523.71,
+ "cash": 4543.71,
  "refills": [
   {
    "added": 635.09,
@@ -136385,8 +136385,8 @@
      27
     ],
     "30-40c": [
-     161,
-     61
+     162,
+     62
     ],
     "40-50c": [
      177,
@@ -136409,17 +136409,17 @@
      107
     ],
     "90-100c": [
-     343,
-     333
+     344,
+     334
     ]
    },
-   "clv_n": 1545,
-   "n": 1546,
-   "pnl": -20.29,
-   "roi": -0.006,
-   "staked": 3629.29,
-   "win_rate": 0.624,
-   "won": 965
+   "clv_n": 1547,
+   "n": 1548,
+   "pnl": -10.14,
+   "roi": -0.003,
+   "staked": 3639.14,
+   "win_rate": 0.625,
+   "won": 967
   },
   "KXNCAAWBGAME": {
    "avg_clv": -0.0097,
@@ -136933,5 +136933,5 @@
    "won": 12
   }
  },
- "updated": "2026-12-22T23:18:34.008407+00:00"
+ "updated": "2026-12-22T23:46:05.046279+00:00"
 }
