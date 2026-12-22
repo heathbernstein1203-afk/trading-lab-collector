@@ -272,7 +272,13 @@
   "401925836",
   "401918082",
   "401911061",
-  "401925778"
+  "401925778",
+  "401925635",
+  "401909769",
+  "401921103",
+  "401926072",
+  "401925885",
+  "401920295"
  ],
  "earnings": {},
  "earnings_at": "2026-12-22T12:13:04+00:00",
@@ -282,25 +288,25 @@
     "Day-To-Day",
     "C",
     "Adams (back) won't play Sunday in Toronto.",
-    9
+    10
    ],
    "San Antonio Spurs|Devin Vassell": [
     "Day-To-Day",
     "G",
     "Vassell (hip) will not play in Monday's game against Milwaukee due to right hip tightness, Don Harris of News 4 San Antonio reports.",
-    2
+    3
    ],
    "San Antonio Spurs|Victor Wembanyama": [
     "Day-To-Day",
     "F",
     "Wembanyama (rest) has been ruled out for Monday's game against the Bucks, Don Harris of News 4 San Antonio reports.",
-    2
+    3
    ],
    "Washington Wizards|Will Riley": [
     "Day-To-Day",
     "G",
     "Riley (toe) is listed as questionable for Tuesday's game against the Raptors.",
-    5
+    6
    ]
   },
   "NFL": {
@@ -308,31 +314,37 @@
     "Injured Reserve",
     "TE",
     "Kmet (knee) is walking around as his recovery progresses, Chris Emma of 104.3 The Score Chicago reports.",
-    2
+    3
    ],
    "Chicago Bears|Stephen Carlson": [
     "Injured Reserve",
     "TE",
     "The Bears placed Carlson (knee) on injured reserve Tuesday, Larry Mayer of the Bears' official site reports.",
-    3
+    4
    ],
    "Cincinnati Bengals|Barrett Carter": [
     "Active",
     "LB",
     "Carter logged seven tackles (two solo), including a tackle for loss, in the Bengals' 27-10 loss to the Browns on Sunday.",
-    5
+    6
    ],
    "Houston Texans|Jawhar Jordan": [
     "Active",
     "RB",
     "The Texans elevated Jordan from the practice squad to the active roster Saturday.",
-    2
+    3
+   ],
+   "Miami Dolphins|Justin Joly": [
+    "Active",
+    "TE",
+    "Joly played eight snaps on special teams and didn't show up in the box score otherwise during the Dolphins' 29-23 loss to the Bears on Sunday.",
+    1
    ],
    "New York Giants|Chauncey Golston": [
     "Injured Reserve",
     "DE",
     "Golston was ruled out for the season after sustaining a neck injury in the Giants' Week 4 win over the Cardinals, Jordan Raanan of ESPN.com reports.",
-    10
+    11
    ]
   },
   "NHL": {
@@ -340,31 +352,25 @@
     "Day-To-Day",
     "C",
     "day-to-day",
-    6
+    7
    ],
    "Buffalo Sabres|Beck Malenstyn": [
     "Day-To-Day",
     "LW",
     "Malenstyn is dealing with an illness, according to Joe Yerdon of Bleacher Report on Sunday.",
-    6
+    7
    ],
    "Dallas Stars|Tyler Myers": [
     "Day-To-Day",
     "D",
     "day-to-day",
-    9
-   ],
-   "Montreal Canadiens|Chris Kreider": [
-    "Injured Reserve",
-    "LW",
-    "Kreider (lower body) participated in Thursday's practice session and will travel with the Canadiens during their upcoming three-game road trip, Eric Engels of Sportsnet reports.",
-    11
+    10
    ],
    "Winnipeg Jets|Kyle Connor": [
     "Day-To-Day",
     "LW",
     "Connor (undisclosed) exited Sunday's 5-3 loss to the Stars late in the third period, and there was no update on his status after the game, according to Ken Wiebe of The Winnipeg Free Press.",
-    7
+    8
    ]
   }
  },
@@ -1053,9 +1059,9 @@
     "Fehoko caught two of five targets for 22 yards during Sunday's 35-14 loss versus the Jets."
    ],
    "Arizona Cardinals|Teagan Quitoriano": [
-    "Questionable",
+    "Injured Reserve",
     "TE",
-    "questionable"
+    "ir"
    ],
    "Arizona Cardinals|Trey McBride": [
     "Active",
@@ -1240,7 +1246,7 @@
    "Baltimore Ravens|Jacoby Brissett": [
     "Active",
     "QB",
-    "Brissett completed 23 of 37 passes for 181 yards, no touchdowns and one interception in Sunday's 13-13 tie against the Steelers. He added five rushing attempts for one yard."
+    "Head coach Jesse Minter said that Brissett will remain the Ravens' starting quarterback for Sunday's game against the Browns, Ryan Mink of the Ravens' official site reports."
    ],
    "Baltimore Ravens|Joe Fagnano": [
     "Active",
@@ -2338,9 +2344,9 @@
     "Brooks rushed five times for 25 yards while reeling in all three of his targets for 29 yards and a touchdown during Sunday's 28-7 win over Miami."
    ],
    "Green Bay Packers|Christian Watson": [
-    "Active",
+    "Questionable",
     "WR",
-    "Watson caught six of 11 targets for 56 yards and a touchdown in Sunday's 28-7 win over the Dolphins."
+    "The Packers listed Watson as a limited participant in Tuesday's walkthrough practice due to a quadriceps injury, Matt Schneidman of The Athletic reports."
    ],
    "Green Bay Packers|Collin Oliver": [
     "Injured Reserve",
@@ -2648,9 +2654,9 @@
     "Treadwell caught one of five targets for 12 yards during Sunday's 20-14 loss at Tennessee."
    ],
    "Indianapolis Colts|Micheal Clemons": [
-    "Active",
+    "Questionable",
     "DE",
-    "The Colts activated Clemons (toe) from injured reserve Saturday, and he no longer as an injury designation for Sunday's game against the Titans."
+    "questionable"
    ],
    "Indianapolis Colts|Sauce Gardner": [
     "Injured Reserve",
@@ -2750,7 +2756,7 @@
    "Jacksonville Jaguars|Cole Van Lanen": [
     "Injured Reserve",
     "OT",
-    "Jaguars head coach Liam Coen said Monday that Van Lanen will miss the final three games of the regular season after fracturing his right ankle in Sunday's 16-10 win over the Texans, Ryan O'Halloran of The Florida Times-Union reports."
+    "The Jaguars placed Van Lanen (ankle) on injured reserve Tuesday."
    ],
    "Jacksonville Jaguars|Daniel Faalele": [
     "Questionable",
@@ -3357,6 +3363,11 @@
     "G",
     ""
    ],
+   "Miami Dolphins|Daniel Carlson": [
+    "Active",
+    "PK",
+    "Carlson went 1-for-1 on PAT attempts and did not line up for any field goals in the Dolphins' 28-7 loss to the Packers."
+   ],
    "Miami Dolphins|Dante Trader Jr.": [
     "Questionable",
     "S",
@@ -3391,11 +3402,6 @@
     "Active",
     "LB",
     "Uche (hand) was a full participant in Thursday's practice, C. Isaiah Smalls II of the Miami Herald reports."
-   ],
-   "Miami Dolphins|Justin Joly": [
-    "Active",
-    "TE",
-    "Joly played eight snaps on special teams and didn't show up in the box score otherwise during the Dolphins' 29-23 loss to the Bears on Sunday."
    ],
    "Miami Dolphins|Kaytron Allen": [
     "Active",
@@ -5069,6 +5075,11 @@
     "G",
     "out"
    ],
+   "Columbus Blue Jackets|Adam Fantilli": [
+    "Out",
+    "C",
+    "out"
+   ],
    "Dallas Stars|Matt Duchene": [
     "Injured Reserve",
     "C",
@@ -5492,17 +5503,17 @@
   }
  },
  "last_counts": {
-  "big_trades": 56,
-  "box_score_rows": 30,
+  "big_trades": 84,
+  "box_score_rows": 227,
   "game_injury_rows": 0,
-  "injury_changes": 1,
+  "injury_changes": 6,
   "sec_new_reports": 0,
   "sec_symbols": 0,
-  "sports_news": 11,
-  "stock_news": 33,
-  "world_news": 35
+  "sports_news": 7,
+  "stock_news": 22,
+  "world_news": 17
  },
- "last_run": "2026-12-22T21:27:53+00:00",
+ "last_run": "2026-12-22T21:55:31+00:00",
  "sec": {},
  "sec_cik": {
   "AAPL": 320193,
@@ -5537,7 +5548,7 @@
  },
  "sec_cik_at": "2026-12-21T04:25:56+00:00",
  "sec_cursor": 6,
- "seconds": 7.8,
+ "seconds": 10.3,
  "seen_ids": [
   "095b2c90c7c3",
   "3a3dda5162b7",
@@ -16040,9 +16051,55 @@
   "048db3bc2871",
   "ed215ab10390",
   "82773ba8370b",
-  "5efb3c7be0e7"
+  "5efb3c7be0e7",
+  "ba1a3588b716",
+  "c18831bcc68b",
+  "184b2b89b1c5",
+  "fd72b72216ff",
+  "e673b65c2ba9",
+  "adf1e57f564c",
+  "b219dd0e9b37",
+  "68c21d797253",
+  "fd430eaacc95",
+  "507c27740271",
+  "40b25de6601b",
+  "516232eaa1e8",
+  "c1318bcb6648",
+  "dd99d66b1b34",
+  "94e21b6e8ab6",
+  "b86375941602",
+  "4c9984eebe01",
+  "e088610117af",
+  "5018915bf5af",
+  "4dd4099864a8",
+  "72d15a83914f",
+  "13255c4ef50b",
+  "64eb7d73a155",
+  "037c44e3e516",
+  "828729511474",
+  "b347f82d672d",
+  "5de03011df6c",
+  "c2f9409dcc75",
+  "9f7fa51727a8",
+  "0e3ee79bf213",
+  "4b36b9f44469",
+  "a51aec018488",
+  "c1434088c888",
+  "d0eb64ec3395",
+  "3374601a8669",
+  "03cb37cc3c99",
+  "06fc3419d4b7",
+  "ccc80c0cd693",
+  "202db2d9ca9d",
+  "5c154dfffe99",
+  "07be5ba1ae56",
+  "1ebb9341e0cd",
+  "375f5349e72c",
+  "6c12f5042ecc",
+  "a0c939af73af",
+  "2c8f80548718"
  ],
  "standings_at": "2026-12-22T19:36:13+00:00",
- "stock_cursor": 0,
- "trades_since": "2026-12-22T21:29:28.336586Z"
+ "stock_cursor": 12,
+ "trades_since": "2026-12-22T21:57:06.44039Z"
 }
