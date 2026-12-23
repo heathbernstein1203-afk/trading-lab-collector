@@ -22163,7 +22163,7 @@
    "settled": null,
    "side": "yes",
    "start": "2026-12-23T00:30:00+00:00",
-   "status": "pending",
+   "status": "cancelled",
    "strategy": "fav-maker",
    "team": "Tennessee Tech",
    "ticker": "KXNCAAMBGAME-26DEC22MERTNTC-TNTC"
@@ -22675,16 +22675,6 @@
  ],
  "cash": 4839.28,
  "log": [
-  {
-   "cash": 745.37,
-   "equity": 881.75,
-   "events": [
-    "filled KXLALIGAGAME-26DEC13ATMVCF-VCF no at 0.9"
-   ],
-   "markets": 871,
-   "matched": 116,
-   "t": "2026-12-12T13:10:17.115930+00:00"
-  },
   {
    "cash": 745.37,
    "equity": 881.75,
@@ -27897,6 +27887,16 @@
    "markets": 258,
    "matched": 49,
    "t": "2026-12-23T00:14:22.415242+00:00"
+  },
+  {
+   "cash": 4839.28,
+   "equity": 4948.67,
+   "events": [
+    "cancelled KXNCAAMBGAME-26DEC22MERTNTC-TNTC yes (not filled before start)"
+   ],
+   "markets": 258,
+   "matched": 47,
+   "t": "2026-12-23T00:42:04.629603+00:00"
   }
  ],
  "peak": 5145.18,
