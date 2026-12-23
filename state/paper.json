@@ -22791,30 +22791,34 @@
    "strategy": "no-longshot",
    "team": "Georgetown",
    "ticker": "KXNCAAMBGAME-26DEC23GTWNCONN-GTWN"
+  },
+  {
+   "close": null,
+   "cost": 0.0,
+   "event": "KXT20MATCH-26DEC230315STADS",
+   "fair": null,
+   "fee": 0.0,
+   "id": "202612230900-KXT20MATCH-26DEC230315STADS-ST-no",
+   "last_seen": 0.9,
+   "league": "",
+   "limit": 0.9,
+   "payout": null,
+   "placed": "2026-12-23T09:00:25.745165+00:00",
+   "pnl": null,
+   "price": null,
+   "qty": 44,
+   "reason": "YES at 0.10: fading the longshot with a NO limit at 0.90",
+   "settled": null,
+   "side": "no",
+   "start": "2026-12-23T09:15:00+00:00",
+   "status": "pending",
+   "strategy": "no-longshot",
+   "team": "Sydney Thunder",
+   "ticker": "KXT20MATCH-26DEC230315STADS-ST"
   }
  ],
  "cash": 4922.48,
  "log": [
-  {
-   "cash": 855.86,
-   "equity": 900.53,
-   "events": [
-    "filled KXNFLGAME-26DEC13TENDET-DET yes at 0.81",
-    "won KXLALIGAGAME-26DEC13ATMVCF-VCF no pnl 2.9",
-    "won KXSERIEAGAME-26DEC13INTTOR-TOR no pnl 2.32",
-    "new fav-maker KXNBAGAME-26DEC13LACSAS-SAS yes x11 @ 0.71",
-    "new fav-maker KXNCAAMBGAME-26DEC13USCTTU-TTU yes x6 @ 0.7",
-    "new no-longshot KXNCAAMBGAME-26DEC13UTAARK-UTA no x27 @ 0.97",
-    "new fav-maker KXNCAAMBGAME-26DEC13NDSUILST-ILST yes x14 @ 0.89",
-    "demo placed KXNBAGAME-26DEC13LACSAS-SAS yes x11 @ 71c",
-    "demo placed KXNCAAMBGAME-26DEC13USCTTU-TTU yes x6 @ 70c",
-    "demo placed KXNCAAMBGAME-26DEC13UTAARK-UTA no x27 @ 97c",
-    "demo placed KXNCAAMBGAME-26DEC13NDSUILST-ILST yes x14 @ 89c"
-   ],
-   "markets": 464,
-   "matched": 50,
-   "t": "2026-12-13T17:52:46.102588+00:00"
-  },
   {
    "cash": 855.86,
    "equity": 900.53,
@@ -27998,6 +28002,16 @@
    "markets": 126,
    "matched": 31,
    "t": "2026-12-23T08:32:51.526216+00:00"
+  },
+  {
+   "cash": 4922.48,
+   "equity": 4922.48,
+   "events": [
+    "new no-longshot KXT20MATCH-26DEC230315STADS-ST no x44 @ 0.9"
+   ],
+   "markets": 126,
+   "matched": 31,
+   "t": "2026-12-23T09:00:25.745165+00:00"
   }
  ],
  "peak": 5145.18,
