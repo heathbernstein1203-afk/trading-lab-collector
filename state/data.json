@@ -130085,17 +130085,17 @@
    "last_seen": 0.315,
    "league": "NHL",
    "mid": 0.315,
-   "payout": null,
+   "payout": 15.0,
    "placed": "2026-12-22T18:13:04.395495+00:00",
-   "pnl": null,
+   "pnl": 9.97,
    "price": 0.32,
    "qty": 15,
    "series": "KXNHLGAME",
-   "settled": null,
+   "settled": "2026-12-23T03:27:39.889644+00:00",
    "side": "yes",
    "spread": 0.01,
    "start": "2026-12-23T00:00:00+00:00",
-   "status": "open",
+   "status": "won",
    "team": "St. Louis",
    "ticker": "KXNHLGAME-26DEC22STLTB-STL",
    "volume": 15763
@@ -130235,17 +130235,17 @@
    "last_seen": 0.975,
    "league": "NCAAMB",
    "mid": 0.985,
-   "payout": null,
+   "payout": 5.0,
    "placed": "2026-12-22T19:08:36.391954+00:00",
-   "pnl": null,
+   "pnl": 0.04,
    "price": 0.99,
    "qty": 5,
    "series": "KXNCAAMBGAME",
-   "settled": null,
+   "settled": "2026-12-23T03:27:39.889644+00:00",
    "side": "no",
    "spread": 0.01,
    "start": "2026-12-23T01:00:00+00:00",
-   "status": "open",
+   "status": "won",
    "team": "Houston Christian",
    "ticker": "KXNCAAMBGAME-26DEC22HCUTCU-HCU",
    "volume": 22445
@@ -130260,17 +130260,17 @@
    "last_seen": 0.985,
    "league": "NCAAMB",
    "mid": 0.985,
-   "payout": null,
+   "payout": 5.0,
    "placed": "2026-12-22T19:08:36.391954+00:00",
-   "pnl": null,
+   "pnl": 0.04,
    "price": 0.99,
    "qty": 5,
    "series": "KXNCAAMBGAME",
-   "settled": null,
+   "settled": "2026-12-23T03:27:39.889644+00:00",
    "side": "yes",
    "spread": 0.01,
    "start": "2026-12-23T01:00:00+00:00",
-   "status": "open",
+   "status": "won",
    "team": "Wisconsin",
    "ticker": "KXNCAAMBGAME-26DEC22PFWWIS-WIS",
    "volume": 2504
@@ -130285,17 +130285,17 @@
    "last_seen": 0.935,
    "league": "NCAAMB",
    "mid": 0.935,
-   "payout": null,
+   "payout": 5.0,
    "placed": "2026-12-22T19:08:36.391954+00:00",
-   "pnl": null,
+   "pnl": 0.28,
    "price": 0.94,
    "qty": 5,
    "series": "KXNCAAMBGAME",
-   "settled": null,
+   "settled": "2026-12-23T03:27:39.889644+00:00",
    "side": "yes",
    "spread": 0.01,
    "start": "2026-12-23T01:00:00+00:00",
-   "status": "open",
+   "status": "won",
    "team": "Memphis",
    "ticker": "KXNCAAMBGAME-26DEC22UALRMEM-MEM",
    "volume": 653
@@ -130310,17 +130310,17 @@
    "last_seen": 0.815,
    "league": "NCAAMB",
    "mid": 0.825,
-   "payout": null,
+   "payout": 6.0,
    "placed": "2026-12-22T19:08:36.391954+00:00",
-   "pnl": null,
+   "pnl": 0.96,
    "price": 0.83,
    "qty": 6,
    "series": "KXNCAAMBGAME",
-   "settled": null,
+   "settled": "2026-12-23T03:27:39.889644+00:00",
    "side": "yes",
    "spread": 0.01,
    "start": "2026-12-23T01:00:00+00:00",
-   "status": "open",
+   "status": "won",
    "team": "Stanford",
    "ticker": "KXNCAAMBGAME-26DEC22USTSTAN-STAN",
    "volume": 238
@@ -130932,7 +130932,7 @@
    "fair": null,
    "fee": 0.09,
    "id": "202612230137-KXT20MATCH-26DEC230130HYDHWKDMJIBX-HYDHWK-yes",
-   "last_seen": 0.725,
+   "last_seen": 0.7,
    "league": "",
    "mid": 0.725,
    "payout": null,
@@ -130982,7 +130982,7 @@
    "fair": null,
    "fee": 0.24,
    "id": "202612230205-KXT20MATCH-26DEC230130QTABRSRWLRMS-QTABRS-yes",
-   "last_seen": 0.27,
+   "last_seen": 0.3,
    "league": "",
    "mid": 0.27,
    "payout": null,
@@ -131007,7 +131007,7 @@
    "fair": null,
    "fee": 0.07,
    "id": "202612230205-KXT20MATCH-26DEC230130SLKBSNPSHPNT-PSHPNT-yes",
-   "last_seen": 0.785,
+   "last_seen": 0.795,
    "league": "",
    "mid": 0.775,
    "payout": null,
@@ -131024,9 +131024,34 @@
    "team": "Peshawar Panthers",
    "ticker": "KXT20MATCH-26DEC230130SLKBSNPSHPNT-PSHPNT",
    "volume": 146
+  },
+  {
+   "close": null,
+   "cost": 4.59,
+   "event": "KXT20MATCH-26DEC230315STADS",
+   "fair": null,
+   "fee": 0.16,
+   "id": "202612230327-KXT20MATCH-26DEC230315STADS-ST-yes",
+   "last_seen": 0.505,
+   "league": "",
+   "mid": 0.505,
+   "payout": null,
+   "placed": "2026-12-23T03:27:39.889644+00:00",
+   "pnl": null,
+   "price": 0.51,
+   "qty": 9,
+   "series": "KXT20MATCH",
+   "settled": null,
+   "side": "yes",
+   "spread": 0.01,
+   "start": "2026-12-23T09:15:00+00:00",
+   "status": "open",
+   "team": "Sydney Thunder",
+   "ticker": "KXT20MATCH-26DEC230315STADS-ST",
+   "volume": 8215
   }
  ],
- "cash": 4706.9,
+ "cash": 4738.15,
  "refills": [
   {
    "added": 635.09,
@@ -131040,7 +131065,6 @@
   }
  ],
  "seen_events": [
-  "KXEPLGAME-26DEC20SUNCRY",
   "KXEPLGAME-26DEC21CFCAVL",
   "KXEPLGAME-26NOV21AVLSUN",
   "KXEPLGAME-26NOV21BOUNFO",
@@ -135433,6 +135457,7 @@
   "KXT20MATCH-26DEC230130LAHEAGAJKJAG",
   "KXT20MATCH-26DEC230130QTABRSRWLRMS",
   "KXT20MATCH-26DEC230130SLKBSNPSHPNT",
+  "KXT20MATCH-26DEC230315STADS",
   "KXT20MATCH-26NOV132230MUMHYD",
   "KXT20MATCH-26NOV140030APTPURA",
   "KXT20MATCH-26NOV140030BIHARSAU",
@@ -136474,7 +136499,7 @@
   },
   "KXNCAAMBGAME": {
    "avg_clv": -0.0054,
-   "avg_price": 0.621,
+   "avg_price": 0.622,
    "buckets": {
     "10-20c": [
      98,
@@ -136505,21 +136530,21 @@
      108
     ],
     "80-90c": [
-     132,
-     109
+     133,
+     110
     ],
     "90-100c": [
-     349,
-     339
+     352,
+     342
     ]
    },
-   "clv_n": 1571,
-   "n": 1572,
-   "pnl": -26.25,
+   "clv_n": 1575,
+   "n": 1576,
+   "pnl": -24.93,
    "roi": -0.007,
-   "staked": 3755.25,
-   "win_rate": 0.625,
-   "won": 982
+   "staked": 3774.93,
+   "win_rate": 0.626,
+   "won": 986
   },
   "KXNCAAWBGAME": {
    "avg_clv": -0.0097,
@@ -136625,15 +136650,15 @@
   },
   "KXNHLGAME": {
    "avg_clv": -0.0041,
-   "avg_price": 0.501,
+   "avg_price": 0.5,
    "buckets": {
     "20-30c": [
      15,
      4
     ],
     "30-40c": [
-     45,
-     18
+     46,
+     19
     ],
     "40-50c": [
      79,
@@ -136652,13 +136677,13 @@
      6
     ]
    },
-   "clv_n": 285,
-   "n": 285,
-   "pnl": 19.81,
-   "roi": 0.029,
-   "staked": 686.19,
-   "win_rate": 0.537,
-   "won": 153
+   "clv_n": 286,
+   "n": 286,
+   "pnl": 29.78,
+   "roi": 0.043,
+   "staked": 691.22,
+   "win_rate": 0.538,
+   "won": 154
   },
   "KXSAUDIPLGAME": {
    "avg_clv": -0.0075,
@@ -137033,5 +137058,5 @@
    "won": 12
   }
  },
- "updated": "2026-12-23T03:00:10.012955+00:00"
+ "updated": "2026-12-23T03:27:39.889644+00:00"
 }
