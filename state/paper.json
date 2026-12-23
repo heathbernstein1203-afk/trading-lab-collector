@@ -22823,17 +22823,6 @@
    "cash": 880.05,
    "equity": 906.61,
    "events": [
-    "cancelled KXNFLGAME-26DEC13NYGSEA-SEA yes (not filled before start)",
-    "filled KXNBAGAME-26DEC13LACSAS-SAS yes at 0.71"
-   ],
-   "markets": 307,
-   "matched": 21,
-   "t": "2026-12-13T21:46:28.193937+00:00"
-  },
-  {
-   "cash": 880.05,
-   "equity": 906.61,
-   "events": [
     "cancelled KXNCAAMBGAME-26DEC13UTAARK-UTA no (not filled before start)",
     "cancelled KXNCAAMBGAME-26DEC13NDSUILST-ILST yes (not filled before start)",
     "cancelled KXNCAAMBGAME-26DEC13LMCFAIR-FAIR yes (not filled before start)"
@@ -28000,6 +27989,14 @@
    "markets": 116,
    "matched": 31,
    "t": "2026-12-23T09:55:46.968036+00:00"
+  },
+  {
+   "cash": 4922.48,
+   "equity": 4922.48,
+   "events": [],
+   "markets": 116,
+   "matched": 31,
+   "t": "2026-12-23T10:23:32.096718+00:00"
   }
  ],
  "peak": 5145.18,
