@@ -362,7 +362,9 @@
   "401910171",
   "401925666",
   "401920874",
-  "401928827"
+  "401928827",
+  "401874412",
+  "401920578"
  ],
  "earnings": {},
  "earnings_at": "2026-12-23T13:09:54+00:00",
@@ -372,19 +374,19 @@
     "Day-To-Day",
     "C",
     "Horford (back) is out for Tuesday's game against the Mavericks.",
-    2
+    3
    ],
    "Sacramento Kings|Daeqwon Plowden": [
     "Day-To-Day",
     "G",
     "Plowden is questionable to play Wednesday against the Mavs due to left shoulder soreness.",
-    2
+    3
    ],
    "Sacramento Kings|Domantas Sabonis": [
     "Day-To-Day",
     "F",
     "Sabonis (thigh) is listed as questionable for Wednesday's game against Dallas.",
-    2
+    3
    ]
   },
   "NFL": {
@@ -392,81 +394,153 @@
     "Active",
     "LB",
     "Leota (ribs) does not carry an official injury designation ahead of Sunday's game versus the Jets, Zach Gershman of the Cardinals' official site reports.",
-    3
+    4
    ],
    "Atlanta Falcons|Sydney Brown": [
     "Active",
     "S",
     "",
-    2
+    3
    ],
    "Atlanta Falcons|Zach Harrison": [
     "Active",
     "DE",
     "",
-    2
+    3
    ],
    "Dallas Cowboys|LT Overton": [
     "Injured Reserve",
     "DT",
     "The Cowboys placed Overton (shoulder) on injured reserve Monday.",
-    6
+    7
    ],
    "Dallas Cowboys|Tyler Booker": [
     "Active",
     "G",
     "Booker (ankle) is active for Monday's game against the Seahawks, Patrik Walker of the Cowboys' official site reports.",
-    6
+    7
    ],
    "Kansas City Chiefs|Joshua Ezeudu": [
     "Active",
     "G",
     "Ezeudu (foot) was a full participant at the Chiefs' practice Thursday.",
-    9
+    10
    ],
    "Las Vegas Raiders|Tonka Hemingway": [
     "Active",
     "DT",
     "Hemingway (stinger) was a full participant in Wednesday's practice, Paul Gutierrez of the Raiders' official site reports.",
-    4
+    5
    ],
    "Minnesota Vikings|Andrew Van Ginkel": [
     "Injured Reserve",
     "LB",
     "The Vikings placed Van Ginkel (shoulder) on injured reserve Tuesday, Rob Kleifield of the Vikings' official site reports.",
-    2
+    3
    ],
    "New York Giants|CJ Okoye": [
     "Active",
     "DT",
     "",
-    3
+    4
    ],
    "Tampa Bay Buccaneers|Calijah Kancey": [
     "Active",
     "DT",
     "",
-    4
-   ],
-   "Tampa Bay Buccaneers|JJ Roberts": [
-    "Active",
-    "S",
-    "",
-    11
+    5
    ],
    "Tennessee Titans|Solomon Thomas": [
     "Active",
     "DT",
     "",
-    9
+    10
    ]
   },
   "NHL": {
+   "Buffalo Sabres|Matt Grzelcyk": [
+    "Injured Reserve",
+    "D",
+    "Grzelcyk (lower body) suffered a \"flare-up\" and could be out for at least \"a few days,\" head coach Lindy Ruff told Rachel Lenzi of The Buffalo News on Tuesday.",
+    1
+   ],
+   "Florida Panthers|Jonah Gadjovich": [
+    "Injured Reserve",
+    "LW",
+    "Gadjovich (neck) took the ice Thursday in a non-contact sweater, George Richards of Florida Hockey Now reports.",
+    1
+   ],
+   "New York Islanders|Alexander Romanov": [
+    "Injured Reserve",
+    "D",
+    "ir",
+    1
+   ],
+   "New York Rangers|Igor Shesterkin": [
+    "Injured Reserve",
+    "G",
+    "Shesterkin will require surgery and a lengthy rehab process to address his season-ending right knee injury, Vince Z. Mercogliano of The Athletic reports Sunday.",
+    1
+   ],
+   "New York Rangers|Joe Veleno": [
+    "Injured Reserve",
+    "C",
+    "Veleno (lower body) skated on his own before Friday's practice session, Colin Stephenson of Newsday reports.",
+    1
+   ],
+   "New York Rangers|Oliver Bjorkstrand": [
+    "Injured Reserve",
+    "RW",
+    "Bjorkstrand (upper body) is expected to be sidelined for 2-3 months, Peter Baugh of The Athletic reports Saturday.",
+    1
+   ],
+   "Philadelphia Flyers|Nikita Grebenkin": [
+    "Injured Reserve",
+    "RW",
+    "Grebenkin (back) underwent successful surgery and is expected to miss at least four months.",
+    1
+   ],
+   "Pittsburgh Penguins|Ryan Graves": [
+    "Injured Reserve",
+    "D",
+    "Graves (lower body) is out indefinitely and was placed on injured reserve Sunday.",
+    1
+   ],
+   "St. Louis Blues|Torey Krug": [
+    "Injured Reserve",
+    "D",
+    "Krug (ankle) was placed on long-term injured reserve by the Blues on Monday, per PuckPedia.",
+    1
+   ],
    "Toronto Maple Leafs|Cade Webber": [
     "Injured Reserve",
     "D",
     "ir-nr",
-    10
+    11
+   ],
+   "Toronto Maple Leafs|Max Domi": [
+    "Injured Reserve",
+    "C",
+    "Domi (back) was transferred from the non-roster list to long-term injured reserve Wednesday, per PuckPedia.",
+    1
+   ],
+   "Toronto Maple Leafs|Miles Wood": [
+    "Injured Reserve",
+    "LW",
+    "Wood (undisclosed) was transferred to long-term injured reserve Wednesday, David Alter of The Hockey News reports.",
+    1
+   ],
+   "Vancouver Canucks|Thatcher Demko": [
+    "Injured Reserve",
+    "G",
+    "Co-president of hockey operations Henrik Sedin said Monday that he hopes Demko (hip) will be ready to return before Christmas, Kevin Woodley of NHL.com reports.",
+    1
+   ],
+   "Winnipeg Jets|Nick Bjugstad": [
+    "Injured Reserve",
+    "C",
+    "Bjugstad (pectoral), Dawson Mercer, Nico Daws, Alexander Command and a pair of draft picks were traded to the Jets from the Devils on Friday in exchange for Connor Hellebuyck.",
+    1
    ]
   }
  },
@@ -1227,7 +1301,7 @@
    "Atlanta Falcons|Billy Bowman Jr.": [
     "Active",
     "CB",
-    ""
+    "Bowman (hamstring) was a full participant in Wednesday's practice, Tori McElhaney of the team's official site reports."
    ],
    "Atlanta Falcons|Brian Robinson Jr.": [
     "Active",
@@ -1862,7 +1936,7 @@
    "Cincinnati Bengals|Chase Brown": [
     "Questionable",
     "RB",
-    "Brown (ankle) expressed some optimism Wednesday that he'll be able to play Saturday against the Colts, Paul Dehner Jr. of The Athletic reports."
+    "Brown (ankle) was deemed a limited participant on Wednesday's injury report, Ben Baby of ESPN.com reports."
    ],
    "Cincinnati Bengals|Colbie Young": [
     "Questionable",
@@ -1912,7 +1986,7 @@
    "Cincinnati Bengals|Joe Burrow": [
     "Questionable",
     "QB",
-    "Burrow (ribs) was spotted doing some throwing during the media-access portion of Wednesday's practice, Ben Baby of ESPN.com reports."
+    "The Bengals listed Burrow (ribs) as a limited participant in Wednesday's practice, Ben Baby of ESPN.com reports."
    ],
    "Cincinnati Bengals|Jordan Battle": [
     "Active",
@@ -2020,9 +2094,9 @@
     ""
    ],
    "Cleveland Browns|KC Concepcion": [
-    "Active",
+    "Questionable",
     "WR",
-    "Concepcion caught two of three targets for 36 yards during Sunday's 21-13 loss to the Giants."
+    "The Browns listed Concepcion (knee) as a limited participant in Wednesday's practice."
    ],
    "Cleveland Browns|Malachi Corley": [
     "Active",
@@ -2737,7 +2811,7 @@
    "Indianapolis Colts|Arden Key": [
     "Active",
     "DE",
-    "Key (ankle) was listed as a limited participant in Tuesday's walkthrough practice."
+    "Key (ankle) was listed as a full participant in practice Wednesday."
    ],
    "Indianapolis Colts|Ashton Dulin": [
     "Active",
@@ -2762,7 +2836,7 @@
    "Indianapolis Colts|Drew Ogletree": [
     "Active",
     "TE",
-    "Ogletree (knee) was listed as a limited participant in Tuesday's practice."
+    "Ogletree (knee) was listed as a full participant in practice Wednesday."
    ],
    "Indianapolis Colts|Easton Kilty": [
     "Active",
@@ -3372,7 +3446,7 @@
    "Los Angeles Rams|Davante Adams": [
     "Injured Reserve",
     "WR",
-    "Adams (hamstring) will be listed as a limited participant in Wednesday's practice, Nate Atkins of The Athletic reports."
+    "Per Gary Klein of the Los Angeles Times, Adams (hamstring) \"did not appear restricted in any way\" at Wednesday's practice."
    ],
    "Los Angeles Rams|Desjuan Johnson": [
     "Active",
@@ -3827,7 +3901,7 @@
    "New England Patriots|Tommy DeVito": [
     "Questionable",
     "QB",
-    "questionable"
+    "DeVito (chest/ribs) was listed as a limited participant in Wednesday's practice."
    ],
    "New England Patriots|TreVeyon Henderson": [
     "Injured Reserve",
@@ -3905,9 +3979,9 @@
     ""
    ],
    "New Orleans Saints|Jordyn Tyson": [
-    "Active",
+    "Questionable",
     "WR",
-    "Tyson recorded four receptions for 38 yards on five targets while playing 47 of the Saints' 68 offensive snaps in Sunday's 32-20 win over the Buccaneers."
+    "Tyson was limited at Wednesday's practice due to a knee injury, Ross Jackson of WWL-TV reports."
    ],
    "New Orleans Saints|Juwan Johnson": [
     "Active",
@@ -4252,7 +4326,7 @@
    "Philadelphia Eagles|Eli Stowers": [
     "Active",
     "TE",
-    ""
+    "Stowers (ankle) doesn't have an injury designation for Thursday's game against the Texans."
    ],
    "Philadelphia Eagles|Elijah Moore": [
     "Active",
@@ -4282,7 +4356,7 @@
    "Philadelphia Eagles|Joe Milton III": [
     "Injured Reserve",
     "QB",
-    "Milton will likely avoid surgery to address his high-ankle sprain but is expected to miss the remainder of the season, Ian Rapoport of NFL Network reports."
+    "The Eagles placed Milton (ankle) on injured reserve Wednesday."
    ],
    "Philadelphia Eagles|Jonathan Jones": [
     "Questionable",
@@ -5136,11 +5210,6 @@
     "C",
     "day-to-day"
    ],
-   "Buffalo Sabres|Matt Grzelcyk": [
-    "Injured Reserve",
-    "D",
-    "Grzelcyk (lower body) suffered a \"flare-up\" and could be out for at least \"a few days,\" head coach Lindy Ruff told Rachel Lenzi of The Buffalo News on Tuesday."
-   ],
    "Buffalo Sabres|Mattias Samuelsson": [
     "Injured Reserve",
     "D",
@@ -5286,11 +5355,6 @@
     "LW",
     "ir"
    ],
-   "Florida Panthers|Jonah Gadjovich": [
-    "Injured Reserve",
-    "LW",
-    "Gadjovich (neck) took the ice Thursday in a non-contact sweater, George Richards of Florida Hockey Now reports."
-   ],
    "Los Angeles Kings|Darcy Kuemper": [
     "Injured Reserve",
     "G",
@@ -5325,11 +5389,6 @@
     "Injured Reserve",
     "D",
     "Kovacevic (ankle) was moved to long-term injured reserve Friday."
-   ],
-   "New York Islanders|Alexander Romanov": [
-    "Injured Reserve",
-    "D",
-    "ir"
    ],
    "New York Islanders|Anthony Duclair": [
     "Injured Reserve",
@@ -5376,21 +5435,6 @@
     "RW",
     "Tolvanen (lower body) is expected to be sidelined for the next three and a half to four months, per Vince Z. Mercogliano of The Athletic."
    ],
-   "New York Rangers|Igor Shesterkin": [
-    "Injured Reserve",
-    "G",
-    "Shesterkin will require surgery and a lengthy rehab process to address his season-ending right knee injury, Vince Z. Mercogliano of The Athletic reports Sunday."
-   ],
-   "New York Rangers|Joe Veleno": [
-    "Injured Reserve",
-    "C",
-    "Veleno (lower body) skated on his own before Friday's practice session, Colin Stephenson of Newsday reports."
-   ],
-   "New York Rangers|Oliver Bjorkstrand": [
-    "Injured Reserve",
-    "RW",
-    "Bjorkstrand (upper body) is expected to be sidelined for 2-3 months, Peter Baugh of The Athletic reports Saturday."
-   ],
    "Ottawa Senators|Warren Foegele": [
     "Injured Reserve",
     "LW",
@@ -5410,11 +5454,6 @@
     "Day-To-Day",
     "RW",
     "day-to-day"
-   ],
-   "Philadelphia Flyers|Nikita Grebenkin": [
-    "Injured Reserve",
-    "RW",
-    "Grebenkin (back) underwent successful surgery and is expected to miss at least four months."
    ],
    "Philadelphia Flyers|Owen Tippett": [
     "Injured Reserve",
@@ -5445,11 +5484,6 @@
     "Injured Reserve",
     "RW",
     "Rakell (upper body) was placed on injured reserve Friday and is considered week-to-week."
-   ],
-   "Pittsburgh Penguins|Ryan Graves": [
-    "Injured Reserve",
-    "D",
-    "Graves (lower body) is out indefinitely and was placed on injured reserve Sunday."
    ],
    "Pittsburgh Penguins|Samuel Girard": [
     "Day-To-Day",
@@ -5506,11 +5540,6 @@
     "C",
     "General manager Alex Steen said Monday that Dube (neck) will likely be unavailable until at least early January, Lou Korac of NHL.com reports."
    ],
-   "St. Louis Blues|Torey Krug": [
-    "Injured Reserve",
-    "D",
-    "Krug (ankle) was placed on long-term injured reserve by the Blues on Monday, per PuckPedia."
-   ],
    "Tampa Bay Lightning|Brandon Hagel": [
     "Injured Reserve",
     "LW",
@@ -5550,16 +5579,6 @@
     "Injured Reserve",
     "D",
     "ir"
-   ],
-   "Toronto Maple Leafs|Max Domi": [
-    "Injured Reserve",
-    "C",
-    "Domi (back) was transferred from the non-roster list to long-term injured reserve Wednesday, per PuckPedia."
-   ],
-   "Toronto Maple Leafs|Miles Wood": [
-    "Injured Reserve",
-    "LW",
-    "Wood (undisclosed) was transferred to long-term injured reserve Wednesday, David Alter of The Hockey News reports."
    ],
    "Toronto Maple Leafs|William Villeneuve": [
     "Injured Reserve",
@@ -5601,11 +5620,6 @@
     "LW",
     "ir-nr"
    ],
-   "Vancouver Canucks|Thatcher Demko": [
-    "Injured Reserve",
-    "G",
-    "Co-president of hockey operations Henrik Sedin said Monday that he hopes Demko (hip) will be ready to return before Christmas, Kevin Woodley of NHL.com reports."
-   ],
    "Vancouver Canucks|Zeev Buium": [
     "Injured Reserve",
     "D",
@@ -5646,11 +5660,6 @@
     "D",
     "day-to-day"
    ],
-   "Winnipeg Jets|Nick Bjugstad": [
-    "Injured Reserve",
-    "C",
-    "Bjugstad (pectoral), Dawson Mercer, Nico Daws, Alexander Command and a pair of draft picks were traded to the Jets from the Devils on Friday in exchange for Connor Hellebuyck."
-   ],
    "Winnipeg Jets|Nico Daws": [
     "Day-To-Day",
     "G",
@@ -5664,17 +5673,17 @@
   }
  },
  "last_counts": {
-  "big_trades": 36,
-  "box_score_rows": 0,
+  "big_trades": 47,
+  "box_score_rows": 111,
   "game_injury_rows": 0,
-  "injury_changes": 12,
+  "injury_changes": 3,
   "sec_new_reports": 0,
   "sec_symbols": 0,
-  "sports_news": 2,
-  "stock_news": 11,
-  "world_news": 23
+  "sports_news": 6,
+  "stock_news": 20,
+  "world_news": 24
  },
- "last_run": "2026-12-23T21:56:38+00:00",
+ "last_run": "2026-12-23T22:24:43+00:00",
  "sec": {},
  "sec_cik": {
   "AAPL": 320193,
@@ -5709,7 +5718,7 @@
  },
  "sec_cik_at": "2026-12-21T04:25:56+00:00",
  "sec_cursor": 6,
- "seconds": 9.0,
+ "seconds": 7.5,
  "seen_ids": [
   "095b2c90c7c3",
   "3a3dda5162b7",
@@ -18570,9 +18579,59 @@
   "f3248e400dc6",
   "0fd8e08ea6f5",
   "8e42a7812c8c",
-  "3deb4c91a7a2"
+  "3deb4c91a7a2",
+  "8ddfbf6dab7e",
+  "3e37618e3144",
+  "fab1244f11d5",
+  "80d185fdfc75",
+  "eaf3ad1bd8d4",
+  "98d604d027ce",
+  "799fb116dabf",
+  "b5d16a6df459",
+  "e77a96da096a",
+  "6916052cb3da",
+  "566a54eea380",
+  "864fa58ab6cf",
+  "e929aec64032",
+  "8c50cab47b9b",
+  "d4220501594c",
+  "945de678355c",
+  "44cee8045131",
+  "440af07d6bcb",
+  "ec50f48c1008",
+  "ef0ae0693d15",
+  "76eb9758c7b0",
+  "31da00890572",
+  "720867c07cf1",
+  "239351bdf097",
+  "ec266424c947",
+  "315ee03c42f4",
+  "ca05b374759e",
+  "e8a4263a17f2",
+  "52878aa605a6",
+  "9d24acefaa9f",
+  "bf54766a381e",
+  "6d0dc16dace3",
+  "33f51c9cebec",
+  "e614efde3680",
+  "2cf085f2e6d1",
+  "ee89ce586ed3",
+  "29d38307dd28",
+  "b06b00b9920b",
+  "b7ad9ff70af0",
+  "c4296bbf2fc4",
+  "681dc8351c97",
+  "167a0df9b84a",
+  "5a441c4be3f4",
+  "78e6027d488a",
+  "d176700ece1e",
+  "b3d864f7508d",
+  "e998ea1c0d33",
+  "9a1e10725785",
+  "32c7c4817546",
+  "dd129e0416cb"
  ],
  "standings_at": "2026-12-23T19:37:49+00:00",
- "stock_cursor": 12,
- "trades_since": "2026-12-23T21:58:14.118572Z"
+ "stock_cursor": 24,
+ "trades_since": "2026-12-23T22:26:12.982485Z"
 }

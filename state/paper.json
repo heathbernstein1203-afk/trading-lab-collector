@@ -22778,16 +22778,16 @@
    "last_seen": 0.885,
    "league": "NCAAMB",
    "limit": 0.9,
-   "payout": null,
+   "payout": 44.0,
    "placed": "2026-12-23T08:05:20.738548+00:00",
-   "pnl": null,
+   "pnl": 4.33,
    "price": 0.9,
    "qty": 44,
    "reason": "YES at 0.10: fading the longshot with a NO limit at 0.90",
-   "settled": null,
+   "settled": "2026-12-23T22:24:43.008777+00:00",
    "side": "no",
    "start": "2026-12-23T20:00:00+00:00",
-   "status": "open",
+   "status": "won",
    "strategy": "no-longshot",
    "team": "Georgetown",
    "ticker": "KXNCAAMBGAME-26DEC23GTWNCONN-GTWN"
@@ -22961,16 +22961,8 @@
    "ticker": "KXNBAGAME-26DEC23OKCNOP-OKC"
   }
  ],
- "cash": 4745.53,
+ "cash": 4789.53,
  "log": [
-  {
-   "cash": 855.69,
-   "equity": 916.05,
-   "events": [],
-   "markets": 308,
-   "matched": 29,
-   "t": "2026-12-14T09:28:31.320990+00:00"
-  },
   {
    "cash": 855.69,
    "equity": 916.05,
@@ -28122,6 +28114,16 @@
    "markets": 100,
    "matched": 26,
    "t": "2026-12-23T21:56:38.881421+00:00"
+  },
+  {
+   "cash": 4789.53,
+   "equity": 4942.71,
+   "events": [
+    "won KXNCAAMBGAME-26DEC23GTWNCONN-GTWN no pnl 4.33"
+   ],
+   "markets": 100,
+   "matched": 26,
+   "t": "2026-12-23T22:24:43.008777+00:00"
   }
  ],
  "peak": 5145.18,
