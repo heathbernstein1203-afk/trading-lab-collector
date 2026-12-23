@@ -22775,14 +22775,6 @@
    "cash": 823.78,
    "equity": 895.31,
    "events": [],
-   "markets": 481,
-   "matched": 46,
-   "t": "2026-12-13T07:53:55.788431+00:00"
-  },
-  {
-   "cash": 823.78,
-   "equity": 895.31,
-   "events": [],
    "markets": 479,
    "matched": 46,
    "t": "2026-12-13T09:44:15.312942+00:00"
@@ -27963,6 +27955,18 @@
    "markets": 128,
    "matched": 31,
    "t": "2026-12-23T06:13:49.829531+00:00"
+  },
+  {
+   "cash": 4881.48,
+   "equity": 4921.28,
+   "events": [
+    "demo FAILED (retry 1) KXNCAAWBGAME-26DEC23CONNVILL-VILL no x41 @ 97c - refused, will retry",
+    "demo FAILED (retry 1) KXNCAAWBGAME-26DEC23IWSMU-IW no x44 @ 90c - refused, will retry",
+    "demo FAILED (retry 1) KXT20MATCH-26DEC230130UZBTHA-UZB no x42 @ 95c - refused, will retry"
+   ],
+   "markets": 128,
+   "matched": 31,
+   "t": "2026-12-23T06:41:53.368940+00:00"
   }
  ],
  "peak": 5145.18,
