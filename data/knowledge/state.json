@@ -4089,9 +4089,9 @@
     ""
    ],
    "Philadelphia Eagles|Byron Young": [
-    "Questionable",
+    "Out",
     "DT",
-    "questionable"
+    "out"
    ],
    "Philadelphia Eagles|Cole Payton": [
     "Active",
@@ -5538,17 +5538,17 @@
   }
  },
  "last_counts": {
-  "big_trades": 31,
+  "big_trades": 21,
   "box_score_rows": 0,
   "game_injury_rows": 0,
-  "injury_changes": 0,
+  "injury_changes": 1,
   "sec_new_reports": 0,
   "sec_symbols": 0,
-  "sports_news": 4,
-  "stock_news": 29,
-  "world_news": 22
+  "sports_news": 1,
+  "stock_news": 15,
+  "world_news": 24
  },
- "last_run": "2026-12-23T14:32:40+00:00",
+ "last_run": "2026-12-23T15:00:26+00:00",
  "sec": {},
  "sec_cik": {
   "AAPL": 320193,
@@ -5583,7 +5583,7 @@
  },
  "sec_cik_at": "2026-12-21T04:25:56+00:00",
  "sec_cursor": 6,
- "seconds": 9.4,
+ "seconds": 7.7,
  "seen_ids": [
   "095b2c90c7c3",
   "3a3dda5162b7",
@@ -17582,9 +17582,49 @@
   "57e8241a72fa",
   "6f0583f1cdcf",
   "11a0ce68f307",
-  "b6e5009404b0"
+  "b6e5009404b0",
+  "d12ccae59761",
+  "dd4d8fbee8c5",
+  "21364e79d19f",
+  "9f73648d1e65",
+  "d381d5d46340",
+  "ad25170127f2",
+  "f0e6eed0712f",
+  "569f5e09c87c",
+  "615c868efe61",
+  "2c4243c10b5f",
+  "9551d344897d",
+  "31c5d56ba280",
+  "a89aaf97dd9c",
+  "04a3c70635f1",
+  "b90613a57b86",
+  "02ba638c667d",
+  "4b0d129891b4",
+  "1d48ec0cb007",
+  "95fd4998a336",
+  "662e99bd9d3b",
+  "a09759116059",
+  "54158f4dc2e5",
+  "8ef9a19a1a2f",
+  "c7420e6587b9",
+  "8fc8ba98d9aa",
+  "a36b2c863e08",
+  "6148add4acb7",
+  "299093f8016a",
+  "5eda2751ee76",
+  "0d9949a930e6",
+  "59b9d61586af",
+  "989861930f78",
+  "8ad4e017049f",
+  "47edac71293e",
+  "ceb4d192b7f8",
+  "95cf48959201",
+  "275606f08d9c",
+  "d1c4abb2f09b",
+  "1a9a9b938c6b",
+  "39a4e3ccb3e8"
  ],
  "standings_at": "2026-12-23T07:37:24+00:00",
- "stock_cursor": 12,
- "trades_since": "2026-12-23T14:34:15.64717Z"
+ "stock_cursor": 24,
+ "trades_since": "2026-12-23T15:01:56.856139Z"
 }
