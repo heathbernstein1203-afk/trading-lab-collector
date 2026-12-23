@@ -22202,16 +22202,16 @@
    "last_seen": 0.955,
    "league": "NCAAMB",
    "limit": 0.96,
-   "payout": null,
+   "payout": 41.0,
    "placed": "2026-12-22T13:36:18.662956+00:00",
-   "pnl": null,
+   "pnl": 1.61,
    "price": 0.96,
    "qty": 41,
    "reason": "YES at 0.04: fading the longshot with a NO limit at 0.96",
-   "settled": null,
+   "settled": "2026-12-23T02:32:41.581251+00:00",
    "side": "no",
    "start": "2026-12-23T00:00:00+00:00",
-   "status": "open",
+   "status": "won",
    "strategy": "no-longshot",
    "team": "Bryant",
    "ticker": "KXNCAAMBGAME-26DEC22BRYGMU-BRY"
@@ -22466,16 +22466,16 @@
    "last_seen": 0.265,
    "league": "",
    "limit": null,
-   "payout": null,
+   "payout": 0.0,
    "placed": "2026-12-22T18:13:04.395495+00:00",
-   "pnl": null,
+   "pnl": -5.2,
    "price": 0.26,
    "qty": 19,
    "reason": "Women's college favorite at 0.74 (60-80c): testing whether these are overpriced",
-   "settled": null,
+   "settled": "2026-12-23T02:32:41.581251+00:00",
    "side": "no",
    "start": "2026-12-23T00:00:00+00:00",
-   "status": "open",
+   "status": "lost",
    "strategy": "wcbb-fade",
    "team": "Northern Iowa",
    "ticker": "KXNCAAWBGAME-26DEC22SIUUNI-UNI"
@@ -22673,19 +22673,8 @@
    "ticker": "KXNCAAMBGAME-26DEC22SUUUTAH-SUU"
   }
  ],
- "cash": 4880.28,
+ "cash": 4921.28,
  "log": [
-  {
-   "cash": 745.37,
-   "equity": 881.75,
-   "events": [
-    "new fav-maker KXNCAAMBGAME-26DEC12UABWKU-WKU yes x4 @ 0.75",
-    "demo placed KXNCAAMBGAME-26DEC12UABWKU-WKU yes x4 @ 75c"
-   ],
-   "markets": 833,
-   "matched": 118,
-   "t": "2026-12-12T17:59:29.952525+00:00"
-  },
   {
    "cash": 773.37,
    "equity": 883.15,
@@ -27903,6 +27892,17 @@
    "markets": 220,
    "matched": 36,
    "t": "2026-12-23T02:05:05.552240+00:00"
+  },
+  {
+   "cash": 4921.28,
+   "equity": 4921.28,
+   "events": [
+    "won KXNCAAMBGAME-26DEC22BRYGMU-BRY no pnl 1.61",
+    "lost KXNCAAWBGAME-26DEC22SIUUNI-UNI no pnl -5.2"
+   ],
+   "markets": 198,
+   "matched": 35,
+   "t": "2026-12-23T02:32:41.581251+00:00"
   }
  ],
  "peak": 5145.18,
