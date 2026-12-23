@@ -22835,7 +22835,7 @@
    "settled": null,
    "side": "yes",
    "start": "2026-12-23T22:30:00+00:00",
-   "status": "pending",
+   "status": "cancelled",
    "strategy": "fav-maker",
    "team": "Air Force",
    "ticker": "KXNCAAFGAME-26DEC23UTSAAFA-AFA"
@@ -22963,14 +22963,6 @@
  ],
  "cash": 4789.53,
  "log": [
-  {
-   "cash": 855.69,
-   "equity": 916.05,
-   "events": [],
-   "markets": 308,
-   "matched": 29,
-   "t": "2026-12-14T09:55:31.692862+00:00"
-  },
   {
    "cash": 855.69,
    "equity": 916.05,
@@ -28124,6 +28116,16 @@
    "markets": 100,
    "matched": 26,
    "t": "2026-12-23T22:24:43.008777+00:00"
+  },
+  {
+   "cash": 4789.53,
+   "equity": 4942.71,
+   "events": [
+    "cancelled KXNCAAFGAME-26DEC23UTSAAFA-AFA yes (not filled before start)"
+   ],
+   "markets": 96,
+   "matched": 25,
+   "t": "2026-12-23T22:52:13.961758+00:00"
   }
  ],
  "peak": 5145.18,
