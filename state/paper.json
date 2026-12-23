@@ -22715,7 +22715,7 @@
    "settled": null,
    "side": "no",
    "start": "2026-12-23T18:00:00+00:00",
-   "status": "pending",
+   "status": "cancelled",
    "strategy": "no-longshot",
    "team": "Villanova",
    "ticker": "KXNCAAWBGAME-26DEC23CONNVILL-VILL"
@@ -22739,7 +22739,7 @@
    "settled": null,
    "side": "no",
    "start": "2026-12-23T18:00:00+00:00",
-   "status": "pending",
+   "status": "cancelled",
    "strategy": "no-longshot",
    "team": "Incarnate Word",
    "ticker": "KXNCAAWBGAME-26DEC23IWSMU-IW"
@@ -22775,7 +22775,7 @@
    "fair": 0.9266,
    "fee": 0.07,
    "id": "202612230805-KXNCAAMBGAME-26DEC23GTWNCONN-GTWN-no",
-   "last_seen": 0.875,
+   "last_seen": 0.885,
    "league": "NCAAMB",
    "limit": 0.9,
    "payout": null,
@@ -22943,7 +22943,7 @@
    "fair": 0.5093,
    "fee": 5.78,
    "id": "202612231746-KXNBAGAME-26DEC23OKCNOP-OKC-no",
-   "last_seen": 0.44,
+   "last_seen": 0.435,
    "league": "NBA",
    "limit": null,
    "payout": null,
@@ -22963,18 +22963,6 @@
  ],
  "cash": 4724.53,
  "log": [
-  {
-   "cash": 855.69,
-   "equity": 916.05,
-   "events": [
-    "filled KXNFLGAME-26DEC14PITJAC-JAC yes at 0.72",
-    "new fav-maker KXNBAGAME-26DEC14BKNDET-DET yes x30 @ 0.73",
-    "demo placed KXNBAGAME-26DEC14BKNDET-DET yes x30 @ 73c"
-   ],
-   "markets": 312,
-   "matched": 28,
-   "t": "2026-12-14T05:25:16.494126+00:00"
-  },
   {
    "cash": 855.69,
    "equity": 916.05,
@@ -28127,6 +28115,17 @@
    "markets": 112,
    "matched": 31,
    "t": "2026-12-23T17:46:40.044716+00:00"
+  },
+  {
+   "cash": 4724.53,
+   "equity": 4922.48,
+   "events": [
+    "cancelled KXNCAAWBGAME-26DEC23CONNVILL-VILL no (not filled before start)",
+    "cancelled KXNCAAWBGAME-26DEC23IWSMU-IW no (not filled before start)"
+   ],
+   "markets": 114,
+   "matched": 30,
+   "t": "2026-12-23T18:14:20.235801+00:00"
   }
  ],
  "peak": 5145.18,

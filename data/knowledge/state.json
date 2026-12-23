@@ -370,21 +370,33 @@
     "Day-To-Day",
     "C",
     "Sharpe (hip) is listed as questionable for Wednesday's game against the Spurs.",
-    3
+    4
    ]
   },
   "NFL": {
+   "Kansas City Chiefs|Joshua Ezeudu": [
+    "Active",
+    "G",
+    "Ezeudu (foot) was a full participant at the Chiefs' practice Thursday.",
+    1
+   ],
    "New England Patriots|Cory Durden": [
     "Active",
     "DT",
     "",
-    3
+    4
    ],
    "Tampa Bay Buccaneers|JJ Roberts": [
     "Active",
     "S",
     "",
-    2
+    3
+   ],
+   "Tennessee Titans|Solomon Thomas": [
+    "Active",
+    "DT",
+    "",
+    1
    ]
   },
   "NHL": {
@@ -392,7 +404,7 @@
     "Injured Reserve",
     "D",
     "ir-nr",
-    1
+    2
    ]
   }
  },
@@ -741,12 +753,12 @@
    "New Orleans Pelicans|Karlo Matkovic": [
     "Out",
     "F",
-    "Matkovic (Achilles) is listed as questionable for Wednesday's game against the Thunder."
+    "Matkovic (Achilles) has been ruled out for Wednesday's game against the Thunder."
    ],
    "New Orleans Pelicans|Zion Williamson": [
     "Out",
     "F",
-    "Williamson closed Sunday's 109-96 loss to the Spurs with 17 points (7-16 FG, 1-1 3Pt, 2-4 FT), four rebounds, three assists, two blocks and one steal in 40 minutes."
+    "Williamson (personal) has been ruled out for Wednesday's game against Oklahoma City, according to the Pelicans."
    ],
    "New York Knicks|Jalen Brunson": [
     "Day-To-Day",
@@ -1143,7 +1155,7 @@
    "Atlanta Falcons|Bijan Robinson": [
     "Questionable",
     "RB",
-    "Head coach Kevin Stefanski said Monday that \"there is nothing structurally wrong, nothing torn\" after Robinson left Sunday's win against the Commanders due to a knee injury, and the running back is considered \"day-to-day,\" Tori McElhaney of the Falcons' official site reports."
+    "Robinson (knee) wasn't present for Wednesday's practice, Daniel Flick of The Atlanta Journal-Constitution reports."
    ],
    "Atlanta Falcons|Billy Bowman Jr.": [
     "Questionable",
@@ -1183,7 +1195,7 @@
    "Atlanta Falcons|Drake London": [
     "Questionable",
     "WR",
-    "Head coach Kevin Stefanski said Monday that London is in the concussion protocol following Sunday's 22-21 win at Washington, Jeremy Fowler of ESPN.com reports."
+    "London (concussion) was present and in full uniform for the start of Wednesday's practice, Daniel Flick of The Atlanta Journal-Constitution reports."
    ],
    "Atlanta Falcons|Jack Strand": [
     "Active",
@@ -2071,7 +2083,7 @@
     ""
    ],
    "Dallas Cowboys|Jake Ferguson": [
-    "Out",
+    "Injured Reserve",
     "TE",
     "Ferguson (ankle) underwent cleanup surgery Wednesday to address a partially torn MCL and PCL in his left knee and will miss the rest of the season, Todd Archer of ESPN.com reports."
    ],
@@ -2403,7 +2415,7 @@
    "Green Bay Packers|Christian Watson": [
     "Questionable",
     "WR",
-    "The Packers listed Watson as a limited participant in Tuesday's walkthrough practice due to a quadriceps injury, Matt Schneidman of The Athletic reports."
+    "Watson (quadriceps) is on the field for the start of practice Wednesday, Matt Schneidman of The Athletic reports."
    ],
    "Green Bay Packers|Collin Oliver": [
     "Injured Reserve",
@@ -2890,6 +2902,11 @@
     "DT",
     "questionable"
    ],
+   "Kansas City Chiefs|Creed Humphrey": [
+    "Questionable",
+    "C",
+    "questionable"
+   ],
    "Kansas City Chiefs|Cyrus Allen": [
     "Active",
     "WR",
@@ -2944,11 +2961,6 @@
     "Active",
     "WR",
     "Downs caught one of two targets for six yards during Monday's 23-20 loss to the Patriots."
-   ],
-   "Kansas City Chiefs|Joshua Ezeudu": [
-    "Active",
-    "G",
-    "Ezeudu (foot) was a full participant at the Chiefs' practice Thursday."
    ],
    "Kansas City Chiefs|Justin Tucker": [
     "Active",
@@ -3343,7 +3355,7 @@
    "Los Angeles Rams|Myles Garrett": [
     "Questionable",
     "DE",
-    "Garrett (knee) was estimated as a non-participant on the Rams' injury report Tuesday, Stu Jackson of the Rams' official site reports."
+    "Garrett (knee) was estimated as a nonparticipant on the Rams' injury report Tuesday, Stu Jackson of the Rams' official site reports."
    ],
    "Los Angeles Rams|Omar Speights": [
     "Doubtful",
@@ -3731,9 +3743,9 @@
     ""
    ],
    "New England Patriots|Reggie Gilliam": [
-    "Questionable",
+    "Doubtful",
     "FB",
-    "Gilliam will undergo further tests for a wrist injury sustained in Monday night's win over the Chiefs, Andrew Callahan of the Boston Herald reports."
+    "doubtful"
    ],
    "New England Patriots|Rhamondre Stevenson": [
     "Active",
@@ -4855,11 +4867,6 @@
     "G",
     "Skoronski (hamstring) is active for Sunday's game against the Colts."
    ],
-   "Tennessee Titans|Solomon Thomas": [
-    "Active",
-    "DT",
-    ""
-   ],
    "Tennessee Titans|Tatum Bethune": [
     "Active",
     "LB",
@@ -4879,6 +4886,11 @@
     "Questionable",
     "DE",
     "questionable"
+   ],
+   "Tennessee Titans|Wan'Dale Robinson": [
+    "Injured Reserve",
+    "WR",
+    "Robinson was spotted in the Titans' locker room Wednesday riding \"on a scooter for his right ankle which is in a boot,\" Turron Davenport of ESPN.com reports."
    ],
    "Tennessee Titans|Xavier Restrepo": [
     "Active",
@@ -5585,17 +5597,17 @@
   }
  },
  "last_counts": {
-  "big_trades": 47,
+  "big_trades": 52,
   "box_score_rows": 0,
   "game_injury_rows": 0,
-  "injury_changes": 6,
+  "injury_changes": 4,
   "sec_new_reports": 0,
   "sec_symbols": 0,
-  "sports_news": 2,
-  "stock_news": 30,
-  "world_news": 33
+  "sports_news": 3,
+  "stock_news": 27,
+  "world_news": 22
  },
- "last_run": "2026-12-23T17:46:40+00:00",
+ "last_run": "2026-12-23T18:14:20+00:00",
  "sec": {},
  "sec_cik": {
   "AAPL": 320193,
@@ -5630,7 +5642,7 @@
  },
  "sec_cik_at": "2026-12-21T04:25:56+00:00",
  "sec_cursor": 6,
- "seconds": 7.8,
+ "seconds": 8.7,
  "seen_ids": [
   "095b2c90c7c3",
   "3a3dda5162b7",
@@ -18019,9 +18031,61 @@
   "f9c6b1311100",
   "26d97d08ced0",
   "6e02f377b8bc",
-  "30d7a971ff4a"
+  "30d7a971ff4a",
+  "b32283dc33ab",
+  "c3b7fc874a21",
+  "2ee56f0c56b4",
+  "b6b0aedfc048",
+  "3214a6603c71",
+  "dc4a6b113df5",
+  "b84aedef697e",
+  "bf25d44df1ee",
+  "32a221cdd514",
+  "a8604a362a60",
+  "476ca54e2aa5",
+  "c55c1b58bb50",
+  "313d3cac4bfd",
+  "308eb2c7c920",
+  "56155fe6d51e",
+  "9e84f618bf67",
+  "ffaf95502895",
+  "5a2efb0a407f",
+  "22e0d4d45a7f",
+  "e780165e1dc9",
+  "6520bdd7e66f",
+  "5a1fdb603ad4",
+  "fea0f4ba8e2f",
+  "c12134c58394",
+  "fea62a47c7b9",
+  "fef9340de842",
+  "bb09873051b0",
+  "b5ab55ac0e11",
+  "60a0a1b676ec",
+  "44e5c9ddaf51",
+  "1c0b55e60443",
+  "f25b62c81791",
+  "ff668190adeb",
+  "73a88c7e62f8",
+  "d73b2adeb18b",
+  "62b7c49a876a",
+  "00b55a5b39cf",
+  "962bc5a65a67",
+  "8069dc6b9a6b",
+  "a4fa828ff594",
+  "d7e7c939ef48",
+  "80b71c973dc8",
+  "9f735b335b00",
+  "57719fc4136c",
+  "9fd634f70484",
+  "83444b9e3e6b",
+  "e4fca98e19b8",
+  "1cf5cf02a5f5",
+  "d9147e219458",
+  "9aef9a01f0eb",
+  "5e30eee54310",
+  "70d71a7877ea"
  ],
  "standings_at": "2026-12-23T07:37:24+00:00",
- "stock_cursor": 0,
- "trades_since": "2026-12-23T17:48:12.597833Z"
+ "stock_cursor": 12,
+ "trades_since": "2026-12-23T18:15:53.922322Z"
 }
