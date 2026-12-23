@@ -131385,17 +131385,17 @@
    "last_seen": 0.285,
    "league": "NCAAMB",
    "mid": 0.285,
-   "payout": null,
+   "payout": 0.0,
    "placed": "2026-12-23T13:09:25.874708+00:00",
-   "pnl": null,
+   "pnl": -5.18,
    "price": 0.29,
    "qty": 17,
    "series": "KXNCAAMBGAME",
-   "settled": null,
+   "settled": "2026-12-23T21:28:58.002803+00:00",
    "side": "yes",
    "spread": 0.01,
    "start": "2026-12-23T19:00:00+00:00",
-   "status": "open",
+   "status": "lost",
    "team": "Robert Morris",
    "ticker": "KXNCAAMBGAME-26DEC23OHIORMU-RMU",
    "volume": 2849
@@ -131507,7 +131507,7 @@
    "fair": 0.5767,
    "fee": 0.14,
    "id": "202612231718-KXNCAAMBGAME-26DEC23ORSTSCU-ORST-yes",
-   "last_seen": 0.585,
+   "last_seen": 0.595,
    "league": "NCAAMB",
    "mid": 0.585,
    "payout": null,
@@ -131632,7 +131632,7 @@
    "fair": 0.2399,
    "fee": 0.27,
    "id": "202612231842-KXNBAGAME-26DEC23CHIMIA-CHI-yes",
-   "last_seen": 0.245,
+   "last_seen": 0.25,
    "league": "NBA",
    "mid": 0.245,
    "payout": null,
@@ -131732,7 +131732,7 @@
    "fair": 0.691,
    "fee": 0.11,
    "id": "202612231842-KXNBAGAME-26DEC23UTANYK-NYK-yes",
-   "last_seen": 0.69,
+   "last_seen": 0.695,
    "league": "NBA",
    "mid": 0.695,
    "payout": null,
@@ -131907,7 +131907,7 @@
    "fair": 0.4453,
    "fee": 0.18,
    "id": "202612232005-KXNBAGAME-26DEC23INDPHX-IND-yes",
-   "last_seen": 0.46,
+   "last_seen": 0.465,
    "league": "NBA",
    "mid": 0.455,
    "payout": null,
@@ -131957,7 +131957,7 @@
    "fair": 0.7325,
    "fee": 0.09,
    "id": "202612232101-KXNBAGAME-26DEC23DALSAC-DAL-yes",
-   "last_seen": 0.725,
+   "last_seen": 0.705,
    "league": "NBA",
    "mid": 0.725,
    "payout": null,
@@ -137449,14 +137449,14 @@
   },
   "KXNCAAMBGAME": {
    "avg_clv": -0.0054,
-   "avg_price": 0.623,
+   "avg_price": 0.622,
    "buckets": {
     "10-20c": [
      99,
      17
     ],
     "20-30c": [
-     110,
+     111,
      27
     ],
     "30-40c": [
@@ -137488,12 +137488,12 @@
      348
     ]
    },
-   "clv_n": 1589,
-   "n": 1590,
-   "pnl": -42.18,
-   "roi": -0.011,
-   "staked": 3844.18,
-   "win_rate": 0.626,
+   "clv_n": 1590,
+   "n": 1591,
+   "pnl": -47.36,
+   "roi": -0.012,
+   "staked": 3849.36,
+   "win_rate": 0.625,
    "won": 995
   },
   "KXNCAAWBGAME": {
@@ -138008,5 +138008,5 @@
    "won": 12
   }
  },
- "updated": "2026-12-23T21:01:02.208719+00:00"
+ "updated": "2026-12-23T21:28:58.002803+00:00"
 }
