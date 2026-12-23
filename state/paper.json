@@ -22767,18 +22767,34 @@
    "strategy": "no-longshot",
    "team": "Uzbekistan",
    "ticker": "KXT20MATCH-26DEC230130UZBTHA-UZB"
+  },
+  {
+   "close": null,
+   "cost": 0.0,
+   "event": "KXNCAAMBGAME-26DEC23GTWNCONN",
+   "fair": 0.9266,
+   "fee": 0.0,
+   "id": "202612230805-KXNCAAMBGAME-26DEC23GTWNCONN-GTWN-no",
+   "last_seen": 0.9,
+   "league": "NCAAMB",
+   "limit": 0.9,
+   "payout": null,
+   "placed": "2026-12-23T08:05:20.738548+00:00",
+   "pnl": null,
+   "price": null,
+   "qty": 44,
+   "reason": "YES at 0.10: fading the longshot with a NO limit at 0.90",
+   "settled": null,
+   "side": "no",
+   "start": "2026-12-23T20:00:00+00:00",
+   "status": "pending",
+   "strategy": "no-longshot",
+   "team": "Georgetown",
+   "ticker": "KXNCAAMBGAME-26DEC23GTWNCONN-GTWN"
   }
  ],
  "cash": 4922.48,
  "log": [
-  {
-   "cash": 823.78,
-   "equity": 895.31,
-   "events": [],
-   "markets": 471,
-   "matched": 46,
-   "t": "2026-12-13T12:35:14.651990+00:00"
-  },
   {
    "cash": 823.78,
    "equity": 895.31,
@@ -27974,6 +27990,17 @@
    "markets": 126,
    "matched": 31,
    "t": "2026-12-23T07:37:24.963812+00:00"
+  },
+  {
+   "cash": 4922.48,
+   "equity": 4922.48,
+   "events": [
+    "new no-longshot KXNCAAMBGAME-26DEC23GTWNCONN-GTWN no x44 @ 0.9",
+    "demo placed KXNCAAMBGAME-26DEC23GTWNCONN-GTWN no x23 @ 90c"
+   ],
+   "markets": 126,
+   "matched": 31,
+   "t": "2026-12-23T08:05:20.738548+00:00"
   }
  ],
  "peak": 5145.18,

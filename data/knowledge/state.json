@@ -367,141 +367,38 @@
  "inj_missing": {
   "NBA": {},
   "NFL": {
-   "Chicago Bears|Coby Bryant": [
-    "Injured Reserve",
-    "S",
-    "Bryant (knee) was not activated from injured reserve and has been ruled out for Saturday's game against Buffalo.",
-    11
-   ],
    "Minnesota Vikings|Eric Wilson": [
     "Active",
     "LB",
     "Wilson recorded two solo tackles and a pass defense during the Vikings' 10-9 win over the Patriots on Thursday.",
-    10
+    11
    ],
    "Minnesota Vikings|Ivan Pace Jr.": [
     "Active",
     "LB",
     "Pace logged eight tackles (four solo) during the Vikings' 10-9 win over the Patriots on Thursday.",
-    10
+    11
    ],
    "Minnesota Vikings|Jalen Redmond": [
     "Active",
     "DT",
     "Redmond registered six tackles (four solo), including 0.5 sacks, and one pass defense during Minnesota's 10-9 win over New England on Thursday.",
-    10
+    11
    ],
    "New England Patriots|A.J. Brown": [
     "Injured Reserve",
     "WR",
     "Brown could be recovered from his hamstring injury by the start of the playoffs if the Patriots clinch a spot, Ian Rapoport of NFL Network reports.",
-    10
+    11
    ],
    "New England Patriots|Harold Landry III": [
     "Out",
     "LB",
     "Patriots head coach Mike Vrabel said Tuesday that Landry won't be designated for return from the PUP list this week while he continues to recover from a knee injury, Doug Kyed of the Boston Herald reports. \"We're continuing to evaluate Harold,\" Vrabel said. \"I know he's working like crazy to come ba",
-    10
-   ],
-   "Pittsburgh Steelers|Lew Nichols": [
-    "Active",
-    "RB",
-    "Nichols didn't play any offensive snaps in Monday night's 27-9 loss to the Jaguars.",
-    11
-   ],
-   "Washington Commanders|Jayden Daniels": [
-    "Active",
-    "QB",
-    "Daniels completed 15 of 22 passes for 192 yards and two touchdowns with two interceptions in Sunday's 22-21 loss to the Falcons. He added 21 yards on six carries.",
     11
    ]
   },
-  "NHL": {
-   "Buffalo Sabres|Matt Grzelcyk": [
-    "Injured Reserve",
-    "D",
-    "Grzelcyk (lower body) suffered a \"flare-up\" and could be out for at least \"a few days,\" head coach Lindy Ruff told Rachel Lenzi of The Buffalo News on Tuesday.",
-    4
-   ],
-   "Florida Panthers|Jonah Gadjovich": [
-    "Injured Reserve",
-    "LW",
-    "Gadjovich (neck) took the ice Thursday in a non-contact sweater, George Richards of Florida Hockey Now reports.",
-    4
-   ],
-   "New York Islanders|Alexander Romanov": [
-    "Injured Reserve",
-    "D",
-    "ir",
-    4
-   ],
-   "New York Rangers|Igor Shesterkin": [
-    "Injured Reserve",
-    "G",
-    "Shesterkin will require surgery and a lengthy rehab process to address his season-ending right knee injury, Vince Z. Mercogliano of The Athletic reports Sunday.",
-    4
-   ],
-   "New York Rangers|Joe Veleno": [
-    "Injured Reserve",
-    "C",
-    "Veleno (lower body) skated on his own before Friday's practice session, Colin Stephenson of Newsday reports.",
-    4
-   ],
-   "New York Rangers|Oliver Bjorkstrand": [
-    "Injured Reserve",
-    "RW",
-    "Bjorkstrand (upper body) is expected to be sidelined for 2-3 months, Peter Baugh of The Athletic reports Saturday.",
-    4
-   ],
-   "Philadelphia Flyers|Nikita Grebenkin": [
-    "Injured Reserve",
-    "RW",
-    "Grebenkin (back) underwent successful surgery and is expected to miss at least four months.",
-    4
-   ],
-   "Pittsburgh Penguins|Ryan Graves": [
-    "Injured Reserve",
-    "D",
-    "Graves (lower body) is out indefinitely and was placed on injured reserve Sunday.",
-    4
-   ],
-   "St. Louis Blues|Torey Krug": [
-    "Injured Reserve",
-    "D",
-    "Krug (ankle) was placed on long-term injured reserve by the Blues on Monday, per PuckPedia.",
-    4
-   ],
-   "Toronto Maple Leafs|Max Domi": [
-    "Injured Reserve",
-    "C",
-    "Domi (back) was transferred from the non-roster list to long-term injured reserve Wednesday, per PuckPedia.",
-    4
-   ],
-   "Toronto Maple Leafs|Miles Wood": [
-    "Injured Reserve",
-    "LW",
-    "Wood (undisclosed) was transferred to long-term injured reserve Wednesday, David Alter of The Hockey News reports.",
-    4
-   ],
-   "Vancouver Canucks|Thatcher Demko": [
-    "Injured Reserve",
-    "G",
-    "Co-president of hockey operations Henrik Sedin said Monday that he hopes Demko (hip) will be ready to return before Christmas, Kevin Woodley of NHL.com reports.",
-    4
-   ],
-   "Vegas Golden Knights|Rasmus Andersson": [
-    "Out",
-    "D",
-    "out",
-    11
-   ],
-   "Winnipeg Jets|Nick Bjugstad": [
-    "Injured Reserve",
-    "C",
-    "Bjugstad (pectoral), Dawson Mercer, Nico Daws, Alexander Command and a pair of draft picks were traded to the Jets from the Devils on Friday in exchange for Connor Hellebuyck.",
-    4
-   ]
-  }
+  "NHL": {}
  },
  "injuries": {
   "NBA": {
@@ -5139,6 +5036,11 @@
     "C",
     "Kulich (lower body) won't play against Pittsburgh on Tuesday, Rachel Lenzi of The Buffalo News reports."
    ],
+   "Buffalo Sabres|Matt Grzelcyk": [
+    "Injured Reserve",
+    "D",
+    "Grzelcyk (lower body) suffered a \"flare-up\" and could be out for at least \"a few days,\" head coach Lindy Ruff told Rachel Lenzi of The Buffalo News on Tuesday."
+   ],
    "Buffalo Sabres|Mattias Samuelsson": [
     "Injured Reserve",
     "D",
@@ -5279,6 +5181,11 @@
     "LW",
     "ir"
    ],
+   "Florida Panthers|Jonah Gadjovich": [
+    "Injured Reserve",
+    "LW",
+    "Gadjovich (neck) took the ice Thursday in a non-contact sweater, George Richards of Florida Hockey Now reports."
+   ],
    "Los Angeles Kings|Darcy Kuemper": [
     "Injured Reserve",
     "G",
@@ -5313,6 +5220,11 @@
     "Injured Reserve",
     "D",
     "Kovacevic (ankle) was moved to long-term injured reserve Friday."
+   ],
+   "New York Islanders|Alexander Romanov": [
+    "Injured Reserve",
+    "D",
+    "ir"
    ],
    "New York Islanders|Anthony Duclair": [
     "Injured Reserve",
@@ -5359,6 +5271,21 @@
     "RW",
     "Tolvanen (lower body) is expected to be sidelined for the next three and a half to four months, per Vince Z. Mercogliano of The Athletic."
    ],
+   "New York Rangers|Igor Shesterkin": [
+    "Injured Reserve",
+    "G",
+    "Shesterkin will require surgery and a lengthy rehab process to address his season-ending right knee injury, Vince Z. Mercogliano of The Athletic reports Sunday."
+   ],
+   "New York Rangers|Joe Veleno": [
+    "Injured Reserve",
+    "C",
+    "Veleno (lower body) skated on his own before Friday's practice session, Colin Stephenson of Newsday reports."
+   ],
+   "New York Rangers|Oliver Bjorkstrand": [
+    "Injured Reserve",
+    "RW",
+    "Bjorkstrand (upper body) is expected to be sidelined for 2-3 months, Peter Baugh of The Athletic reports Saturday."
+   ],
    "Ottawa Senators|Warren Foegele": [
     "Injured Reserve",
     "LW",
@@ -5378,6 +5305,11 @@
     "Day-To-Day",
     "RW",
     "day-to-day"
+   ],
+   "Philadelphia Flyers|Nikita Grebenkin": [
+    "Injured Reserve",
+    "RW",
+    "Grebenkin (back) underwent successful surgery and is expected to miss at least four months."
    ],
    "Philadelphia Flyers|Owen Tippett": [
     "Injured Reserve",
@@ -5408,6 +5340,11 @@
     "Injured Reserve",
     "RW",
     "Rakell (upper body) was placed on injured reserve Friday and is considered week-to-week."
+   ],
+   "Pittsburgh Penguins|Ryan Graves": [
+    "Injured Reserve",
+    "D",
+    "Graves (lower body) is out indefinitely and was placed on injured reserve Sunday."
    ],
    "Pittsburgh Penguins|Samuel Girard": [
     "Out",
@@ -5464,6 +5401,11 @@
     "C",
     "General manager Alex Steen said Monday that Dube (neck) will likely be unavailable until at least early January, Lou Korac of NHL.com reports."
    ],
+   "St. Louis Blues|Torey Krug": [
+    "Injured Reserve",
+    "D",
+    "Krug (ankle) was placed on long-term injured reserve by the Blues on Monday, per PuckPedia."
+   ],
    "Tampa Bay Lightning|Brandon Hagel": [
     "Injured Reserve",
     "LW",
@@ -5509,6 +5451,16 @@
     "D",
     "ir"
    ],
+   "Toronto Maple Leafs|Max Domi": [
+    "Injured Reserve",
+    "C",
+    "Domi (back) was transferred from the non-roster list to long-term injured reserve Wednesday, per PuckPedia."
+   ],
+   "Toronto Maple Leafs|Miles Wood": [
+    "Injured Reserve",
+    "LW",
+    "Wood (undisclosed) was transferred to long-term injured reserve Wednesday, David Alter of The Hockey News reports."
+   ],
    "Toronto Maple Leafs|William Villeneuve": [
     "Injured Reserve",
     "D",
@@ -5549,6 +5501,11 @@
     "LW",
     "ir-nr"
    ],
+   "Vancouver Canucks|Thatcher Demko": [
+    "Injured Reserve",
+    "G",
+    "Co-president of hockey operations Henrik Sedin said Monday that he hopes Demko (hip) will be ready to return before Christmas, Kevin Woodley of NHL.com reports."
+   ],
    "Vancouver Canucks|Zeev Buium": [
     "Injured Reserve",
     "D",
@@ -5584,6 +5541,11 @@
     "D",
     "Salomonsson (undisclosed) is not expected to be in the lineup against the Predators on Tuesday."
    ],
+   "Winnipeg Jets|Nick Bjugstad": [
+    "Injured Reserve",
+    "C",
+    "Bjugstad (pectoral), Dawson Mercer, Nico Daws, Alexander Command and a pair of draft picks were traded to the Jets from the Devils on Friday in exchange for Connor Hellebuyck."
+   ],
    "Winnipeg Jets|Nico Daws": [
     "Out",
     "G",
@@ -5597,18 +5559,17 @@
   }
  },
  "last_counts": {
-  "big_trades": 52,
+  "big_trades": 50,
   "box_score_rows": 0,
   "game_injury_rows": 0,
   "injury_changes": 4,
   "sec_new_reports": 0,
   "sec_symbols": 0,
-  "sports_news": 0,
-  "standings_teams": 114,
-  "stock_news": 10,
-  "world_news": 13
+  "sports_news": 8,
+  "stock_news": 27,
+  "world_news": 12
  },
- "last_run": "2026-12-23T07:37:24+00:00",
+ "last_run": "2026-12-23T08:05:20+00:00",
  "sec": {},
  "sec_cik": {
   "AAPL": 320193,
@@ -5643,7 +5604,7 @@
  },
  "sec_cik_at": "2026-12-21T04:25:56+00:00",
  "sec_cursor": 6,
- "seconds": 8.0,
+ "seconds": 8.7,
  "seen_ids": [
   "095b2c90c7c3",
   "3a3dda5162b7",
@@ -17042,9 +17003,56 @@
   "4f674c87eb58",
   "2e381779cc82",
   "98a0b2cd7fa1",
-  "383e5a5cc237"
+  "383e5a5cc237",
+  "16a5114f3115",
+  "f63ddb8b1313",
+  "de0c31db72ca",
+  "dc9e12fab42c",
+  "8cd745cf4b35",
+  "b1154c737711",
+  "891e86782a5a",
+  "8ba150c3fdef",
+  "dc2cacb6197e",
+  "f649adeed8d3",
+  "6bd0fb9056a1",
+  "67c24541bfc8",
+  "c31c3d826f02",
+  "59548aca2be9",
+  "941efc46c46b",
+  "230fa0333147",
+  "83fc759e9c8c",
+  "27e4384ea8dc",
+  "081ae140e639",
+  "1a827d456620",
+  "42767316ecc2",
+  "0322705d0094",
+  "640809fd2da6",
+  "d0aa2ab34010",
+  "c89f2361c4ac",
+  "e2b367d2d824",
+  "a792aaa3cf7d",
+  "b05a64eb4214",
+  "01fdcc05f37d",
+  "4259d5e23e95",
+  "750ac1186cb7",
+  "042ba1e7f1c5",
+  "51d4d16df399",
+  "618989f52af3",
+  "61467b147927",
+  "81635f963385",
+  "49f594d2efc9",
+  "ce740328655f",
+  "51702dc497f3",
+  "ef4671363c98",
+  "d590009bd5b0",
+  "9957c2a8bf64",
+  "88fe02dc78b4",
+  "49ac970af501",
+  "6eb3cb1825a6",
+  "9ac11778b05c",
+  "68898e3dd3db"
  ],
  "standings_at": "2026-12-23T07:37:24+00:00",
- "stock_cursor": 24,
- "trades_since": "2026-12-23T07:38:56.160409Z"
+ "stock_cursor": 36,
+ "trades_since": "2026-12-23T08:06:52.985166Z"
 }
