@@ -22847,7 +22847,7 @@
    "fair": null,
    "fee": 0.27,
    "id": "202612231118-KXNCAAWBGAME-26DEC23XAVHALL-HALL-no",
-   "last_seen": 0.215,
+   "last_seen": 0.205,
    "league": "",
    "limit": null,
    "payout": null,
@@ -22887,18 +22887,34 @@
    "strategy": "no-longshot",
    "team": "Norfolk St.",
    "ticker": "KXNCAAWBGAME-26DEC23NORFHP-NORF"
+  },
+  {
+   "close": null,
+   "cost": 0.0,
+   "event": "KXNCAAMBGAME-26DEC23SELADAY",
+   "fair": 0.9485,
+   "fee": 0.0,
+   "id": "202612231213-KXNCAAMBGAME-26DEC23SELADAY-SELA-no",
+   "last_seen": 0.92,
+   "league": "NCAAMB",
+   "limit": 0.92,
+   "payout": null,
+   "placed": "2026-12-23T12:13:41.937213+00:00",
+   "pnl": null,
+   "price": null,
+   "qty": 43,
+   "reason": "YES at 0.08: fading the longshot with a NO limit at 0.92",
+   "settled": null,
+   "side": "no",
+   "start": "2026-12-24T00:00:00+00:00",
+   "status": "pending",
+   "strategy": "no-longshot",
+   "team": "Southeastern Louisiana",
+   "ticker": "KXNCAAMBGAME-26DEC23SELADAY-SELA"
   }
  ],
  "cash": 4917.38,
  "log": [
-  {
-   "cash": 905.05,
-   "equity": 912.86,
-   "events": [],
-   "markets": 252,
-   "matched": 21,
-   "t": "2026-12-13T23:34:29.005433+00:00"
-  },
   {
    "cash": 905.05,
    "equity": 912.86,
@@ -28067,6 +28083,16 @@
    "markets": 114,
    "matched": 31,
    "t": "2026-12-23T11:46:09.505482+00:00"
+  },
+  {
+   "cash": 4917.38,
+   "equity": 4922.48,
+   "events": [
+    "new no-longshot KXNCAAMBGAME-26DEC23SELADAY-SELA no x43 @ 0.92"
+   ],
+   "markets": 114,
+   "matched": 31,
+   "t": "2026-12-23T12:13:41.937213+00:00"
   }
  ],
  "peak": 5145.18,
