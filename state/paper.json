@@ -22770,24 +22770,24 @@
   },
   {
    "close": null,
-   "cost": 0.0,
+   "cost": 39.6,
    "event": "KXNCAAMBGAME-26DEC23GTWNCONN",
    "fair": 0.9266,
-   "fee": 0.0,
+   "fee": 0.07,
    "id": "202612230805-KXNCAAMBGAME-26DEC23GTWNCONN-GTWN-no",
-   "last_seen": 0.9,
+   "last_seen": 0.895,
    "league": "NCAAMB",
    "limit": 0.9,
    "payout": null,
    "placed": "2026-12-23T08:05:20.738548+00:00",
    "pnl": null,
-   "price": null,
+   "price": 0.9,
    "qty": 44,
    "reason": "YES at 0.10: fading the longshot with a NO limit at 0.90",
    "settled": null,
    "side": "no",
    "start": "2026-12-23T20:00:00+00:00",
-   "status": "pending",
+   "status": "open",
    "strategy": "no-longshot",
    "team": "Georgetown",
    "ticker": "KXNCAAMBGAME-26DEC23GTWNCONN-GTWN"
@@ -22937,18 +22937,8 @@
    "ticker": "KXNCAAMBGAME-26DEC23IDHOASU-IDHO"
   }
  ],
- "cash": 4917.38,
+ "cash": 4877.71,
  "log": [
-  {
-   "cash": 877.89,
-   "equity": 912.86,
-   "events": [
-    "cancelled KXNCAAMBGAME-26DEC13UCLAWASH-UCLA yes (not filled before start)"
-   ],
-   "markets": 304,
-   "matched": 20,
-   "t": "2026-12-14T01:22:22.418328+00:00"
-  },
   {
    "cash": 877.89,
    "equity": 912.86,
@@ -28114,6 +28104,16 @@
    "markets": 114,
    "matched": 31,
    "t": "2026-12-23T13:37:04.649418+00:00"
+  },
+  {
+   "cash": 4877.71,
+   "equity": 4922.48,
+   "events": [
+    "filled KXNCAAMBGAME-26DEC23GTWNCONN-GTWN no at 0.9"
+   ],
+   "markets": 114,
+   "matched": 31,
+   "t": "2026-12-23T14:05:00.052641+00:00"
   }
  ],
  "peak": 5145.18,
