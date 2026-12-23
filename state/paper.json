@@ -22911,21 +22911,34 @@
    "strategy": "no-longshot",
    "team": "Southeastern Louisiana",
    "ticker": "KXNCAAMBGAME-26DEC23SELADAY-SELA"
+  },
+  {
+   "close": null,
+   "cost": 0.0,
+   "event": "KXNCAAMBGAME-26DEC23IDHOASU",
+   "fair": 0.974,
+   "fee": 0.0,
+   "id": "202612231309-KXNCAAMBGAME-26DEC23IDHOASU-IDHO-no",
+   "last_seen": 0.97,
+   "league": "NCAAMB",
+   "limit": 0.97,
+   "payout": null,
+   "placed": "2026-12-23T13:09:25.874708+00:00",
+   "pnl": null,
+   "price": null,
+   "qty": 41,
+   "reason": "YES at 0.03: fading the longshot with a NO limit at 0.97",
+   "settled": null,
+   "side": "no",
+   "start": "2026-12-24T01:00:00+00:00",
+   "status": "pending",
+   "strategy": "no-longshot",
+   "team": "Idaho",
+   "ticker": "KXNCAAMBGAME-26DEC23IDHOASU-IDHO"
   }
  ],
  "cash": 4917.38,
  "log": [
-  {
-   "cash": 905.05,
-   "equity": 912.86,
-   "events": [
-    "new no-longshot KXNCAAMBGAME-26DEC14WINWYO-WIN no x28 @ 0.97",
-    "demo placed KXNCAAMBGAME-26DEC14WINWYO-WIN no x28 @ 97c"
-   ],
-   "markets": 266,
-   "matched": 20,
-   "t": "2026-12-14T00:28:25.882044+00:00"
-  },
   {
    "cash": 877.89,
    "equity": 912.86,
@@ -28093,6 +28106,16 @@
    "markets": 114,
    "matched": 31,
    "t": "2026-12-23T12:41:09.736594+00:00"
+  },
+  {
+   "cash": 4917.38,
+   "equity": 4922.48,
+   "events": [
+    "new no-longshot KXNCAAMBGAME-26DEC23IDHOASU-IDHO no x41 @ 0.97"
+   ],
+   "markets": 114,
+   "matched": 31,
+   "t": "2026-12-23T13:09:25.874708+00:00"
   }
  ],
  "peak": 5145.18,

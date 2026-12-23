@@ -131107,7 +131107,7 @@
    "fair": null,
    "fee": 0.14,
    "id": "202612231023-KXT20MATCH-26DEC231000MAJTITYSHGIA-YSHGIA-yes",
-   "last_seen": 0.61,
+   "last_seen": 0.605,
    "league": "",
    "mid": 0.615,
    "payout": null,
@@ -131132,7 +131132,7 @@
    "fair": null,
    "fee": 0.14,
    "id": "202612231023-KXVALORANTGAME-26DEC231000MISATT-TT-yes",
-   "last_seen": 0.59,
+   "last_seen": 0.585,
    "league": "",
    "mid": 0.575,
    "payout": null,
@@ -131349,9 +131349,59 @@
    "team": "Incarnate Word",
    "ticker": "KXNCAAWBGAME-26DEC23IWSMU-IW",
    "volume": 4984
+  },
+  {
+   "close": null,
+   "cost": 4.8,
+   "event": "KXNCAAFGAME-26DEC23ULLJVST",
+   "fair": 0.3943,
+   "fee": 0.21,
+   "id": "202612231309-KXNCAAFGAME-26DEC23ULLJVST-JVST-yes",
+   "last_seen": 0.395,
+   "league": "CFB",
+   "mid": 0.395,
+   "payout": null,
+   "placed": "2026-12-23T13:09:25.874708+00:00",
+   "pnl": null,
+   "price": 0.4,
+   "qty": 12,
+   "series": "KXNCAAFGAME",
+   "settled": null,
+   "side": "yes",
+   "spread": 0.01,
+   "start": "2026-12-23T19:00:00+00:00",
+   "status": "open",
+   "team": "Jacksonville St.",
+   "ticker": "KXNCAAFGAME-26DEC23ULLJVST-JVST",
+   "volume": 39444
+  },
+  {
+   "close": null,
+   "cost": 4.93,
+   "event": "KXNCAAMBGAME-26DEC23OHIORMU",
+   "fair": 0.2912,
+   "fee": 0.25,
+   "id": "202612231309-KXNCAAMBGAME-26DEC23OHIORMU-RMU-yes",
+   "last_seen": 0.285,
+   "league": "NCAAMB",
+   "mid": 0.285,
+   "payout": null,
+   "placed": "2026-12-23T13:09:25.874708+00:00",
+   "pnl": null,
+   "price": 0.29,
+   "qty": 17,
+   "series": "KXNCAAMBGAME",
+   "settled": null,
+   "side": "yes",
+   "spread": 0.01,
+   "start": "2026-12-23T19:00:00+00:00",
+   "status": "open",
+   "team": "Robert Morris",
+   "ticker": "KXNCAAMBGAME-26DEC23OHIORMU-RMU",
+   "volume": 2849
   }
  ],
- "cash": 4784.55,
+ "cash": 4774.36,
  "refills": [
   {
    "added": 635.09,
@@ -131365,8 +131415,6 @@
   }
  ],
  "seen_events": [
-  "KXEPLGAME-26NOV28IPSAVL",
-  "KXEPLGAME-26NOV28LEECOV",
   "KXEPLGAME-26NOV28MUNBRE",
   "KXEPLGAME-26NOV29ARSMCI",
   "KXEPLGAME-26NOV29BRINEW",
@@ -131847,6 +131895,7 @@
   "KXNCAAFGAME-26DEC22ASUWASH",
   "KXNCAAFGAME-26DEC22DELMOH",
   "KXNCAAFGAME-26DEC22TOLGASO",
+  "KXNCAAFGAME-26DEC23ULLJVST",
   "KXNCAAFGAME-26NOV13FSUPITT",
   "KXNCAAFGAME-26NOV13HOUCOLO",
   "KXNCAAFGAME-26NOV13ILLUCLA",
@@ -133008,6 +133057,7 @@
   "KXNCAAMBGAME-26DEC22WYOLMU",
   "KXNCAAMBGAME-26DEC23ALSTHAW",
   "KXNCAAMBGAME-26DEC23NJITWAG",
+  "KXNCAAMBGAME-26DEC23OHIORMU",
   "KXNCAAMBGAME-26NOV13ALCNTARL",
   "KXNCAAMBGAME-26NOV13AMCCFSU",
   "KXNCAAMBGAME-26NOV13APPCHAR",
@@ -137358,5 +137408,5 @@
    "won": 12
   }
  },
- "updated": "2026-12-23T12:41:09.736594+00:00"
+ "updated": "2026-12-23T13:09:25.874708+00:00"
 }
