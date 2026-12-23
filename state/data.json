@@ -131260,17 +131260,17 @@
    "last_seen": 0.675,
    "league": "NCAAMB",
    "mid": 0.595,
-   "payout": null,
+   "payout": 8.0,
    "placed": "2026-12-23T12:13:41.937213+00:00",
-   "pnl": null,
+   "pnl": 3.06,
    "price": 0.6,
    "qty": 8,
    "series": "KXNCAAMBGAME",
-   "settled": null,
+   "settled": "2026-12-23T20:33:28.448056+00:00",
    "side": "yes",
    "spread": 0.01,
    "start": "2026-12-23T18:00:00+00:00",
-   "status": "open",
+   "status": "won",
    "team": "Wagner",
    "ticker": "KXNCAAMBGAME-26DEC23NJITWAG-WAG",
    "volume": 13543
@@ -131426,7 +131426,7 @@
    "volume": 12885
   },
   {
-   "close": null,
+   "close": 0.415,
    "cost": 4.62,
    "event": "KXNCAAMBGAME-26DEC23UNMBSU",
    "fair": 0.4083,
@@ -131507,7 +131507,7 @@
    "fair": 0.5767,
    "fee": 0.14,
    "id": "202612231718-KXNCAAMBGAME-26DEC23ORSTSCU-ORST-yes",
-   "last_seen": 0.595,
+   "last_seen": 0.585,
    "league": "NCAAMB",
    "mid": 0.585,
    "payout": null,
@@ -131832,7 +131832,7 @@
    "fair": 0.7096,
    "fee": 0.11,
    "id": "202612231909-KXNBAGAME-26DEC23TORMEM-MEM-yes",
-   "last_seen": 0.695,
+   "last_seen": 0.685,
    "league": "NBA",
    "mid": 0.705,
    "payout": null,
@@ -131951,7 +131951,7 @@
    "volume": 55381
   }
  ],
- "cash": 4775.33,
+ "cash": 4783.33,
  "refills": [
   {
    "added": 635.09,
@@ -137418,8 +137418,8 @@
      95
     ],
     "50-60c": [
-     230,
-     123
+     231,
+     124
     ],
     "60-70c": [
      169,
@@ -137438,13 +137438,13 @@
      348
     ]
    },
-   "clv_n": 1588,
-   "n": 1589,
-   "pnl": -45.24,
-   "roi": -0.012,
-   "staked": 3839.24,
+   "clv_n": 1589,
+   "n": 1590,
+   "pnl": -42.18,
+   "roi": -0.011,
+   "staked": 3844.18,
    "win_rate": 0.626,
-   "won": 994
+   "won": 995
   },
   "KXNCAAWBGAME": {
    "avg_clv": -0.0097,
@@ -137958,5 +137958,5 @@
    "won": 12
   }
  },
- "updated": "2026-12-23T20:05:47.091408+00:00"
+ "updated": "2026-12-23T20:33:28.448056+00:00"
 }
