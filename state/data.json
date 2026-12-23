@@ -131135,17 +131135,17 @@
    "last_seen": 0.605,
    "league": "",
    "mid": 0.575,
-   "payout": null,
+   "payout": 8.0,
    "placed": "2026-12-23T10:23:32.096718+00:00",
-   "pnl": null,
+   "pnl": 3.14,
    "price": 0.59,
    "qty": 8,
    "series": "KXVALORANTGAME",
-   "settled": null,
+   "settled": "2026-12-23T17:46:40.044716+00:00",
    "side": "yes",
    "spread": 0.03,
    "start": "2026-12-23T16:00:00+00:00",
-   "status": "open",
+   "status": "won",
    "team": "Trigon Titans",
    "ticker": "KXVALORANTGAME-26DEC231000MISATT-TT",
    "volume": 326
@@ -131307,7 +131307,7 @@
    "fair": null,
    "fee": 0.3,
    "id": "202612231213-KXNCAAWBGAME-26DEC23CSULCHI-LCHI-yes",
-   "last_seen": 0.145,
+   "last_seen": 0.135,
    "league": "",
    "mid": 0.155,
    "payout": null,
@@ -131332,7 +131332,7 @@
    "fair": null,
    "fee": 0.03,
    "id": "202612231213-KXNCAAWBGAME-26DEC23IWSMU-IW-no",
-   "last_seen": 0.915,
+   "last_seen": 0.905,
    "league": "",
    "mid": 0.905,
    "payout": null,
@@ -131432,7 +131432,7 @@
    "fair": 0.4083,
    "fee": 0.19,
    "id": "202612231432-KXNCAAMBGAME-26DEC23UNMBSU-BSU-yes",
-   "last_seen": 0.405,
+   "last_seen": 0.415,
    "league": "NCAAMB",
    "mid": 0.415,
    "payout": null,
@@ -131482,7 +131482,7 @@
    "fair": 0.2454,
    "fee": 0.27,
    "id": "202612231718-KXNCAAMBGAME-26DEC23MARQBUT-BUT-yes",
-   "last_seen": 0.245,
+   "last_seen": 0.225,
    "league": "NCAAMB",
    "mid": 0.245,
    "payout": null,
@@ -131526,7 +131526,7 @@
    "volume": 27244
   }
  ],
- "cash": 4749.61,
+ "cash": 4757.61,
  "refills": [
   {
    "added": 635.09,
@@ -137439,7 +137439,7 @@
    "won": 20
   },
   "KXVALORANTGAME": {
-   "avg_clv": -0.0298,
+   "avg_clv": -0.0296,
    "avg_price": 0.529,
    "buckets": {
     "00-10c": [
@@ -137463,8 +137463,8 @@
      22
     ],
     "50-60c": [
-     41,
-     24
+     42,
+     25
     ],
     "60-70c": [
      60,
@@ -137483,13 +137483,13 @@
      7
     ]
    },
-   "clv_n": 291,
-   "n": 299,
-   "pnl": -78.15,
-   "roi": -0.117,
-   "staked": 667.15,
-   "win_rate": 0.518,
-   "won": 155
+   "clv_n": 292,
+   "n": 300,
+   "pnl": -75.01,
+   "roi": -0.112,
+   "staked": 672.01,
+   "win_rate": 0.52,
+   "won": 156
   },
   "KXWTAMATCH": {
    "avg_clv": -0.0091,
@@ -137533,5 +137533,5 @@
    "won": 12
   }
  },
- "updated": "2026-12-23T17:18:37.919743+00:00"
+ "updated": "2026-12-23T17:46:40.044716+00:00"
 }

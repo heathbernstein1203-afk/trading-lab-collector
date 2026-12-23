@@ -370,7 +370,7 @@
     "Day-To-Day",
     "C",
     "Sharpe (hip) is listed as questionable for Wednesday's game against the Spurs.",
-    2
+    3
    ]
   },
   "NFL": {
@@ -378,16 +378,23 @@
     "Active",
     "DT",
     "",
-    2
+    3
    ],
    "Tampa Bay Buccaneers|JJ Roberts": [
     "Active",
     "S",
     "",
-    1
+    2
    ]
   },
-  "NHL": {}
+  "NHL": {
+   "Toronto Maple Leafs|Cade Webber": [
+    "Injured Reserve",
+    "D",
+    "ir-nr",
+    1
+   ]
+  }
  },
  "injuries": {
   "NBA": {
@@ -467,9 +474,9 @@
     "Williams (hamstring) has been downgraded to questionable for Wednesday's game at Miami."
    ],
    "Cleveland Cavaliers|Jaylon Tyson": [
-    "Day-To-Day",
+    "Out",
     "G",
-    "Tyson (ankle management) is questionable for Wednesday's game against the Wizards."
+    "Tyson is expected to miss at least the next 7-10 days while continuing treatment and rehabilitation of his right ankle."
    ],
    "Cleveland Cavaliers|Nae'Qwan Tomlin": [
     "Out",
@@ -724,7 +731,7 @@
    "Minnesota Timberwolves|Terrence Shannon Jr.": [
     "Out",
     "G",
-    "Shannon (wrist) is listed as questionable for Wednesday's game against the Bucks."
+    "Shannon (wrist) has been ruled out for Wednesday's game against Milwaukee, according to the Timberwolves' official injury report."
    ],
    "New Orleans Pelicans|Bennedict Mathurin": [
     "Out",
@@ -735,6 +742,11 @@
     "Out",
     "F",
     "Matkovic (Achilles) is listed as questionable for Wednesday's game against the Thunder."
+   ],
+   "New Orleans Pelicans|Zion Williamson": [
+    "Out",
+    "F",
+    "Williamson closed Sunday's 109-96 loss to the Spurs with 17 points (7-16 FG, 1-1 3Pt, 2-4 FT), four rebounds, three assists, two blocks and one steal in 40 minutes."
    ],
    "New York Knicks|Jalen Brunson": [
     "Day-To-Day",
@@ -811,6 +823,11 @@
     "F",
     "Nelson recently underwent a second surgery on his left ankle and is without a timetable for a return, Jason Beede of the Orlando Sentinel reports."
    ],
+   "Orlando Magic|Jase Richardson": [
+    "Out",
+    "G",
+    "Richardson (concussion) has been ruled out for Wednesday's game against Charlotte."
+   ],
    "Orlando Magic|Jonathan Isaac": [
     "Out",
     "F",
@@ -865,6 +882,11 @@
     "Out",
     "C",
     "Williams underwent surgery Thursday to repair a torn labrum in his left shoulder and will miss an extended period of time, Shams Charania of ESPN reports."
+   ],
+   "Phoenix Suns|Miles Bridges": [
+    "Day-To-Day",
+    "F",
+    "Bridges (foot/ankle) is listed as questionable for Wednesday's game versus Indiana."
    ],
    "Portland Trail Blazers|Damian Lillard": [
     "Out",
@@ -965,6 +987,11 @@
     "Out",
     "G",
     "Green (ankle) was spotted participating in shooting drills during Tuesday's practice, per Shreyas Laddha of The Salt Lake Tribune."
+   ],
+   "Washington Wizards|Anthony Davis": [
+    "Day-To-Day",
+    "F",
+    "Davis (back) is listed as questionable for Wednesday's game against Cleveland."
    ],
    "Washington Wizards|Jamir Watkins": [
     "Out",
@@ -1946,7 +1973,7 @@
    "Cleveland Browns|Quinshon Judkins": [
     "Questionable",
     "RB",
-    "questionable"
+    "Coach Todd Monken said that Judkins (concussion) will practice Wednesday, Chris Easterling of the Akron Beacon Journal reports."
    ],
    "Cleveland Browns|Raheim Sanders": [
     "Active",
@@ -2196,7 +2223,7 @@
    "Denver Broncos|Mike McGlinchey": [
     "Questionable",
     "OT",
-    "McGlinchey sustained a high-ankle sprain during the Broncos' 31-30 win over the Raiders on Sunday, Tom Pelissero of Netflix reports."
+    "McGlinchey sustained a high ankle sprain during the Broncos' 31-30 win over the Raiders on Sunday, Tom Pelissero of Netflix reports."
    ],
    "Denver Broncos|Pat Bryant": [
     "Active",
@@ -3251,7 +3278,7 @@
    "Los Angeles Rams|Byron Young": [
     "Questionable",
     "LB",
-    "Young (thigh) was estimated as a non-participant on the Rams' injury report Tuesday, Stu Jackson of the Rams' official site reports."
+    "Young (thigh) was estimated as a nonparticipant on the Rams' injury report Tuesday, Stu Jackson of the Rams' official site reports."
    ],
    "Los Angeles Rams|CJ Daniels": [
     "Active",
@@ -4131,7 +4158,7 @@
    "Philadelphia Eagles|Darius Cooper": [
     "Questionable",
     "WR",
-    "Cooper (knee) was estimated as a non-participant on the Eagles' injury report Tuesday."
+    "Cooper (knee) was estimated as a nonparticipant on the Eagles' injury report Tuesday."
    ],
    "Philadelphia Eagles|DeVonta Smith": [
     "Active",
@@ -4634,9 +4661,9 @@
     "Sharp caught his only target for four yards during Sunday's 32-20 loss versus New Orleans. He also recorded one solo tackle in kickoff coverage."
    ],
    "Tampa Bay Buccaneers|Bucky Irving": [
-    "Questionable",
+    "Doubtful",
     "RB",
-    "questionable"
+    "doubtful"
    ],
    "Tampa Bay Buccaneers|Cade Otton": [
     "Active",
@@ -4976,7 +5003,7 @@
    "Washington Commanders|Treylon Burks": [
     "Doubtful",
     "WR",
-    "Commanders head coach Dan Quinn said that Burks (quadriceps) won't practice Tuesday, John Keim of ESPN.com reports."
+    "Burks (quadriceps) isn't on the field for Wednesday's practice, Martenzie Johnson of WashingtonSun.com reports."
    ],
    "Washington Commanders|Van Jefferson": [
     "Active",
@@ -5430,11 +5457,6 @@
     "C",
     "Gourde (lower body) is week-to-week, per Eduardo A. Encina of the Tampa Bay Times on Saturday."
    ],
-   "Toronto Maple Leafs|Cade Webber": [
-    "Injured Reserve",
-    "D",
-    "ir-nr"
-   ],
    "Toronto Maple Leafs|Chris Tanev": [
     "Injured Reserve",
     "D",
@@ -5563,17 +5585,17 @@
   }
  },
  "last_counts": {
-  "big_trades": 29,
+  "big_trades": 47,
   "box_score_rows": 0,
   "game_injury_rows": 0,
-  "injury_changes": 3,
+  "injury_changes": 6,
   "sec_new_reports": 0,
   "sec_symbols": 0,
-  "sports_news": 4,
-  "stock_news": 40,
-  "world_news": 32
+  "sports_news": 2,
+  "stock_news": 30,
+  "world_news": 33
  },
- "last_run": "2026-12-23T17:18:37+00:00",
+ "last_run": "2026-12-23T17:46:40+00:00",
  "sec": {},
  "sec_cik": {
   "AAPL": 320193,
@@ -5608,7 +5630,7 @@
  },
  "sec_cik_at": "2026-12-21T04:25:56+00:00",
  "sec_cursor": 6,
- "seconds": 9.4,
+ "seconds": 7.8,
  "seen_ids": [
   "095b2c90c7c3",
   "3a3dda5162b7",
@@ -17932,9 +17954,74 @@
   "940ada407696",
   "4d7096c428c0",
   "02a92e425879",
-  "c6648cfefdf0"
+  "c6648cfefdf0",
+  "e1524a289cbd",
+  "ca646843530e",
+  "9d2b53f3a566",
+  "194110ada35e",
+  "954681155ef9",
+  "241764b42d24",
+  "103196a3b32e",
+  "027b99ebc3f7",
+  "8a088c445f4f",
+  "916f54912f1c",
+  "6aa39e8c0499",
+  "eea103b8e642",
+  "13a33b090915",
+  "6cede6620ba0",
+  "c4bd086f74e8",
+  "5fe7375751e7",
+  "3ed39d1471c9",
+  "48dfb7d7bd1c",
+  "f17be932f99f",
+  "f3b9f97216b4",
+  "a97c7a242658",
+  "7d5f4439b34e",
+  "012dc6b01d44",
+  "6fb2dec272a3",
+  "230464beaa72",
+  "ea46385d0691",
+  "3418a22a9282",
+  "45fb669613d8",
+  "e35665a29154",
+  "bc148c9704ac",
+  "6f33a62fc044",
+  "2b4e13de0115",
+  "3b27aef6710b",
+  "404aa757f995",
+  "e0ec1952fea1",
+  "60c4b9f8cc5f",
+  "c4edb08b9507",
+  "2e6934cf66ea",
+  "685d8d601806",
+  "c2182c0201a3",
+  "b79ba7769735",
+  "e818c92d0e7f",
+  "b8b51ddf1f0b",
+  "65dd0a42393d",
+  "7fee6decbaec",
+  "06787eaf48fd",
+  "c21ad0d1db4a",
+  "d4409120e92c",
+  "99a8d0e670a4",
+  "422bb9053924",
+  "f1dfe21944f8",
+  "ade31aac8047",
+  "c9a6cc7af1d6",
+  "5eb532360c93",
+  "7840f696e376",
+  "d42c9979c25f",
+  "6974a1804829",
+  "d4138d311233",
+  "3f97f6abb0cb",
+  "acbb34587542",
+  "b4235c2c6ab1",
+  "f9c6b1311100",
+  "26d97d08ced0",
+  "6e02f377b8bc",
+  "30d7a971ff4a"
  ],
  "standings_at": "2026-12-23T07:37:24+00:00",
- "stock_cursor": 36,
- "trades_since": "2026-12-23T17:20:10.781721Z"
+ "stock_cursor": 0,
+ "trades_since": "2026-12-23T17:48:12.597833Z"
 }

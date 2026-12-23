@@ -22935,20 +22935,34 @@
    "strategy": "no-longshot",
    "team": "Idaho",
    "ticker": "KXNCAAMBGAME-26DEC23IDHOASU-IDHO"
+  },
+  {
+   "close": null,
+   "cost": 147.4,
+   "event": "KXNBAGAME-26DEC23OKCNOP",
+   "fair": 0.5093,
+   "fee": 5.78,
+   "id": "202612231746-KXNBAGAME-26DEC23OKCNOP-OKC-no",
+   "last_seen": 0.44,
+   "league": "NBA",
+   "limit": null,
+   "payout": null,
+   "placed": "2026-12-23T17:46:40.044716+00:00",
+   "pnl": null,
+   "price": 0.44,
+   "qty": 335,
+   "reason": "Sportsbook fair 0.509 vs ask 0.44, edge 5.2c after fees",
+   "settled": null,
+   "side": "no",
+   "start": "2026-12-24T01:00:00+00:00",
+   "status": "open",
+   "strategy": "line-edge",
+   "team": "Oklahoma City",
+   "ticker": "KXNBAGAME-26DEC23OKCNOP-OKC"
   }
  ],
- "cash": 4877.71,
+ "cash": 4724.53,
  "log": [
-  {
-   "cash": 866.49,
-   "equity": 916.05,
-   "events": [
-    "filled KXNBAGAME-26DEC14WASBOS-BOS yes at 0.8"
-   ],
-   "markets": 312,
-   "matched": 26,
-   "t": "2026-12-14T04:58:11.734178+00:00"
-  },
   {
    "cash": 855.69,
    "equity": 916.05,
@@ -28102,6 +28116,17 @@
    "markets": 114,
    "matched": 31,
    "t": "2026-12-23T17:18:37.919743+00:00"
+  },
+  {
+   "cash": 4724.53,
+   "equity": 4922.48,
+   "events": [
+    "new line-edge KXNBAGAME-26DEC23OKCNOP-OKC no x335 @ 0.44",
+    "demo placed KXNBAGAME-26DEC23OKCNOP-OKC no x273 @ 44c"
+   ],
+   "markets": 112,
+   "matched": 31,
+   "t": "2026-12-23T17:46:40.044716+00:00"
   }
  ],
  "peak": 5145.18,
