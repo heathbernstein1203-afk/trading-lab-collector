@@ -131151,7 +131151,7 @@
    "volume": 326
   },
   {
-   "close": null,
+   "close": 0.075,
    "cost": 4.9,
    "event": "KXNCAAWBGAME-26DEC23NORFHP",
    "fair": null,
@@ -131176,7 +131176,7 @@
    "volume": 1802
   },
   {
-   "close": null,
+   "close": 0.155,
    "cost": 4.93,
    "event": "KXNCAAWBGAME-26DEC23PROVGTWN",
    "fair": null,
@@ -131201,7 +131201,7 @@
    "volume": 339
   },
   {
-   "close": null,
+   "close": 0.265,
    "cost": 4.83,
    "event": "KXNCAAWBGAME-26DEC23XAVHALL",
    "fair": null,
@@ -131226,7 +131226,7 @@
    "volume": 3338
   },
   {
-   "close": null,
+   "close": 0.71,
    "cost": 4.95,
    "event": "KXT20MATCH-26DEC231100ZSPGHKP",
    "fair": null,
@@ -131357,7 +131357,7 @@
    "fair": 0.3943,
    "fee": 0.21,
    "id": "202612231309-KXNCAAFGAME-26DEC23ULLJVST-JVST-yes",
-   "last_seen": 0.345,
+   "last_seen": 0.335,
    "league": "CFB",
    "mid": 0.395,
    "payout": null,
@@ -131474,9 +131474,59 @@
    "team": "UTSA",
    "ticker": "KXNCAAFGAME-26DEC23UTSAAFA-UTSA",
    "volume": 179127
+  },
+  {
+   "close": null,
+   "cost": 5.0,
+   "event": "KXNCAAMBGAME-26DEC23MARQBUT",
+   "fair": 0.2454,
+   "fee": 0.27,
+   "id": "202612231718-KXNCAAMBGAME-26DEC23MARQBUT-BUT-yes",
+   "last_seen": 0.245,
+   "league": "NCAAMB",
+   "mid": 0.245,
+   "payout": null,
+   "placed": "2026-12-23T17:18:37.919743+00:00",
+   "pnl": null,
+   "price": 0.25,
+   "qty": 20,
+   "series": "KXNCAAMBGAME",
+   "settled": null,
+   "side": "yes",
+   "spread": 0.01,
+   "start": "2026-12-23T23:00:00+00:00",
+   "status": "open",
+   "team": "Butler",
+   "ticker": "KXNCAAMBGAME-26DEC23MARQBUT-BUT",
+   "volume": 7890
+  },
+  {
+   "close": null,
+   "cost": 4.72,
+   "event": "KXNCAAMBGAME-26DEC23ORSTSCU",
+   "fair": 0.5767,
+   "fee": 0.14,
+   "id": "202612231718-KXNCAAMBGAME-26DEC23ORSTSCU-ORST-yes",
+   "last_seen": 0.585,
+   "league": "NCAAMB",
+   "mid": 0.585,
+   "payout": null,
+   "placed": "2026-12-23T17:18:37.919743+00:00",
+   "pnl": null,
+   "price": 0.59,
+   "qty": 8,
+   "series": "KXNCAAMBGAME",
+   "settled": null,
+   "side": "yes",
+   "spread": 0.01,
+   "start": "2026-12-23T23:00:00+00:00",
+   "status": "open",
+   "team": "Oregon St.",
+   "ticker": "KXNCAAMBGAME-26DEC23ORSTSCU-ORST",
+   "volume": 27244
   }
  ],
- "cash": 4759.74,
+ "cash": 4749.61,
  "refills": [
   {
    "added": 635.09,
@@ -131490,8 +131540,6 @@
   }
  ],
  "seen_events": [
-  "KXEPLGAME-26NOV29CRYHUL",
-  "KXEPLGAME-26NOV29EVELFC",
   "KXEPLGAME-26NOV29FULBOU",
   "KXEPLGAME-26NOV29SUNTOT",
   "KXLALIGAGAME-26DEC02BARATM",
@@ -133130,8 +133178,10 @@
   "KXNCAAMBGAME-26DEC22WYOLMU",
   "KXNCAAMBGAME-26DEC23ALSTHAW",
   "KXNCAAMBGAME-26DEC23GTWNCONN",
+  "KXNCAAMBGAME-26DEC23MARQBUT",
   "KXNCAAMBGAME-26DEC23NJITWAG",
   "KXNCAAMBGAME-26DEC23OHIORMU",
+  "KXNCAAMBGAME-26DEC23ORSTSCU",
   "KXNCAAMBGAME-26DEC23UNMBSU",
   "KXNCAAMBGAME-26NOV13ALCNTARL",
   "KXNCAAMBGAME-26NOV13AMCCFSU",
@@ -137483,5 +137533,5 @@
    "won": 12
   }
  },
- "updated": "2026-12-23T16:50:54.438363+00:00"
+ "updated": "2026-12-23T17:18:37.919743+00:00"
 }

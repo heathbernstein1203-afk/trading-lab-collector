@@ -22841,7 +22841,7 @@
    "ticker": "KXNCAAFGAME-26DEC23UTSAAFA-AFA"
   },
   {
-   "close": null,
+   "close": 0.265,
    "cost": 4.83,
    "event": "KXNCAAWBGAME-26DEC23XAVHALL",
    "fair": null,
@@ -22883,7 +22883,7 @@
    "settled": null,
    "side": "no",
    "start": "2026-12-23T17:00:00+00:00",
-   "status": "pending",
+   "status": "cancelled",
    "strategy": "no-longshot",
    "team": "Norfolk St.",
    "ticker": "KXNCAAWBGAME-26DEC23NORFHP-NORF"
@@ -22939,17 +22939,6 @@
  ],
  "cash": 4877.71,
  "log": [
-  {
-   "cash": 888.89,
-   "equity": 916.05,
-   "events": [
-    "new fav-maker KXNBAGAME-26DEC14MILDAL-DAL yes x2 @ 0.71",
-    "demo placed KXNBAGAME-26DEC14MILDAL-DAL yes x2 @ 71c"
-   ],
-   "markets": 316,
-   "matched": 24,
-   "t": "2026-12-14T04:31:18.158387+00:00"
-  },
   {
    "cash": 866.49,
    "equity": 916.05,
@@ -28103,6 +28092,16 @@
    "markets": 112,
    "matched": 31,
    "t": "2026-12-23T16:50:54.438363+00:00"
+  },
+  {
+   "cash": 4877.71,
+   "equity": 4922.48,
+   "events": [
+    "cancelled KXNCAAWBGAME-26DEC23NORFHP-NORF no (not filled before start)"
+   ],
+   "markets": 114,
+   "matched": 31,
+   "t": "2026-12-23T17:18:37.919743+00:00"
   }
  ],
  "peak": 5145.18,
