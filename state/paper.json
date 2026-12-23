@@ -22418,16 +22418,16 @@
    "last_seen": 0.955,
    "league": "NCAAMB",
    "limit": 0.97,
-   "payout": null,
+   "payout": 41.0,
    "placed": "2026-12-22T17:17:48.110249+00:00",
-   "pnl": null,
+   "pnl": 1.2,
    "price": 0.97,
    "qty": 41,
    "reason": "YES at 0.03: fading the longshot with a NO limit at 0.97",
-   "settled": null,
+   "settled": "2026-12-23T07:37:24.963812+00:00",
    "side": "no",
    "start": "2026-12-23T04:59:00+00:00",
-   "status": "open",
+   "status": "won",
    "strategy": "no-longshot",
    "team": "Alabama St.",
    "ticker": "KXNCAAMBGAME-26DEC23ALSTHAW-ALST"
@@ -22763,22 +22763,14 @@
    "settled": null,
    "side": "no",
    "start": "2026-12-23T07:30:00+00:00",
-   "status": "pending",
+   "status": "cancelled",
    "strategy": "no-longshot",
    "team": "Uzbekistan",
    "ticker": "KXT20MATCH-26DEC230130UZBTHA-UZB"
   }
  ],
- "cash": 4881.48,
+ "cash": 4922.48,
  "log": [
-  {
-   "cash": 823.78,
-   "equity": 895.31,
-   "events": [],
-   "markets": 473,
-   "matched": 46,
-   "t": "2026-12-13T11:15:49.568234+00:00"
-  },
   {
    "cash": 823.78,
    "equity": 895.31,
@@ -27971,6 +27963,17 @@
    "markets": 126,
    "matched": 31,
    "t": "2026-12-23T07:09:41.897232+00:00"
+  },
+  {
+   "cash": 4922.48,
+   "equity": 4922.48,
+   "events": [
+    "cancelled KXT20MATCH-26DEC230130UZBTHA-UZB no (not filled before start)",
+    "won KXNCAAMBGAME-26DEC23ALSTHAW-ALST no pnl 1.2"
+   ],
+   "markets": 126,
+   "matched": 31,
+   "t": "2026-12-23T07:37:24.963812+00:00"
   }
  ],
  "peak": 5145.18,
