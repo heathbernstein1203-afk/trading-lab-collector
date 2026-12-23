@@ -21250,7 +21250,7 @@
    "settled": null,
    "side": "yes",
    "start": "2026-12-23T01:30:00+00:00",
-   "status": "pending",
+   "status": "cancelled",
    "strategy": "fav-maker",
    "team": "Washington",
    "ticker": "KXNCAAFGAME-26DEC22ASUWASH-WASH"
@@ -21986,16 +21986,16 @@
    "last_seen": 0.965,
    "league": "NCAAMB",
    "limit": 0.97,
-   "payout": null,
+   "payout": 41.0,
    "placed": "2026-12-22T11:17:59.165451+00:00",
-   "pnl": null,
+   "pnl": 1.2,
    "price": 0.97,
    "qty": 41,
    "reason": "YES at 0.03: fading the longshot with a NO limit at 0.97",
-   "settled": null,
+   "settled": "2026-12-23T01:37:25.502252+00:00",
    "side": "no",
    "start": "2026-12-22T23:00:00+00:00",
-   "status": "open",
+   "status": "won",
    "strategy": "no-longshot",
    "team": "Bethune-Cookman",
    "ticker": "KXNCAAMBGAME-26DEC22COOKFSU-COOK"
@@ -22442,16 +22442,16 @@
    "last_seen": 0.365,
    "league": "",
    "limit": null,
-   "payout": null,
+   "payout": 0.0,
    "placed": "2026-12-22T17:17:48.110249+00:00",
-   "pnl": null,
+   "pnl": -5.01,
    "price": 0.4,
    "qty": 12,
    "reason": "Women's college favorite at 0.60 (60-80c): testing whether these are overpriced",
-   "settled": null,
+   "settled": "2026-12-23T01:37:25.502252+00:00",
    "side": "no",
    "start": "2026-12-22T23:00:00+00:00",
-   "status": "open",
+   "status": "lost",
    "strategy": "wcbb-fade",
    "team": "Butler",
    "ticker": "KXNCAAWBGAME-26DEC22BUTCREI-BUT"
@@ -22673,16 +22673,8 @@
    "ticker": "KXNCAAMBGAME-26DEC22SUUUTAH-SUU"
   }
  ],
- "cash": 4839.28,
+ "cash": 4880.28,
  "log": [
-  {
-   "cash": 745.37,
-   "equity": 881.75,
-   "events": [],
-   "markets": 854,
-   "matched": 120,
-   "t": "2026-12-12T15:59:56.766848+00:00"
-  },
   {
    "cash": 745.37,
    "equity": 881.75,
@@ -27902,6 +27894,18 @@
    "markets": 238,
    "matched": 40,
    "t": "2026-12-23T01:09:46.709458+00:00"
+  },
+  {
+   "cash": 4880.28,
+   "equity": 4924.87,
+   "events": [
+    "cancelled KXNCAAFGAME-26DEC22ASUWASH-WASH yes (not filled before start)",
+    "won KXNCAAMBGAME-26DEC22COOKFSU-COOK no pnl 1.2",
+    "lost KXNCAAWBGAME-26DEC22BUTCREI-BUT no pnl -5.01"
+   ],
+   "markets": 242,
+   "matched": 41,
+   "t": "2026-12-23T01:37:25.502252+00:00"
   }
  ],
  "peak": 5145.18,
