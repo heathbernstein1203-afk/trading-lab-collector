@@ -43,7 +43,7 @@
   "2026-12-23": 39.36
  },
  "last_balance": 2730.03,
- "last_check": "2026-12-23T05:45:52.150321+00:00",
+ "last_check": "2026-12-23T06:13:49.829531+00:00",
  "orders": [
   {
    "bet": "202611131951-KXNCAAFGAME-26NOV14STANVT-VT-yes",
@@ -3396,7 +3396,116 @@
    "resp": "01a2a0d8-8c60-7c7e-b6f7-36719f086863",
    "retry": 0,
    "t": "2026-12-23T03:00:10.012955+00:00"
+  },
+  {
+   "bet": "202612230613-KXNCAAWBGAME-26DEC23CONNVILL-VILL-no",
+   "ok": false,
+   "price": 0.97,
+   "qty": 41,
+   "resp": "{\"error\":{\"code\":\"Trading_is_not_currently_allowed_in_Washington_on_markets_in_Sports,_Elections,_Politics,_Culture,_Tech_and_Science,_and_Mentions.\",\"message\":\"Trading is not currently allowed in Washington on markets in Sports, Elections, Politics, Culture, Tech and Science, and Mentions.\"}}",
+   "retry": 0,
+   "t": "2026-12-23T06:13:49.829531+00:00"
+  },
+  {
+   "bet": "202612230613-KXNCAAWBGAME-26DEC23IWSMU-IW-no",
+   "ok": false,
+   "price": 0.9,
+   "qty": 44,
+   "resp": "{\"error\":{\"code\":\"Trading_is_not_currently_allowed_in_Washington_on_markets_in_Sports,_Elections,_Politics,_Culture,_Tech_and_Science,_and_Mentions.\",\"message\":\"Trading is not currently allowed in Washington on markets in Sports, Elections, Politics, Culture, Tech and Science, and Mentions.\"}}",
+   "retry": 0,
+   "t": "2026-12-23T06:13:49.829531+00:00"
+  },
+  {
+   "bet": "202612230613-KXT20MATCH-26DEC230130UZBTHA-UZB-no",
+   "ok": false,
+   "price": 0.95,
+   "qty": 42,
+   "resp": "{\"error\":{\"code\":\"Trading_is_not_currently_allowed_in_Washington_on_markets_in_Sports,_Elections,_Politics,_Culture,_Tech_and_Science,_and_Mentions.\",\"message\":\"Trading is not currently allowed in Washington on markets in Sports, Elections, Politics, Culture, Tech and Science, and Mentions.\"}}",
+   "retry": 0,
+   "t": "2026-12-23T06:13:49.829531+00:00"
   }
  ],
- "retry": []
+ "retry": [
+  {
+   "bet": {
+    "close": null,
+    "cost": 0.0,
+    "event": "KXNCAAWBGAME-26DEC23CONNVILL",
+    "fair": null,
+    "fee": 0.0,
+    "id": "202612230613-KXNCAAWBGAME-26DEC23CONNVILL-VILL-no",
+    "last_seen": 0.97,
+    "league": "",
+    "limit": 0.97,
+    "payout": null,
+    "placed": "2026-12-23T06:13:49.829531+00:00",
+    "pnl": null,
+    "price": null,
+    "qty": 41,
+    "reason": "YES at 0.03: fading the longshot with a NO limit at 0.97",
+    "settled": null,
+    "side": "no",
+    "start": "2026-12-23T18:00:00+00:00",
+    "status": "pending",
+    "strategy": "no-longshot",
+    "team": "Villanova",
+    "ticker": "KXNCAAWBGAME-26DEC23CONNVILL-VILL"
+   },
+   "tries": 0
+  },
+  {
+   "bet": {
+    "close": null,
+    "cost": 0.0,
+    "event": "KXNCAAWBGAME-26DEC23IWSMU",
+    "fair": null,
+    "fee": 0.0,
+    "id": "202612230613-KXNCAAWBGAME-26DEC23IWSMU-IW-no",
+    "last_seen": 0.9,
+    "league": "",
+    "limit": 0.9,
+    "payout": null,
+    "placed": "2026-12-23T06:13:49.829531+00:00",
+    "pnl": null,
+    "price": null,
+    "qty": 44,
+    "reason": "YES at 0.10: fading the longshot with a NO limit at 0.90",
+    "settled": null,
+    "side": "no",
+    "start": "2026-12-23T18:00:00+00:00",
+    "status": "pending",
+    "strategy": "no-longshot",
+    "team": "Incarnate Word",
+    "ticker": "KXNCAAWBGAME-26DEC23IWSMU-IW"
+   },
+   "tries": 0
+  },
+  {
+   "bet": {
+    "close": null,
+    "cost": 0.0,
+    "event": "KXT20MATCH-26DEC230130UZBTHA",
+    "fair": null,
+    "fee": 0.0,
+    "id": "202612230613-KXT20MATCH-26DEC230130UZBTHA-UZB-no",
+    "last_seen": 0.95,
+    "league": "",
+    "limit": 0.95,
+    "payout": null,
+    "placed": "2026-12-23T06:13:49.829531+00:00",
+    "pnl": null,
+    "price": null,
+    "qty": 42,
+    "reason": "YES at 0.06: fading the longshot with a NO limit at 0.95",
+    "settled": null,
+    "side": "no",
+    "start": "2026-12-23T07:30:00+00:00",
+    "status": "pending",
+    "strategy": "no-longshot",
+    "team": "Uzbekistan",
+    "ticker": "KXT20MATCH-26DEC230130UZBTHA-UZB"
+   },
+   "tries": 0
+  }
+ ]
 }
