@@ -22700,16 +22700,6 @@
  "cash": 4881.48,
  "log": [
   {
-   "cash": 821.21,
-   "equity": 886.03,
-   "events": [
-    "lost KXNCAAMBGAME-26DEC12OKSTOKLA-OKST yes pnl -0.72"
-   ],
-   "markets": 623,
-   "matched": 59,
-   "t": "2026-12-12T22:59:24.060219+00:00"
-  },
-  {
    "cash": 826.53,
    "equity": 891.47,
    "events": [
@@ -27911,6 +27901,14 @@
    "markets": 156,
    "matched": 27,
    "t": "2026-12-23T03:55:16.366933+00:00"
+  },
+  {
+   "cash": 4881.48,
+   "equity": 4921.28,
+   "events": [],
+   "markets": 148,
+   "matched": 32,
+   "t": "2026-12-23T04:22:58.585853+00:00"
   }
  ],
  "peak": 5145.18,
