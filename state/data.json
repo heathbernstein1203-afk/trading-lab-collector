@@ -131235,17 +131235,17 @@
    "last_seen": 0.71,
    "league": "",
    "mid": 0.44,
-   "payout": null,
+   "payout": 11.0,
    "placed": "2026-12-23T11:18:39.404948+00:00",
-   "pnl": null,
+   "pnl": 5.85,
    "price": 0.45,
    "qty": 11,
    "series": "KXT20MATCH",
-   "settled": null,
+   "settled": "2026-12-23T21:56:38.881421+00:00",
    "side": "yes",
    "spread": 0.02,
    "start": "2026-12-23T17:00:00+00:00",
-   "status": "open",
+   "status": "won",
    "team": "UAE-GHK Properties",
    "ticker": "KXT20MATCH-26DEC231100ZSPGHKP-GHKP",
    "volume": 107
@@ -131632,7 +131632,7 @@
    "fair": 0.2399,
    "fee": 0.27,
    "id": "202612231842-KXNBAGAME-26DEC23CHIMIA-CHI-yes",
-   "last_seen": 0.25,
+   "last_seen": 0.245,
    "league": "NBA",
    "mid": 0.245,
    "payout": null,
@@ -131682,7 +131682,7 @@
    "fair": 0.1968,
    "fee": 0.27,
    "id": "202612231842-KXNBAGAME-26DEC23PORBOS-POR-yes",
-   "last_seen": 0.205,
+   "last_seen": 0.195,
    "league": "NBA",
    "mid": 0.205,
    "payout": null,
@@ -131707,7 +131707,7 @@
    "fair": 0.8291,
    "fee": 0.06,
    "id": "202612231842-KXNBAGAME-26DEC23SASBKN-SAS-yes",
-   "last_seen": 0.825,
+   "last_seen": 0.815,
    "league": "NBA",
    "mid": 0.825,
    "payout": null,
@@ -131732,7 +131732,7 @@
    "fair": 0.691,
    "fee": 0.11,
    "id": "202612231842-KXNBAGAME-26DEC23UTANYK-NYK-yes",
-   "last_seen": 0.695,
+   "last_seen": 0.69,
    "league": "NBA",
    "mid": 0.695,
    "payout": null,
@@ -131999,9 +131999,34 @@
    "team": "Los Angeles L",
    "ticker": "KXNBAGAME-26DEC23DENLAL-LAL",
    "volume": 100633
+  },
+  {
+   "close": null,
+   "cost": 4.94,
+   "event": "KXNBAGAME-26DEC23GSWLAC",
+   "fair": 0.3834,
+   "fee": 0.22,
+   "id": "202612232156-KXNBAGAME-26DEC23GSWLAC-LAC-yes",
+   "last_seen": 0.375,
+   "league": "NBA",
+   "mid": 0.375,
+   "payout": null,
+   "placed": "2026-12-23T21:56:38.881421+00:00",
+   "pnl": null,
+   "price": 0.38,
+   "qty": 13,
+   "series": "KXNBAGAME",
+   "settled": null,
+   "side": "yes",
+   "spread": 0.01,
+   "start": "2026-12-24T03:30:00+00:00",
+   "status": "open",
+   "team": "Los Angeles C",
+   "ticker": "KXNBAGAME-26DEC23GSWLAC-LAC",
+   "volume": 50595
   }
  ],
- "cash": 4773.92,
+ "cash": 4779.76,
  "refills": [
   {
    "added": 635.09,
@@ -132015,7 +132040,6 @@
   }
  ],
  "seen_events": [
-  "KXLALIGAGAME-26DEC12VILRVC",
   "KXLALIGAGAME-26DEC13ATMVCF",
   "KXLALIGAGAME-26DEC13DEPATH",
   "KXLALIGAGAME-26DEC13RMAOSA",
@@ -132307,6 +132331,7 @@
   "KXNBAGAME-26DEC23DALSAC",
   "KXNBAGAME-26DEC23DENLAL",
   "KXNBAGAME-26DEC23DETATL",
+  "KXNBAGAME-26DEC23GSWLAC",
   "KXNBAGAME-26DEC23HOUPHI",
   "KXNBAGAME-26DEC23INDPHX",
   "KXNBAGAME-26DEC23MINMIL",
@@ -137730,7 +137755,7 @@
    "won": 21
   },
   "KXT20MATCH": {
-   "avg_clv": -0.017,
+   "avg_clv": -0.016,
    "avg_price": 0.527,
    "buckets": {
     "10-20c": [
@@ -137746,8 +137771,8 @@
      9
     ],
     "40-50c": [
-     62,
-     30
+     63,
+     31
     ],
     "50-60c": [
      63,
@@ -137770,13 +137795,13 @@
      13
     ]
    },
-   "clv_n": 286,
-   "n": 289,
-   "pnl": -92.8,
-   "roi": -0.123,
-   "staked": 753.8,
-   "win_rate": 0.505,
-   "won": 146
+   "clv_n": 287,
+   "n": 290,
+   "pnl": -86.95,
+   "roi": -0.115,
+   "staked": 758.95,
+   "win_rate": 0.507,
+   "won": 147
   },
   "KXUCLGAME": {
    "avg_clv": -0.005,
@@ -138008,5 +138033,5 @@
    "won": 12
   }
  },
- "updated": "2026-12-23T21:28:58.002803+00:00"
+ "updated": "2026-12-23T21:56:38.881421+00:00"
 }
