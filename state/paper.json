@@ -22283,7 +22283,7 @@
    "settled": null,
    "side": "no",
    "start": "2026-12-23T02:00:00+00:00",
-   "status": "pending",
+   "status": "cancelled",
    "strategy": "no-longshot",
    "team": "Harvard",
    "ticker": "KXNCAAMBGAME-26DEC22HARVSMC-HARV"
@@ -22667,7 +22667,7 @@
    "settled": null,
    "side": "no",
    "start": "2026-12-23T02:00:00+00:00",
-   "status": "pending",
+   "status": "cancelled",
    "strategy": "no-longshot",
    "team": "Southern Utah",
    "ticker": "KXNCAAMBGAME-26DEC22SUUUTAH-SUU"
@@ -22675,20 +22675,6 @@
  ],
  "cash": 4880.28,
  "log": [
-  {
-   "cash": 745.37,
-   "equity": 881.75,
-   "events": [
-    "cancelled KXNCAAMBGAME-26DEC12UCFIND-IND yes (not filled before start)",
-    "new no-longshot KXNFLGAME-26DEC13CHIMIA-MIA no x28 @ 0.92",
-    "new fav-maker KXNCAAMBGAME-26DEC12FSUTXAM-TXAM yes x2 @ 0.7",
-    "demo placed KXNFLGAME-26DEC13CHIMIA-MIA no x28 @ 92c",
-    "demo placed KXNCAAMBGAME-26DEC12FSUTXAM-TXAM yes x2 @ 70c"
-   ],
-   "markets": 842,
-   "matched": 121,
-   "t": "2026-12-12T17:02:43.053877+00:00"
-  },
   {
    "cash": 745.37,
    "equity": 881.75,
@@ -27906,6 +27892,17 @@
    "markets": 242,
    "matched": 41,
    "t": "2026-12-23T01:37:25.502252+00:00"
+  },
+  {
+   "cash": 4880.28,
+   "equity": 4924.87,
+   "events": [
+    "cancelled KXNCAAMBGAME-26DEC22HARVSMC-HARV no (not filled before start)",
+    "cancelled KXNCAAMBGAME-26DEC22SUUUTAH-SUU no (not filled before start)"
+   ],
+   "markets": 220,
+   "matched": 36,
+   "t": "2026-12-23T02:05:05.552240+00:00"
   }
  ],
  "peak": 5145.18,
