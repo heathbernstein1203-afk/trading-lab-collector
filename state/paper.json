@@ -22379,7 +22379,7 @@
    "settled": null,
    "side": "no",
    "start": "2026-12-23T03:00:00+00:00",
-   "status": "pending",
+   "status": "cancelled",
    "strategy": "no-longshot",
    "team": "Western Michigan",
    "ticker": "KXNCAAMBGAME-26DEC22WMUUSC-WMU"
@@ -22619,7 +22619,7 @@
    "settled": null,
    "side": "no",
    "start": "2026-12-23T03:00:00+00:00",
-   "status": "pending",
+   "status": "cancelled",
    "strategy": "no-longshot",
    "team": "UC Davis",
    "ticker": "KXNCAAMBGAME-26DEC22UCDSEA-UCD"
@@ -22671,28 +22671,34 @@
    "strategy": "no-longshot",
    "team": "Southern Utah",
    "ticker": "KXNCAAMBGAME-26DEC22SUUUTAH-SUU"
+  },
+  {
+   "close": null,
+   "cost": 0.0,
+   "event": "KXT20MATCH-26DEC222130UZBTHA",
+   "fair": null,
+   "fee": 0.0,
+   "id": "202612230300-KXT20MATCH-26DEC222130UZBTHA-UZB-no",
+   "last_seen": 0.96,
+   "league": "",
+   "limit": 0.96,
+   "payout": null,
+   "placed": "2026-12-23T03:00:10.012955+00:00",
+   "pnl": null,
+   "price": null,
+   "qty": 41,
+   "reason": "YES at 0.04: fading the longshot with a NO limit at 0.96",
+   "settled": null,
+   "side": "no",
+   "start": "2026-12-23T03:30:00+00:00",
+   "status": "pending",
+   "strategy": "no-longshot",
+   "team": "Uzbekistan",
+   "ticker": "KXT20MATCH-26DEC222130UZBTHA-UZB"
   }
  ],
  "cash": 4921.28,
  "log": [
-  {
-   "cash": 773.37,
-   "equity": 883.15,
-   "events": [
-    "cancelled KXNCAAMBGAME-26DEC12BUTPROV-PROV yes (not filled before start)",
-    "cancelled KXNCAAMBGAME-26DEC12PFWBUFF-BUFF yes (not filled before start)",
-    "won KXNCAAWBGAME-26DEC12TXAMNEB-TXAM no pnl 1.4",
-    "new fav-maker KXNFLGAME-26DEC13TENDET-DET yes x32 @ 0.81",
-    "new fav-maker KXNCAAMBGAME-26DEC12ULLORU-ORU yes x6 @ 0.7",
-    "new fav-maker KXNCAAMBGAME-26DEC12ELONRICH-RICH yes x8 @ 0.76",
-    "demo placed KXNFLGAME-26DEC13TENDET-DET yes x32 @ 81c",
-    "demo placed KXNCAAMBGAME-26DEC12ULLORU-ORU yes x6 @ 70c",
-    "demo placed KXNCAAMBGAME-26DEC12ELONRICH-RICH yes x8 @ 76c"
-   ],
-   "markets": 817,
-   "matched": 105,
-   "t": "2026-12-12T19:02:12.831401+00:00"
-  },
   {
    "cash": 821.21,
    "equity": 886.75,
@@ -27903,6 +27909,19 @@
    "markets": 198,
    "matched": 35,
    "t": "2026-12-23T02:32:41.581251+00:00"
+  },
+  {
+   "cash": 4921.28,
+   "equity": 4921.28,
+   "events": [
+    "cancelled KXNCAAMBGAME-26DEC22WMUUSC-WMU no (not filled before start)",
+    "cancelled KXNCAAMBGAME-26DEC22UCDSEA-UCD no (not filled before start)",
+    "new no-longshot KXT20MATCH-26DEC222130UZBTHA-UZB no x41 @ 0.96",
+    "demo placed KXT20MATCH-26DEC222130UZBTHA-UZB no x41 @ 96c"
+   ],
+   "markets": 176,
+   "matched": 33,
+   "t": "2026-12-23T03:00:10.012955+00:00"
   }
  ],
  "peak": 5145.18,
