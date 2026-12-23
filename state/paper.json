@@ -22811,7 +22811,7 @@
    "settled": null,
    "side": "no",
    "start": "2026-12-23T09:15:00+00:00",
-   "status": "pending",
+   "status": "cancelled",
    "strategy": "no-longshot",
    "team": "Sydney Thunder",
    "ticker": "KXT20MATCH-26DEC230315STADS-ST"
@@ -22819,26 +22819,6 @@
  ],
  "cash": 4922.48,
  "log": [
-  {
-   "cash": 855.86,
-   "equity": 900.53,
-   "events": [
-    "cancelled KXNFLGAME-26DEC13CHIMIA-MIA no (not filled before start)",
-    "cancelled KXLALIGAGAME-26DEC13RMAOSA-OSA no (not filled before start)",
-    "cancelled KXNFLGAME-26DEC13NOCAR-CAR yes (not filled before start)",
-    "cancelled KXNHLGAME-26DEC13BOSCAR-CAR yes (not filled before start)",
-    "cancelled KXNCAAMBGAME-26DEC13USCTTU-TTU yes (not filled before start)",
-    "new no-longshot KXNCAAWBGAME-26DEC13NAVYUVA-NAVY no x28 @ 0.95",
-    "new no-longshot KXNCAAMBGAME-26DEC14UNCOSTAN-UNCO no x28 @ 0.96",
-    "new fav-maker KXNCAAMBGAME-26DEC13LMCFAIR-FAIR yes x7 @ 0.71",
-    "demo placed KXNCAAWBGAME-26DEC13NAVYUVA-NAVY no x28 @ 95c",
-    "demo placed KXNCAAMBGAME-26DEC14UNCOSTAN-UNCO no x28 @ 96c",
-    "demo placed KXNCAAMBGAME-26DEC13LMCFAIR-FAIR yes x7 @ 71c"
-   ],
-   "markets": 380,
-   "matched": 29,
-   "t": "2026-12-13T20:50:47.008752+00:00"
-  },
   {
    "cash": 887.86,
    "equity": 906.61,
@@ -28012,6 +27992,16 @@
    "markets": 126,
    "matched": 31,
    "t": "2026-12-23T09:00:25.745165+00:00"
+  },
+  {
+   "cash": 4922.48,
+   "equity": 4922.48,
+   "events": [
+    "cancelled KXT20MATCH-26DEC230315STADS-ST no (not filled before start)"
+   ],
+   "markets": 126,
+   "matched": 31,
+   "t": "2026-12-23T09:28:14.434438+00:00"
   }
  ],
  "peak": 5145.18,
