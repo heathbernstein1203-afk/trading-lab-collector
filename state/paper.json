@@ -22769,7 +22769,7 @@
    "ticker": "KXT20MATCH-26DEC230130UZBTHA-UZB"
   },
   {
-   "close": null,
+   "close": 0.885,
    "cost": 39.6,
    "event": "KXNCAAMBGAME-26DEC23GTWNCONN",
    "fair": 0.9266,
@@ -22963,14 +22963,6 @@
  ],
  "cash": 4745.53,
  "log": [
-  {
-   "cash": 855.69,
-   "equity": 916.05,
-   "events": [],
-   "markets": 308,
-   "matched": 29,
-   "t": "2026-12-14T07:13:11.936424+00:00"
-  },
   {
    "cash": 855.69,
    "equity": 916.05,
@@ -28125,6 +28117,14 @@
    "markets": 108,
    "matched": 28,
    "t": "2026-12-23T19:37:49.916315+00:00"
+  },
+  {
+   "cash": 4745.53,
+   "equity": 4938.38,
+   "events": [],
+   "markets": 102,
+   "matched": 27,
+   "t": "2026-12-23T20:05:47.091408+00:00"
   }
  ],
  "peak": 5145.18,

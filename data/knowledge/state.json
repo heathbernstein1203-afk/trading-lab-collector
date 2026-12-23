@@ -360,7 +360,8 @@
   "401892992",
   "401926775",
   "401910171",
-  "401925666"
+  "401925666",
+  "401920874"
  ],
  "earnings": {},
  "earnings_at": "2026-12-23T13:09:54+00:00",
@@ -370,7 +371,7 @@
     "Day-To-Day",
     "C",
     "Sharpe (hip) is listed as questionable for Wednesday's game against the Spurs.",
-    7
+    8
    ]
   },
   "NFL": {
@@ -378,37 +379,37 @@
     "Injured Reserve",
     "DT",
     "The Cowboys placed Overton (shoulder) on injured reserve Monday.",
-    1
+    2
    ],
    "Dallas Cowboys|Tyler Booker": [
     "Active",
     "G",
     "Booker (ankle) is active for Monday's game against the Seahawks, Patrik Walker of the Cowboys' official site reports.",
-    1
+    2
    ],
    "Kansas City Chiefs|Joshua Ezeudu": [
     "Active",
     "G",
     "Ezeudu (foot) was a full participant at the Chiefs' practice Thursday.",
-    4
+    5
    ],
    "New England Patriots|Cory Durden": [
     "Active",
     "DT",
     "",
-    7
+    8
    ],
    "Tampa Bay Buccaneers|JJ Roberts": [
     "Active",
     "S",
     "",
-    6
+    7
    ],
    "Tennessee Titans|Solomon Thomas": [
     "Active",
     "DT",
     "",
-    4
+    5
    ]
   },
   "NHL": {
@@ -416,7 +417,7 @@
     "Injured Reserve",
     "D",
     "ir-nr",
-    5
+    6
    ]
   }
  },
@@ -810,7 +811,7 @@
    "Oklahoma City Thunder|Alex Caruso": [
     "Out",
     "G",
-    "Caruso (ankle) has been ruled out for Tuesday's game against Detroit."
+    "Caruso (ankle) is out for Wednesday's game against the Pelicans, per Clemente Almanza of USA Today."
    ],
    "Oklahoma City Thunder|Cason Wallace": [
     "Out",
@@ -828,9 +829,9 @@
     "Williams (ankle) has been ruled out for Monday's game against the Pacers, according to the NBA's official injury report."
    ],
    "Oklahoma City Thunder|Jaylin Williams": [
-    "Day-To-Day",
+    "Out",
     "F",
-    "Williams (back) is out for Tuesday's game against the Pistons."
+    "Williams (illness) is out for Wednesday's game against the Pelicans, per Rylan Stiles of SI.com."
    ],
    "Oklahoma City Thunder|Thomas Sorber": [
     "Out",
@@ -1217,7 +1218,7 @@
    "Atlanta Falcons|Drake London": [
     "Questionable",
     "WR",
-    "London (concussion) was present and in full uniform for the start of Wednesday's practice, Daniel Flick of The Atlanta Journal-Constitution reports."
+    "London (concussion) was listed as a limited participant in Wednesday's practice, Tori McElhaney of the Falcons' official site reports."
    ],
    "Atlanta Falcons|Jack Strand": [
     "Active",
@@ -1705,9 +1706,9 @@
     "questionable"
    ],
    "Chicago Bears|Colston Loveland": [
-    "Questionable",
+    "Active",
     "TE",
-    "Bears head coach Ben Johnson said that Loveland (knee) \"looked normal\" in the tight end's return to practice Tuesday, Patrick Finley of the Chicago Sun-Times reports."
+    "The Bears listed Loveland (knee) as a full participant in Wednesday's practice."
    ],
    "Chicago Bears|D'Andre Swift": [
     "Active",
@@ -3787,7 +3788,7 @@
    "New England Patriots|TreVeyon Henderson": [
     "Injured Reserve",
     "RB",
-    "Head coach Mike Vrabel wasn't willing to commit to Henderson (illness) returning from injured reserve ahead of Sunday's game against the Jets, Doug Kyed of the Boston Herald reports. \"As optimistic as I am about anybody else's chances at this point in time in the season,\" Vrabel said Tuesday, when a"
+    "Henderson (illness) wasn't present for Wednesday's walkthrough practice, Mark Daniels of MassLive.com reports."
    ],
    "New England Patriots|Will Campbell": [
     "Active",
@@ -4360,9 +4361,9 @@
     ""
    ],
    "Pittsburgh Steelers|Keeanu Benton": [
-    "Questionable",
+    "Injured Reserve",
     "DT",
-    "Benton was seen with a walking boot on his right leg and holding crutches after Sunday's tie versus the Ravens, Brendan Howe of SteelersNow.com reports."
+    "ir"
    ],
    "Pittsburgh Steelers|Mason McCormick": [
     "Injured Reserve",
@@ -4447,7 +4448,7 @@
    "San Francisco 49ers|Deebo Samuel Sr.": [
     "Questionable",
     "WR",
-    "Samuel (shoulder) and Mike Evans (Achilles) aren't expected to require long-term absences after making early exits from Thursday's 31-21 win over the Chargers, Nick Wagoner of ESPN reports."
+    "Samuel (shoulder) won't practice Wednesday, Matt Barrows of The Athletic reports."
    ],
    "San Francisco 49ers|Demarcus Robinson": [
     "Active",
@@ -4532,7 +4533,7 @@
    "San Francisco 49ers|Mike Evans": [
     "Questionable",
     "WR",
-    "Head coach Kyle Shanahan said Friday that the left Achilles injury suffered by Evans during Thursday's win at the Chargers \"doesn't seem as bad\" as his previous right Achilles issue, Matt Barrows of The Athletic reports."
+    "Evans (Achilles) won't practice Wednesday, Matt Barrows of The Athletic reports."
    ],
    "San Francisco 49ers|Nick Bosa": [
     "Active",
@@ -4762,7 +4763,7 @@
    "Tampa Bay Buccaneers|Kameron Johnson": [
     "Injured Reserve",
     "WR",
-    "ir"
+    "The Buccaneers placed Johnson (ankle) on injured reserve Wednesday."
    ],
    "Tampa Bay Buccaneers|Sean Tucker": [
     "Active",
@@ -4782,7 +4783,7 @@
    "Tampa Bay Buccaneers|Tristan Wirfs": [
     "Injured Reserve",
     "OT",
-    "Wirfs is a strong candidate for injured reserve after hurting his knee during Sunday's loss versus the Saints, Jeremy Fowler of ESPN.com reports."
+    "The Buccaneers placed Wirfs (knee) on injured reserve Wednesday."
    ],
    "Tampa Bay Buccaneers|Tykee Smith": [
     "Active",
@@ -5619,18 +5620,17 @@
   }
  },
  "last_counts": {
-  "big_trades": 71,
-  "box_score_rows": 0,
+  "big_trades": 32,
+  "box_score_rows": 27,
   "game_injury_rows": 0,
   "injury_changes": 3,
   "sec_new_reports": 0,
   "sec_symbols": 0,
-  "sports_news": 3,
-  "standings_teams": 114,
-  "stock_news": 42,
-  "world_news": 38
+  "sports_news": 4,
+  "stock_news": 32,
+  "world_news": 27
  },
- "last_run": "2026-12-23T19:37:49+00:00",
+ "last_run": "2026-12-23T20:05:47+00:00",
  "sec": {},
  "sec_cik": {
   "AAPL": 320193,
@@ -5665,7 +5665,7 @@
  },
  "sec_cik_at": "2026-12-21T04:25:56+00:00",
  "sec_cursor": 6,
- "seconds": 5.8,
+ "seconds": 10.4,
  "seen_ids": [
   "095b2c90c7c3",
   "3a3dda5162b7",
@@ -18273,9 +18273,72 @@
   "3bd84058963c",
   "e192c30406b8",
   "dedf121eb4db",
-  "f03c6bd7f740"
+  "f03c6bd7f740",
+  "85e9e3839a1e",
+  "43f0156a9255",
+  "70d5fbb98beb",
+  "07dfdc872cb0",
+  "4bdd91ece270",
+  "9e8c9b2dd7f6",
+  "b6d837d5848d",
+  "6d5d64615ddb",
+  "b25b82ccfb23",
+  "526b26417b24",
+  "8d48af694eae",
+  "bce3ff0316c0",
+  "018670c74915",
+  "15f11197529b",
+  "ad08b1ab95ec",
+  "94427e1394c8",
+  "c25cc0b10cc6",
+  "2049dd458704",
+  "d9fff3f5136f",
+  "3f96ac36b6fe",
+  "248af0e21ffc",
+  "5107832ab8cb",
+  "83d1ac4d261f",
+  "5918f5b837cd",
+  "de5793062ba4",
+  "c915203d3189",
+  "f4b378aa62e7",
+  "80949989c747",
+  "e0f72bba8439",
+  "56e7e10bf452",
+  "d4d6dbc73e9b",
+  "82d16c43977a",
+  "19b7be1f876e",
+  "24dbc0271b27",
+  "21601fa12ecb",
+  "4dae086326f9",
+  "3561b9846d12",
+  "1913d1185962",
+  "17b1acb5d6d9",
+  "27e3ecff5b9d",
+  "8f0a93b1368d",
+  "993271612312",
+  "2fcd2b8e58b2",
+  "fed76f7409ff",
+  "59866bc1dd52",
+  "b3ea32631add",
+  "96a7dc3f7a27",
+  "8a29942dccc7",
+  "ba1c4818ac88",
+  "48567da34270",
+  "45b6b032014c",
+  "89137cfba918",
+  "846f681bfaba",
+  "3662f25726c0",
+  "67f2f9b784de",
+  "845ba41d6c54",
+  "3c2d8655848f",
+  "7e9c498f0f5b",
+  "4c96849a6952",
+  "5db4816d5a4a",
+  "c91ed633a676",
+  "704291309057",
+  "c78ed83e18e1"
  ],
  "standings_at": "2026-12-23T19:37:49+00:00",
- "stock_cursor": 0,
- "trades_since": "2026-12-23T19:39:18.836653Z"
+ "stock_cursor": 12,
+ "trades_since": "2026-12-23T20:07:21.836361Z"
 }
