@@ -370,33 +370,45 @@
     "Day-To-Day",
     "C",
     "Sharpe (hip) is listed as questionable for Wednesday's game against the Spurs.",
-    6
+    7
    ]
   },
   "NFL": {
+   "Dallas Cowboys|LT Overton": [
+    "Injured Reserve",
+    "DT",
+    "The Cowboys placed Overton (shoulder) on injured reserve Monday.",
+    1
+   ],
+   "Dallas Cowboys|Tyler Booker": [
+    "Active",
+    "G",
+    "Booker (ankle) is active for Monday's game against the Seahawks, Patrik Walker of the Cowboys' official site reports.",
+    1
+   ],
    "Kansas City Chiefs|Joshua Ezeudu": [
     "Active",
     "G",
     "Ezeudu (foot) was a full participant at the Chiefs' practice Thursday.",
-    3
+    4
    ],
    "New England Patriots|Cory Durden": [
     "Active",
     "DT",
     "",
-    6
+    7
    ],
    "Tampa Bay Buccaneers|JJ Roberts": [
     "Active",
     "S",
     "",
-    5
+    6
    ],
    "Tennessee Titans|Solomon Thomas": [
     "Active",
     "DT",
     "",
-    3
+    4
    ]
   },
   "NHL": {
@@ -404,7 +416,7 @@
     "Injured Reserve",
     "D",
     "ir-nr",
-    4
+    5
    ]
   }
  },
@@ -615,6 +627,11 @@
     "G",
     "Furphy (knee) is listed as questionable for Wednesday's game against the Suns."
    ],
+   "Indiana Pacers|Kelly Oubre Jr.": [
+    "Day-To-Day",
+    "G",
+    "Oubre (illness) is questionable for Wednesday's game against the Suns."
+   ],
    "Indiana Pacers|Quenton Jackson": [
     "Out",
     "G",
@@ -718,7 +735,7 @@
    "Milwaukee Bucks|Tyler Herro": [
     "Out",
     "G",
-    "Herro (back) is listed as questionable for Wednesday's game against the Timberwolves."
+    "Herro (lumbar spine spasm) is out for Wednesday's game against the Timberwolves."
    ],
    "Minnesota Timberwolves|Anthony Edwards": [
     "Out",
@@ -1085,7 +1102,7 @@
    "Arizona Cardinals|Jeremiyah Love": [
     "Injured Reserve",
     "RB",
-    "Cardinals head coach Mike LaFleur said Monday that Love (ankle) isn't guaranteed to be activated from injured reserve before his 21-day evaluation window closes Wednesday, Theo Mackie of The Arizona Republic reports."
+    "Head coach Mike LaFleur said Love (ankle) will be limited at Wednesday's practice, and he believes the Cardinals will activate the running back from injured reserve Thursday, Josh Weinfuss of ESPN.com reports."
    ],
    "Arizona Cardinals|Joey Aguilar": [
     "Active",
@@ -1850,7 +1867,7 @@
    "Cincinnati Bengals|Joe Burrow": [
     "Questionable",
     "QB",
-    "Burrow (ribs) was listed as limited for Tuesday's practice walkthrough, according to Charlie Goldsmith of Fox 19 Now Cincinnati."
+    "Burrow (ribs) was spotted doing some throwing during the media-access portion of Wednesday's practice, Ben Baby of ESPN.com reports."
    ],
    "Cincinnati Bengals|Jordan Battle": [
     "Active",
@@ -2057,6 +2074,11 @@
     "CB",
     "Durant (concussion) has been ruled out for the remainder of Sunday's game against the Rams."
    ],
+   "Dallas Cowboys|DaRon Bland": [
+    "Injured Reserve",
+    "CB",
+    "Bland (ankle) will remain out for the Cowboys' final three games of the season after Dallas used its eighth and final designation for return from injured reserve on running back Tyler Goodson (knee) on Wednesday, Nick Harris of the Fort Worth Star-Telegram reports."
+   ],
    "Dallas Cowboys|Dak Prescott": [
     "Active",
     "QB",
@@ -2112,11 +2134,6 @@
     "WR",
     "Turpin took one carry for two yards during Sunday's 30-23 loss against the Rams. He also returned five kickoffs for 124 yards."
    ],
-   "Dallas Cowboys|LT Overton": [
-    "Injured Reserve",
-    "DT",
-    "The Cowboys placed Overton (shoulder) on injured reserve Monday."
-   ],
    "Dallas Cowboys|Luke Schoonmaker": [
     "Active",
     "TE",
@@ -2140,17 +2157,17 @@
    "Dallas Cowboys|Shavon Revel Jr.": [
     "Questionable",
     "CB",
-    "Coach Brian Schottenheimer said Monday that Revel is tending to a broken finger that may require surgery, Todd Archer of ESPN.com reports."
+    "Cowboys head coach Brian Schottenheimer said Wednesday that Revel underwent surgery on a fractured finger Tuesday and has a chance to play in Week 16 versus the Jaguars, Todd Archer of ESPN.com reports."
    ],
    "Dallas Cowboys|T.J. Bass": [
     "Injured Reserve",
     "G",
     "The Cowboys placed Bass (knee) on injured reserve Monday."
    ],
-   "Dallas Cowboys|Tyler Booker": [
-    "Active",
-    "G",
-    "Booker (ankle) is active for Monday's game against the Seahawks, Patrik Walker of the Cowboys' official site reports."
+   "Dallas Cowboys|Tyler Goodson": [
+    "Injured Reserve",
+    "RB",
+    "Dallas opened Goodson's (knee) 21-day practice window Wednesday, Tommy Yarrish of the Cowboys' official site reports."
    ],
    "Denver Broncos|Adam Trautman": [
     "Active",
@@ -4160,7 +4177,7 @@
    "Philadelphia Eagles|Byron Young": [
     "Out",
     "DT",
-    "out"
+    "Young is expected to miss the rest of the 2026 season with a pectoral injury, Jeremy Fowler of ESPN.com reports."
    ],
    "Philadelphia Eagles|Cole Payton": [
     "Active",
@@ -5602,19 +5619,18 @@
   }
  },
  "last_counts": {
-  "big_trades": 67,
+  "big_trades": 71,
   "box_score_rows": 0,
-  "earnings_days": 0,
-  "earnings_results": 0,
   "game_injury_rows": 0,
-  "injury_changes": 1,
+  "injury_changes": 3,
   "sec_new_reports": 0,
   "sec_symbols": 0,
-  "sports_news": 5,
-  "stock_news": 22,
-  "world_news": 8
+  "sports_news": 3,
+  "standings_teams": 114,
+  "stock_news": 42,
+  "world_news": 38
  },
- "last_run": "2026-12-23T19:09:54+00:00",
+ "last_run": "2026-12-23T19:37:49+00:00",
  "sec": {},
  "sec_cik": {
   "AAPL": 320193,
@@ -5649,7 +5665,7 @@
  },
  "sec_cik_at": "2026-12-21T04:25:56+00:00",
  "sec_cursor": 6,
- "seconds": 15.3,
+ "seconds": 5.8,
  "seen_ids": [
   "095b2c90c7c3",
   "3a3dda5162b7",
@@ -18174,9 +18190,92 @@
   "c29c4e81089c",
   "fcf3557ca54c",
   "0eef24e11263",
-  "e4eab7d51e29"
+  "e4eab7d51e29",
+  "b3b42e1394b1",
+  "9b683dbe4d4b",
+  "e8eb9ba16056",
+  "a52a3e73c8a8",
+  "7169826a6043",
+  "0a4b62c1d63c",
+  "3baf28678ed5",
+  "f0212718e681",
+  "60f5ed28e124",
+  "684b2c01326f",
+  "29bffb064f5f",
+  "36dadfd2a54f",
+  "9f7c9f1a196e",
+  "e891e88aa80e",
+  "c963fb548d30",
+  "3f95edc14d2a",
+  "0ee84856b579",
+  "b2c33392d880",
+  "0ab90c3eeda4",
+  "6bc3ff052b47",
+  "d13786b035f8",
+  "90bb9e126d7b",
+  "6f32e065a538",
+  "af7f72b85cbf",
+  "6493df1a3b28",
+  "2016e22dbd16",
+  "c86021feb5de",
+  "685d412195c2",
+  "750890901847",
+  "4e048b7979fe",
+  "bb80b3a2e8c6",
+  "8eb8fa797f38",
+  "cfc0b44e1b3d",
+  "49e0d511e024",
+  "197f01628cd4",
+  "d50d7b7dcfd4",
+  "70e794e8270d",
+  "6c436039a888",
+  "574ec745a61b",
+  "d1e67712c5d7",
+  "fa0c528fa103",
+  "123e1e5e5533",
+  "19775b26d822",
+  "817455157dc2",
+  "b2aae5c87afd",
+  "e288f3cddd24",
+  "1ee81b13b96e",
+  "6abd0b3806c1",
+  "d8a4b44ad31f",
+  "b47dfca029d9",
+  "0e3f5c1ed3b9",
+  "6285225dab8c",
+  "5869d031d9b0",
+  "2af98fb2b682",
+  "3a790bc04c84",
+  "f1c62cb832e4",
+  "1dec9fe97191",
+  "95dc74ba2328",
+  "1620af0c4f75",
+  "ced580441e46",
+  "a2d55d0f9340",
+  "bbdfff3d1c97",
+  "78b962471e8e",
+  "9d1af1ac5abd",
+  "2ecdb8d409e0",
+  "3d2514e2dc08",
+  "c86297e49f56",
+  "4137694df214",
+  "d70a3b249080",
+  "66164df4c4f7",
+  "99f77099b565",
+  "c00c3bb405c1",
+  "bac70a2a5a36",
+  "9e03b18e0f94",
+  "4234ec839f1e",
+  "cdc595361e74",
+  "167a9afebdd7",
+  "a4852553460d",
+  "5ee08c5d5361",
+  "3bd84058963c",
+  "e192c30406b8",
+  "dedf121eb4db",
+  "f03c6bd7f740"
  ],
- "standings_at": "2026-12-23T07:37:24+00:00",
- "stock_cursor": 36,
- "trades_since": "2026-12-23T19:11:25.130684Z"
+ "standings_at": "2026-12-23T19:37:49+00:00",
+ "stock_cursor": 0,
+ "trades_since": "2026-12-23T19:39:18.836653Z"
 }

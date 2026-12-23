@@ -22775,7 +22775,7 @@
    "fair": 0.9266,
    "fee": 0.07,
    "id": "202612230805-KXNCAAMBGAME-26DEC23GTWNCONN-GTWN-no",
-   "last_seen": 0.89,
+   "last_seen": 0.885,
    "league": "NCAAMB",
    "limit": 0.9,
    "payout": null,
@@ -22850,16 +22850,16 @@
    "last_seen": 0.265,
    "league": "",
    "limit": null,
-   "payout": null,
+   "payout": 21.0,
    "placed": "2026-12-23T11:18:39.404948+00:00",
-   "pnl": null,
+   "pnl": 15.9,
    "price": 0.23,
    "qty": 21,
    "reason": "Women's college favorite at 0.78 (60-80c): testing whether these are overpriced",
-   "settled": null,
+   "settled": "2026-12-23T19:37:49.916315+00:00",
    "side": "no",
    "start": "2026-12-23T17:00:00+00:00",
-   "status": "open",
+   "status": "won",
    "strategy": "wcbb-fade",
    "team": "Seton Hall",
    "ticker": "KXNCAAWBGAME-26DEC23XAVHALL-HALL"
@@ -22961,16 +22961,8 @@
    "ticker": "KXNBAGAME-26DEC23OKCNOP-OKC"
   }
  ],
- "cash": 4724.53,
+ "cash": 4745.53,
  "log": [
-  {
-   "cash": 855.69,
-   "equity": 916.05,
-   "events": [],
-   "markets": 308,
-   "matched": 29,
-   "t": "2026-12-14T06:46:17.380299+00:00"
-  },
   {
    "cash": 855.69,
    "equity": 916.05,
@@ -28123,6 +28115,16 @@
    "markets": 108,
    "matched": 28,
    "t": "2026-12-23T19:09:54.726363+00:00"
+  },
+  {
+   "cash": 4745.53,
+   "equity": 4938.38,
+   "events": [
+    "won KXNCAAWBGAME-26DEC23XAVHALL-HALL no pnl 15.9"
+   ],
+   "markets": 108,
+   "matched": 28,
+   "t": "2026-12-23T19:37:49.916315+00:00"
   }
  ],
  "peak": 5145.18,

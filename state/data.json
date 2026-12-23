@@ -131210,17 +131210,17 @@
    "last_seen": 0.265,
    "league": "",
    "mid": 0.225,
-   "payout": null,
+   "payout": 21.0,
    "placed": "2026-12-23T11:18:39.404948+00:00",
-   "pnl": null,
+   "pnl": 15.9,
    "price": 0.23,
    "qty": 21,
    "series": "KXNCAAWBGAME",
-   "settled": null,
+   "settled": "2026-12-23T19:37:49.916315+00:00",
    "side": "yes",
    "spread": 0.01,
    "start": "2026-12-23T17:00:00+00:00",
-   "status": "open",
+   "status": "won",
    "team": "Xavier",
    "ticker": "KXNCAAWBGAME-26DEC23XAVHALL-XAV",
    "volume": 3338
@@ -131657,7 +131657,7 @@
    "fair": 0.6682,
    "fee": 0.11,
    "id": "202612231842-KXNBAGAME-26DEC23HOUPHI-HOU-yes",
-   "last_seen": 0.665,
+   "last_seen": 0.655,
    "league": "NBA",
    "mid": 0.665,
    "payout": null,
@@ -131782,7 +131782,7 @@
    "fair": 0.821,
    "fee": 0.07,
    "id": "202612231909-KXNBAGAME-26DEC23MINMIL-MIN-yes",
-   "last_seen": 0.805,
+   "last_seen": 0.815,
    "league": "NBA",
    "mid": 0.805,
    "payout": null,
@@ -131807,7 +131807,7 @@
    "fair": 0.4567,
    "fee": 0.2,
    "id": "202612231909-KXNBAGAME-26DEC23OKCNOP-NOP-yes",
-   "last_seen": 0.445,
+   "last_seen": 0.44,
    "league": "NBA",
    "mid": 0.445,
    "payout": null,
@@ -131832,7 +131832,7 @@
    "fair": 0.7096,
    "fee": 0.11,
    "id": "202612231909-KXNBAGAME-26DEC23TORMEM-MEM-yes",
-   "last_seen": 0.705,
+   "last_seen": 0.7,
    "league": "NBA",
    "mid": 0.705,
    "payout": null,
@@ -131901,7 +131901,7 @@
    "volume": 27158
   }
  ],
- "cash": 4722.97,
+ "cash": 4743.97,
  "refills": [
   {
    "added": 635.09,
@@ -137409,8 +137409,8 @@
      17
     ],
     "20-30c": [
-     118,
-     28
+     119,
+     29
     ],
     "30-40c": [
      109,
@@ -137441,13 +137441,13 @@
      386
     ]
    },
-   "clv_n": 1322,
-   "n": 1347,
-   "pnl": -312.74,
-   "roi": -0.095,
-   "staked": 3295.74,
+   "clv_n": 1323,
+   "n": 1348,
+   "pnl": -296.84,
+   "roi": -0.09,
+   "staked": 3300.84,
    "win_rate": 0.605,
-   "won": 815
+   "won": 816
   },
   "KXNFLGAME": {
    "avg_clv": -0.0042,
@@ -137908,5 +137908,5 @@
    "won": 12
   }
  },
- "updated": "2026-12-23T19:09:54.726363+00:00"
+ "updated": "2026-12-23T19:37:49.916315+00:00"
 }
