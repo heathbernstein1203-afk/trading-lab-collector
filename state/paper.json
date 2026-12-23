@@ -22839,20 +22839,34 @@
    "strategy": "fav-maker",
    "team": "Air Force",
    "ticker": "KXNCAAFGAME-26DEC23UTSAAFA-AFA"
+  },
+  {
+   "close": null,
+   "cost": 4.83,
+   "event": "KXNCAAWBGAME-26DEC23XAVHALL",
+   "fair": null,
+   "fee": 0.27,
+   "id": "202612231118-KXNCAAWBGAME-26DEC23XAVHALL-HALL-no",
+   "last_seen": 0.23,
+   "league": "",
+   "limit": null,
+   "payout": null,
+   "placed": "2026-12-23T11:18:39.404948+00:00",
+   "pnl": null,
+   "price": 0.23,
+   "qty": 21,
+   "reason": "Women's college favorite at 0.78 (60-80c): testing whether these are overpriced",
+   "settled": null,
+   "side": "no",
+   "start": "2026-12-23T17:00:00+00:00",
+   "status": "open",
+   "strategy": "wcbb-fade",
+   "team": "Seton Hall",
+   "ticker": "KXNCAAWBGAME-26DEC23XAVHALL-HALL"
   }
  ],
- "cash": 4922.48,
+ "cash": 4917.38,
  "log": [
-  {
-   "cash": 905.05,
-   "equity": 912.86,
-   "events": [
-    "won KXNBAGAME-26DEC13BOSBKN-BOS yes pnl 6.25"
-   ],
-   "markets": 266,
-   "matched": 22,
-   "t": "2026-12-13T22:40:29.369380+00:00"
-  },
   {
    "cash": 905.05,
    "equity": 912.86,
@@ -28019,6 +28033,17 @@
    "markets": 116,
    "matched": 31,
    "t": "2026-12-23T10:50:56.360488+00:00"
+  },
+  {
+   "cash": 4917.38,
+   "equity": 4922.48,
+   "events": [
+    "new wcbb-fade KXNCAAWBGAME-26DEC23XAVHALL-HALL no x21 @ 0.23",
+    "demo placed KXNCAAWBGAME-26DEC23XAVHALL-HALL no x2 @ 23c"
+   ],
+   "markets": 116,
+   "matched": 31,
+   "t": "2026-12-23T11:18:39.404948+00:00"
   }
  ],
  "peak": 5145.18,
