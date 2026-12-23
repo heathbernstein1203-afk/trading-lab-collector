@@ -22415,7 +22415,7 @@
    "fair": 0.9801,
    "fee": 0.03,
    "id": "202612221717-KXNCAAMBGAME-26DEC23ALSTHAW-ALST-no",
-   "last_seen": 0.965,
+   "last_seen": 0.955,
    "league": "NCAAMB",
    "limit": 0.97,
    "payout": null,
@@ -22699,26 +22699,6 @@
  ],
  "cash": 4881.48,
  "log": [
-  {
-   "cash": 826.53,
-   "equity": 891.47,
-   "events": [
-    "filled KXSERIEAGAME-26DEC13INTTOR-TOR no at 0.92",
-    "cancelled KXNCAAMBGAME-26DEC12ELONRICH-RICH yes (not filled before start)",
-    "cancelled KXNCAAMBGAME-26DEC12MSSTMARQ-MARQ yes (not filled before start)",
-    "won KXNCAAMBGAME-26DEC12CLEMTCU-TCU yes pnl 5.44",
-    "new fav-maker KXNFLGAME-26DEC13NOCAR-CAR yes x3 @ 0.7",
-    "new no-longshot KXNCAAMBGAME-26DEC12CANDUQ-CAN no x27 @ 0.97",
-    "new fav-maker KXNHLGAME-26DEC13BOSCAR-CAR yes x8 @ 0.76",
-    "new fav-maker KXNCAAMBGAME-26DEC12CARKCOLO-COLO yes x6 @ 0.85",
-    "new fav-maker KXNCAAMBGAME-26DEC13UCLAWASH-UCLA yes x10 @ 0.77",
-    "new fav-maker KXNCAAMBGAME-26DEC13SELAHAW-HAW yes x7 @ 0.86",
-    "demo placed KXNFLGAME-26DEC13NOCAR-CAR yes x2 @ 70c"
-   ],
-   "markets": 573,
-   "matched": 54,
-   "t": "2026-12-12T23:58:41.612636+00:00"
-  },
   {
    "cash": 842.53,
    "equity": 895.31,
@@ -27909,6 +27889,14 @@
    "markets": 148,
    "matched": 32,
    "t": "2026-12-23T04:22:58.585853+00:00"
+  },
+  {
+   "cash": 4881.48,
+   "equity": 4921.28,
+   "events": [],
+   "markets": 146,
+   "matched": 32,
+   "t": "2026-12-23T04:50:33.329293+00:00"
   }
  ],
  "peak": 5145.18,
