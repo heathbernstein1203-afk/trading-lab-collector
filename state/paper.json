@@ -21034,7 +21034,7 @@
    "settled": null,
    "side": "no",
    "start": "2026-12-23T01:00:00+00:00",
-   "status": "pending",
+   "status": "cancelled",
    "strategy": "no-longshot",
    "team": "Purdue Fort Wayne",
    "ticker": "KXNCAAMBGAME-26DEC22PFWWIS-PFW"
@@ -22187,7 +22187,7 @@
    "settled": null,
    "side": "no",
    "start": "2026-12-23T01:00:00+00:00",
-   "status": "pending",
+   "status": "cancelled",
    "strategy": "no-longshot",
    "team": "Little Rock",
    "ticker": "KXNCAAMBGAME-26DEC22UALRMEM-UALR"
@@ -22226,16 +22226,16 @@
    "last_seen": 0.695,
    "league": "NCAAMB",
    "limit": 0.71,
-   "payout": null,
+   "payout": 0.0,
    "placed": "2026-12-22T13:36:18.662956+00:00",
-   "pnl": null,
+   "pnl": -19.99,
    "price": 0.71,
    "qty": 28,
    "reason": "Favorite, limit 0.71 (bid 0.71, ask 0.72), sportsbook 0.731",
-   "settled": null,
+   "settled": "2026-12-23T01:09:46.709458+00:00",
    "side": "yes",
    "start": "2026-12-22T23:00:00+00:00",
-   "status": "open",
+   "status": "lost",
    "strategy": "fav-maker",
    "team": "Wyoming",
    "ticker": "KXNCAAMBGAME-26DEC22WYOLMU-WYO"
@@ -22643,7 +22643,7 @@
    "settled": null,
    "side": "no",
    "start": "2026-12-23T01:00:00+00:00",
-   "status": "pending",
+   "status": "cancelled",
    "strategy": "no-longshot",
    "team": "Houston Christian",
    "ticker": "KXNCAAMBGAME-26DEC22HCUTCU-HCU"
@@ -22675,14 +22675,6 @@
  ],
  "cash": 4839.28,
  "log": [
-  {
-   "cash": 745.37,
-   "equity": 881.75,
-   "events": [],
-   "markets": 860,
-   "matched": 116,
-   "t": "2026-12-12T14:44:58.123170+00:00"
-  },
   {
    "cash": 745.37,
    "equity": 881.75,
@@ -27897,6 +27889,19 @@
    "markets": 258,
    "matched": 47,
    "t": "2026-12-23T00:42:04.629603+00:00"
+  },
+  {
+   "cash": 4839.28,
+   "equity": 4928.68,
+   "events": [
+    "cancelled KXNCAAMBGAME-26DEC22PFWWIS-PFW no (not filled before start)",
+    "cancelled KXNCAAMBGAME-26DEC22UALRMEM-UALR no (not filled before start)",
+    "cancelled KXNCAAMBGAME-26DEC22HCUTCU-HCU no (not filled before start)",
+    "lost KXNCAAMBGAME-26DEC22WYOLMU-WYO yes pnl -19.99"
+   ],
+   "markets": 238,
+   "matched": 40,
+   "t": "2026-12-23T01:09:46.709458+00:00"
   }
  ],
  "peak": 5145.18,
