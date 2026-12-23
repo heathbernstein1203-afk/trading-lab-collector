@@ -22796,17 +22796,6 @@
  "cash": 4922.48,
  "log": [
   {
-   "cash": 823.78,
-   "equity": 895.31,
-   "events": [
-    "new fav-maker KXNFLGAME-26DEC14PITJAC-JAC yes x15 @ 0.72",
-    "demo placed KXNFLGAME-26DEC14PITJAC-JAC yes x15 @ 72c"
-   ],
-   "markets": 466,
-   "matched": 47,
-   "t": "2026-12-13T13:58:46.764666+00:00"
-  },
-  {
    "cash": 855.86,
    "equity": 900.53,
    "events": [
@@ -28001,6 +27990,14 @@
    "markets": 126,
    "matched": 31,
    "t": "2026-12-23T08:05:20.738548+00:00"
+  },
+  {
+   "cash": 4922.48,
+   "equity": 4922.48,
+   "events": [],
+   "markets": 126,
+   "matched": 31,
+   "t": "2026-12-23T08:32:51.526216+00:00"
   }
  ],
  "peak": 5145.18,
