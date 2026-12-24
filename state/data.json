@@ -131485,17 +131485,17 @@
    "last_seen": 0.245,
    "league": "NCAAMB",
    "mid": 0.245,
-   "payout": null,
+   "payout": 0.0,
    "placed": "2026-12-23T17:18:37.919743+00:00",
-   "pnl": null,
+   "pnl": -5.27,
    "price": 0.25,
    "qty": 20,
    "series": "KXNCAAMBGAME",
-   "settled": null,
+   "settled": "2026-12-24T01:38:40.377817+00:00",
    "side": "yes",
    "spread": 0.01,
    "start": "2026-12-23T23:00:00+00:00",
-   "status": "open",
+   "status": "lost",
    "team": "Butler",
    "ticker": "KXNCAAMBGAME-26DEC23MARQBUT-BUT",
    "volume": 7890
@@ -131510,17 +131510,17 @@
    "last_seen": 0.605,
    "league": "NCAAMB",
    "mid": 0.585,
-   "payout": null,
+   "payout": 0.0,
    "placed": "2026-12-23T17:18:37.919743+00:00",
-   "pnl": null,
+   "pnl": -4.86,
    "price": 0.59,
    "qty": 8,
    "series": "KXNCAAMBGAME",
-   "settled": null,
+   "settled": "2026-12-24T01:38:40.377817+00:00",
    "side": "yes",
    "spread": 0.01,
    "start": "2026-12-23T23:00:00+00:00",
-   "status": "open",
+   "status": "lost",
    "team": "Oregon St.",
    "ticker": "KXNCAAMBGAME-26DEC23ORSTSCU-ORST",
    "volume": 27244
@@ -131932,7 +131932,7 @@
    "fair": 0.5883,
    "fee": 0.14,
    "id": "202612232005-KXNCAAFGAME-26DEC23LIBUNM-LIB-yes",
-   "last_seen": 0.585,
+   "last_seen": 0.575,
    "league": "CFB",
    "mid": 0.585,
    "payout": null,
@@ -131982,7 +131982,7 @@
    "fair": 0.605,
    "fee": 0.14,
    "id": "202612232101-KXNBAGAME-26DEC23DENLAL-LAL-yes",
-   "last_seen": 0.595,
+   "last_seen": 0.585,
    "league": "NBA",
    "mid": 0.595,
    "payout": null,
@@ -132024,9 +132024,34 @@
    "team": "Los Angeles C",
    "ticker": "KXNBAGAME-26DEC23GSWLAC-LAC",
    "volume": 50595
+  },
+  {
+   "close": null,
+   "cost": 4.86,
+   "event": "KXT20MATCH-26DEC240130LAHEAGISL",
+   "fair": null,
+   "fee": 0.16,
+   "id": "202612240138-KXT20MATCH-26DEC240130LAHEAGISL-LAHEAG-yes",
+   "last_seen": 0.525,
+   "league": "",
+   "mid": 0.525,
+   "payout": null,
+   "placed": "2026-12-24T01:38:40.377817+00:00",
+   "pnl": null,
+   "price": 0.54,
+   "qty": 9,
+   "series": "KXT20MATCH",
+   "settled": null,
+   "side": "yes",
+   "spread": 0.03,
+   "start": "2026-12-24T07:30:00+00:00",
+   "status": "open",
+   "team": "Lahore Eagles",
+   "ticker": "KXT20MATCH-26DEC240130LAHEAGISL-LAHEAG",
+   "volume": 145
   }
  ],
- "cash": 4784.76,
+ "cash": 4779.74,
  "refills": [
   {
    "added": 635.09,
@@ -132040,7 +132065,6 @@
   }
  ],
  "seen_events": [
-  "KXLALIGAGAME-26DEC13ATMVCF",
   "KXLALIGAGAME-26DEC13DEPATH",
   "KXLALIGAGAME-26DEC13RMAOSA",
   "KXLALIGAGAME-26DEC13RSOGET",
@@ -136432,6 +136456,7 @@
   "KXT20MATCH-26DEC230430CTZBNKACME",
   "KXT20MATCH-26DEC231000MAJTITYSHGIA",
   "KXT20MATCH-26DEC231100ZSPGHKP",
+  "KXT20MATCH-26DEC240130LAHEAGISL",
   "KXT20MATCH-26NOV132230MUMHYD",
   "KXT20MATCH-26NOV140030APTPURA",
   "KXT20MATCH-26NOV140030BIHARSAU",
@@ -137473,7 +137498,7 @@
    "won": 207
   },
   "KXNCAAMBGAME": {
-   "avg_clv": -0.0054,
+   "avg_clv": -0.0053,
    "avg_price": 0.622,
    "buckets": {
     "10-20c": [
@@ -137481,7 +137506,7 @@
      17
     ],
     "20-30c": [
-     111,
+     112,
      27
     ],
     "30-40c": [
@@ -137493,7 +137518,7 @@
      95
     ],
     "50-60c": [
-     231,
+     232,
      124
     ],
     "60-70c": [
@@ -137513,12 +137538,12 @@
      348
     ]
    },
-   "clv_n": 1592,
-   "n": 1593,
-   "pnl": -51.71,
-   "roi": -0.013,
-   "staked": 3858.71,
-   "win_rate": 0.625,
+   "clv_n": 1594,
+   "n": 1595,
+   "pnl": -61.84,
+   "roi": -0.016,
+   "staked": 3868.84,
+   "win_rate": 0.624,
    "won": 996
   },
   "KXNCAAWBGAME": {
@@ -138033,5 +138058,5 @@
    "won": 12
   }
  },
- "updated": "2026-12-24T01:10:51.281894+00:00"
+ "updated": "2026-12-24T01:38:40.377817+00:00"
 }
