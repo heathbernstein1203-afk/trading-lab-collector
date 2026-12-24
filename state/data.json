@@ -132185,17 +132185,17 @@
    "last_seen": 0.525,
    "league": "CFB",
    "mid": 0.505,
-   "payout": null,
+   "payout": 9.0,
    "placed": "2026-12-24T13:39:59.554719+00:00",
-   "pnl": null,
+   "pnl": 4.25,
    "price": 0.51,
    "qty": 9,
    "series": "KXNCAAFGAME",
-   "settled": null,
+   "settled": "2026-12-24T23:21:49.537647+00:00",
    "side": "yes",
    "spread": 0.01,
    "start": "2026-12-24T19:30:00+00:00",
-   "status": "open",
+   "status": "won",
    "team": "Wyoming",
    "ticker": "KXNCAAFGAME-26DEC24WYOTULN-WYO",
    "volume": 106719
@@ -132251,7 +132251,7 @@
    "volume": 1418998
   }
  ],
- "cash": 4877.37,
+ "cash": 4886.37,
  "refills": [
   {
    "added": 635.09,
@@ -137649,7 +137649,7 @@
    "won": 142
   },
   "KXNCAAFGAME": {
-   "avg_clv": -0.0057,
+   "avg_clv": -0.0056,
    "avg_price": 0.564,
    "buckets": {
     "10-20c": [
@@ -137669,8 +137669,8 @@
      21
     ],
     "50-60c": [
-     42,
-     20
+     43,
+     21
     ],
     "60-70c": [
      39,
@@ -137689,13 +137689,13 @@
      33
     ]
    },
-   "clv_n": 371,
-   "n": 371,
-   "pnl": -33.73,
-   "roi": -0.046,
-   "staked": 729.73,
-   "win_rate": 0.561,
-   "won": 208
+   "clv_n": 372,
+   "n": 372,
+   "pnl": -29.48,
+   "roi": -0.04,
+   "staked": 734.48,
+   "win_rate": 0.562,
+   "won": 209
   },
   "KXNCAAMBGAME": {
    "avg_clv": -0.0054,
@@ -138258,5 +138258,5 @@
    "won": 12
   }
  },
- "updated": "2026-12-24T22:54:19.525678+00:00"
+ "updated": "2026-12-24T23:21:49.537647+00:00"
 }

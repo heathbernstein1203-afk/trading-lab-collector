@@ -389,7 +389,8 @@
   "401910184",
   "401910185",
   "401874414",
-  "401910186"
+  "401910186",
+  "401874415"
  ],
  "earnings": {},
  "earnings_at": "2026-12-24T13:39:23+00:00",
@@ -399,69 +400,75 @@
     "Out",
     "G",
     "Caruso (ankle) is out for Wednesday's game against the Pelicans, per Clemente Almanza of USA Today.",
-    2
+    3
    ]
   },
   "NFL": {
+   "Baltimore Ravens|Mark Andrews": [
+    "Active",
+    "TE",
+    "Andrews caught three of four targets for 23 yards during Sunday's 13-13 tie with the Steelers.",
+    1
+   ],
    "Chicago Bears|Caleb Williams": [
     "Active",
     "QB",
     "Williams completed 26 of 36 passes for 391 yards with one touchdown and no interceptions and added five rushes for 48 yards and another score in the Bears' 34-28 loss to the Bills on Saturday.",
-    3
+    4
    ],
    "Chicago Bears|Ozzy Trapilo": [
     "Injured Reserve",
     "OT",
     "The Bears placed Trapilo (foot) on injured reserve Saturday.",
-    7
+    8
    ],
    "Cincinnati Bengals|Drew Sample": [
     "Active",
     "TE",
     "Sample didn't garner a target during Sunday's 30-20 win over the Chiefs.",
-    6
+    7
    ],
-   "Detroit Lions|Bobby Wagner": [
-    "Active",
-    "LB",
-    "Lions head coach Dan Campbell said Friday that Wagner will make his team debut Sunday against the Titans, Richard Silva of The Detroit News reports.",
-    2
+   "Detroit Lions|Mason Miller": [
+    "Questionable",
+    "G",
+    "questionable",
+    1
    ],
-   "Houston Texans|Trent Brown": [
+   "Houston Texans|Jawhar Jordan": [
     "Active",
-    "OT",
-    "Brown (finger) is active for Sunday's game against the Jaguars.",
-    5
+    "RB",
+    "Jordan reverted to the Texans' practice squad Monday.",
+    1
    ],
    "Las Vegas Raiders|Jermod McCoy": [
     "Active",
     "CB",
     "McCoy (knee) was a full participant at practice Thursday.",
-    3
+    4
    ],
    "New York Giants|Aaron Stinnie": [
     "Active",
     "G",
     "",
-    2
+    3
    ],
    "New York Giants|Bryan Hudson": [
     "Injured Reserve",
     "C",
     "The Giants placed Hudson (ankle) on injured reserve Thursday, Dan Salomone of the team's official site reports.",
-    2
+    3
    ],
    "Philadelphia Eagles|Ajani Cornelius": [
     "Active",
     "OT",
     "",
-    4
+    5
    ],
    "Philadelphia Eagles|Jake Elliott": [
     "Active",
     "PK",
     "Elliott made his sole field-goal attempt and converted two PATs in the Eagles' 25-17 loss to the Seahawks on Sunday.",
-    4
+    5
    ]
   },
   "NHL": {}
@@ -748,15 +755,30 @@
     "G",
     "Edwards (knee) is aiming for a mid-to-late January return, Shams Charania of ESPN reports."
    ],
+   "Minnesota Timberwolves|Bones Hyland": [
+    "Out",
+    "G",
+    "Hyland (right ankle sprain) is out for Friday's game against the Thunder."
+   ],
+   "Minnesota Timberwolves|Donte DiVincenzo": [
+    "Out",
+    "G",
+    "DiVincenzo (Achilles) will make his season debut Friday against Oklahoma City, Shams Charania and Dave McMenamin of ESPN report."
+   ],
    "Minnesota Timberwolves|Joan Beringer": [
     "Out",
     "F",
-    "Beringer has been diagnosed with a left knee posterior capsule sprain and will be re-evaluated in 7-10 days."
+    "Beringer (knee) has been ruled out for Friday's game against Oklahoma City."
+   ],
+   "Minnesota Timberwolves|Jonathan Kuminga": [
+    "Day-To-Day",
+    "F",
+    "Kuminga (right foot / heel injury management) is questionable for Friday's game against the Thunder."
    ],
    "Minnesota Timberwolves|Terrence Shannon Jr.": [
-    "Day-To-Day",
+    "Out",
     "G",
-    "Shannon (wrist) has been ruled out for Wednesday's game against Milwaukee, according to the Timberwolves' official injury report."
+    "Shannon (wrist) has been ruled out for Friday's game against Oklahoma City."
    ],
    "New Orleans Pelicans|Bennedict Mathurin": [
     "Out",
@@ -1053,7 +1075,7 @@
    "Arizona Cardinals|Isaac Seumalo": [
     "Active",
     "G",
-    ""
+    "Seumalo (shoulder) was a full participant in Thursday's practice, Darren Urban of the Cardinals' official site reports."
    ],
    "Arizona Cardinals|Jared Harrison-Hunte": [
     "Active",
@@ -1300,6 +1322,11 @@
     "QB",
     "Head coach Jesse Minter said that Brissett will remain the Ravens' starting quarterback for Sunday's game against the Browns, Ryan Mink of the Ravens' official site reports."
    ],
+   "Baltimore Ravens|Jaylinn Hawkins": [
+    "Questionable",
+    "S",
+    "questionable"
+   ],
    "Baltimore Ravens|Joe Fagnano": [
     "Active",
     "QB",
@@ -1329,11 +1356,6 @@
     "Questionable",
     "S",
     "questionable"
-   ],
-   "Baltimore Ravens|Mark Andrews": [
-    "Active",
-    "TE",
-    "Andrews caught three of four targets for 23 yards during Sunday's 13-13 tie with the Steelers."
    ],
    "Baltimore Ravens|Marlon Humphrey": [
     "Questionable",
@@ -1413,7 +1435,7 @@
    "Buffalo Bills|Greg Gaines": [
     "Injured Reserve",
     "DT",
-    "ir"
+    "The Bills placed Gaines (ankle) on injured reserve Thursday."
    ],
    "Buffalo Bills|Greg Rousseau": [
     "Questionable",
@@ -1463,7 +1485,7 @@
    "Buffalo Bills|Landon Jackson": [
     "Out",
     "DE",
-    "out"
+    "Jackson (concussion) has been ruled out for Friday's game against the Broncos."
    ],
    "Buffalo Bills|Ray Davis": [
     "Active",
@@ -1503,7 +1525,7 @@
    "Buffalo Bills|Zane Durant": [
     "Injured Reserve",
     "DT",
-    "The Bills designated Durant (neck) for return from injured reserve Tuesday."
+    "Durant (neck) has been ruled out for Friday's game against the Broncos."
    ],
    "Carolina Panthers|Bryce Young": [
     "Active",
@@ -1681,9 +1703,9 @@
     "Swift rushed nine times for 25 yards and a touchdown and brought in all four targets for 40 yards in the Bears' 34-28 loss to the Bills on Saturday."
    ],
    "Chicago Bears|Dillon Thieneman": [
-    "Questionable",
+    "Active",
     "S",
-    "Thieneman (concussion) is listed as questionable for Friday's game against the Packers."
+    "Thieneman no longer has an injury designation for Friday's game against the Packers after clearing the league's concussion protocol."
    ],
    "Chicago Bears|Elijah Hicks": [
     "Injured Reserve",
@@ -1941,9 +1963,9 @@
     "questionable"
    ],
    "Cleveland Browns|Mason Graham": [
-    "Questionable",
+    "Active",
     "DT",
-    "questionable"
+    ""
    ],
    "Cleveland Browns|Mike Hall Jr.": [
     "Questionable",
@@ -2265,6 +2287,11 @@
     "OT",
     "Coach Dan Campbell said Monday that the Lions are evaluating whether Miller (knee) can return before missing four more games, which is why they haven't placed him on injured reserve yet, Colton Pouncy of The Athletic reports."
    ],
+   "Detroit Lions|Bobby Wagner": [
+    "Active",
+    "LB",
+    "Lions head coach Dan Campbell said Friday that Wagner will make his team debut Sunday against the Titans, Richard Silva of The Detroit News reports."
+   ],
    "Detroit Lions|Cade Mays": [
     "Injured Reserve",
     "C",
@@ -2344,11 +2371,6 @@
     "Active",
     "CB",
     ""
-   ],
-   "Detroit Lions|Mason Miller": [
-    "Questionable",
-    "G",
-    "questionable"
    ],
    "Detroit Lions|Penei Sewell": [
     "Injured Reserve",
@@ -2555,11 +2577,6 @@
     "LB",
     "Hansen (back) was listed as a full participant in the Texans' walkthrough practice Monday."
    ],
-   "Houston Texans|Jawhar Jordan": [
-    "Active",
-    "RB",
-    "Jordan reverted to the Texans' practice squad Monday."
-   ],
    "Houston Texans|Josh Pitsenberger": [
     "Active",
     "RB",
@@ -2609,6 +2626,11 @@
     "Out",
     "DT",
     "Togiai (hip) has been ruled out ahead of Thursday night's game against the Eagles."
+   ],
+   "Houston Texans|Trent Brown": [
+    "Active",
+    "OT",
+    "Brown (finger) is active for Sunday's game against the Jaguars."
    ],
    "Houston Texans|Will Anderson Jr.": [
     "Active",
@@ -3918,7 +3940,7 @@
    "New York Giants|Francis Mauigoa": [
     "Active",
     "OT",
-    ""
+    "Mauigoa (shoulder) was a full participant in Thursday's practice."
    ],
    "New York Giants|Isaiah Likely": [
     "Active",
@@ -4583,7 +4605,7 @@
    "Seattle Seahawks|Julian Neal": [
     "Injured Reserve",
     "CB",
-    "The Seahawks designated Neal (hamstring) to return from injured reserve Monday, John Boyle of the team's official site reports."
+    "Neal (hamstring) has been ruled out for Friday's game against the Rams, John Boyle of the Seahawks' official site reports."
    ],
    "Seattle Seahawks|Nehemiah Pritchett": [
     "Active",
@@ -5580,17 +5602,17 @@
   }
  },
  "last_counts": {
-  "big_trades": 92,
-  "box_score_rows": 0,
+  "big_trades": 63,
+  "box_score_rows": 86,
   "game_injury_rows": 0,
-  "injury_changes": 0,
+  "injury_changes": 7,
   "sec_new_reports": 0,
   "sec_symbols": 0,
-  "sports_news": 3,
-  "stock_news": 9,
-  "world_news": 19
+  "sports_news": 5,
+  "stock_news": 21,
+  "world_news": 12
  },
- "last_run": "2026-12-24T22:54:19+00:00",
+ "last_run": "2026-12-24T23:21:49+00:00",
  "sec": {},
  "sec_cik": {
   "AAPL": 320193,
@@ -5625,7 +5647,7 @@
  },
  "sec_cik_at": "2026-12-21T04:25:56+00:00",
  "sec_cursor": 6,
- "seconds": 4.7,
+ "seconds": 4.9,
  "seen_ids": [
   "095b2c90c7c3",
   "3a3dda5162b7",
@@ -20443,9 +20465,47 @@
   "18e9def79b43",
   "12114a7aeb1c",
   "a90b38b13074",
-  "3a8c5ac534bb"
+  "3a8c5ac534bb",
+  "6a0555ae6b5f",
+  "32baac32259b",
+  "df9aa960f614",
+  "c88e57accf18",
+  "07be37fe8594",
+  "0539e38d3e06",
+  "b9510cbe0fc1",
+  "b93631c9858a",
+  "5571dddcd3dd",
+  "c0b48d1e95cf",
+  "95fd361cd473",
+  "f09268a0c542",
+  "469f6f84ab20",
+  "ec9d8a60ad29",
+  "ca4e3dbc34da",
+  "8c5d47442d61",
+  "b328fac21daa",
+  "8ec703bffb40",
+  "e237c4608253",
+  "e9d5282f0737",
+  "7ec1d6532d11",
+  "eecdd49c402f",
+  "1dca56c28308",
+  "41c62c65a080",
+  "e125ecc68a5b",
+  "ff572f655266",
+  "a2f02175f4c8",
+  "5f58a14077e1",
+  "cb2ba8f1f80c",
+  "dc944577b862",
+  "a19445aab17e",
+  "c6bedbf5d7e0",
+  "596165edfa48",
+  "24cef4bd90e5",
+  "3faa9a3ee10f",
+  "4f35c62f56b9",
+  "eb0ddf46cca8",
+  "206533a5b9d6"
  ],
  "standings_at": "2026-12-24T19:39:23+00:00",
- "stock_cursor": 36,
- "trades_since": "2026-12-24T22:55:45.190968Z"
+ "stock_cursor": 0,
+ "trades_since": "2026-12-24T23:23:18.221071Z"
 }
