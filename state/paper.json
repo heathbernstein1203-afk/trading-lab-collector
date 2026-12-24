@@ -22931,13 +22931,13 @@
    "settled": null,
    "side": "no",
    "start": "2026-12-24T01:00:00+00:00",
-   "status": "pending",
+   "status": "cancelled",
    "strategy": "no-longshot",
    "team": "Idaho",
    "ticker": "KXNCAAMBGAME-26DEC23IDHOASU-IDHO"
   },
   {
-   "close": null,
+   "close": 0.435,
    "cost": 147.4,
    "event": "KXNBAGAME-26DEC23OKCNOP",
    "fair": 0.5093,
@@ -22979,7 +22979,7 @@
    "settled": null,
    "side": "yes",
    "start": "2026-12-24T01:00:00+00:00",
-   "status": "pending",
+   "status": "cancelled",
    "strategy": "fav-maker",
    "team": "St. John's",
    "ticker": "KXNCAAMBGAME-26DEC23SJUHALL-SJU"
@@ -22987,14 +22987,6 @@
  ],
  "cash": 4789.53,
  "log": [
-  {
-   "cash": 855.69,
-   "equity": 916.05,
-   "events": [],
-   "markets": 306,
-   "matched": 29,
-   "t": "2026-12-14T12:10:43.836911+00:00"
-  },
   {
    "cash": 855.69,
    "equity": 916.05,
@@ -28151,6 +28143,17 @@
    "markets": 98,
    "matched": 19,
    "t": "2026-12-24T00:43:12.005177+00:00"
+  },
+  {
+   "cash": 4789.53,
+   "equity": 4942.71,
+   "events": [
+    "cancelled KXNCAAMBGAME-26DEC23IDHOASU-IDHO no (not filled before start)",
+    "cancelled KXNCAAMBGAME-26DEC23SJUHALL-SJU yes (not filled before start)"
+   ],
+   "markets": 100,
+   "matched": 17,
+   "t": "2026-12-24T01:10:51.281894+00:00"
   }
  ],
  "peak": 5145.18,
