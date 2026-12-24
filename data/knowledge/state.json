@@ -392,7 +392,7 @@
   "401910186"
  ],
  "earnings": {},
- "earnings_at": "2026-12-24T01:11:12+00:00",
+ "earnings_at": "2026-12-24T07:12:12+00:00",
  "inj_missing": {
   "NBA": {},
   "NFL": {},
@@ -401,79 +401,79 @@
     "Injured Reserve",
     "D",
     "Grzelcyk (lower body) suffered a \"flare-up\" and could be out for at least \"a few days,\" head coach Lindy Ruff told Rachel Lenzi of The Buffalo News on Tuesday.",
-    1
+    2
    ],
    "Florida Panthers|Jonah Gadjovich": [
     "Injured Reserve",
     "LW",
     "Gadjovich (neck) took the ice Thursday in a non-contact sweater, George Richards of Florida Hockey Now reports.",
-    1
+    2
    ],
    "New York Islanders|Alexander Romanov": [
     "Injured Reserve",
     "D",
     "ir",
-    1
+    2
    ],
    "New York Rangers|Igor Shesterkin": [
     "Injured Reserve",
     "G",
     "Shesterkin will require surgery and a lengthy rehab process to address his season-ending right knee injury, Vince Z. Mercogliano of The Athletic reports Sunday.",
-    1
+    2
    ],
    "New York Rangers|Joe Veleno": [
     "Injured Reserve",
     "C",
     "Veleno (lower body) skated on his own before Friday's practice session, Colin Stephenson of Newsday reports.",
-    1
+    2
    ],
    "New York Rangers|Oliver Bjorkstrand": [
     "Injured Reserve",
     "RW",
     "Bjorkstrand (upper body) is expected to be sidelined for 2-3 months, Peter Baugh of The Athletic reports Saturday.",
-    1
+    2
    ],
    "Philadelphia Flyers|Nikita Grebenkin": [
     "Injured Reserve",
     "RW",
     "Grebenkin (back) underwent successful surgery and is expected to miss at least four months.",
-    1
+    2
    ],
    "Pittsburgh Penguins|Ryan Graves": [
     "Injured Reserve",
     "D",
     "Graves (lower body) is out indefinitely and was placed on injured reserve Sunday.",
-    1
+    2
    ],
    "St. Louis Blues|Torey Krug": [
     "Injured Reserve",
     "D",
     "Krug (ankle) was placed on long-term injured reserve by the Blues on Monday, per PuckPedia.",
-    1
+    2
    ],
    "Toronto Maple Leafs|Max Domi": [
     "Injured Reserve",
     "C",
     "Domi (back) was transferred from the non-roster list to long-term injured reserve Wednesday, per PuckPedia.",
-    1
+    2
    ],
    "Toronto Maple Leafs|Miles Wood": [
     "Injured Reserve",
     "LW",
     "Wood (undisclosed) was transferred to long-term injured reserve Wednesday, David Alter of The Hockey News reports.",
-    1
+    2
    ],
    "Vancouver Canucks|Thatcher Demko": [
     "Injured Reserve",
     "G",
     "Co-president of hockey operations Henrik Sedin said Monday that he hopes Demko (hip) will be ready to return before Christmas, Kevin Woodley of NHL.com reports.",
-    1
+    2
    ],
    "Winnipeg Jets|Nick Bjugstad": [
     "Injured Reserve",
     "C",
     "Bjugstad (pectoral), Dawson Mercer, Nico Daws, Alexander Command and a pair of draft picks were traded to the Jets from the Devils on Friday in exchange for Connor Hellebuyck.",
-    1
+    2
    ]
   }
  },
@@ -5531,17 +5531,19 @@
   }
  },
  "last_counts": {
-  "big_trades": 30,
+  "big_trades": 89,
   "box_score_rows": 0,
+  "earnings_days": 0,
+  "earnings_results": 0,
   "game_injury_rows": 0,
   "injury_changes": 0,
   "sec_new_reports": 0,
   "sec_symbols": 0,
-  "sports_news": 2,
-  "stock_news": 15,
-  "world_news": 10
+  "sports_news": 1,
+  "stock_news": 9,
+  "world_news": 26
  },
- "last_run": "2026-12-24T12:44:32+00:00",
+ "last_run": "2026-12-24T13:12:12+00:00",
  "sec": {},
  "sec_cik": {
   "AAPL": 320193,
@@ -5576,7 +5578,7 @@
  },
  "sec_cik_at": "2026-12-21T04:25:56+00:00",
  "sec_cursor": 6,
- "seconds": 8.1,
+ "seconds": 16.2,
  "seen_ids": [
   "095b2c90c7c3",
   "3a3dda5162b7",
@@ -19501,9 +19503,45 @@
   "fc9d47fbe5ba",
   "9ee2fe6fe77d",
   "95f9d4a7982f",
-  "a4f7984c48ae"
+  "a4f7984c48ae",
+  "9555545a919b",
+  "3c725767f67e",
+  "4782bc6db223",
+  "3607004625a8",
+  "d294b287828c",
+  "4193b2829dad",
+  "5a00b88ba036",
+  "b410a752e1ee",
+  "c638327a1b35",
+  "0050380d3fdf",
+  "2ffd2b2af514",
+  "0ddcfcbe5db6",
+  "2ceb98d771ed",
+  "be1368ef7b3f",
+  "c84a17416e67",
+  "77a28bc35d02",
+  "883c6d883861",
+  "57e55f84599c",
+  "664c77caacdb",
+  "844f0dbdf42c",
+  "ed9568fa1842",
+  "7bbf7ad1a0f6",
+  "53b5dfc458cc",
+  "9f68c2ccf6c0",
+  "946e45097cb6",
+  "e7299cc7e3de",
+  "ca2409484620",
+  "cd9cfe8074c5",
+  "48068ca47cf7",
+  "10dc62887df3",
+  "775750554912",
+  "ca3762469f96",
+  "6572cfe8119c",
+  "582973dea470",
+  "7bf8268d6618",
+  "f47cbf38b7b4"
  ],
  "standings_at": "2026-12-24T07:39:01+00:00",
- "stock_cursor": 12,
- "trades_since": "2026-12-24T12:46:02.136179Z"
+ "stock_cursor": 24,
+ "trades_since": "2026-12-24T13:13:44.521958Z"
 }
