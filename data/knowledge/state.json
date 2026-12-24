@@ -399,7 +399,7 @@
     "Out",
     "G",
     "Head coach Chris Finch said DiVincenzo (Achilles) was a full participant in Sunday's practice, Jack Azoulay-Haron of ClutchPoints.com reports.",
-    2
+    3
    ]
   },
   "NFL": {
@@ -407,7 +407,7 @@
     "Active",
     "OT",
     "",
-    2
+    3
    ]
   },
   "NHL": {}
@@ -1264,7 +1264,7 @@
    "Baltimore Ravens|Josh Cuevas": [
     "Questionable",
     "TE",
-    "Cuevas (concussion) was limited during Wednesday's practice, Brian Wacker of The Baltimore Sun reports."
+    "Cuevas is in concussion protocol and was listed as a limited participant in Wednesday's practice."
    ],
    "Baltimore Ravens|Keondre Jackson": [
     "Questionable",
@@ -1884,7 +1884,7 @@
    "Cleveland Browns|Malachi Corley": [
     "Questionable",
     "WR",
-    "questionable"
+    "Corley (quadriceps) was listed as a limited participant in Wednesday's practice."
    ],
    "Cleveland Browns|Maliek Collins": [
     "Questionable",
@@ -3984,7 +3984,7 @@
    "New York Jets|Dylan Parham": [
     "Questionable",
     "G",
-    "Parham (knee) is questionable to return to Sunday's game against the Cardinals."
+    "Parham (knee) will be limited in practice Thursday, per head coach Aaron Glenn, Zack Rosenblatt of The Athletic reports."
    ],
    "New York Jets|Garrett Wilson": [
     "Active",
@@ -4239,7 +4239,7 @@
    "Pittsburgh Steelers|Drew Allar": [
     "Active",
     "QB",
-    "With Mason Rudolph expected to miss the rest of the regular season due to a Grade 3 hamstring tear, Allar is poised to be the Steelers' backup quarterback behind Will Howard for Week 16 against the Panthers on Sunday, Tom Pelissero of Netflix reports."
+    "Steelers head coach Mike McCarthy said Wednesday that Allar will back up Will Howard moving forward despite the organization's recent signing of Cooper Rush to the practice squad, Nick Farabaugh of PennLive.com reports."
    ],
    "Pittsburgh Steelers|Eli Heidenreich": [
     "Active",
@@ -5531,17 +5531,17 @@
   }
  },
  "last_counts": {
-  "big_trades": 27,
+  "big_trades": 31,
   "box_score_rows": 0,
   "game_injury_rows": 0,
   "injury_changes": 0,
   "sec_new_reports": 0,
   "sec_symbols": 0,
-  "sports_news": 2,
-  "stock_news": 14,
-  "world_news": 27
+  "sports_news": 0,
+  "stock_news": 29,
+  "world_news": 18
  },
- "last_run": "2026-12-24T16:25:58+00:00",
+ "last_run": "2026-12-24T16:53:29+00:00",
  "sec": {},
  "sec_cik": {
   "AAPL": 320193,
@@ -5576,7 +5576,7 @@
  },
  "sec_cik_at": "2026-12-21T04:25:56+00:00",
  "sec_cursor": 6,
- "seconds": 6.4,
+ "seconds": 6.5,
  "seen_ids": [
   "095b2c90c7c3",
   "3a3dda5162b7",
@@ -19824,9 +19824,56 @@
   "0903f920fd98",
   "834b9970c4a8",
   "b882ddcf663f",
-  "c3d4ce1e340b"
+  "c3d4ce1e340b",
+  "61dbcc6cea9e",
+  "036031c3f2a9",
+  "4d21e2ec8457",
+  "2eec0f37713d",
+  "dc891e65ddf9",
+  "f49352611898",
+  "7b202a5748b0",
+  "b65484c574cb",
+  "5927acb4c303",
+  "df22348a738d",
+  "acd4162e4466",
+  "9de5d77fc4b6",
+  "e9c715bf40a2",
+  "3834180f0870",
+  "d4736b2faf74",
+  "1877243e4550",
+  "8f2960d338ac",
+  "01a1c96b5868",
+  "07efcfee436f",
+  "3e1ca3a2fbb6",
+  "650341761c5f",
+  "33adbbc5227f",
+  "5928d3c35b7c",
+  "d741b98a3d02",
+  "df0333953710",
+  "f26022d42e88",
+  "ded032f92dbe",
+  "7124547c349d",
+  "ab0b9f03f153",
+  "aed60ace941f",
+  "9d32561beccd",
+  "db7fc5145115",
+  "fbe162775990",
+  "f16b2d5043fd",
+  "b364577dd4b0",
+  "0e05e67b7633",
+  "16f79826ce84",
+  "ecf74958273f",
+  "10d90b6501f1",
+  "d0116a21b768",
+  "4d0f4ec16e0b",
+  "22ce7a4e276b",
+  "fa7fd904a3a7",
+  "aff3228caaf8",
+  "429f7afb15b0",
+  "e514e994990f",
+  "6befaa672d4d"
  ],
  "standings_at": "2026-12-24T07:39:01+00:00",
- "stock_cursor": 12,
- "trades_since": "2026-12-24T16:27:26.633227Z"
+ "stock_cursor": 24,
+ "trades_since": "2026-12-24T16:54:58.869185Z"
 }
