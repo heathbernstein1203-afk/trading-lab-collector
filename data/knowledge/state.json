@@ -399,7 +399,7 @@
     "Out",
     "G",
     "Head coach Chris Finch said DiVincenzo (Achilles) was a full participant in Sunday's practice, Jack Azoulay-Haron of ClutchPoints.com reports.",
-    6
+    7
    ]
   },
   "NFL": {
@@ -407,7 +407,7 @@
     "Active",
     "OT",
     "",
-    6
+    7
    ]
   },
   "NHL": {}
@@ -1089,7 +1089,7 @@
    "Atlanta Falcons|Bijan Robinson": [
     "Questionable",
     "RB",
-    "Robinson (knee) wasn't present during the portion of Thursday's practice open to the media, Marc Raimondi of ESPN.com reports."
+    "Robinson (knee) was a non-participant in Thursday's practice, per Daniel Flick of The Atlanta Journal-Constitution, but he is \"improving\" and could still play Sunday against Tampa Bay, Josh Kendall of The Athletic reports."
    ],
    "Atlanta Falcons|Billy Bowman Jr.": [
     "Active",
@@ -1134,7 +1134,7 @@
    "Atlanta Falcons|Drake London": [
     "Questionable",
     "WR",
-    "London (concussion) was listed as a limited participant in Wednesday's practice, Tori McElhaney of the Falcons' official site reports."
+    "London (concussion) practiced in a limited capacity Thursday, Daniel Flick of The Atlanta Journal-Constitution reports."
    ],
    "Atlanta Falcons|Gervon Dexter Sr.": [
     "Active",
@@ -1169,7 +1169,7 @@
    "Atlanta Falcons|Kendal Daniels": [
     "Questionable",
     "LB",
-    "questionable"
+    "Daniles (Achilles) was a limited practice participant Thursday, Tori McElhaney of the Falcons' official site reports."
    ],
    "Atlanta Falcons|Khalil Herbert": [
     "Active",
@@ -1179,7 +1179,7 @@
    "Atlanta Falcons|Kyle Pitts Sr.": [
     "Questionable",
     "TE",
-    "Atlanta listed Pitts (foot) as a limited participant in Wednesday's practice, Josh Kendall of The Athletic reports."
+    "Pitts (foot) was listed as a limited participant on Thursday's injury report, Daniel Flick of The Atlanta Journal-Constitution reports."
    ],
    "Atlanta Falcons|LaCale London": [
     "Active",
@@ -1784,7 +1784,7 @@
    "Cincinnati Bengals|Kyle Dugger": [
     "Out",
     "S",
-    "out"
+    "Dugger (ankle) has been ruled out for Saturday's clash against the Colts, Charlie Goldsmith of Fox 19 Now Cincinnati reports."
    ],
    "Cincinnati Bengals|Landon Robinson": [
     "Active",
@@ -2654,7 +2654,7 @@
    "Indianapolis Colts|Justin Walley": [
     "Out",
     "CB",
-    "out"
+    "Walley (concussion) has been ruled out for Saturday's matchup against Cincinnati, Mike Chappell of Fox 59 News Indianapolis reports."
    ],
    "Indianapolis Colts|Kenneth Harris": [
     "Active",
@@ -5531,17 +5531,17 @@
   }
  },
  "last_counts": {
-  "big_trades": 35,
+  "big_trades": 47,
   "box_score_rows": 0,
   "game_injury_rows": 0,
-  "injury_changes": 9,
+  "injury_changes": 0,
   "sec_new_reports": 0,
   "sec_symbols": 0,
-  "sports_news": 1,
-  "stock_news": 30,
-  "world_news": 20
+  "sports_news": 2,
+  "stock_news": 21,
+  "world_news": 33
  },
- "last_run": "2026-12-24T18:16:16+00:00",
+ "last_run": "2026-12-24T18:43:47+00:00",
  "sec": {},
  "sec_cik": {
   "AAPL": 320193,
@@ -5576,7 +5576,7 @@
  },
  "sec_cik_at": "2026-12-21T04:25:56+00:00",
  "sec_cursor": 6,
- "seconds": 8.7,
+ "seconds": 5.6,
  "seen_ids": [
   "095b2c90c7c3",
   "3a3dda5162b7",
@@ -20009,9 +20009,65 @@
   "ba6adf3d1f1a",
   "a1816389110e",
   "7a154bebc249",
-  "4f0bb0fc38cb"
+  "4f0bb0fc38cb",
+  "47ca4ba6e88f",
+  "a5cc93bf0c70",
+  "1c189fbd8b31",
+  "57dbfd5f5776",
+  "7b0050837178",
+  "896fe9ff543d",
+  "8da7d47deef1",
+  "50d3d42c33a3",
+  "345561a5d95f",
+  "c117b59a90f9",
+  "ffa442a64156",
+  "15168059a2b6",
+  "6cd06ca0c100",
+  "16af7259d112",
+  "d0de5117d8a3",
+  "215d7f6ae966",
+  "78e3e2fb99f3",
+  "2c57e9c0988b",
+  "2f761f8abba8",
+  "cb757cbb3a5f",
+  "5d633b6712d4",
+  "510b3b09c9f7",
+  "fba1118fba87",
+  "9563903cab13",
+  "31df3b3fcc65",
+  "fdd964b44616",
+  "727b0d75d401",
+  "7d23c29505ab",
+  "210c73782a4d",
+  "cdee37549018",
+  "f3bd0d042a92",
+  "2469ce561c0f",
+  "622205826ff0",
+  "09ba4a6fc054",
+  "85e4fe011f7a",
+  "1a7b9ab6d36c",
+  "b4a5b7100cbf",
+  "6a6eda9150e7",
+  "a2d1d546ceef",
+  "fc377ddfc769",
+  "24a607672d28",
+  "9485662cef45",
+  "4dead6b50fbe",
+  "dc3ba6d2ca6f",
+  "7fa128ee2d4e",
+  "edbe68485290",
+  "551db3b1c280",
+  "c9e9240ff49f",
+  "9a6756605237",
+  "81825b831195",
+  "3ff15fb95616",
+  "d71a89718d1a",
+  "a36fba6edf92",
+  "e1fdbab42c27",
+  "f36cbd3a9305",
+  "d4b065b20472"
  ],
  "standings_at": "2026-12-24T07:39:01+00:00",
- "stock_cursor": 12,
- "trades_since": "2026-12-24T18:17:47.903582Z"
+ "stock_cursor": 24,
+ "trades_since": "2026-12-24T18:45:15.926536Z"
 }
