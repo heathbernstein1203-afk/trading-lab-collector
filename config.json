@@ -20,7 +20,9 @@
       "on": true,
       "min_edge": 0.03,
       "max_edge": 0.10,
-      "max_stake": 150
+      "max_stake": 150,
+      "max_jump": 0.03,
+      "max_jump_note": "Dec 24 (Heath said do it): skip a line-edge bet when Kalshi's price for our side fell 3c+ since the last bot run. Dec 23 OKC NO: Zion ruled out, Kalshi jumped 7c, DraftKings lagged ~1 hour, -$153. 4 such bets went 2-2, -$146."
     },
     "fav-maker": {
       "on": true,

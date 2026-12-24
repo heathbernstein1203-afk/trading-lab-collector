@@ -240,6 +240,30 @@ def side_prices(m, side):
     return (None if m["bid"] is None else round(1 - m["bid"], 4)), (None if m["ask"] is None else round(1 - m["ask"], 4))
 
 
+def mid_price(m):
+    """Mid of the YES bid and ask, or None."""
+    if m.get("bid") is None or m.get("ask") is None:
+        return None
+    return round((m["bid"] + m["ask"]) / 2, 4)
+
+
+def jumped_against(state, m, side, max_jump):
+    """True if the price of `side` fell by max_jump or more since the last bot run.
+
+    Dec 23: Zion Williamson was ruled out and Kalshi moved OKC +7c (0.495 -> 0.565) in one run, while
+    DraftKings in ESPN's feed still showed the old line for about an hour. line-edge read the stale line as a
+    5.2c edge on OKC NO and lost $153. A gap that opens right as Kalshi jumps is usually the sportsbook being
+    late, so line-edge skips it."""
+    if not max_jump:
+        return False
+    prev = (state.get("prev_mids") or {}).get(m.get("ticker"))
+    cur = mid_price(m)
+    if prev is None or cur is None:
+        return False
+    move = cur - prev if side == "yes" else prev - cur
+    return move <= -max_jump + 1e-9
+
+
 def kelly_stake(prob, price, bankroll, frac, cap):
     if prob is None or price is None or price >= 1 or prob <= price:
         return 0.0
@@ -383,6 +407,8 @@ def find_bets(state, cfg, markets, now):
                 ask, _ = side_prices(m, side)
                 if ask is None or ask <= 0.10:
                     continue
+                if jumped_against(state, m, side, st.get("max_jump", 0)):
+                    continue  # stale sportsbook line after news (see jumped_against)
                 edge = prob - ask - 0.07 * ask * (1 - ask)
                 # max_edge: a 10c+ gap on a liquid game has so far always been bad data (Nov 20 Georgia Tech 48c,
                 # Dec 21 Santa Clara 24.5c, CLV -2c), not a real price error.
@@ -634,6 +660,8 @@ def run(now, kalshi_rows, espn_rows):
         print("live error:", type(e).__name__, e)
     events += [f"new {b['strategy']} {b['ticker']} {b['side']} x{b['qty']} @ {b['price'] or b['limit']}" for b in new]
     events += demo_mirror(cfg, new, now, state)
+    # remember this run's mids so the next run can see sudden jumps (line-edge max_jump)
+    state["prev_mids"] = {t: mp for t, m in markets.items() if (mp := mid_price(m)) is not None}
     eq = equity(state)
     state["peak"] = max(state.get("peak", eq), eq)
     state["log"] = (state.get("log", []) + [{"t": now.isoformat(), "equity": round(eq, 2), "cash": state["cash"],
