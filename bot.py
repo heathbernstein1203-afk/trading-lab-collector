@@ -551,8 +551,11 @@ def demo_order(b, qty, price):
             "time_in_force": "immediate_or_cancel" if b.get("strategy") == "live-ingame" else "good_till_canceled", "self_trade_prevention_type": "taker_at_cross",
             "client_order_id": str(uuid.uuid4())}
     start = parse_time(b["start"])
-    if b["status"] == "pending" and start:
-        body["expiration_time"] = int(start.timestamp())
+    if b["status"] == "pending":
+        # resting limit (maker) orders: never take liquidity (post_only) and cancel at kickoff
+        body["post_only"] = True
+        if start:
+            body["expiration_time"] = int(start.timestamp())
     r = demo_request("POST", "/portfolio/events/orders", body) or {}
     return ("order_id" in r or "order" in r), r
 

@@ -145,8 +145,12 @@ def test_service_unavailable_is_retried_next_run(monkeypatch, tmp_path):
     bot.demo_mirror(CFG, [], NOW, {"bets": [b]})
     ds = json.load(open(bot.DEMO_STATE))
     assert ds["retry"] == [] and ds["orders"][-1]["ok"] and bodies[-1]["time_in_force"] == "good_till_canceled"
+    # resting limit orders are maker-only and expire at kickoff
+    assert bodies[-1]["post_only"] is True
+    assert bodies[-1]["expiration_time"] == int(bot.parse_time(b["start"]).timestamp())
     bot.demo_order(dict(b, strategy="live-ingame", status="open", price=.5, limit=None), 1, .5)
     assert bodies[-1]["time_in_force"] == "immediate_or_cancel"
+    assert "post_only" not in bodies[-1] and "expiration_time" not in bodies[-1]
 
 
 def test_backtest_bands_switch_less():
