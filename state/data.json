@@ -132135,17 +132135,17 @@
    "last_seen": 0.375,
    "league": "",
    "mid": 0.165,
-   "payout": null,
+   "payout": 0.0,
    "placed": "2026-12-24T08:34:24.894683+00:00",
-   "pnl": null,
+   "pnl": -5.07,
    "price": 0.2,
    "qty": 24,
    "series": "KXT20MATCH",
-   "settled": null,
+   "settled": "2026-12-24T18:16:16.405101+00:00",
    "side": "yes",
    "spread": 0.07,
    "start": "2026-12-24T14:30:00+00:00",
-   "status": "open",
+   "status": "lost",
    "team": "Sri Lanka",
    "ticker": "KXT20MATCH-26DEC240830SRIIND-SRI",
    "volume": 112716
@@ -132182,7 +132182,7 @@
    "fair": 0.5046,
    "fee": 0.16,
    "id": "202612241339-KXNCAAFGAME-26DEC24WYOTULN-WYO-yes",
-   "last_seen": 0.505,
+   "last_seen": 0.515,
    "league": "CFB",
    "mid": 0.505,
    "payout": null,
@@ -132199,9 +132199,34 @@
    "team": "Wyoming",
    "ticker": "KXNCAAFGAME-26DEC24WYOTULN-WYO",
    "volume": 106719
+  },
+  {
+   "close": null,
+   "cost": 4.68,
+   "event": "KXNCAAFGAME-26DEC24SDSUUNLV",
+   "fair": 0.346,
+   "fee": 0.21,
+   "id": "202612241816-KXNCAAFGAME-26DEC24SDSUUNLV-SDSU-yes",
+   "last_seen": 0.355,
+   "league": "CFB",
+   "mid": 0.355,
+   "payout": null,
+   "placed": "2026-12-24T18:16:16.405101+00:00",
+   "pnl": null,
+   "price": 0.36,
+   "qty": 13,
+   "series": "KXNCAAFGAME",
+   "settled": null,
+   "side": "yes",
+   "spread": 0.01,
+   "start": "2026-12-25T00:00:00+00:00",
+   "status": "open",
+   "team": "San Diego St.",
+   "ticker": "KXNCAAFGAME-26DEC24SDSUUNLV-SDSU",
+   "volume": 47110
   }
  ],
- "cash": 4877.26,
+ "cash": 4872.37,
  "refills": [
   {
    "added": 635.09,
@@ -132215,7 +132240,6 @@
   }
  ],
  "seen_events": [
-  "KXLALIGAGAME-26DEC19SEVSAN",
   "KXLALIGAGAME-26DEC19VCFESP",
   "KXLALIGAGAME-26DEC20ALAELC",
   "KXLALIGAGAME-26DEC20DEPRMA",
@@ -132682,6 +132706,7 @@
   "KXNCAAFGAME-26DEC23STANORST",
   "KXNCAAFGAME-26DEC23ULLJVST",
   "KXNCAAFGAME-26DEC23UTSAAFA",
+  "KXNCAAFGAME-26DEC24SDSUUNLV",
   "KXNCAAFGAME-26DEC24WYOTULN",
   "KXNCAAFGAME-26NOV13FSUPITT",
   "KXNCAAFGAME-26NOV13HOUCOLO",
@@ -137930,11 +137955,11 @@
    "won": 21
   },
   "KXT20MATCH": {
-   "avg_clv": -0.0164,
-   "avg_price": 0.527,
+   "avg_clv": -0.0157,
+   "avg_price": 0.526,
    "buckets": {
     "10-20c": [
-     19,
+     20,
      1
     ],
     "20-30c": [
@@ -137970,12 +137995,12 @@
      13
     ]
    },
-   "clv_n": 293,
-   "n": 296,
-   "pnl": -98.42,
-   "roi": -0.125,
-   "staked": 788.42,
-   "win_rate": 0.503,
+   "clv_n": 294,
+   "n": 297,
+   "pnl": -103.49,
+   "roi": -0.13,
+   "staked": 793.49,
+   "win_rate": 0.502,
    "won": 149
   },
   "KXUCLGAME": {
@@ -138208,5 +138233,5 @@
    "won": 12
   }
  },
- "updated": "2026-12-24T17:48:39.337638+00:00"
+ "updated": "2026-12-24T18:16:16.405101+00:00"
 }
