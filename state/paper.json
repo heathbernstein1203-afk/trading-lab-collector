@@ -22907,7 +22907,7 @@
    "settled": null,
    "side": "no",
    "start": "2026-12-24T00:00:00+00:00",
-   "status": "pending",
+   "status": "cancelled",
    "strategy": "no-longshot",
    "team": "Southeastern Louisiana",
    "ticker": "KXNCAAMBGAME-26DEC23SELADAY-SELA"
@@ -22959,21 +22959,34 @@
    "strategy": "line-edge",
    "team": "Oklahoma City",
    "ticker": "KXNBAGAME-26DEC23OKCNOP-OKC"
+  },
+  {
+   "close": null,
+   "cost": 0.0,
+   "event": "KXNCAAMBGAME-26DEC23SJUHALL",
+   "fair": 0.7619,
+   "fee": 0.0,
+   "id": "202612240015-KXNCAAMBGAME-26DEC23SJUHALL-SJU-yes",
+   "last_seen": 0.74,
+   "league": "NCAAMB",
+   "limit": 0.74,
+   "payout": null,
+   "placed": "2026-12-24T00:15:34.963874+00:00",
+   "pnl": null,
+   "price": null,
+   "qty": 27,
+   "reason": "Favorite, limit 0.74 (bid 0.74, ask 0.75), sportsbook 0.762",
+   "settled": null,
+   "side": "yes",
+   "start": "2026-12-24T01:00:00+00:00",
+   "status": "pending",
+   "strategy": "fav-maker",
+   "team": "St. John's",
+   "ticker": "KXNCAAMBGAME-26DEC23SJUHALL-SJU"
   }
  ],
  "cash": 4789.53,
  "log": [
-  {
-   "cash": 855.69,
-   "equity": 916.05,
-   "events": [
-    "new no-longshot KXNCAAMBGAME-26DEC15STONOSU-STON no x29 @ 0.93",
-    "demo placed KXNCAAMBGAME-26DEC15STONOSU-STON no x29 @ 93c"
-   ],
-   "markets": 306,
-   "matched": 29,
-   "t": "2026-12-14T11:16:40.027554+00:00"
-  },
   {
    "cash": 855.69,
    "equity": 916.05,
@@ -28126,6 +28139,18 @@
    "markets": 96,
    "matched": 23,
    "t": "2026-12-23T23:47:56.249767+00:00"
+  },
+  {
+   "cash": 4789.53,
+   "equity": 4942.71,
+   "events": [
+    "cancelled KXNCAAMBGAME-26DEC23SELADAY-SELA no (not filled before start)",
+    "new fav-maker KXNCAAMBGAME-26DEC23SJUHALL-SJU yes x27 @ 0.74",
+    "demo placed KXNCAAMBGAME-26DEC23SJUHALL-SJU yes x27 @ 74c"
+   ],
+   "markets": 98,
+   "matched": 24,
+   "t": "2026-12-24T00:15:34.963874+00:00"
   }
  ],
  "peak": 5145.18,
