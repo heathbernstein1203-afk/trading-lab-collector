@@ -392,14 +392,14 @@
   "401910186"
  ],
  "earnings": {},
- "earnings_at": "2026-12-24T07:12:12+00:00",
+ "earnings_at": "2026-12-24T13:39:23+00:00",
  "inj_missing": {
   "NBA": {
    "Minnesota Timberwolves|Donte DiVincenzo": [
     "Out",
     "G",
     "Head coach Chris Finch said DiVincenzo (Achilles) was a full participant in Sunday's practice, Jack Azoulay-Haron of ClutchPoints.com reports.",
-    8
+    9
    ]
   },
   "NFL": {
@@ -407,7 +407,7 @@
     "Active",
     "OT",
     "",
-    8
+    9
    ]
   },
   "NHL": {}
@@ -692,7 +692,7 @@
    "Minnesota Timberwolves|Anthony Edwards": [
     "Out",
     "G",
-    "Edwards (knee) has been ruled out for Monday's game against the Suns."
+    "Edwards (knee) is aiming for a mid-to-late January return, Shams Charania of ESPN reports."
    ],
    "Minnesota Timberwolves|Joan Beringer": [
     "Out",
@@ -2337,9 +2337,9 @@
     "Banks (elbow/shoulder) was listed as a full practice participant on Tuesday's estimated report."
    ],
    "Green Bay Packers|Brandon Cisse": [
-    "Doubtful",
+    "Out",
     "CB",
-    "doubtful"
+    "out"
    ],
    "Green Bay Packers|Chris Brooks": [
     "Active",
@@ -2379,7 +2379,7 @@
    "Green Bay Packers|Josh Jacobs": [
     "Active",
     "RB",
-    "Jacobs (finger/illness) was a limited practice participant Wednesday, Matt Schneidman of The Athletic reports."
+    "Jacobs (finger/illness) doesn't have a designation for Friday's game in Chicago, Adam Schefter of ESPN reports."
    ],
    "Green Bay Packers|Josh Whyle": [
     "Injured Reserve",
@@ -2392,9 +2392,9 @@
     "Johnson logged two carries for three yards and failed to haul in either of his two targets during the Packers' 28-7 win over the Dolphins on Sunday."
    ],
    "Green Bay Packers|Kamal Hadden": [
-    "Questionable",
+    "Out",
     "CB",
-    "questionable"
+    "out"
    ],
    "Green Bay Packers|Karl Brooks": [
     "Injured Reserve",
@@ -2402,9 +2402,9 @@
     "The Packers placed Brooks (knee) on injured reserve Saturday."
    ],
    "Green Bay Packers|Lukas Van Ness": [
-    "Questionable",
+    "Active",
     "DE",
-    "questionable"
+    ""
    ],
    "Green Bay Packers|MarShawn Lloyd": [
     "Active",
@@ -3689,7 +3689,7 @@
    "New England Patriots|Rhamondre Stevenson": [
     "Questionable",
     "RB",
-    "Stevenson (knee) was absent from Thursday's practice, Evan Lazar of Patriots.com reports."
+    "Stevenson (knee) wasn't spotted at practice Thursday, though he may just be getting a rest day, Mark Daniels of MassLive.com reports."
    ],
    "New England Patriots|Romeo Doubs": [
     "Active",
@@ -3772,9 +3772,9 @@
     "Sanker (hamstring) was a limited participant at practice Wednesday."
    ],
    "New Orleans Saints|Jordyn Tyson": [
-    "Questionable",
+    "Active",
     "WR",
-    "Tyson was limited at Wednesday's practice due to a knee injury, Ross Jackson of WWL-TV reports."
+    "Tyson (knee) practiced in full Thursday."
    ],
    "New Orleans Saints|Juwan Johnson": [
     "Active",
@@ -5531,17 +5531,20 @@
   }
  },
  "last_counts": {
-  "big_trades": 118,
+  "big_trades": 43,
   "box_score_rows": 0,
+  "earnings_days": 0,
+  "earnings_results": 0,
   "game_injury_rows": 0,
-  "injury_changes": 8,
+  "injury_changes": 4,
   "sec_new_reports": 0,
   "sec_symbols": 0,
   "sports_news": 3,
-  "stock_news": 15,
-  "world_news": 15
+  "standings_teams": 114,
+  "stock_news": 11,
+  "world_news": 24
  },
- "last_run": "2026-12-24T19:11:45+00:00",
+ "last_run": "2026-12-24T19:39:23+00:00",
  "sec": {},
  "sec_cik": {
   "AAPL": 320193,
@@ -5576,7 +5579,7 @@
  },
  "sec_cik_at": "2026-12-21T04:25:56+00:00",
  "sec_cursor": 6,
- "seconds": 6.6,
+ "seconds": 17.4,
  "seen_ids": [
   "095b2c90c7c3",
   "3a3dda5162b7",
@@ -20098,9 +20101,47 @@
   "bba9c779be18",
   "b90420be0329",
   "9cbe1dffaad2",
-  "47aba3430922"
+  "47aba3430922",
+  "45533b3421c2",
+  "d94cb45e5a6a",
+  "f59dddac64f1",
+  "9b1ded5ce55d",
+  "994c47703ce4",
+  "4918759816b6",
+  "1e17c1584599",
+  "1ced235dc339",
+  "b1994394e73f",
+  "bbe49d8cb39a",
+  "e981712e0e61",
+  "339554725f2f",
+  "21b81a38b503",
+  "4f49e0b969b6",
+  "da76d011c3c4",
+  "6f5597145ad3",
+  "8d14b099c2a2",
+  "ec7f7494055c",
+  "b36d7ba99892",
+  "3cf993629dec",
+  "496eb777416e",
+  "1e464305e35f",
+  "343b2c170bb9",
+  "f5f9897be4f6",
+  "ad9013535d81",
+  "ba6334ea9262",
+  "489fe5ee2a56",
+  "1a7752d6af13",
+  "cee2149cad8d",
+  "c6914dccc8f0",
+  "102ff2c78206",
+  "6a39d5836995",
+  "c6a386d1d0e0",
+  "93a8f92e69bb",
+  "576d0080b3c1",
+  "a078711e502d",
+  "93968de82b42",
+  "29e8a9961eb6"
  ],
- "standings_at": "2026-12-24T07:39:01+00:00",
- "stock_cursor": 36,
- "trades_since": "2026-12-24T19:13:14.441507Z"
+ "standings_at": "2026-12-24T19:39:23+00:00",
+ "stock_cursor": 0,
+ "trades_since": "2026-12-24T19:40:58.78215Z"
 }

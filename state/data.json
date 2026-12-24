@@ -132176,7 +132176,7 @@
    "volume": 1193
   },
   {
-   "close": null,
+   "close": 0.525,
    "cost": 4.59,
    "event": "KXNCAAFGAME-26DEC24WYOTULN",
    "fair": 0.5046,
@@ -132224,9 +132224,34 @@
    "team": "San Diego St.",
    "ticker": "KXNCAAFGAME-26DEC24SDSUUNLV-SDSU",
    "volume": 47110
+  },
+  {
+   "close": null,
+   "cost": 4.76,
+   "event": "KXNFLGAME-26DEC24HOUPHI",
+   "fair": 0.2656,
+   "fee": 0.24,
+   "id": "202612241939-KXNFLGAME-26DEC24HOUPHI-PHI-yes",
+   "last_seen": 0.275,
+   "league": "NFL",
+   "mid": 0.275,
+   "payout": null,
+   "placed": "2026-12-24T19:39:23.756567+00:00",
+   "pnl": null,
+   "price": 0.28,
+   "qty": 17,
+   "series": "KXNFLGAME",
+   "settled": null,
+   "side": "yes",
+   "spread": 0.01,
+   "start": "2026-12-25T01:15:00+00:00",
+   "status": "open",
+   "team": "Philadelphia",
+   "ticker": "KXNFLGAME-26DEC24HOUPHI-PHI",
+   "volume": 1418998
   }
  ],
- "cash": 4872.37,
+ "cash": 4867.37,
  "refills": [
   {
    "added": 635.09,
@@ -132240,7 +132265,6 @@
   }
  ],
  "seen_events": [
-  "KXLALIGAGAME-26DEC19VCFESP",
   "KXLALIGAGAME-26DEC20ALAELC",
   "KXLALIGAGAME-26DEC20DEPRMA",
   "KXLALIGAGAME-26DEC20GETLEV",
@@ -136037,6 +136061,7 @@
   "KXNFLGAME-26DEC20NOTB",
   "KXNFLGAME-26DEC20NYJARI",
   "KXNFLGAME-26DEC21NEKC",
+  "KXNFLGAME-26DEC24HOUPHI",
   "KXNFLGAME-26NOV15BUFNYJ",
   "KXNFLGAME-26NOV15CARNO",
   "KXNFLGAME-26NOV15HOUCLE",
@@ -138233,5 +138258,5 @@
    "won": 12
   }
  },
- "updated": "2026-12-24T19:11:45.885375+00:00"
+ "updated": "2026-12-24T19:39:23.756567+00:00"
 }
