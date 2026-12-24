@@ -132010,17 +132010,17 @@
    "last_seen": 0.335,
    "league": "NBA",
    "mid": 0.375,
-   "payout": null,
+   "payout": 13.0,
    "placed": "2026-12-23T21:56:38.881421+00:00",
-   "pnl": null,
+   "pnl": 7.84,
    "price": 0.38,
    "qty": 13,
    "series": "KXNBAGAME",
-   "settled": null,
+   "settled": "2026-12-24T06:15:40.141545+00:00",
    "side": "yes",
    "spread": 0.01,
    "start": "2026-12-24T03:30:00+00:00",
-   "status": "open",
+   "status": "won",
    "team": "Los Angeles C",
    "ticker": "KXNBAGAME-26DEC23GSWLAC-LAC",
    "volume": 50595
@@ -132032,7 +132032,7 @@
    "fair": null,
    "fee": 0.16,
    "id": "202612240138-KXT20MATCH-26DEC240130LAHEAGISL-LAHEAG-yes",
-   "last_seen": 0.52,
+   "last_seen": 0.525,
    "league": "",
    "mid": 0.525,
    "payout": null,
@@ -132082,7 +132082,7 @@
    "fair": null,
    "fee": 0.2,
    "id": "202612240357-KXT20MATCH-26DEC240130FATACRWLRMS-FATAC-yes",
-   "last_seen": 0.425,
+   "last_seen": 0.41,
    "league": "",
    "mid": 0.425,
    "payout": null,
@@ -132107,7 +132107,7 @@
    "fair": null,
    "fee": 0.18,
    "id": "202612240452-KXT20MATCH-26DEC240130HYDHWKPSHMRK-HYDHWK-yes",
-   "last_seen": 0.455,
+   "last_seen": 0.435,
    "league": "",
    "mid": 0.445,
    "payout": null,
@@ -132126,7 +132126,7 @@
    "volume": 257
   }
  ],
- "cash": 4870.06,
+ "cash": 4883.06,
  "refills": [
   {
    "added": 635.09,
@@ -137475,7 +137475,7 @@
    "won": 12
   },
   "KXNBAGAME": {
-   "avg_clv": -0.0055,
+   "avg_clv": -0.0056,
    "avg_price": 0.513,
    "buckets": {
     "10-20c": [
@@ -137487,8 +137487,8 @@
      14
     ],
     "30-40c": [
-     39,
-     12
+     40,
+     13
     ],
     "40-50c": [
      45,
@@ -137515,13 +137515,13 @@
      3
     ]
    },
-   "clv_n": 278,
-   "n": 278,
-   "pnl": 19.81,
-   "roi": 0.027,
-   "staked": 742.19,
-   "win_rate": 0.507,
-   "won": 141
+   "clv_n": 279,
+   "n": 279,
+   "pnl": 27.65,
+   "roi": 0.037,
+   "staked": 747.35,
+   "win_rate": 0.509,
+   "won": 142
   },
   "KXNCAAFGAME": {
    "avg_clv": -0.0057,
@@ -138133,5 +138133,5 @@
    "won": 12
   }
  },
- "updated": "2026-12-24T05:47:49.339746+00:00"
+ "updated": "2026-12-24T06:15:40.141545+00:00"
 }
