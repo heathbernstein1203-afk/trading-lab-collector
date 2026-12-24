@@ -131760,17 +131760,17 @@
    "last_seen": 0.485,
    "league": "CFB",
    "mid": 0.475,
-   "payout": null,
+   "payout": 10.0,
    "placed": "2026-12-23T18:42:10.942363+00:00",
-   "pnl": null,
+   "pnl": 5.02,
    "price": 0.48,
    "qty": 10,
    "series": "KXNCAAFGAME",
-   "settled": null,
+   "settled": "2026-12-24T04:24:44.331756+00:00",
    "side": "yes",
    "spread": 0.01,
    "start": "2026-12-24T00:30:00+00:00",
-   "status": "open",
+   "status": "won",
    "team": "Stanford",
    "ticker": "KXNCAAFGAME-26DEC23STANORST-STAN",
    "volume": 100678
@@ -132057,7 +132057,7 @@
    "fair": null,
    "fee": 0.16,
    "id": "202612240329-KXT20MATCH-26DEC240315HHUMR-HHU-yes",
-   "last_seen": 0.505,
+   "last_seen": 0.51,
    "league": "",
    "mid": 0.505,
    "payout": null,
@@ -132101,7 +132101,7 @@
    "volume": 219
   }
  ],
- "cash": 4848.84,
+ "cash": 4858.84,
  "refills": [
   {
    "added": 635.09,
@@ -137515,8 +137515,8 @@
      12
     ],
     "40-50c": [
-     52,
-     20
+     53,
+     21
     ],
     "50-60c": [
      41,
@@ -137539,13 +137539,13 @@
      33
     ]
    },
-   "clv_n": 369,
-   "n": 369,
-   "pnl": -33.89,
-   "roi": -0.047,
-   "staked": 719.89,
-   "win_rate": 0.561,
-   "won": 207
+   "clv_n": 370,
+   "n": 370,
+   "pnl": -28.87,
+   "roi": -0.04,
+   "staked": 724.87,
+   "win_rate": 0.562,
+   "won": 208
   },
   "KXNCAAMBGAME": {
    "avg_clv": -0.0054,
@@ -138108,5 +138108,5 @@
    "won": 12
   }
  },
- "updated": "2026-12-24T03:57:05.263212+00:00"
+ "updated": "2026-12-24T04:24:44.331756+00:00"
 }
