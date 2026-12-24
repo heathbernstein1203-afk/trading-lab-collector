@@ -132085,17 +132085,17 @@
    "last_seen": 0.52,
    "league": "",
    "mid": 0.425,
-   "payout": null,
+   "payout": 0.0,
    "placed": "2026-12-24T03:57:05.263212+00:00",
-   "pnl": null,
+   "pnl": -5.15,
    "price": 0.45,
    "qty": 11,
    "series": "KXT20MATCH",
-   "settled": null,
+   "settled": "2026-12-24T11:20:56.883247+00:00",
    "side": "yes",
    "spread": 0.05,
    "start": "2026-12-24T07:30:00+00:00",
-   "status": "open",
+   "status": "lost",
    "team": "FATA Cheetas",
    "ticker": "KXT20MATCH-26DEC240130FATACRWLRMS-FATAC",
    "volume": 219
@@ -132149,9 +132149,34 @@
    "team": "Sri Lanka",
    "ticker": "KXT20MATCH-26DEC240830SRIIND-SRI",
    "volume": 112716
+  },
+  {
+   "close": null,
+   "cost": 4.8,
+   "event": "KXT20MATCH-26DEC241100ALIFPHKWN",
+   "fair": null,
+   "fee": 0.18,
+   "id": "202612241120-KXT20MATCH-26DEC241100ALIFPHKWN-ALIFPH-yes",
+   "last_seen": 0.47,
+   "league": "",
+   "mid": 0.47,
+   "payout": null,
+   "placed": "2026-12-24T11:20:56.883247+00:00",
+   "pnl": null,
+   "price": 0.48,
+   "qty": 10,
+   "series": "KXT20MATCH",
+   "settled": null,
+   "side": "yes",
+   "spread": 0.02,
+   "start": "2026-12-24T17:00:00+00:00",
+   "status": "open",
+   "team": "Alif Pharma",
+   "ticker": "KXT20MATCH-26DEC241100ALIFPHKWN-ALIFPH",
+   "volume": 1193
   }
  ],
- "cash": 4886.99,
+ "cash": 4882.01,
  "refills": [
   {
    "added": 635.09,
@@ -132165,7 +132190,6 @@
   }
  ],
  "seen_events": [
-  "KXLALIGAGAME-26DEC19BARRSO",
   "KXLALIGAGAME-26DEC19OSAVIL",
   "KXLALIGAGAME-26DEC19SEVSAN",
   "KXLALIGAGAME-26DEC19VCFESP",
@@ -136557,6 +136581,7 @@
   "KXT20MATCH-26DEC240130LAHEAGISL",
   "KXT20MATCH-26DEC240315HHUMR",
   "KXT20MATCH-26DEC240830SRIIND",
+  "KXT20MATCH-26DEC241100ALIFPHKWN",
   "KXT20MATCH-26NOV132230MUMHYD",
   "KXT20MATCH-26NOV140030APTPURA",
   "KXT20MATCH-26NOV140030BIHARSAU",
@@ -137880,7 +137905,7 @@
    "won": 21
   },
   "KXT20MATCH": {
-   "avg_clv": -0.0165,
+   "avg_clv": -0.0162,
    "avg_price": 0.527,
    "buckets": {
     "10-20c": [
@@ -137896,7 +137921,7 @@
      9
     ],
     "40-50c": [
-     64,
+     65,
      31
     ],
     "50-60c": [
@@ -137920,12 +137945,12 @@
      13
     ]
    },
-   "clv_n": 290,
-   "n": 293,
-   "pnl": -83.68,
-   "roi": -0.108,
-   "staked": 773.68,
-   "win_rate": 0.509,
+   "clv_n": 291,
+   "n": 294,
+   "pnl": -88.83,
+   "roi": -0.114,
+   "staked": 778.83,
+   "win_rate": 0.507,
    "won": 149
   },
   "KXUCLGAME": {
@@ -138158,5 +138183,5 @@
    "won": 12
   }
  },
- "updated": "2026-12-24T10:53:19.479195+00:00"
+ "updated": "2026-12-24T11:20:56.883247+00:00"
 }
