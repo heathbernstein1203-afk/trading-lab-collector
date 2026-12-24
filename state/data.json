@@ -132035,17 +132035,17 @@
    "last_seen": 0.7,
    "league": "",
    "mid": 0.525,
-   "payout": null,
+   "payout": 9.0,
    "placed": "2026-12-24T01:38:40.377817+00:00",
-   "pnl": null,
+   "pnl": 3.98,
    "price": 0.54,
    "qty": 9,
    "series": "KXT20MATCH",
-   "settled": null,
+   "settled": "2026-12-24T10:25:36.933174+00:00",
    "side": "yes",
    "spread": 0.03,
    "start": "2026-12-24T07:30:00+00:00",
-   "status": "open",
+   "status": "won",
    "team": "Lahore Eagles",
    "ticker": "KXT20MATCH-26DEC240130LAHEAGISL-LAHEAG",
    "volume": 145
@@ -132110,17 +132110,17 @@
    "last_seen": 0.17,
    "league": "",
    "mid": 0.445,
-   "payout": null,
+   "payout": 0.0,
    "placed": "2026-12-24T04:52:14.493131+00:00",
-   "pnl": null,
+   "pnl": -4.78,
    "price": 0.46,
    "qty": 10,
    "series": "KXT20MATCH",
-   "settled": null,
+   "settled": "2026-12-24T10:25:36.933174+00:00",
    "side": "yes",
    "spread": 0.03,
    "start": "2026-12-24T07:30:00+00:00",
-   "status": "open",
+   "status": "lost",
    "team": "Hyderabad Hawks",
    "ticker": "KXT20MATCH-26DEC240130HYDHWKPSHMRK-HYDHWK",
    "volume": 257
@@ -132132,7 +132132,7 @@
    "fair": null,
    "fee": 0.27,
    "id": "202612240834-KXT20MATCH-26DEC240830SRIIND-SRI-yes",
-   "last_seen": 0.165,
+   "last_seen": 0.19,
    "league": "",
    "mid": 0.165,
    "payout": null,
@@ -132151,7 +132151,7 @@
    "volume": 112716
   }
  ],
- "cash": 4877.99,
+ "cash": 4886.99,
  "refills": [
   {
    "added": 635.09,
@@ -137880,7 +137880,7 @@
    "won": 21
   },
   "KXT20MATCH": {
-   "avg_clv": -0.0162,
+   "avg_clv": -0.0165,
    "avg_price": 0.527,
    "buckets": {
     "10-20c": [
@@ -137896,12 +137896,12 @@
      9
     ],
     "40-50c": [
-     63,
+     64,
      31
     ],
     "50-60c": [
-     64,
-     39
+     65,
+     40
     ],
     "60-70c": [
      36,
@@ -137920,13 +137920,13 @@
      13
     ]
    },
-   "clv_n": 288,
-   "n": 291,
-   "pnl": -82.88,
+   "clv_n": 290,
+   "n": 293,
+   "pnl": -83.68,
    "roi": -0.108,
-   "staked": 763.88,
+   "staked": 773.68,
    "win_rate": 0.509,
-   "won": 148
+   "won": 149
   },
   "KXUCLGAME": {
    "avg_clv": -0.005,
@@ -138158,5 +138158,5 @@
    "won": 12
   }
  },
- "updated": "2026-12-24T09:57:50.598869+00:00"
+ "updated": "2026-12-24T10:25:36.933174+00:00"
 }
