@@ -399,15 +399,21 @@
     "Out",
     "G",
     "Head coach Chris Finch said DiVincenzo (Achilles) was a full participant in Sunday's practice, Jack Azoulay-Haron of ClutchPoints.com reports.",
-    9
+    10
    ]
   },
   "NFL": {
+   "Chicago Bears|Ozzy Trapilo": [
+    "Injured Reserve",
+    "OT",
+    "The Bears placed Trapilo (foot) on injured reserve Saturday.",
+    1
+   ],
    "New England Patriots|Will Campbell": [
     "Active",
     "OT",
     "",
-    9
+    10
    ]
   },
   "NHL": {}
@@ -1512,9 +1518,9 @@
     "Sanders is active for Sunday's game against the Saints, Alex Zietlow of The Charlotte Observer reports."
    ],
    "Carolina Panthers|Jalen Coker": [
-    "Active",
+    "Questionable",
     "WR",
-    "Coker caught three of four targets for 18 yards during Sunday's 45-20 win over the Bengals."
+    "questionable"
    ],
    "Carolina Panthers|Jaycee Horn": [
     "Injured Reserve",
@@ -1614,7 +1620,12 @@
    "Chicago Bears|Clark Phillips III": [
     "Out",
     "CB",
-    "out"
+    "Phillips (knee) has been ruled out for Friday's game against Green Bay."
+   ],
+   "Chicago Bears|Coby Bryant": [
+    "Injured Reserve",
+    "S",
+    "Bryant (knee) is questionable for Friday's game against the Packers."
    ],
    "Chicago Bears|Colston Loveland": [
     "Active",
@@ -1629,12 +1640,12 @@
    "Chicago Bears|Dillon Thieneman": [
     "Questionable",
     "S",
-    "Thieneman (concussion) was listed as a full participant in Wednesday's practice."
+    "Thieneman (concussion) is listed as questionable for Friday's game against the Packers."
    ],
    "Chicago Bears|Elijah Hicks": [
     "Out",
     "S",
-    "out"
+    "Hicks (toe) has been ruled out for Friday's game against Green Bay."
    ],
    "Chicago Bears|Hayden Large": [
     "Active",
@@ -1669,17 +1680,12 @@
    "Chicago Bears|Kyler Gordon": [
     "Out",
     "CB",
-    "out"
+    "Gordon (hamstring) has been ruled out for Friday's game against the Packers."
    ],
    "Chicago Bears|Luther Burden III": [
     "Active",
     "WR",
     "Burden brought in six of six of eight targets for 92 yards and a touchdown in the Bears' 34-28 loss to the Bills on Saturday."
-   ],
-   "Chicago Bears|Ozzy Trapilo": [
-    "Injured Reserve",
-    "OT",
-    "The Bears placed Trapilo (foot) on injured reserve Saturday."
    ],
    "Chicago Bears|Rome Odunze": [
     "Active",
@@ -2209,7 +2215,7 @@
    "Detroit Lions|Amon-Ra St. Brown": [
     "Questionable",
     "WR",
-    "Head coach Dan Campbell said Tuesday that the Lions received \"good news just on the scan overall\" regarding St. Brown's rib injury, but the wideout's availability for next Monday's game against the Giants is uncertain, Dave Birkett of the Detroit Free Press reports. \"If he can play, he's going to pl"
+    "St. Brown (ribs) was not spotted during the open portion of Thursday's practice, Justin Rogers of DetroitFootball.net reports."
    ],
    "Detroit Lions|Blake Miller": [
     "Out",
@@ -2339,7 +2345,7 @@
    "Green Bay Packers|Brandon Cisse": [
     "Out",
     "CB",
-    "out"
+    "Cisse (ankle) has been ruled out for Friday's game against the Bears, Wes Hodkiewicz of the Packers' official site reports."
    ],
    "Green Bay Packers|Chris Brooks": [
     "Active",
@@ -2822,9 +2828,9 @@
     "Hunter (thumb) did not participate during the media-viewing portion of practice Thursday, Juston Lewis of The Florida Times-Union reports."
    ],
    "Jacksonville Jaguars|Trevor Lawrence": [
-    "Questionable",
+    "Active",
     "QB",
-    "Lawrence (concussion) was listed as a full participant in Wednesday's practice."
+    "The Jaguars announced Thursday that Lawrence has cleared concussion protocol and will start Sunday's contest at Dallas."
    ],
    "Jacksonville Jaguars|Zach Durfee": [
     "Injured Reserve",
@@ -3767,7 +3773,7 @@
     ""
    ],
    "New Orleans Saints|Jonas Sanker": [
-    "Questionable",
+    "Active",
     "S",
     "Sanker (hamstring) was a limited participant at practice Wednesday."
    ],
@@ -3782,7 +3788,7 @@
     "Johnson caught six of 10 targets for 55 yards during Sunday's 32-20 win over the Buccaneers."
    ],
    "New Orleans Saints|Kaden Elliss": [
-    "Questionable",
+    "Active",
     "LB",
     "Elliss (knee) was a limited participant at practice Wednesday."
    ],
@@ -4582,9 +4588,9 @@
     "Charbonnet (concussion) didn't practice Wednesday, Bob Condotta of The Seattle Times reports."
    ],
    "Tampa Bay Buccaneers|Alex Anzalone": [
-    "Active",
+    "Questionable",
     "LB",
-    "Anzalone (ankle) is active for Sunday's game against the Saints, Scott Smith of the Buccaneers' official site reports."
+    "questionable"
    ],
    "Tampa Bay Buccaneers|Anthony Nelson": [
     "Active",
@@ -4609,7 +4615,7 @@
    "Tampa Bay Buccaneers|Bucky Irving": [
     "Doubtful",
     "RB",
-    "Irving (personal/ankle) wasn't spotted at Thursday's practice, River Wells of SI.com reports."
+    "Irving (personal/ankle) remained a non-participant at Thursday's practice, Scott Smith of the Buccaneers' official site reports."
    ],
    "Tampa Bay Buccaneers|Cade Otton": [
     "Active",
@@ -5531,20 +5537,17 @@
   }
  },
  "last_counts": {
-  "big_trades": 43,
+  "big_trades": 44,
   "box_score_rows": 0,
-  "earnings_days": 0,
-  "earnings_results": 0,
   "game_injury_rows": 0,
-  "injury_changes": 4,
+  "injury_changes": 6,
   "sec_new_reports": 0,
   "sec_symbols": 0,
-  "sports_news": 3,
-  "standings_teams": 114,
-  "stock_news": 11,
-  "world_news": 24
+  "sports_news": 2,
+  "stock_news": 13,
+  "world_news": 15
  },
- "last_run": "2026-12-24T19:39:23+00:00",
+ "last_run": "2026-12-24T20:07:19+00:00",
  "sec": {},
  "sec_cik": {
   "AAPL": 320193,
@@ -5579,7 +5582,7 @@
  },
  "sec_cik_at": "2026-12-21T04:25:56+00:00",
  "sec_cursor": 6,
- "seconds": 17.4,
+ "seconds": 8.1,
  "seen_ids": [
   "095b2c90c7c3",
   "3a3dda5162b7",
@@ -20139,9 +20142,39 @@
   "576d0080b3c1",
   "a078711e502d",
   "93968de82b42",
-  "29e8a9961eb6"
+  "29e8a9961eb6",
+  "f7050fd10afa",
+  "a2ef12395121",
+  "a59f80155973",
+  "5d9ad74c1230",
+  "5f54a8c3bdf9",
+  "ae2cbb8a4b43",
+  "c86d8afd2b7c",
+  "ebfad77e0043",
+  "1b1478f8e3d0",
+  "242c2f8d095b",
+  "95c067ca61b2",
+  "e4b7fb5b3402",
+  "7c0af1ece829",
+  "000a2f401556",
+  "f5b18021ef7b",
+  "c806186a31a0",
+  "65d09b9a4639",
+  "55d1b178a2b2",
+  "3841033be3f1",
+  "6136e483efcc",
+  "9882569d03e3",
+  "249d55229e90",
+  "8d335bc4c53c",
+  "b97b94d55771",
+  "65901bb7a957",
+  "405cd9325ab5",
+  "b6eceb38edca",
+  "05ea0b20de97",
+  "a1eed3110a6f",
+  "ac8255f742ba"
  ],
  "standings_at": "2026-12-24T19:39:23+00:00",
- "stock_cursor": 0,
- "trades_since": "2026-12-24T19:40:58.78215Z"
+ "stock_cursor": 12,
+ "trades_since": "2026-12-24T20:08:52.327155Z"
 }

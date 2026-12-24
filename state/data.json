@@ -132160,17 +132160,17 @@
    "last_seen": 0.335,
    "league": "",
    "mid": 0.47,
-   "payout": null,
+   "payout": 10.0,
    "placed": "2026-12-24T11:20:56.883247+00:00",
-   "pnl": null,
+   "pnl": 5.02,
    "price": 0.48,
    "qty": 10,
    "series": "KXT20MATCH",
-   "settled": null,
+   "settled": "2026-12-24T20:07:19.435285+00:00",
    "side": "yes",
    "spread": 0.02,
    "start": "2026-12-24T17:00:00+00:00",
-   "status": "open",
+   "status": "won",
    "team": "Alif Pharma",
    "ticker": "KXT20MATCH-26DEC241100ALIFPHKWN-ALIFPH",
    "volume": 1193
@@ -132207,7 +132207,7 @@
    "fair": 0.346,
    "fee": 0.21,
    "id": "202612241816-KXNCAAFGAME-26DEC24SDSUUNLV-SDSU-yes",
-   "last_seen": 0.345,
+   "last_seen": 0.335,
    "league": "CFB",
    "mid": 0.355,
    "payout": null,
@@ -132251,7 +132251,7 @@
    "volume": 1418998
   }
  ],
- "cash": 4867.37,
+ "cash": 4877.37,
  "refills": [
   {
    "added": 635.09,
@@ -137980,8 +137980,8 @@
    "won": 21
   },
   "KXT20MATCH": {
-   "avg_clv": -0.0157,
-   "avg_price": 0.526,
+   "avg_clv": -0.0162,
+   "avg_price": 0.525,
    "buckets": {
     "10-20c": [
      20,
@@ -137996,8 +137996,8 @@
      9
     ],
     "40-50c": [
-     66,
-     31
+     67,
+     32
     ],
     "50-60c": [
      66,
@@ -138020,13 +138020,13 @@
      13
     ]
    },
-   "clv_n": 294,
-   "n": 297,
-   "pnl": -103.49,
-   "roi": -0.13,
-   "staked": 793.49,
-   "win_rate": 0.502,
-   "won": 149
+   "clv_n": 295,
+   "n": 298,
+   "pnl": -98.47,
+   "roi": -0.123,
+   "staked": 798.47,
+   "win_rate": 0.503,
+   "won": 150
   },
   "KXUCLGAME": {
    "avg_clv": -0.005,
@@ -138258,5 +138258,5 @@
    "won": 12
   }
  },
- "updated": "2026-12-24T19:39:23.756567+00:00"
+ "updated": "2026-12-24T20:07:19.435285+00:00"
 }
