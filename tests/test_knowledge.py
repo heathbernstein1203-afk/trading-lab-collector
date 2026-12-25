@@ -318,3 +318,13 @@ def test_sec_ticker_list_blocked_uses_built_in(tmp_path, monkeypatch):
     calls.clear()
     knowledge.run(NOW + dt.timedelta(minutes=30), {"knowledge": {"stock_symbols": ["SPY", "NVDA"]}})
     assert not [u for u in calls if "company_tickers" in u]  # blocked list is not retried every run
+
+
+def test_is_quote_page():
+    assert knowledge.is_quote_page("SPY Dec 2026 702.000 put (SPY261223P00702000) Stock Price, News, Quote & History - Yahoo! Finance Canada")
+    assert knowledge.is_quote_page("TQQQ 261224 38.50C (TQQQ261224C38500) Stock Options Chain | Quotes & News - Moomoo")
+    assert knowledge.is_quote_page("SOXL270129C00065000 Interactive Stock Chart | SOXL Jan 2027 65.000 call Stock - Yahoo Finance")
+    assert knowledge.is_quote_page("Alphabet (GOOGL) Share CFD Trading - ThinkMarkets")
+    assert not knowledge.is_quote_page("Strategy Soars 8% as Bitcoin Rebound Lifts Crypto Stocks - Yahoo Finance")
+    assert not knowledge.is_quote_page("Treasuries Pay 5% and SCHD Yields 2.98%. Why Own the Dividend ETF? - Yahoo Finance")
+    assert not knowledge.is_quote_page("Jensen Huang Just Said Nvidia's Chip Rental Plan Will \"Turn Out Fantastic\" for Shareholders.")

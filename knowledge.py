@@ -20,6 +20,7 @@ import gzip
 import hashlib
 import json
 import os
+import re
 import time
 import urllib.parse
 import urllib.request
@@ -155,6 +156,16 @@ def parse_espn_news(js, league):
                     "headline": (a.get("headline") or "").strip(), "description": (a.get("description") or "").strip(),
                     "teams": "|".join(t for t in teams if t), "athletes": "|".join(x for x in athletes if x), "link": link})
     return out
+
+
+QUOTE_PAGE = re.compile(r"\b(call|put)\b[^)]*\(|\b\d{6}[CP]\d|options chain|stock price, news, quote|interactive stock chart|"
+                        r"stock historical prices|share cfd", re.I)
+
+
+def is_quote_page(headline):
+    """True for option-quote and chart pages (e.g. 'SPY Dec 2026 702.000 put (SPY261223P00702000) ...'):
+    they carry no news, so stock_news skips them (Claude, 2026-12-25: 60% of December rows were these)."""
+    return bool(QUOTE_PAGE.search(headline or ""))
 
 
 def parse_rss(text, source, league):
@@ -470,7 +481,7 @@ def run(now, cfg):
         q = f'"{sym}" stock when:2d'
         txt = _get_text(f"{GNEWS_SEARCH}?" + urllib.parse.urlencode({"q": q, "hl": "en-US", "gl": "US", "ceid": "US:en"}))
         if txt:
-            stock_news += parse_rss(txt, "GoogleNews", sym)[:15]
+            stock_news += [r for r in parse_rss(txt, "GoogleNews", sym) if not is_quote_page(r["headline"])][:15]
     st["stock_cursor"] = (start + len(batch)) % len(syms)
     counts["stock_news"] = _append(os.path.join(KDIR, "stock_news", f"{_month(now)}.csv"), NEWS_HDR,
                                    _new_news(stock_news, seen_ids, seen))
