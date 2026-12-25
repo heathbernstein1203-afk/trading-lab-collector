@@ -399,35 +399,23 @@
  "inj_missing": {
   "NBA": {},
   "NFL": {
-   "Houston Texans|Trent Brown": [
-    "Active",
-    "OT",
-    "Brown (finger) is active for Sunday's game against the Jaguars.",
-    11
-   ],
    "New York Jets|Caullin Lacy": [
     "Active",
     "WR",
     "",
-    2
-   ],
-   "Philadelphia Eagles|Dallas Goedert": [
-    "Active",
-    "TE",
-    "Goedert (shoulder) was upgraded to a full participant on Tuesday's estimated injury report.",
-    11
-   ],
-   "Philadelphia Eagles|DeVonta Smith": [
-    "Active",
-    "WR",
-    "Smith (glute) was upgraded to a full participant on Tuesday's estimated injury report.",
-    11
+    3
    ],
    "Philadelphia Eagles|Elijah Moore": [
     "Active",
     "WR",
     "Moore caught two passes for 22 yards on two targets in Saturday's 25-17 loss to the Seahawks.",
-    6
+    7
+   ],
+   "Philadelphia Eagles|Zach Ertz": [
+    "Active",
+    "TE",
+    "Ertz caught two passes for 12 yards on two targets in Saturday's 25-17 loss to the Seahawks.",
+    1
    ]
   },
   "NHL": {}
@@ -2599,7 +2587,7 @@
    "Houston Texans|Nico Collins": [
     "Active",
     "WR",
-    "Collins caught five of seven targets for 37 yards in Sunday's 16-10 loss to the Jaguars."
+    "Collins secured three of five targets for eight yards and rushed once for five yards in the Texans' 17-13 win over the Eagles on Thursday."
    ],
    "Houston Texans|Reed Blankenship": [
     "Active",
@@ -4166,6 +4154,11 @@
     "WR",
     "inactive"
    ],
+   "Philadelphia Eagles|DeVonta Smith": [
+    "Active",
+    "WR",
+    "Smith secured three of seven targets for 44 yards in the Eagles' 17-13 loss to the Texans on Thursday."
+   ],
    "Philadelphia Eagles|Drew Kendall": [
     "Active",
     "C",
@@ -4255,11 +4248,6 @@
     "Out",
     "RB",
     "inactive"
-   ],
-   "Philadelphia Eagles|Zach Ertz": [
-    "Active",
-    "TE",
-    "Ertz caught two passes for 12 yards on two targets in Saturday's 25-17 loss to the Seahawks."
    ],
    "Pittsburgh Steelers|Brandin Echols": [
     "Active",
@@ -5586,17 +5574,17 @@
   }
  },
  "last_counts": {
-  "big_trades": 42,
+  "big_trades": 55,
   "box_score_rows": 0,
   "game_injury_rows": 0,
-  "injury_changes": 0,
+  "injury_changes": 2,
   "sec_new_reports": 0,
   "sec_symbols": 0,
-  "sports_news": 4,
-  "stock_news": 19,
-  "world_news": 18
+  "sports_news": 0,
+  "stock_news": 29,
+  "world_news": 12
  },
- "last_run": "2026-12-25T04:53:21+00:00",
+ "last_run": "2026-12-25T05:20:57+00:00",
  "sec": {},
  "sec_cik": {
   "AAPL": 320193,
@@ -5631,49 +5619,8 @@
  },
  "sec_cik_at": "2026-12-21T04:25:56+00:00",
  "sec_cursor": 6,
- "seconds": 8.0,
+ "seconds": 6.3,
  "seen_ids": [
-  "860d082fb726",
-  "5c0975c07574",
-  "1d2418e2f179",
-  "26bbaf4b4b75",
-  "719fbf96d56d",
-  "dba6daff795c",
-  "830a096a4f43",
-  "8d8af85ddc41",
-  "45579a03d595",
-  "a081ec768bdf",
-  "92d2b700f709",
-  "24ffd77c48a6",
-  "ce28faf7b5c4",
-  "39eeb60c7b40",
-  "ea1b5eb77f62",
-  "3a8f40eeaa62",
-  "b9687d1cbe54",
-  "0fa195ba5a92",
-  "e5c48349a2e7",
-  "bb19e3958323",
-  "acf8e031f88e",
-  "f5840c23e562",
-  "149631aa86c7",
-  "c2bfaf2c3025",
-  "311a504aa91c",
-  "9db92bb21f1f",
-  "a3192a237357",
-  "40838f2c58fe",
-  "c4f092d613cd",
-  "c8a1207eca64",
-  "dddc7707046b",
-  "67272af64441",
-  "3c9ba03b054b",
-  "b617e0bee4b8",
-  "7e3cae123d24",
-  "f1da308b782d",
-  "709f881d4eb8",
-  "5aab2c195f1b",
-  "612c78492c7f",
-  "5a9f00ce4e38",
-  "8e354c036b52",
   "278a86f44cba",
   "b3e16d11b2e1",
   "96e3470a340d",
@@ -20632,9 +20579,50 @@
   "4cbb54bb1568",
   "938ef9b529e7",
   "5fc8b1434e00",
-  "2ab4e8a29a5e"
+  "2ab4e8a29a5e",
+  "8357d5397077",
+  "3bcaea43f790",
+  "8d4105c29154",
+  "47eb0b761500",
+  "9800cabb5ad0",
+  "46b9d36ab7e3",
+  "a0df84adb647",
+  "fce8083f9223",
+  "03b43e0f6dab",
+  "1d321c5c8e88",
+  "e46108f1ac26",
+  "0268ada20c49",
+  "59eee43f72f0",
+  "c8870726ae51",
+  "a3591706ecfb",
+  "cdb00c46cbcb",
+  "5d9db8355574",
+  "adbe3012fc91",
+  "c8d5fadcf8b9",
+  "a707a50806ea",
+  "05b631fb7cb3",
+  "adb51fc35e7f",
+  "7a7ae082d59e",
+  "61a9096dd8aa",
+  "4ab87716ac89",
+  "888426fdc4fe",
+  "d8e5b3188bc1",
+  "5c2a57af451a",
+  "5e43a3fcbfad",
+  "501dfa197d3a",
+  "6ddc71824237",
+  "f4582230c0eb",
+  "c3e4fd505dad",
+  "32364209f5eb",
+  "cbec83d1889c",
+  "92cd25259aa1",
+  "893b5f80d731",
+  "395aeeb1ab62",
+  "492bd2a07cf3",
+  "290f670ed823",
+  "593d08748aae"
  ],
  "standings_at": "2026-12-24T19:39:23+00:00",
- "stock_cursor": 0,
- "trades_since": "2026-12-25T04:54:52.313096Z"
+ "stock_cursor": 12,
+ "trades_since": "2026-12-25T05:22:27.433007Z"
 }
