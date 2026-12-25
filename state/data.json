@@ -132482,7 +132482,7 @@
    "fair": 0.5023,
    "fee": 0.18,
    "id": "202612251623-KXNBAGAME-26DEC25PHILAL-PHI-yes",
-   "last_seen": 0.495,
+   "last_seen": 0.485,
    "league": "NBA",
    "mid": 0.495,
    "payout": null,
@@ -132499,9 +132499,34 @@
    "team": "Philadelphia",
    "ticker": "KXNBAGAME-26DEC25PHILAL-PHI",
    "volume": 499585
+  },
+  {
+   "close": null,
+   "cost": 4.41,
+   "event": "KXNBAGAME-26DEC25OKCMIN",
+   "fair": 0.6311,
+   "fee": 0.12,
+   "id": "202612251909-KXNBAGAME-26DEC25OKCMIN-MIN-yes",
+   "last_seen": 0.625,
+   "league": "NBA",
+   "mid": 0.625,
+   "payout": null,
+   "placed": "2026-12-25T19:09:41.384597+00:00",
+   "pnl": null,
+   "price": 0.63,
+   "qty": 7,
+   "series": "KXNBAGAME",
+   "settled": null,
+   "side": "yes",
+   "spread": 0.01,
+   "start": "2026-12-26T01:00:00+00:00",
+   "status": "open",
+   "team": "Minnesota",
+   "ticker": "KXNBAGAME-26DEC25OKCMIN-MIN",
+   "volume": 65637
   }
  ],
- "cash": 4859.26,
+ "cash": 4854.73,
  "refills": [
   {
    "added": 635.09,
@@ -132515,7 +132540,6 @@
   }
  ],
  "seen_events": [
-  "KXLALIGAGAME-26NOV21SEVRBB",
   "KXLALIGAGAME-26NOV22BARVIL",
   "KXLALIGAGAME-26NOV22GETATM",
   "KXLALIGAGAME-26NOV22OSAMCF",
@@ -132797,6 +132821,7 @@
   "KXNBAGAME-26DEC23TORMEM",
   "KXNBAGAME-26DEC23UTANYK",
   "KXNBAGAME-26DEC25MIABOS",
+  "KXNBAGAME-26DEC25OKCMIN",
   "KXNBAGAME-26DEC25PHILAL",
   "KXNBAGAME-26DEC25SASNYK",
   "KXNBAGAME-26NOV13ATLCHI",
@@ -138508,5 +138533,5 @@
    "won": 12
   }
  },
- "updated": "2026-12-25T18:42:04.132048+00:00"
+ "updated": "2026-12-25T19:09:41.384597+00:00"
 }
