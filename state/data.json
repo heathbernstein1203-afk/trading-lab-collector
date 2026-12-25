@@ -132226,7 +132226,7 @@
    "volume": 47110
   },
   {
-   "close": null,
+   "close": 0.275,
    "cost": 4.76,
    "event": "KXNFLGAME-26DEC24HOUPHI",
    "fair": 0.2656,
@@ -132249,9 +132249,84 @@
    "team": "Philadelphia",
    "ticker": "KXNFLGAME-26DEC24HOUPHI-PHI",
    "volume": 1418998
+  },
+  {
+   "close": null,
+   "cost": 4.8,
+   "event": "KXT20MATCH-26DEC250130FATACPSHMRK",
+   "fair": null,
+   "fee": 0.18,
+   "id": "202612250140-KXT20MATCH-26DEC250130FATACPSHMRK-FATAC-yes",
+   "last_seen": 0.475,
+   "league": "",
+   "mid": 0.475,
+   "payout": null,
+   "placed": "2026-12-25T01:40:02.840635+00:00",
+   "pnl": null,
+   "price": 0.48,
+   "qty": 10,
+   "series": "KXT20MATCH",
+   "settled": null,
+   "side": "yes",
+   "spread": 0.01,
+   "start": "2026-12-25T07:30:00+00:00",
+   "status": "open",
+   "team": "FATA Cheetas",
+   "ticker": "KXT20MATCH-26DEC250130FATACPSHMRK-FATAC",
+   "volume": 1325
+  },
+  {
+   "close": null,
+   "cost": 4.62,
+   "event": "KXT20MATCH-26DEC250130PSHPNTISL",
+   "fair": null,
+   "fee": 0.11,
+   "id": "202612250140-KXT20MATCH-26DEC250130PSHPNTISL-PSHPNT-yes",
+   "last_seen": 0.65,
+   "league": "",
+   "mid": 0.65,
+   "payout": null,
+   "placed": "2026-12-25T01:40:02.840635+00:00",
+   "pnl": null,
+   "price": 0.66,
+   "qty": 7,
+   "series": "KXT20MATCH",
+   "settled": null,
+   "side": "yes",
+   "spread": 0.02,
+   "start": "2026-12-25T07:30:00+00:00",
+   "status": "open",
+   "team": "Peshawar Panthers",
+   "ticker": "KXT20MATCH-26DEC250130PSHPNTISL-PSHPNT",
+   "volume": 485
+  },
+  {
+   "close": null,
+   "cost": 4.8,
+   "event": "KXT20MATCH-26DEC250130UZBTHA",
+   "fair": null,
+   "fee": 0.02,
+   "id": "202612250140-KXT20MATCH-26DEC250130UZBTHA-UZB-no",
+   "last_seen": 0.955,
+   "league": "",
+   "mid": 0.955,
+   "payout": null,
+   "placed": "2026-12-25T01:40:02.840635+00:00",
+   "pnl": null,
+   "price": 0.96,
+   "qty": 5,
+   "series": "KXT20MATCH",
+   "settled": null,
+   "side": "no",
+   "spread": 0.01,
+   "start": "2026-12-25T07:30:00+00:00",
+   "status": "open",
+   "team": "Uzbekistan",
+   "ticker": "KXT20MATCH-26DEC250130UZBTHA-UZB",
+   "volume": 9465
   }
  ],
- "cash": 4886.37,
+ "cash": 4871.84,
  "refills": [
   {
    "added": 635.09,
@@ -132265,9 +132340,6 @@
   }
  ],
  "seen_events": [
-  "KXLALIGAGAME-26DEC20ALAELC",
-  "KXLALIGAGAME-26DEC20DEPRMA",
-  "KXLALIGAGAME-26DEC20GETLEV",
   "KXLALIGAGAME-26DEC20RCCATM",
   "KXLALIGAGAME-26DEC20RVCMCF",
   "KXLALIGAGAME-26DEC21ATHRBB",
@@ -136657,6 +136729,9 @@
   "KXT20MATCH-26DEC240315HHUMR",
   "KXT20MATCH-26DEC240830SRIIND",
   "KXT20MATCH-26DEC241100ALIFPHKWN",
+  "KXT20MATCH-26DEC250130FATACPSHMRK",
+  "KXT20MATCH-26DEC250130PSHPNTISL",
+  "KXT20MATCH-26DEC250130UZBTHA",
   "KXT20MATCH-26NOV132230MUMHYD",
   "KXT20MATCH-26NOV140030APTPURA",
   "KXT20MATCH-26NOV140030BIHARSAU",
@@ -138258,5 +138333,5 @@
    "won": 12
   }
  },
- "updated": "2026-12-25T01:12:27.098671+00:00"
+ "updated": "2026-12-25T01:40:02.840635+00:00"
 }
