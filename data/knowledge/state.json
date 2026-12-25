@@ -400,7 +400,7 @@
     "Out",
     "G",
     "Caruso (ankle) is out for Wednesday's game against the Pelicans, per Clemente Almanza of USA Today.",
-    5
+    6
    ]
   },
   "NFL": {
@@ -408,79 +408,85 @@
     "Active",
     "TE",
     "Andrews caught three of four targets for 23 yards during Sunday's 13-13 tie with the Steelers.",
-    3
+    4
    ],
    "Chicago Bears|Caleb Williams": [
     "Active",
     "QB",
     "Williams completed 26 of 36 passes for 391 yards with one touchdown and no interceptions and added five rushes for 48 yards and another score in the Bears' 34-28 loss to the Bills on Saturday.",
-    6
+    7
    ],
    "Chicago Bears|Ozzy Trapilo": [
     "Injured Reserve",
     "OT",
     "The Bears placed Trapilo (foot) on injured reserve Saturday.",
-    10
+    11
    ],
    "Cincinnati Bengals|Drew Sample": [
     "Active",
     "TE",
     "Sample didn't garner a target during Sunday's 30-20 win over the Chiefs.",
-    9
+    10
    ],
    "Detroit Lions|Mason Miller": [
     "Questionable",
     "G",
     "questionable",
-    3
+    4
    ],
    "Houston Texans|Jawhar Jordan": [
     "Active",
     "RB",
     "Jordan reverted to the Texans' practice squad Monday.",
-    3
+    4
    ],
    "Houston Texans|Trent Brown": [
     "Active",
     "OT",
     "Brown (finger) is active for Sunday's game against the Jaguars.",
-    1
+    2
    ],
    "Las Vegas Raiders|Jermod McCoy": [
     "Active",
     "CB",
     "McCoy (knee) was a full participant at practice Thursday.",
-    6
+    7
    ],
    "New York Giants|Aaron Stinnie": [
     "Active",
     "G",
     "",
-    5
+    6
    ],
    "New York Giants|Bryan Hudson": [
     "Injured Reserve",
     "C",
     "The Giants placed Hudson (ankle) on injured reserve Thursday, Dan Salomone of the team's official site reports.",
-    5
+    6
+   ],
+   "New York Jets|Isaiah Williams": [
+    "Active",
+    "WR",
+    "Williams wasn't targeted in Sunday's 24-22 loss to the Broncos.",
+    1
    ],
    "Philadelphia Eagles|Dallas Goedert": [
     "Active",
     "TE",
     "Goedert (shoulder) was upgraded to a full participant on Tuesday's estimated injury report.",
-    1
+    2
    ],
    "Philadelphia Eagles|DeVonta Smith": [
     "Active",
     "WR",
     "Smith (glute) was upgraded to a full participant on Tuesday's estimated injury report.",
-    1
+    2
    ],
    "Philadelphia Eagles|Jake Elliott": [
     "Active",
     "PK",
     "Elliott made his sole field-goal attempt and converted two PATs in the Eagles' 25-17 loss to the Seahawks on Sunday.",
-    7
+    8
    ]
   },
   "NHL": {}
@@ -642,6 +648,11 @@
     "G",
     "Melton (left knee injury management) is out for Wednesday's game against the Clippers."
    ],
+   "Golden State Warriors|Draymond Green": [
+    "Out",
+    "F",
+    "Green (abdomen) is available for Wednesday's game against the Clippers."
+   ],
    "Golden State Warriors|Jimmy Butler III": [
     "Out",
     "F",
@@ -656,6 +667,11 @@
     "Out",
     "G",
     "Moody (knee) participated in parts of Wednesday's practice and will continue to increase his on-court workload during practice in the coming weeks."
+   ],
+   "Golden State Warriors|Stephen Curry": [
+    "Day-To-Day",
+    "G",
+    "Curry finished Wednesday's 114-109 loss to the Clippers with 32 points (8-22 FG, 5-17 3Pt, 11-11 FT), 10 rebounds, three assists, two steals and one block across 31 minutes."
    ],
    "Houston Rockets|Jabari Smith Jr.": [
     "Out",
@@ -4064,6 +4080,11 @@
     "QB",
     "Klubnik completed two of two pass attempts for 42 yards and a touchdown while logging four snaps in total during Sunday's 35-14 win over the Cardinals."
    ],
+   "New York Jets|Caullin Lacy": [
+    "Active",
+    "WR",
+    ""
+   ],
    "New York Jets|David Bailey": [
     "Questionable",
     "LB",
@@ -4093,11 +4114,6 @@
     "Active",
     "RB",
     "Davis played 18 snaps on special teams and recorded three solo tackles during the Jets' 35-14 win over the Cardinals on Sunday."
-   ],
-   "New York Jets|Isaiah Williams": [
-    "Active",
-    "WR",
-    "Williams wasn't targeted in Sunday's 24-22 loss to the Broncos."
    ],
    "New York Jets|Jack Heflin": [
     "Active",
@@ -5619,17 +5635,17 @@
   }
  },
  "last_counts": {
-  "big_trades": 44,
+  "big_trades": 51,
   "box_score_rows": 0,
   "game_injury_rows": 0,
-  "injury_changes": 8,
+  "injury_changes": 3,
   "sec_new_reports": 0,
   "sec_symbols": 0,
-  "sports_news": 2,
-  "stock_news": 14,
-  "world_news": 18
+  "sports_news": 0,
+  "stock_news": 11,
+  "world_news": 9
  },
- "last_run": "2026-12-25T00:17:07+00:00",
+ "last_run": "2026-12-25T00:44:50+00:00",
  "sec": {},
  "sec_cik": {
   "AAPL": 320193,
@@ -5664,7 +5680,7 @@
  },
  "sec_cik_at": "2026-12-21T04:25:56+00:00",
  "sec_cursor": 6,
- "seconds": 7.1,
+ "seconds": 6.6,
  "seen_ids": [
   "095b2c90c7c3",
   "3a3dda5162b7",
@@ -20587,9 +20603,29 @@
   "292d4dc2bb04",
   "32c701506c12",
   "1f93be53af04",
-  "a352823eb80a"
+  "a352823eb80a",
+  "144cb3e5bf47",
+  "359b4f4c6a64",
+  "03aa59191b48",
+  "c20c0121e277",
+  "016b47811c93",
+  "d54b06db148b",
+  "619e909ee8e3",
+  "9e3e9bcf18fe",
+  "bd6b38602c5f",
+  "1fabc0082264",
+  "527724031d6b",
+  "91e1c2b048de",
+  "035d87d31773",
+  "7cb39fbf5211",
+  "250ccdb6b9aa",
+  "dbf9a696f0b0",
+  "097fa66d0199",
+  "98f38c1a0fea",
+  "330072b7a6eb",
+  "da9b69f42d1a"
  ],
  "standings_at": "2026-12-24T19:39:23+00:00",
- "stock_cursor": 24,
- "trades_since": "2026-12-25T00:18:37.316724Z"
+ "stock_cursor": 36,
+ "trades_since": "2026-12-25T00:46:18.698462Z"
 }
