@@ -132349,9 +132349,59 @@
    "team": "Blue Star",
    "ticker": "KXT20MATCH-26DEC250430BLUSTRWALT-BLUSTR",
    "volume": 380
+  },
+  {
+   "close": null,
+   "cost": 4.76,
+   "event": "KXNBAGAME-26DEC25SASNYK",
+   "fair": 0.3347,
+   "fee": 0.22,
+   "id": "202612251119-KXNBAGAME-26DEC25SASNYK-NYK-yes",
+   "last_seen": 0.335,
+   "league": "NBA",
+   "mid": 0.335,
+   "payout": null,
+   "placed": "2026-12-25T11:19:44.544532+00:00",
+   "pnl": null,
+   "price": 0.34,
+   "qty": 14,
+   "series": "KXNBAGAME",
+   "settled": null,
+   "side": "yes",
+   "spread": 0.01,
+   "start": "2026-12-25T17:00:00+00:00",
+   "status": "open",
+   "team": "New York",
+   "ticker": "KXNBAGAME-26DEC25SASNYK-NYK",
+   "volume": 266468
+  },
+  {
+   "close": null,
+   "cost": 4.7,
+   "event": "KXT20MATCH-26DEC251100DUBROYGHKP",
+   "fair": null,
+   "fee": 0.18,
+   "id": "202612251119-KXT20MATCH-26DEC251100DUBROYGHKP-GHKP-yes",
+   "last_seen": 0.45,
+   "league": "",
+   "mid": 0.45,
+   "payout": null,
+   "placed": "2026-12-25T11:19:44.544532+00:00",
+   "pnl": null,
+   "price": 0.47,
+   "qty": 10,
+   "series": "KXT20MATCH",
+   "settled": null,
+   "side": "yes",
+   "spread": 0.04,
+   "start": "2026-12-25T17:00:00+00:00",
+   "status": "open",
+   "team": "UAE-GHK Properties",
+   "ticker": "KXT20MATCH-26DEC251100DUBROYGHKP-GHKP",
+   "volume": 200
   }
  ],
- "cash": 4878.81,
+ "cash": 4868.95,
  "refills": [
   {
    "added": 635.09,
@@ -132365,8 +132415,6 @@
   }
  ],
  "seen_events": [
-  "KXLALIGAGAME-26DEC20RVCMCF",
-  "KXLALIGAGAME-26DEC21ATHRBB",
   "KXLALIGAGAME-26NOV20ATHESP",
   "KXLALIGAGAME-26NOV21ALADEP",
   "KXLALIGAGAME-26NOV21RMARCC",
@@ -132652,6 +132700,7 @@
   "KXNBAGAME-26DEC23SASBKN",
   "KXNBAGAME-26DEC23TORMEM",
   "KXNBAGAME-26DEC23UTANYK",
+  "KXNBAGAME-26DEC25SASNYK",
   "KXNBAGAME-26NOV13ATLCHI",
   "KXNBAGAME-26NOV13CLEMIA",
   "KXNBAGAME-26NOV13GSWSAS",
@@ -136757,6 +136806,7 @@
   "KXT20MATCH-26DEC250130PSHPNTISL",
   "KXT20MATCH-26DEC250130UZBTHA",
   "KXT20MATCH-26DEC250430BLUSTRWALT",
+  "KXT20MATCH-26DEC251100DUBROYGHKP",
   "KXT20MATCH-26NOV132230MUMHYD",
   "KXT20MATCH-26NOV140030APTPURA",
   "KXT20MATCH-26NOV140030BIHARSAU",
@@ -138358,5 +138408,5 @@
    "won": 12
   }
  },
- "updated": "2026-12-25T10:52:08.923960+00:00"
+ "updated": "2026-12-25T11:19:44.544532+00:00"
 }
