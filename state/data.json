@@ -132210,17 +132210,17 @@
    "last_seen": 0.275,
    "league": "CFB",
    "mid": 0.355,
-   "payout": null,
+   "payout": 0.0,
    "placed": "2026-12-24T18:16:16.405101+00:00",
-   "pnl": null,
+   "pnl": -4.89,
    "price": 0.36,
    "qty": 13,
    "series": "KXNCAAFGAME",
-   "settled": null,
+   "settled": "2026-12-25T03:30:48.016026+00:00",
    "side": "yes",
    "spread": 0.01,
    "start": "2026-12-25T00:00:00+00:00",
-   "status": "open",
+   "status": "lost",
    "team": "San Diego St.",
    "ticker": "KXNCAAFGAME-26DEC24SDSUUNLV-SDSU",
    "volume": 47110
@@ -132257,7 +132257,7 @@
    "fair": null,
    "fee": 0.18,
    "id": "202612250140-KXT20MATCH-26DEC250130FATACPSHMRK-FATAC-yes",
-   "last_seen": 0.505,
+   "last_seen": 0.495,
    "league": "",
    "mid": 0.475,
    "payout": null,
@@ -132307,7 +132307,7 @@
    "fair": null,
    "fee": 0.02,
    "id": "202612250140-KXT20MATCH-26DEC250130UZBTHA-UZB-no",
-   "last_seen": 0.89,
+   "last_seen": 0.955,
    "league": "",
    "mid": 0.955,
    "payout": null,
@@ -137724,8 +137724,8 @@
    "won": 142
   },
   "KXNCAAFGAME": {
-   "avg_clv": -0.0056,
-   "avg_price": 0.564,
+   "avg_clv": -0.0059,
+   "avg_price": 0.563,
    "buckets": {
     "10-20c": [
      38,
@@ -137736,7 +137736,7 @@
      12
     ],
     "30-40c": [
-     30,
+     31,
      12
     ],
     "40-50c": [
@@ -137764,12 +137764,12 @@
      33
     ]
    },
-   "clv_n": 372,
-   "n": 372,
-   "pnl": -29.48,
-   "roi": -0.04,
-   "staked": 734.48,
-   "win_rate": 0.562,
+   "clv_n": 373,
+   "n": 373,
+   "pnl": -34.37,
+   "roi": -0.046,
+   "staked": 739.37,
+   "win_rate": 0.56,
    "won": 209
   },
   "KXNCAAMBGAME": {
@@ -138333,5 +138333,5 @@
    "won": 12
   }
  },
- "updated": "2026-12-25T03:03:03.408175+00:00"
+ "updated": "2026-12-25T03:30:48.016026+00:00"
 }
