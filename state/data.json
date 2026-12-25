@@ -132399,9 +132399,34 @@
    "team": "UAE-GHK Properties",
    "ticker": "KXT20MATCH-26DEC251100DUBROYGHKP-GHKP",
    "volume": 200
+  },
+  {
+   "close": null,
+   "cost": 4.94,
+   "event": "KXNFLGAME-26DEC25GBCHI",
+   "fair": 0.3739,
+   "fee": 0.22,
+   "id": "202612251215-KXNFLGAME-26DEC25GBCHI-GB-yes",
+   "last_seen": 0.375,
+   "league": "NFL",
+   "mid": 0.375,
+   "payout": null,
+   "placed": "2026-12-25T12:15:06.547670+00:00",
+   "pnl": null,
+   "price": 0.38,
+   "qty": 13,
+   "series": "KXNFLGAME",
+   "settled": null,
+   "side": "yes",
+   "spread": 0.01,
+   "start": "2026-12-25T18:00:00+00:00",
+   "status": "open",
+   "team": "Green Bay",
+   "ticker": "KXNFLGAME-26DEC25GBCHI-GB",
+   "volume": 1075242
   }
  ],
- "cash": 4868.95,
+ "cash": 4863.79,
  "refills": [
   {
    "added": 635.09,
@@ -132415,7 +132440,6 @@
   }
  ],
  "seen_events": [
-  "KXLALIGAGAME-26NOV20ATHESP",
   "KXLALIGAGAME-26NOV21ALADEP",
   "KXLALIGAGAME-26NOV21RMARCC",
   "KXLALIGAGAME-26NOV21RVCVCF",
@@ -136207,6 +136231,7 @@
   "KXNFLGAME-26DEC20NYJARI",
   "KXNFLGAME-26DEC21NEKC",
   "KXNFLGAME-26DEC24HOUPHI",
+  "KXNFLGAME-26DEC25GBCHI",
   "KXNFLGAME-26NOV15BUFNYJ",
   "KXNFLGAME-26NOV15CARNO",
   "KXNFLGAME-26NOV15HOUCLE",
@@ -138408,5 +138433,5 @@
    "won": 12
   }
  },
- "updated": "2026-12-25T11:47:18.592660+00:00"
+ "updated": "2026-12-25T12:15:06.547670+00:00"
 }
