@@ -402,27 +402,33 @@
     "Out",
     "G",
     "Clarkson (right plantar fasciitis) is questionable for Friday's game against the Spurs.",
-    3
+    4
    ]
   },
   "NFL": {
+   "Green Bay Packers|Mark Redman": [
+    "Active",
+    "TE",
+    "Redman hauled in his lone target for a 12-yard reception while playing 23 of the Packers' 63 snaps on offense in Sunday's 40-37 loss to the Bills.",
+    1
+   ],
    "Philadelphia Eagles|Drew Kendall": [
     "Active",
     "C",
     "",
-    1
+    2
    ],
    "Philadelphia Eagles|Landon Dickerson": [
     "Active",
     "G",
     "",
-    1
+    2
    ],
    "Philadelphia Eagles|Saquon Barkley": [
     "Injured Reserve",
     "RB",
     "The Eagles placed Barkley (neck) on injured reserve Wednesday.",
-    2
+    3
    ]
   },
   "NHL": {}
@@ -1652,9 +1658,9 @@
     "Lewis (ankle) was listed as a full participant in Wednesday's practice."
    ],
    "Chicago Bears|Case Keenum": [
-    "Active",
+    "Out",
     "QB",
-    ""
+    "Keenum (coach's decision) is inactive but will serve as the Bears' emergency third quarterback against the Packers on Friday."
    ],
    "Chicago Bears|Clark Phillips III": [
     "Out",
@@ -1702,9 +1708,9 @@
     ""
    ],
    "Chicago Bears|Jordan van den Berg": [
-    "Active",
+    "Out",
     "DT",
-    ""
+    "inactive"
    ],
    "Chicago Bears|Kalif Raymond": [
     "Active",
@@ -1732,9 +1738,9 @@
     "Odunze brought in five of six targets for 102 yards in the Bears' 34-28 loss to the Bills on Saturday."
    ],
    "Chicago Bears|Salvon Ahmed": [
-    "Active",
+    "Out",
     "RB",
-    ""
+    "Ahmed (coach's decision) is inactive for Friday's Week 16 tilt against Green Bay."
    ],
    "Chicago Bears|Sam Roush": [
     "Active",
@@ -2402,14 +2408,14 @@
     "Oliver (calf) has been ruled out for Friday's game against the Bears, Wes Hodkiewicz of the Packers' official site reports."
    ],
    "Green Bay Packers|Donovan Jennings": [
-    "Active",
+    "Out",
     "G",
-    ""
+    "inactive"
    ],
    "Green Bay Packers|Jager Burton": [
-    "Active",
+    "Out",
     "C",
-    ""
+    "inactive"
    ],
    "Green Bay Packers|Jonnu Smith": [
     "Active",
@@ -2432,9 +2438,9 @@
     "Packers head coach Matt LaFleur said Monday that he's not planning on Whyle (concussion) returning from injured reserve this season, Rob Demovsky of ESPN.com reports."
    ],
    "Green Bay Packers|Kaleb Johnson": [
-    "Active",
+    "Out",
     "RB",
-    "Johnson logged two carries for three yards and failed to haul in either of his two targets during the Packers' 28-7 win over the Dolphins on Sunday."
+    "Johnson (coach's decision) is inactive for Friday's game against Chicago."
    ],
    "Green Bay Packers|Kamal Hadden": [
     "Out",
@@ -2454,12 +2460,7 @@
    "Green Bay Packers|MarShawn Lloyd": [
     "Active",
     "RB",
-    "Lloyd (coach's decision) is inactive Sunday versus the Dolphins, Mike Spofford of the Packers' official site reports."
-   ],
-   "Green Bay Packers|Mark Redman": [
-    "Active",
-    "TE",
-    "Redman hauled in his lone target for a 12-yard reception while playing 23 of the Packers' 63 snaps on offense in Sunday's 40-37 loss to the Bills."
+    "Lloyd is active for Friday's game against the Bears."
    ],
    "Green Bay Packers|Matthew Golden": [
     "Active",
@@ -2486,6 +2487,11 @@
     "TE",
     ""
    ],
+   "Green Bay Packers|Travis Glover": [
+    "Out",
+    "OT",
+    "inactive"
+   ],
    "Green Bay Packers|Trey Smack": [
     "Active",
     "PK",
@@ -2497,9 +2503,9 @@
     "Head coach Matt LaFleur said Thursday that Kraft (knee) is expected to return to the field at some point during the Packers' offseason program and should be fully cleared ahead of training camp, Matt Schneidman of The Athletic reports."
    ],
    "Green Bay Packers|Warren Brinson": [
-    "Questionable",
+    "Active",
     "DT",
-    "Brinson (groin) was activated from injured reserve Thursday."
+    "Brinson (groin) is active for Friday's Week 16 clash against Chicago."
    ],
    "Houston Texans|C.J. Stroud": [
     "Active",
@@ -4574,7 +4580,7 @@
    "Seattle Seahawks|Josh Jobe": [
     "Out",
     "CB",
-    "Jobe (knee) has been ruled out for Friday's game against the Seahawks, John Boyle of the Seahawks' official site reports."
+    "Jobe (knee) has been ruled out for Friday's game against the Rams, John Boyle of the Seahawks' official site reports."
    ],
    "Seattle Seahawks|Julian Neal": [
     "Injured Reserve",
@@ -5576,17 +5582,17 @@
   }
  },
  "last_counts": {
-  "big_trades": 25,
+  "big_trades": 21,
   "box_score_rows": 0,
   "game_injury_rows": 0,
-  "injury_changes": 11,
+  "injury_changes": 8,
   "sec_new_reports": 0,
   "sec_symbols": 0,
-  "sports_news": 2,
+  "sports_news": 1,
   "stock_news": 16,
-  "world_news": 24
+  "world_news": 19
  },
- "last_run": "2026-12-25T16:23:51+00:00",
+ "last_run": "2026-12-25T16:51:30+00:00",
  "sec": {},
  "sec_cik": {
   "AAPL": 320193,
@@ -5621,44 +5627,8 @@
  },
  "sec_cik_at": "2026-12-21T04:25:56+00:00",
  "sec_cursor": 6,
- "seconds": 9.5,
+ "seconds": 5.6,
  "seen_ids": [
-  "60a7dddf30fa",
-  "f056c83eea15",
-  "9699567ae235",
-  "70dd5ae84a3e",
-  "bf470e4545e5",
-  "435a772fb65f",
-  "07b81fd207bd",
-  "3579744dbf05",
-  "242d797ff9c8",
-  "451242155cac",
-  "ec4f05f0a77c",
-  "1e29696e5c41",
-  "c0a706b4f81e",
-  "6074f83b0307",
-  "c3220837c34f",
-  "2770190ee383",
-  "dd8a1b049e86",
-  "3d235bde657f",
-  "13121f3f597f",
-  "be698218bde9",
-  "466038e649aa",
-  "ee8449b285e5",
-  "d8fa94690d00",
-  "80bdcd53fab1",
-  "208949bc0887",
-  "b8a319be5e50",
-  "c666df5e6ecd",
-  "3247bce2cb3e",
-  "660f7e935b21",
-  "048b1caa813d",
-  "e34a022251c9",
-  "0c97db0871c8",
-  "1ee876dce9bb",
-  "6b4a313bbf9e",
-  "15e76936258d",
-  "3d5d5954b910",
   "68b30fdf5786",
   "f079e40d430f",
   "59f08e827a6a",
@@ -20622,9 +20592,45 @@
   "44bf1681cd27",
   "c8cc167f45b5",
   "b3f1e1891de0",
-  "a3c8c69d761f"
+  "a3c8c69d761f",
+  "9f6c91c5015d",
+  "c3e660a4d9a6",
+  "4e5bbce8f75f",
+  "f55be373ceaf",
+  "0b6f7ef40d41",
+  "ddd7e8e64bcf",
+  "b9aca7d6f0a7",
+  "cf4a59365351",
+  "ea6cc800f80e",
+  "41fd0feb92c9",
+  "68d1188cf8ef",
+  "96d0ac9c38a9",
+  "62b1be142f37",
+  "0b62a51c0ec7",
+  "bf7ef5c656f4",
+  "d1c4192fe84f",
+  "62fa99fa7d60",
+  "43fe5405d884",
+  "8c0a5e8e737d",
+  "3d725362d6b9",
+  "63a0203bd1d5",
+  "8a4fe60d2929",
+  "048e5f943472",
+  "bebd83e7adcc",
+  "b15c919e9464",
+  "266802933a27",
+  "e371affbd2c0",
+  "a37cc07b71ec",
+  "519ec02040bd",
+  "a91e088a5020",
+  "4933b8e4aee9",
+  "2e17b1bdbc78",
+  "6a1e4bc14a1a",
+  "8673b2b2b677",
+  "eba092a48a2f",
+  "bd18ec4a2f73"
  ],
  "standings_at": "2026-12-25T08:06:22+00:00",
- "stock_cursor": 12,
- "trades_since": "2026-12-25T16:25:31.856074Z"
+ "stock_cursor": 24,
+ "trades_since": "2026-12-25T16:53:04.721761Z"
 }
