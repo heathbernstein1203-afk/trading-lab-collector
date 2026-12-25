@@ -400,7 +400,7 @@
     "Out",
     "G",
     "Caruso (ankle) is out for Wednesday's game against the Pelicans, per Clemente Almanza of USA Today.",
-    9
+    10
    ]
   },
   "NFL": {
@@ -408,79 +408,73 @@
     "Active",
     "TE",
     "Andrews caught three of four targets for 23 yards during Sunday's 13-13 tie with the Steelers.",
-    7
+    8
    ],
    "Chicago Bears|Caleb Williams": [
     "Active",
     "QB",
     "Williams completed 26 of 36 passes for 391 yards with one touchdown and no interceptions and added five rushes for 48 yards and another score in the Bears' 34-28 loss to the Bills on Saturday.",
-    10
+    11
    ],
    "Detroit Lions|Mason Miller": [
     "Questionable",
     "G",
     "questionable",
-    7
+    8
    ],
    "Houston Texans|Jawhar Jordan": [
     "Active",
     "RB",
     "Jordan reverted to the Texans' practice squad Monday.",
-    7
+    8
    ],
    "Houston Texans|Trent Brown": [
     "Active",
     "OT",
     "Brown (finger) is active for Sunday's game against the Jaguars.",
-    5
+    6
    ],
    "Las Vegas Raiders|Jermod McCoy": [
     "Active",
     "CB",
     "McCoy (knee) was a full participant at practice Thursday.",
-    10
+    11
    ],
    "New York Giants|Aaron Stinnie": [
     "Active",
     "G",
     "",
-    9
+    10
    ],
    "New York Giants|Bryan Hudson": [
     "Injured Reserve",
     "C",
     "The Giants placed Hudson (ankle) on injured reserve Thursday, Dan Salomone of the team's official site reports.",
-    9
+    10
    ],
    "New York Jets|Isaiah Williams": [
     "Active",
     "WR",
     "Williams wasn't targeted in Sunday's 24-22 loss to the Broncos.",
-    4
+    5
    ],
    "Philadelphia Eagles|Dallas Goedert": [
     "Active",
     "TE",
     "Goedert (shoulder) was upgraded to a full participant on Tuesday's estimated injury report.",
-    5
+    6
    ],
    "Philadelphia Eagles|DeVonta Smith": [
     "Active",
     "WR",
     "Smith (glute) was upgraded to a full participant on Tuesday's estimated injury report.",
-    5
+    6
    ],
-   "Philadelphia Eagles|Jake Elliott": [
+   "Philadelphia Eagles|Elijah Moore": [
     "Active",
-    "PK",
-    "Elliott made his sole field-goal attempt and converted two PATs in the Eagles' 25-17 loss to the Seahawks on Sunday.",
-    11
-   ],
-   "Philadelphia Eagles|Jeremiah Trotter Jr.": [
-    "Active",
-    "LB",
-    "Trotter (knee) upgraded to full practice participation Tuesday.",
-    2
+    "WR",
+    "Moore caught two passes for 22 yards on two targets in Saturday's 25-17 loss to the Seahawks.",
+    1
    ]
   },
   "NHL": {}
@@ -4229,11 +4223,6 @@
     "TE",
     "Stowers (ankle) doesn't have an injury designation for Thursday's game against the Texans."
    ],
-   "Philadelphia Eagles|Elijah Moore": [
-    "Active",
-    "WR",
-    "Moore caught two passes for 22 yards on two targets in Saturday's 25-17 loss to the Seahawks."
-   ],
    "Philadelphia Eagles|Erik Ezukanma": [
     "Active",
     "WR",
@@ -4248,6 +4237,11 @@
     "Active",
     "DT",
     "Carter (neck) is active for Thursday's game against the Texans."
+   ],
+   "Philadelphia Eagles|Jeremiah Trotter Jr.": [
+    "Questionable",
+    "LB",
+    "Trotter won't return to Thursday's contest against the Texans due to a knee injury."
    ],
    "Philadelphia Eagles|Jihaad Campbell": [
     "Active",
@@ -5639,17 +5633,17 @@
   }
  },
  "last_counts": {
-  "big_trades": 80,
+  "big_trades": 65,
   "box_score_rows": 0,
   "game_injury_rows": 0,
-  "injury_changes": 1,
+  "injury_changes": 2,
   "sec_new_reports": 0,
   "sec_symbols": 0,
-  "sports_news": 0,
-  "stock_news": 7,
-  "world_news": 12
+  "sports_news": 1,
+  "stock_news": 15,
+  "world_news": 16
  },
- "last_run": "2026-12-25T02:07:47+00:00",
+ "last_run": "2026-12-25T02:35:25+00:00",
  "sec": {},
  "sec_cik": {
   "AAPL": 320193,
@@ -5684,40 +5678,8 @@
  },
  "sec_cik_at": "2026-12-21T04:25:56+00:00",
  "sec_cursor": 6,
- "seconds": 10.1,
+ "seconds": 10.8,
  "seen_ids": [
-  "3c722c7f3faf",
-  "c54f6592163e",
-  "8f2b58eeeafc",
-  "3246bd52af0f",
-  "975cdb9113d5",
-  "72b510ca69a6",
-  "6bcc40900ad4",
-  "5b2d838f758e",
-  "1961d36b7f43",
-  "a5def359da1d",
-  "da8621dabe36",
-  "7916385d8f1e",
-  "8d9c383282dd",
-  "6ec763b3725a",
-  "194bdbd5ecb5",
-  "e64344a27338",
-  "affd6002a7cf",
-  "ff2340950f96",
-  "7b1f3cab8e83",
-  "8e367e7f3cc5",
-  "809512c051c9",
-  "c9ab97e6c5e3",
-  "742f45bcbf25",
-  "175cbf37fecf",
-  "134634bcc116",
-  "88739d88acfe",
-  "f4bddeffb4c5",
-  "5c711534a2f5",
-  "1cffb3010f84",
-  "2741f0f33106",
-  "ce7015395791",
-  "d7d0918c3cc0",
   "4823bd8fd92e",
   "75693b537d19",
   "8d8348225c3f",
@@ -20685,9 +20647,41 @@
   "4e69c266b89d",
   "5541c7ebe142",
   "16894ddfc927",
-  "ddc3a06eebcc"
+  "ddc3a06eebcc",
+  "dff122699b91",
+  "9a7c8ffe2c2d",
+  "2ea7fbdd6ca2",
+  "9b68560fee0a",
+  "165c2b859704",
+  "86e75dae2d31",
+  "f431d645d373",
+  "91157a73f521",
+  "f1731e5f0908",
+  "8058992f9b87",
+  "1930a974a5c3",
+  "4ade5198f789",
+  "9fb16c7f503c",
+  "ebcab2141b88",
+  "c983476924c2",
+  "05cc08ca0210",
+  "4aa886d64c68",
+  "3fc6b1e5ae33",
+  "4cbcbb09a315",
+  "68e9a2e87233",
+  "50b69c91cea2",
+  "6d6021d26158",
+  "208cc9d40bb1",
+  "4b028b8a693a",
+  "c8408e649062",
+  "b0f02411a734",
+  "565d0c614fbd",
+  "ec21ce30ad5a",
+  "3c86a7e736c3",
+  "085af90f529d",
+  "4ffeb55eb094",
+  "542d404e21be"
  ],
  "standings_at": "2026-12-24T19:39:23+00:00",
- "stock_cursor": 24,
- "trades_since": "2026-12-25T02:09:21.03143Z"
+ "stock_cursor": 36,
+ "trades_since": "2026-12-25T02:36:59.002431Z"
 }
