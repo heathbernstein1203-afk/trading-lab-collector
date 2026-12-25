@@ -402,15 +402,27 @@
     "Out",
     "G",
     "Clarkson (right plantar fasciitis) is questionable for Friday's game against the Spurs.",
-    2
+    3
    ]
   },
   "NFL": {
+   "Philadelphia Eagles|Drew Kendall": [
+    "Active",
+    "C",
+    "",
+    1
+   ],
+   "Philadelphia Eagles|Landon Dickerson": [
+    "Active",
+    "G",
+    "",
+    1
+   ],
    "Philadelphia Eagles|Saquon Barkley": [
     "Injured Reserve",
     "RB",
     "The Eagles placed Barkley (neck) on injured reserve Wednesday.",
-    1
+    2
    ]
   },
   "NHL": {}
@@ -473,7 +485,7 @@
     "Knueppel (hamstring) is listed as out for Monday's game against the 76ers."
    ],
    "Charlotte Hornets|Moussa Diabate": [
-    "Out",
+    "Day-To-Day",
     "F",
     "Diabate (concussion) is out for Wednesday's game against the Magic."
    ],
@@ -488,12 +500,12 @@
     "Smith (left calf strain) is out for Wednesday's game against the Heat."
    ],
    "Chicago Bulls|Noa Essengue": [
-    "Out",
+    "Day-To-Day",
     "F",
     "Essengue (hip) has been ruled out for Wednesday's game at Miami."
    ],
    "Chicago Bulls|Patrick Williams": [
-    "Out",
+    "Day-To-Day",
     "F",
     "Williams (hamstring) has been ruled out for Wednesday's game at Miami."
    ],
@@ -523,7 +535,7 @@
     "Head coach Dusty May said Monday that Irving (knee) won't play in either leg of Dallas' upcoming back-to-back set Tuesday and Wednesday, Christian Clark of The Athletic reports."
    ],
    "Dallas Mavericks|Naji Marshall": [
-    "Out",
+    "Day-To-Day",
     "F",
     "Marshall (shoulder) has been ruled out for Wednesday's game against the Kings."
    ],
@@ -538,7 +550,7 @@
     "Biberovic (heel) has been ruled out for Wednesday's game against the Kings."
    ],
    "Dallas Mavericks|Tobi Lawal": [
-    "Out",
+    "Day-To-Day",
     "F",
     "Lawal (ankle) has been ruled out for Wednesday's game against the Kings."
    ],
@@ -638,7 +650,7 @@
     "Garland (ankle) appeared to tweak his ankle during Wednesday's 114-109 win over the Warriors, Farbod Esnaashari of SI.com reports."
    ],
    "LA Clippers|Isaiah Jackson": [
-    "Out",
+    "Day-To-Day",
     "F",
     "Jackson (illness) has been ruled out for Wednesday's game against the Warriors, NBA writer Justin Russo reports."
    ],
@@ -648,7 +660,7 @@
     "Miller underwent surgery Wednesday to repair a torn left rotator cuff and will be re-evaluated in six months, per Law Murray of The Athletic."
    ],
    "LA Clippers|Keaton Wagler": [
-    "Out",
+    "Day-To-Day",
     "G",
     "Head coach Tyronn Lue said that Wagler is day-to-day due to groin soreness, Tomer Azarly of ClutchPoints.com reports."
    ],
@@ -818,7 +830,7 @@
     "Nelson recently underwent a second surgery on his left ankle and is without a timetable for a return, Jason Beede of the Orlando Sentinel reports."
    ],
    "Orlando Magic|Jase Richardson": [
-    "Out",
+    "Day-To-Day",
     "G",
     "Richardson (concussion) has been ruled out for Wednesday's game against Charlotte."
    ],
@@ -850,7 +862,7 @@
    "Philadelphia 76ers|Joel Embiid": [
     "Out",
     "C",
-    "Embiid will be re-evaluated in one week due to a left ankle sprain/bone bruise, Kris Rhim of ESPN reports."
+    "Embiid (ankle) has been ruled out for Friday's game against the Lakers, per the official NBA injury report."
    ],
    "Philadelphia 76ers|LeBron James": [
     "Day-To-Day",
@@ -938,7 +950,7 @@
     "Poeltl (oblique) has been ruled out for Wednesday's game at Memphis, Vivek Jacob of the Raptors' official site reports."
    ],
    "Toronto Raptors|Jamison Battle": [
-    "Out",
+    "Day-To-Day",
     "F",
     "Battle (ankle) is out for Wednesday's game in Memphis, Vivek Jacob of the Raptors' official site reports."
    ],
@@ -2497,7 +2509,7 @@
    "Houston Texans|Dalton Schultz": [
     "Active",
     "TE",
-    "Schultz caught five of eight targets for 36 yards during Sunday's 16-10 loss to the Jaguars."
+    "Schultz did not haul in his only target in Thursday's 17-13 victory versus the Eagles."
    ],
    "Houston Texans|Derek Stingley Jr.": [
     "Active",
@@ -2552,12 +2564,12 @@
    "Houston Texans|Ka'imi Fairbairn": [
     "Active",
     "PK",
-    "Fairbairn made his sole field-goal attempt and only PAT in the Texans' 16-10 loss to the Jaguars on Sunday."
+    "Fairbairn went 1-for-3 on field-goal attempts and made both of his extra-point tries during the Texans' 17-13 win over the Eagles on Thursday."
    ],
    "Houston Texans|Kayshon Boutte": [
     "Active",
     "WR",
-    "Boutte is active for Thursday's game against Philadelphia."
+    "Boutte did not log a target or a touch Thursday against the Eagles in a 17-13 win."
    ],
    "Houston Texans|Logan Hall": [
     "Active",
@@ -4149,11 +4161,6 @@
     "WR",
     "Smith secured three of seven targets for 44 yards in the Eagles' 17-13 loss to the Texans on Thursday."
    ],
-   "Philadelphia Eagles|Drew Kendall": [
-    "Active",
-    "C",
-    ""
-   ],
    "Philadelphia Eagles|Eli Stowers": [
     "Active",
     "TE",
@@ -4168,6 +4175,11 @@
     "Out",
     "TE",
     "inactive"
+   ],
+   "Philadelphia Eagles|Jake Elliott": [
+    "Active",
+    "PK",
+    "Elliott made both of his field-goal attempts and his lone extra-point try during the Eagles' 17-13 loss to the Texans on Thursday."
    ],
    "Philadelphia Eagles|Jalen Carter": [
     "Active",
@@ -4198,11 +4210,6 @@
     "Active",
     "CB",
     "Ringo (hamstring) is active for Thursday's game against the Texans."
-   ],
-   "Philadelphia Eagles|Landon Dickerson": [
-    "Active",
-    "G",
-    ""
    ],
    "Philadelphia Eagles|Makai Lemon": [
     "Active",
@@ -4238,6 +4245,11 @@
     "Out",
     "RB",
     "inactive"
+   ],
+   "Philadelphia Eagles|Zach Ertz": [
+    "Active",
+    "TE",
+    "Ertz did not tally any targets or touches in Thursday's Week 16 loss to the Texans."
    ],
    "Pittsburgh Steelers|Brandin Echols": [
     "Active",
@@ -5564,17 +5576,17 @@
   }
  },
  "last_counts": {
-  "big_trades": 64,
+  "big_trades": 25,
   "box_score_rows": 0,
   "game_injury_rows": 0,
-  "injury_changes": 5,
+  "injury_changes": 11,
   "sec_new_reports": 0,
   "sec_symbols": 0,
-  "sports_news": 0,
-  "stock_news": 4,
-  "world_news": 19
+  "sports_news": 2,
+  "stock_news": 16,
+  "world_news": 24
  },
- "last_run": "2026-12-25T15:56:17+00:00",
+ "last_run": "2026-12-25T16:23:51+00:00",
  "sec": {},
  "sec_cik": {
   "AAPL": 320193,
@@ -5609,50 +5621,8 @@
  },
  "sec_cik_at": "2026-12-21T04:25:56+00:00",
  "sec_cursor": 6,
- "seconds": 8.8,
+ "seconds": 9.5,
  "seen_ids": [
-  "1abaeaff9648",
-  "9f990d52fcf3",
-  "6cd3d67ff02f",
-  "004958e2fd68",
-  "2143455a974b",
-  "19e2b914852c",
-  "e4a146c49ea6",
-  "cbc723779310",
-  "0db74a416019",
-  "952208f09527",
-  "dede52a17d79",
-  "d8323d657ef5",
-  "223794e5a5b0",
-  "c8119dba4c62",
-  "6494e511314c",
-  "a3a89d3b3088",
-  "eef9e30aa92a",
-  "78beb18ddf1e",
-  "75d8f663ac84",
-  "4de7239060aa",
-  "20a5aaef31ab",
-  "ed5e3b2dd07c",
-  "c7b458fbb99e",
-  "5f393c8298ab",
-  "5eb97cf048f6",
-  "f1d2d895d65b",
-  "436b03288d7d",
-  "d74205663b11",
-  "3a02b3fce8e3",
-  "a3a55be78839",
-  "7f36814c5704",
-  "176a00e18c3b",
-  "e6a194dcc6ec",
-  "20ece4a5fbd0",
-  "fb1e60240ab5",
-  "7ce05bf7b780",
-  "be03ce3a77e4",
-  "df0836c94450",
-  "551ff2737f0e",
-  "eb6edbe73ff8",
-  "3d6c452c4221",
-  "89ecdeb61b1c",
   "60a7dddf30fa",
   "f056c83eea15",
   "9699567ae235",
@@ -20610,9 +20580,51 @@
   "a614560c0879",
   "e73b2b736e81",
   "948315ea97d9",
-  "bdf99cdf16da"
+  "bdf99cdf16da",
+  "332f78db5852",
+  "22898afce9e1",
+  "398cbdcfb199",
+  "7134d6d0f25a",
+  "146702cd9c6c",
+  "332d54aa8251",
+  "3b45182765bc",
+  "359af6d49800",
+  "70e56a42392b",
+  "c6c77d082731",
+  "2b627b0852d9",
+  "548cdca7a3dd",
+  "1c3345897aa5",
+  "ef4185342ee3",
+  "c27d5dac2467",
+  "6c693f8ed2fb",
+  "66000555eba4",
+  "55cd1ec7df64",
+  "1bd4bd5eb7ac",
+  "9cb8daff3072",
+  "e1d6bba5c54b",
+  "7efbebe7e58a",
+  "75ec5cd4f656",
+  "ae729dd1c802",
+  "dc30d0c51acf",
+  "556c048fd5f2",
+  "fca28fae50fd",
+  "ee30397b2710",
+  "38689a0e1cec",
+  "506afd86ae66",
+  "900b8289094a",
+  "159cbcf28892",
+  "aa3e9d649775",
+  "42e29485708b",
+  "5039843dc176",
+  "6b7b96b7ac94",
+  "4e93f34575f5",
+  "b81f1f9acf36",
+  "44bf1681cd27",
+  "c8cc167f45b5",
+  "b3f1e1891de0",
+  "a3c8c69d761f"
  ],
  "standings_at": "2026-12-25T08:06:22+00:00",
- "stock_cursor": 0,
- "trades_since": "2026-12-25T15:57:51.117252Z"
+ "stock_cursor": 12,
+ "trades_since": "2026-12-25T16:25:31.856074Z"
 }
