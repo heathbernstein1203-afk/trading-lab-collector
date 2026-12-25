@@ -132310,17 +132310,17 @@
    "last_seen": 0.92,
    "league": "",
    "mid": 0.955,
-   "payout": null,
+   "payout": 5.0,
    "placed": "2026-12-25T01:40:02.840635+00:00",
-   "pnl": null,
+   "pnl": 0.18,
    "price": 0.96,
    "qty": 5,
    "series": "KXT20MATCH",
-   "settled": null,
+   "settled": "2026-12-25T09:56:49.837624+00:00",
    "side": "no",
    "spread": 0.01,
    "start": "2026-12-25T07:30:00+00:00",
-   "status": "open",
+   "status": "won",
    "team": "Uzbekistan",
    "ticker": "KXT20MATCH-26DEC250130UZBTHA-UZB",
    "volume": 9465
@@ -132351,7 +132351,7 @@
    "volume": 380
   }
  ],
- "cash": 4866.81,
+ "cash": 4871.81,
  "refills": [
   {
    "added": 635.09,
@@ -138081,7 +138081,7 @@
   },
   "KXT20MATCH": {
    "avg_clv": -0.0162,
-   "avg_price": 0.525,
+   "avg_price": 0.527,
    "buckets": {
     "10-20c": [
      20,
@@ -138116,17 +138116,17 @@
      12
     ],
     "90-100c": [
-     13,
-     13
+     14,
+     14
     ]
    },
-   "clv_n": 295,
-   "n": 298,
-   "pnl": -98.47,
-   "roi": -0.123,
-   "staked": 798.47,
-   "win_rate": 0.503,
-   "won": 150
+   "clv_n": 296,
+   "n": 299,
+   "pnl": -98.29,
+   "roi": -0.122,
+   "staked": 803.29,
+   "win_rate": 0.505,
+   "won": 151
   },
   "KXUCLGAME": {
    "avg_clv": -0.005,
@@ -138358,5 +138358,5 @@
    "won": 12
   }
  },
- "updated": "2026-12-25T09:29:13.806815+00:00"
+ "updated": "2026-12-25T09:56:49.837624+00:00"
 }
