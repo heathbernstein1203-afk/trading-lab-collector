@@ -395,7 +395,7 @@
   "401873140"
  ],
  "earnings": {},
- "earnings_at": "2026-12-24T19:40:02+00:00",
+ "earnings_at": "2026-12-25T02:06:22+00:00",
  "inj_missing": {
   "NBA": {},
   "NFL": {
@@ -403,19 +403,19 @@
     "Active",
     "WR",
     "",
-    8
+    9
    ],
    "Philadelphia Eagles|Cole Payton": [
     "Active",
     "QB",
     "Payton is expected to serve as the Eagles' No. 2 quarterback in Thursday's game against the Texans, Dave Zangaro of NBC Sports Philadelphia reports.",
-    3
+    4
    ],
    "Philadelphia Eagles|Zach Ertz": [
     "Active",
     "TE",
     "Ertz caught two passes for 12 yards on two targets in Saturday's 25-17 loss to the Seahawks.",
-    6
+    7
    ]
   },
   "NHL": {}
@@ -2612,7 +2612,7 @@
    "Houston Texans|Woody Marks": [
     "Active",
     "RB",
-    "Marks rushed 17 times for 68 yards and brought in both targets for 11 yards in the Texans' 17-13 win over the Eagles on Thursday."
+    "Marks (ankle) has returned to Thursday's game in Philadelphia, Aaron Wilson of KPRC 2 Houston reports."
    ],
    "Houston Texans|Wyatt Teller": [
     "Out",
@@ -5574,17 +5574,20 @@
   }
  },
  "last_counts": {
-  "big_trades": 96,
+  "big_trades": 34,
   "box_score_rows": 0,
+  "earnings_days": 0,
+  "earnings_results": 0,
   "game_injury_rows": 0,
-  "injury_changes": 1,
+  "injury_changes": 0,
   "sec_new_reports": 0,
   "sec_symbols": 0,
-  "sports_news": 1,
-  "stock_news": 5,
-  "world_news": 11
+  "sports_news": 0,
+  "standings_teams": 114,
+  "stock_news": 3,
+  "world_news": 10
  },
- "last_run": "2026-12-25T07:38:47+00:00",
+ "last_run": "2026-12-25T08:06:22+00:00",
  "sec": {},
  "sec_cik": {
   "AAPL": 320193,
@@ -5619,21 +5622,8 @@
  },
  "sec_cik_at": "2026-12-21T04:25:56+00:00",
  "sec_cursor": 6,
- "seconds": 5.6,
+ "seconds": 18.1,
  "seen_ids": [
-  "ea08ba18b2ec",
-  "1c8a2c75c8b3",
-  "4e1b25ebdcd6",
-  "f809e7bbf409",
-  "186331155e07",
-  "06b047aa597c",
-  "629e312308d0",
-  "ef8d2c301bcd",
-  "2b9062f417b9",
-  "1cfff8b68393",
-  "63588d505c84",
-  "2efdad75c420",
-  "2e9c92f633c6",
   "8a5cf62f23fb",
   "85b185fb8584",
   "a76da2f57992",
@@ -20620,9 +20610,22 @@
   "03e0df71f093",
   "b28e7bf96f68",
   "471ed9a47a16",
-  "814d181c7e4a"
+  "814d181c7e4a",
+  "030126ce46ea",
+  "cb453ccc740a",
+  "3760ba5d3e69",
+  "287bbc696ae4",
+  "0d884767e0ba",
+  "63fe6610ea73",
+  "81b9b746dc07",
+  "e82e1ec089e4",
+  "1058e3ce5ceb",
+  "16f6d931b957",
+  "582fb507ebbf",
+  "c039d6bb1a43",
+  "a3192ea02b77"
  ],
- "standings_at": "2026-12-24T19:39:23+00:00",
- "stock_cursor": 24,
- "trades_since": "2026-12-25T07:40:16.126865Z"
+ "standings_at": "2026-12-25T08:06:22+00:00",
+ "stock_cursor": 36,
+ "trades_since": "2026-12-25T08:08:01.248598Z"
 }
