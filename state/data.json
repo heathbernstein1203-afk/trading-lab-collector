@@ -132435,17 +132435,17 @@
    "last_seen": 0.325,
    "league": "NBA",
    "mid": 0.325,
-   "payout": null,
+   "payout": 0.0,
    "placed": "2026-12-25T13:37:33.069407+00:00",
-   "pnl": null,
+   "pnl": -5.19,
    "price": 0.33,
    "qty": 15,
    "series": "KXNBAGAME",
-   "settled": null,
+   "settled": "2026-12-25T22:23:54.558723+00:00",
    "side": "yes",
    "spread": 0.01,
    "start": "2026-12-25T19:30:00+00:00",
-   "status": "open",
+   "status": "lost",
    "team": "Miami",
    "ticker": "KXNBAGAME-26DEC25MIABOS-MIA",
    "volume": 248554
@@ -132476,7 +132476,7 @@
    "volume": 913214
   },
   {
-   "close": null,
+   "close": 0.455,
    "cost": 5.0,
    "event": "KXNBAGAME-26DEC25PHILAL",
    "fair": 0.5023,
@@ -132574,9 +132574,34 @@
    "team": "Golden State",
    "ticker": "KXNBAGAME-26DEC25DENGSW-GSW",
    "volume": 101713
+  },
+  {
+   "close": null,
+   "cost": 4.48,
+   "event": "KXT20MATCH-26DEC251830AMLBUTDMELPIR",
+   "fair": null,
+   "fee": 0.12,
+   "id": "202612252223-KXT20MATCH-26DEC251830AMLBUTDMELPIR-MELPIR-yes",
+   "last_seen": 0.605,
+   "league": "",
+   "mid": 0.605,
+   "payout": null,
+   "placed": "2026-12-25T22:23:54.558723+00:00",
+   "pnl": null,
+   "price": 0.64,
+   "qty": 7,
+   "series": "KXT20MATCH",
+   "settled": null,
+   "side": "yes",
+   "spread": 0.07,
+   "start": "2026-12-26T00:30:00+00:00",
+   "status": "open",
+   "team": "Melbourne Pirates",
+   "ticker": "KXT20MATCH-26DEC251830AMLBUTDMELPIR-MELPIR",
+   "volume": 374
   }
  ],
- "cash": 4854.68,
+ "cash": 4850.08,
  "refills": [
   {
    "added": 635.09,
@@ -132590,7 +132615,6 @@
   }
  ],
  "seen_events": [
-  "KXLALIGAGAME-26NOV22OSAMCF",
   "KXLALIGAGAME-26NOV22SANRSO",
   "KXLALIGAGAME-26NOV23LEVELC",
   "KXLALIGAGAME-26NOV27LEVSAN",
@@ -136982,6 +137006,7 @@
   "KXT20MATCH-26DEC250130UZBTHA",
   "KXT20MATCH-26DEC250430BLUSTRWALT",
   "KXT20MATCH-26DEC251100DUBROYGHKP",
+  "KXT20MATCH-26DEC251830AMLBUTDMELPIR",
   "KXT20MATCH-26NOV132230MUMHYD",
   "KXT20MATCH-26NOV140030APTPURA",
   "KXT20MATCH-26NOV140030BIHARSAU",
@@ -137937,7 +137962,7 @@
      14
     ],
     "30-40c": [
-     41,
+     42,
      13
     ],
     "40-50c": [
@@ -137965,12 +137990,12 @@
      3
     ]
    },
-   "clv_n": 280,
-   "n": 280,
-   "pnl": 22.67,
-   "roi": 0.03,
-   "staked": 752.33,
-   "win_rate": 0.507,
+   "clv_n": 281,
+   "n": 281,
+   "pnl": 17.48,
+   "roi": 0.023,
+   "staked": 757.52,
+   "win_rate": 0.505,
    "won": 142
   },
   "KXNCAAFGAME": {
@@ -138583,5 +138608,5 @@
    "won": 12
   }
  },
- "updated": "2026-12-25T21:55:54.078475+00:00"
+ "updated": "2026-12-25T22:23:54.558723+00:00"
 }

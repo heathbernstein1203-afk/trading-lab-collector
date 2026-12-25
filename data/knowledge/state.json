@@ -394,7 +394,8 @@
   "401874416",
   "401873140",
   "401909097",
-  "401873141"
+  "401873141",
+  "401909098"
  ],
  "earnings": {},
  "earnings_at": "2026-12-25T15:00:25+00:00",
@@ -404,13 +405,19 @@
     "Day-To-Day",
     "C",
     "Bona (hamstring) is probable for Friday's game against the Lakers.",
-    4
+    5
    ],
    "Philadelphia 76ers|LeBron James": [
     "Day-To-Day",
     "F",
     "James (back) is probable for Friday's game against the Lakers.",
-    2
+    3
+   ],
+   "Portland Trail Blazers|Ja Morant": [
+    "Day-To-Day",
+    "G",
+    "Morant (nose) is out for Wednesday's game against the Celtics.",
+    1
    ]
   },
   "NFL": {
@@ -418,54 +425,66 @@
     "Active",
     "TE",
     "McBride reeled in six of 11 targets for 71 yards during Sunday's 35-14 loss to the Jets.",
-    6
+    7
    ],
    "Buffalo Bills|Ed Oliver": [
     "Active",
     "DT",
     "Oliver recorded six tackles (three solo), including 1.5 sacks, in Sunday's loss to the Patriots.",
-    4
+    5
    ],
-   "Chicago Bears|D'Andre Swift": [
+   "Chicago Bears|Luther Burden III": [
     "Active",
-    "RB",
-    "Swift rushed nine times for 25 yards and a touchdown and brought in all four targets for 40 yards in the Bears' 34-28 loss to the Bills on Saturday.",
-    8
+    "WR",
+    "Burden brought in six of six of eight targets for 92 yards and a touchdown in the Bears' 34-28 loss to the Bills on Saturday.",
+    1
+   ],
+   "Chicago Bears|Rome Odunze": [
+    "Active",
+    "WR",
+    "Odunze brought in five of six targets for 102 yards in the Bears' 34-28 loss to the Bills on Saturday.",
+    1
    ],
    "Green Bay Packers|Josh Whyle": [
     "Injured Reserve",
     "TE",
     "Packers head coach Matt LaFleur said Monday that he's not planning on Whyle (concussion) returning from injured reserve this season, Rob Demovsky of ESPN.com reports.",
-    2
+    3
    ],
    "Philadelphia Eagles|Byron Young": [
     "Injured Reserve",
     "DT",
     "The Eagles placed Young (pectoral) on injured reserve Wednesday.",
-    10
+    11
    ],
    "Philadelphia Eagles|Carson Steele": [
     "Active",
     "RB",
     "The Eagles elevated Steele from the practice squad to the active roster ahead of Thursday's game against the Texans.",
-    8
+    9
    ],
    "Philadelphia Eagles|Joe Milton III": [
     "Injured Reserve",
     "QB",
     "The Eagles placed Milton (ankle) on injured reserve Wednesday.",
-    10
+    11
    ],
    "Philadelphia Eagles|Nolan Smith Jr.": [
     "Active",
     "LB",
     "Smith (elbow) was a limited participant in practice Wednesday, though he does not carry an injury designation for Thursday's game against Houston.",
-    9
+    10
    ],
    "San Francisco 49ers|Kaelon Black": [
     "Active",
     "RB",
     "Black rushed nine times for 31 yards and a touchdown and failed to bring in his only target in the 49ers' 31-21 win over the Chargers on Thursday.",
+    2
+   ],
+   "Seattle Seahawks|Jalen Milroe": [
+    "Active",
+    "QB",
+    "Milroe played the Seahawks' final 10 offensive snaps of Sunday's 38-10 win over the Giants and threw an incompletion on his lone pass attempt.",
     1
    ]
   },
@@ -881,7 +900,7 @@
    "Orlando Magic|Jase Richardson": [
     "Day-To-Day",
     "G",
-    "Richardson (concussion) has been ruled out for Wednesday's game against Charlotte."
+    "Richardson (concussion) is questionable for Saturday's game against the Raptors."
    ],
    "Orlando Magic|Jonathan Isaac": [
     "Out",
@@ -933,11 +952,6 @@
     "G",
     "Lillard (calf) is under review by the NBA's fitness-to-play panel over the possibility of a new blood clot in the same calf he dealt with in 2025 and is awaiting clearance, per Shams Charania of ESPN."
    ],
-   "Portland Trail Blazers|Ja Morant": [
-    "Day-To-Day",
-    "G",
-    "Morant (nose) is out for Wednesday's game against the Celtics."
-   ],
    "Portland Trail Blazers|Shaedon Sharpe": [
     "Out",
     "G",
@@ -986,12 +1000,12 @@
    "Toronto Raptors|Jakob Poeltl": [
     "Out",
     "C",
-    "Poeltl (oblique) has been ruled out for Wednesday's game at Memphis, Vivek Jacob of the Raptors' official site reports."
+    "Poeltl (oblique) is questionable for Saturday's game against Orlando."
    ],
    "Toronto Raptors|Jamison Battle": [
     "Day-To-Day",
     "F",
-    "Battle (ankle) is out for Wednesday's game in Memphis, Vivek Jacob of the Raptors' official site reports."
+    "Battle (ankle) is considered questionable for Saturday's game against the Magic."
    ],
    "Toronto Raptors|Kawhi Leonard": [
     "Out",
@@ -1021,7 +1035,7 @@
    "Washington Wizards|Anthony Davis": [
     "Day-To-Day",
     "F",
-    "Davis (back) has been ruled out for Wednesday's game against Cleveland."
+    "Davis (back) is listed as questionable for Saturday's game against the Trail Blazers."
    ],
    "Washington Wizards|Jamir Watkins": [
     "Out",
@@ -1036,7 +1050,7 @@
    "Washington Wizards|Kyshawn George": [
     "Day-To-Day",
     "F",
-    "George compiled 26 points (11-18 FG, 3-6 3Pt, 1-4 FT), two rebounds, five assists and one steal across 35 minutes during Wednesday's 125-112 loss to the Cavaliers."
+    "George (groin) is questionable for Saturday's game against Portland."
    ],
    "Washington Wizards|Tristan Vukcevic": [
     "Out",
@@ -1106,9 +1120,9 @@
     "The Cardinals placed Williams (knee) on injured reserve Wednesday, Darren Urban of the team's official site reports."
    ],
    "Arizona Cardinals|Jeremiyah Love": [
-    "Questionable",
+    "Active",
     "RB",
-    "Head coach Mike LaFleur said Friday that Love (ankle) is expected to play Sunday, but the rookie running back will be on a \"pitch count,\" Dani Sureck of the Cardinals' official site reports."
+    "Love (ankle) doesn't have a designation for Sunday's game in New Orleans, Josh Weinfuss of ESPN.com reports."
    ],
    "Arizona Cardinals|Joey Aguilar": [
     "Active",
@@ -1690,6 +1704,11 @@
     "PK",
     "Santos missed his sole field-goal attempt but made all four of the Bears' PAT tries in Sunday's 34-28 loss to the Bills."
    ],
+   "Chicago Bears|Caleb Williams": [
+    "Active",
+    "QB",
+    "Williams completed 17 of 28 passes for 120 yards and a touchdown in Friday's 21-19 win over the Packers. He also gained six yards on five carries and lost a fumble."
+   ],
    "Chicago Bears|Cam Lewis": [
     "Active",
     "CB",
@@ -1714,6 +1733,11 @@
     "Active",
     "TE",
     "Loveland (knee) doesn't have a designation for Friday's game against the Packers."
+   ],
+   "Chicago Bears|D'Andre Swift": [
+    "Active",
+    "RB",
+    "Swift carried the ball 19 times for 63 yards and two touchdowns in Friday's 21-19 win over the Packers. He also caught both his targets for 17 yards."
    ],
    "Chicago Bears|Dillon Thieneman": [
     "Active",
@@ -1764,16 +1788,6 @@
     "Active",
     "C",
     "Jones will be Chicago's starting center Friday versus the Packers, Peggy Kusinski of ESPN Chicago reports."
-   ],
-   "Chicago Bears|Luther Burden III": [
-    "Active",
-    "WR",
-    "Burden brought in six of six of eight targets for 92 yards and a touchdown in the Bears' 34-28 loss to the Bills on Saturday."
-   ],
-   "Chicago Bears|Rome Odunze": [
-    "Active",
-    "WR",
-    "Odunze brought in five of six targets for 102 yards in the Bears' 34-28 loss to the Bills on Saturday."
    ],
    "Chicago Bears|Salvon Ahmed": [
     "Out",
@@ -2946,9 +2960,9 @@
     "Johnson carried four times for 19 yards and failed to haul in his lone target in Monday's 23-20 loss to the Patriots. He also returned three kickoffs for 93 yards."
    ],
    "Kansas City Chiefs|Felix Anudike-Uzomah": [
-    "Doubtful",
+    "Out",
     "DE",
-    "Head coach Andy Reid said after Monday's 23-20 loss to the Patriots that Anudike-Uzomah dislocated his elbow during the contest, Sam McDowell of The Kansas City Star reports."
+    "out"
    ],
    "Kansas City Chiefs|Garrett Nussmeier": [
     "Active",
@@ -3001,9 +3015,9 @@
     "Walker rushed 25 times for 113 yards and two touchdowns and brought in one of three targets for five yards in the Chiefs' 23-20 loss to the Patriots on Monday night."
    ],
    "Kansas City Chiefs|L'Jarius Sneed": [
-    "Questionable",
+    "Active",
     "CB",
-    "questionable"
+    ""
    ],
    "Kansas City Chiefs|Melvin Smith Jr.": [
     "Injured Reserve",
@@ -3016,9 +3030,9 @@
     "Gray caught two passes for 10 yards on three targets in Monday night's 23-20 loss to the Patriots."
    ],
    "Kansas City Chiefs|Omarr Norman-Lott": [
-    "Questionable",
+    "Out",
     "DT",
-    "Norman-Lott (knee) is inactive for Monday night's game against the Patriots."
+    "out"
    ],
    "Kansas City Chiefs|Patrick Mahomes": [
     "Active",
@@ -3186,14 +3200,14 @@
     "Kolar secured five of six targets for 52 yards and a touchdown in the Chargers' 31-21 loss to the 49ers on Thursday."
    ],
    "Los Angeles Chargers|Daiyan Henley": [
-    "Questionable",
+    "Out",
     "LB",
-    "questionable"
+    "out"
    ],
    "Los Angeles Chargers|David Njoku": [
     "Questionable",
     "TE",
-    "questionable"
+    "Njoku (foot) is questionable for Sunday's game against Miami."
    ],
    "Los Angeles Chargers|Del'Shawn Phillips": [
     "Active",
@@ -3253,7 +3267,7 @@
    "Los Angeles Chargers|Kimani Vidal": [
     "Questionable",
     "RB",
-    "Vidal (knee) was a limited participant in Wednesday's practice."
+    "Vidal (knee) is listed as questionable for Sunday's game against the Dolphins."
    ],
    "Los Angeles Chargers|Kyu Blu Kelly": [
     "Active",
@@ -3293,7 +3307,7 @@
    "Los Angeles Chargers|Tre' Harris": [
     "Out",
     "WR",
-    "out"
+    "Harris (back) has been ruled out for Sunday's game against the Dolphins."
    ],
    "Los Angeles Rams|Blake Corum": [
     "Active",
@@ -3473,7 +3487,7 @@
    "Miami Dolphins|Jaylen Wright": [
     "Active",
     "RB",
-    ""
+    "Wright (shoulder) does not have an injury designation for Sunday's game against the Chargers, Marcel Louis-Jacques of ESPN.com reports."
    ],
    "Miami Dolphins|Jonah Savaiinaea": [
     "Out",
@@ -4301,9 +4315,9 @@
     "Echols (quadriceps) was a full participant in Thursday's practice, Brooke Pryor of ESPN.com reports."
    ],
    "Pittsburgh Steelers|Chris Boswell": [
-    "Active",
+    "Questionable",
     "PK",
-    "Boswell (back) was a full participant in Thursday's practice, Mike DeFabo of The Athletic reports."
+    "Boswell (back) is listed as questionable for Sunday's game against the Panthers, Teresa Varley of the Steelers' official site reports."
    ],
    "Pittsburgh Steelers|DK Metcalf": [
     "Active",
@@ -4393,7 +4407,7 @@
    "Pittsburgh Steelers|Pat Freiermuth": [
     "Questionable",
     "TE",
-    "Freiermuth (knee/hamstring) did not participate in Thursday's practice, Brooke Pryor of ESPN.com reports."
+    "Freiermuth (knee/hamstring) is listed as questionable for Sunday's game against the Panthers after missing practice all week."
    ],
    "Pittsburgh Steelers|Rico Dowdle": [
     "Active",
@@ -4406,9 +4420,9 @@
     "Wilson failed to catch either of his two targets in Sunday's 13-13 tie with the Ravens."
    ],
    "Pittsburgh Steelers|Sean Murphy-Bunting": [
-    "Questionable",
+    "Out",
     "CB",
-    "questionable"
+    "out"
    ],
    "Pittsburgh Steelers|Will Howard": [
     "Active",
@@ -4446,19 +4460,19 @@
     "Robinson didn't catch his only target against the Chargers in Thursday's 31-21 victory."
    ],
    "San Francisco 49ers|Deommodore Lenoir": [
-    "Questionable",
+    "Out",
     "CB",
-    "questionable"
+    "out"
    ],
    "San Francisco 49ers|Dominick Puni": [
-    "Questionable",
+    "Out",
     "G",
-    "questionable"
+    "out"
    ],
    "San Francisco 49ers|Dre Greenlaw": [
-    "Active",
+    "Questionable",
     "LB",
-    "Greenlaw posted six tackles (four solo) during Thursday's 31-21 win over the Chargers."
+    "questionable"
    ],
    "San Francisco 49ers|Eddy Pineiro": [
     "Active",
@@ -4536,14 +4550,14 @@
     "Odighizuwa produced two tackles (one solo), including 1.5 sacks, in Thursday's 31-21 win over the Chargers."
    ],
    "San Francisco 49ers|Siran Neal": [
-    "Questionable",
+    "Active",
     "S",
-    "questionable"
+    ""
    ],
    "San Francisco 49ers|Upton Stout": [
-    "Questionable",
+    "Active",
     "CB",
-    "questionable"
+    ""
    ],
    "Seattle Seahawks|AJ Barner": [
     "Active",
@@ -4595,11 +4609,6 @@
     "WR",
     "questionable"
    ],
-   "Seattle Seahawks|Jalen Milroe": [
-    "Active",
-    "QB",
-    "Milroe played the Seahawks' final 10 offensive snaps of Sunday's 38-10 win over the Giants and threw an incompletion on his lone pass attempt."
-   ],
    "Seattle Seahawks|Jarran Reed": [
     "Active",
     "DT",
@@ -4614,6 +4623,11 @@
     "Active",
     "WR",
     "Smith-Njigba brought in five of eight targets for 65 yards and a touchdown in the Seahawks' 25-17 win over the Eagles on Saturday."
+   ],
+   "Seattle Seahawks|Joe Mixon": [
+    "Active",
+    "RB",
+    "The Seahawks elevated Mixon from the practice squad to the active roster ahead of Friday's game against the Rams."
    ],
    "Seattle Seahawks|Josh Jobe": [
     "Out",
@@ -4906,9 +4920,9 @@
     "Pollard carried the ball 25 times for 143 yards and caught two of four targets for 15 yards in Sunday's 20-14 win over the Colts."
    ],
    "Tennessee Titans|Truman Jones": [
-    "Questionable",
+    "Out",
     "DE",
-    "questionable"
+    "out"
    ],
    "Tennessee Titans|Wan'Dale Robinson": [
     "Injured Reserve",
@@ -5620,17 +5634,17 @@
   }
  },
  "last_counts": {
-  "big_trades": 95,
-  "box_score_rows": 0,
-  "game_injury_rows": 0,
-  "injury_changes": 23,
+  "big_trades": 80,
+  "box_score_rows": 30,
+  "game_injury_rows": 1,
+  "injury_changes": 15,
   "sec_new_reports": 0,
   "sec_symbols": 0,
-  "sports_news": 3,
-  "stock_news": 6,
-  "world_news": 18
+  "sports_news": 5,
+  "stock_news": 11,
+  "world_news": 21
  },
- "last_run": "2026-12-25T21:55:54+00:00",
+ "last_run": "2026-12-25T22:23:54+00:00",
  "sec": {},
  "sec_cik": {
   "AAPL": 320193,
@@ -5665,45 +5679,8 @@
  },
  "sec_cik_at": "2026-12-21T04:25:56+00:00",
  "sec_cursor": 6,
- "seconds": 9.0,
+ "seconds": 9.6,
  "seen_ids": [
-  "3fe580785be2",
-  "d0b89f86785c",
-  "3743773945e9",
-  "ccfb37a37b53",
-  "52635d491091",
-  "96fb671eb590",
-  "b1d0887d2e3b",
-  "ed9c299bd4d6",
-  "24929912298c",
-  "4c190bc63a25",
-  "42216236de20",
-  "29d590db4e8d",
-  "383c978a331c",
-  "965411d0383a",
-  "5c481cbc4a43",
-  "6c9145e379ab",
-  "166809827c6a",
-  "620a669ad7e5",
-  "ecbbf4cc60fc",
-  "0794d6630da4",
-  "a382a177d48e",
-  "2e8eeb85c932",
-  "eb41cf3835f1",
-  "490ae5b12f06",
-  "4e7aeda6deab",
-  "79edb8cdb63e",
-  "21eafd140820",
-  "ffc3672f3b41",
-  "a8089a528f0a",
-  "92cb6d161349",
-  "acf81ba07d5d",
-  "4fd7962f4210",
-  "9fb474156e10",
-  "351d029ad46d",
-  "aa9200615969",
-  "9a1e60b643e2",
-  "234beaf732c4",
   "5ff77d9e0dba",
   "b62d9d4f2074",
   "8323881b917a",
@@ -20666,9 +20643,46 @@
   "92fb59c86eb1",
   "39fcfe0bf313",
   "3c2d496642fc",
-  "3e88855f3f8c"
+  "3e88855f3f8c",
+  "3cc77d7e9bf2",
+  "88b78cc1f5d7",
+  "583e18bd476b",
+  "a5a2c23a9e25",
+  "8c7276469df7",
+  "4596c08dcf6a",
+  "1d7a963167e3",
+  "3ab68164f241",
+  "1b8de2d18dc9",
+  "0cdf4ee73afa",
+  "23221931dbdf",
+  "bb209ec15934",
+  "0ff3d004cf4d",
+  "43d590da4862",
+  "92d4963d32cb",
+  "180200172d65",
+  "80717bb75520",
+  "fa4590d82d33",
+  "8ec42bc99de5",
+  "50e8197971ef",
+  "87f54256e777",
+  "b0e0afa9cce6",
+  "92962edd8760",
+  "42f0ecd667bb",
+  "d28ccde8b016",
+  "8695600d8e20",
+  "9756d3dd883c",
+  "8f9094b77f1f",
+  "9ad4a5fc67e4",
+  "7831ed10232c",
+  "3a4ea718c76f",
+  "431c5a63b343",
+  "534d8ce45311",
+  "2aea5dd6e79b",
+  "9091a0745fef",
+  "ef7e8f626d32",
+  "cbe02bf47fdd"
  ],
  "standings_at": "2026-12-25T20:32:38+00:00",
- "stock_cursor": 12,
- "trades_since": "2026-12-25T21:57:33.282234Z"
+ "stock_cursor": 24,
+ "trades_since": "2026-12-25T22:25:32.583023Z"
 }
