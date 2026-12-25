@@ -132424,9 +132424,34 @@
    "team": "Green Bay",
    "ticker": "KXNFLGAME-26DEC25GBCHI-GB",
    "volume": 1075242
+  },
+  {
+   "close": null,
+   "cost": 4.95,
+   "event": "KXNBAGAME-26DEC25MIABOS",
+   "fair": 0.3198,
+   "fee": 0.24,
+   "id": "202612251337-KXNBAGAME-26DEC25MIABOS-MIA-yes",
+   "last_seen": 0.325,
+   "league": "NBA",
+   "mid": 0.325,
+   "payout": null,
+   "placed": "2026-12-25T13:37:33.069407+00:00",
+   "pnl": null,
+   "price": 0.33,
+   "qty": 15,
+   "series": "KXNBAGAME",
+   "settled": null,
+   "side": "yes",
+   "spread": 0.01,
+   "start": "2026-12-25T19:30:00+00:00",
+   "status": "open",
+   "team": "Miami",
+   "ticker": "KXNBAGAME-26DEC25MIABOS-MIA",
+   "volume": 248554
   }
  ],
- "cash": 4863.79,
+ "cash": 4858.6,
  "refills": [
   {
    "added": 635.09,
@@ -132440,7 +132465,6 @@
   }
  ],
  "seen_events": [
-  "KXLALIGAGAME-26NOV21ALADEP",
   "KXLALIGAGAME-26NOV21RMARCC",
   "KXLALIGAGAME-26NOV21RVCVCF",
   "KXLALIGAGAME-26NOV21SEVRBB",
@@ -132724,6 +132748,7 @@
   "KXNBAGAME-26DEC23SASBKN",
   "KXNBAGAME-26DEC23TORMEM",
   "KXNBAGAME-26DEC23UTANYK",
+  "KXNBAGAME-26DEC25MIABOS",
   "KXNBAGAME-26DEC25SASNYK",
   "KXNBAGAME-26NOV13ATLCHI",
   "KXNBAGAME-26NOV13CLEMIA",
@@ -138433,5 +138458,5 @@
    "won": 12
   }
  },
- "updated": "2026-12-25T13:10:03.039800+00:00"
+ "updated": "2026-12-25T13:37:33.069407+00:00"
 }
