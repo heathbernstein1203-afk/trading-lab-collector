@@ -403,19 +403,19 @@
     "Active",
     "WR",
     "",
-    3
+    4
    ],
    "Philadelphia Eagles|Elijah Moore": [
     "Active",
     "WR",
     "Moore caught two passes for 22 yards on two targets in Saturday's 25-17 loss to the Seahawks.",
-    7
+    8
    ],
    "Philadelphia Eagles|Zach Ertz": [
     "Active",
     "TE",
     "Ertz caught two passes for 12 yards on two targets in Saturday's 25-17 loss to the Seahawks.",
-    1
+    2
    ]
   },
   "NHL": {}
@@ -2502,7 +2502,7 @@
    "Houston Texans|C.J. Stroud": [
     "Active",
     "QB",
-    "Stroud completed 27 of 45 passes for 235 yards and one touchdown with two interceptions in Sunday's 16-10 loss to the Jaguars. He added 15 yards on three carries and lost a fumble."
+    "Stroud completed 16 of 28 passes for 114 yards with two touchdowns and no interceptions and rushed five times for 15 yards in the Texans' 17-13 win over the Eagles on Thursday."
    ],
    "Houston Texans|Dalton Schultz": [
     "Active",
@@ -2612,7 +2612,7 @@
    "Houston Texans|Woody Marks": [
     "Active",
     "RB",
-    "Marks (ankle) returned to Thursday's game in Philadelphia, Aaron Wilson of KPRC 2 Houston reports."
+    "Marks rushed 17 times for 68 yards and brought in both targets for 11 yards in the Texans' 17-13 win over the Eagles on Thursday."
    ],
    "Houston Texans|Wyatt Teller": [
     "Out",
@@ -5574,17 +5574,17 @@
   }
  },
  "last_counts": {
-  "big_trades": 55,
+  "big_trades": 35,
   "box_score_rows": 0,
   "game_injury_rows": 0,
-  "injury_changes": 2,
+  "injury_changes": 0,
   "sec_new_reports": 0,
   "sec_symbols": 0,
   "sports_news": 0,
-  "stock_news": 29,
-  "world_news": 12
+  "stock_news": 16,
+  "world_news": 9
  },
- "last_run": "2026-12-25T05:20:57+00:00",
+ "last_run": "2026-12-25T05:48:31+00:00",
  "sec": {},
  "sec_cik": {
   "AAPL": 320193,
@@ -5619,33 +5619,8 @@
  },
  "sec_cik_at": "2026-12-21T04:25:56+00:00",
  "sec_cursor": 6,
- "seconds": 6.3,
+ "seconds": 7.3,
  "seen_ids": [
-  "278a86f44cba",
-  "b3e16d11b2e1",
-  "96e3470a340d",
-  "ab4c5d1d2142",
-  "c82141b19115",
-  "11ff0831ed40",
-  "c63a92e1c0f4",
-  "fe4119dd04b6",
-  "af0a341bd210",
-  "4423a01ea665",
-  "1a73ad856b15",
-  "21c86dfac4b2",
-  "3365c9a9be17",
-  "15af10470840",
-  "98550395a7a3",
-  "5e44cde30d79",
-  "b2d6e2baa9fb",
-  "16cccf4354c2",
-  "d9c158515eb6",
-  "b0cd703bd31e",
-  "00ee0b474bce",
-  "c8263476911b",
-  "8c2021c5ccdd",
-  "eaa8711eb2a7",
-  "ddace51c05aa",
   "90100b10078f",
   "b7834833750b",
   "ba344838421a",
@@ -20620,9 +20595,34 @@
   "395aeeb1ab62",
   "492bd2a07cf3",
   "290f670ed823",
-  "593d08748aae"
+  "593d08748aae",
+  "f3d568ce880d",
+  "2c488171a044",
+  "3181deba1ee1",
+  "1c736c08f17f",
+  "e9f957d354fb",
+  "75dda82f597d",
+  "a6f6258a69ec",
+  "8e27b2cfc7a5",
+  "4cf74ce64f09",
+  "f8f3a14cc8c6",
+  "53e964cbcbd9",
+  "1cd450b9fe8f",
+  "72482b2aefcd",
+  "6fac0289bf17",
+  "5e890a1b6946",
+  "1204698a5037",
+  "0eb8fb424d1a",
+  "c57a34fe51e6",
+  "a4a34d16be5a",
+  "94d6ee3fa0e3",
+  "1bc51e141352",
+  "3e60bf217c5d",
+  "8578223730ab",
+  "18887b4fded8",
+  "0edd898e2a4f"
  ],
  "standings_at": "2026-12-24T19:39:23+00:00",
- "stock_cursor": 12,
- "trades_since": "2026-12-25T05:22:27.433007Z"
+ "stock_cursor": 24,
+ "trades_since": "2026-12-25T05:50:02.055621Z"
 }
