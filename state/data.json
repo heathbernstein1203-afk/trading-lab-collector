@@ -132410,17 +132410,17 @@
    "last_seen": 0.385,
    "league": "NFL",
    "mid": 0.375,
-   "payout": null,
+   "payout": 0.0,
    "placed": "2026-12-25T12:15:06.547670+00:00",
-   "pnl": null,
+   "pnl": -5.16,
    "price": 0.38,
    "qty": 13,
    "series": "KXNFLGAME",
-   "settled": null,
+   "settled": "2026-12-25T21:28:12.360096+00:00",
    "side": "yes",
    "spread": 0.01,
    "start": "2026-12-25T18:00:00+00:00",
-   "status": "open",
+   "status": "lost",
    "team": "Green Bay",
    "ticker": "KXNFLGAME-26DEC25GBCHI-GB",
    "volume": 1075242
@@ -132457,7 +132457,7 @@
    "fair": 0.3739,
    "fee": 0.22,
    "id": "202612251556-KXNFLGAME-26DEC25BUFDEN-DEN-yes",
-   "last_seen": 0.375,
+   "last_seen": 0.385,
    "league": "NFL",
    "mid": 0.375,
    "payout": null,
@@ -132482,7 +132482,7 @@
    "fair": 0.5023,
    "fee": 0.18,
    "id": "202612251623-KXNBAGAME-26DEC25PHILAL-PHI-yes",
-   "last_seen": 0.475,
+   "last_seen": 0.455,
    "league": "NBA",
    "mid": 0.495,
    "payout": null,
@@ -132532,7 +132532,7 @@
    "fair": 0.3555,
    "fee": 0.21,
    "id": "202612251937-KXNFLGAME-26DEC25LARSEA-LAR-yes",
-   "last_seen": 0.355,
+   "last_seen": 0.345,
    "league": "NFL",
    "mid": 0.355,
    "payout": null,
@@ -138100,8 +138100,8 @@
    "won": 819
   },
   "KXNFLGAME": {
-   "avg_clv": -0.0042,
-   "avg_price": 0.531,
+   "avg_clv": -0.0041,
+   "avg_price": 0.529,
    "buckets": {
     "10-20c": [
      5,
@@ -138112,7 +138112,7 @@
      1
     ],
     "30-40c": [
-     18,
+     19,
      8
     ],
     "40-50c": [
@@ -138140,12 +138140,12 @@
      4
     ]
    },
-   "clv_n": 87,
-   "n": 87,
-   "pnl": -25.18,
-   "roi": -0.114,
-   "staked": 220.18,
-   "win_rate": 0.483,
+   "clv_n": 88,
+   "n": 88,
+   "pnl": -30.34,
+   "roi": -0.135,
+   "staked": 225.34,
+   "win_rate": 0.477,
    "won": 42
   },
   "KXNHLGAME": {
@@ -138558,5 +138558,5 @@
    "won": 12
   }
  },
- "updated": "2026-12-25T21:00:25.496451+00:00"
+ "updated": "2026-12-25T21:28:12.360096+00:00"
 }
