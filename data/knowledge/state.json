@@ -391,60 +391,43 @@
   "401874414",
   "401910186",
   "401874415",
-  "401874416"
+  "401874416",
+  "401873140"
  ],
  "earnings": {},
  "earnings_at": "2026-12-24T19:40:02+00:00",
  "inj_missing": {
   "NBA": {},
   "NFL": {
-   "Baltimore Ravens|Mark Andrews": [
-    "Active",
-    "TE",
-    "Andrews caught three of four targets for 23 yards during Sunday's 13-13 tie with the Steelers.",
-    11
-   ],
-   "Detroit Lions|Mason Miller": [
-    "Questionable",
-    "G",
-    "questionable",
-    11
-   ],
-   "Houston Texans|Jawhar Jordan": [
-    "Active",
-    "RB",
-    "Jordan reverted to the Texans' practice squad Monday.",
-    11
-   ],
    "Houston Texans|Trent Brown": [
     "Active",
     "OT",
     "Brown (finger) is active for Sunday's game against the Jaguars.",
-    9
+    10
    ],
-   "New York Jets|Isaiah Williams": [
+   "New York Jets|Caullin Lacy": [
     "Active",
     "WR",
-    "Williams wasn't targeted in Sunday's 24-22 loss to the Broncos.",
-    8
+    "",
+    1
    ],
    "Philadelphia Eagles|Dallas Goedert": [
     "Active",
     "TE",
     "Goedert (shoulder) was upgraded to a full participant on Tuesday's estimated injury report.",
-    9
+    10
    ],
    "Philadelphia Eagles|DeVonta Smith": [
     "Active",
     "WR",
     "Smith (glute) was upgraded to a full participant on Tuesday's estimated injury report.",
-    9
+    10
    ],
    "Philadelphia Eagles|Elijah Moore": [
     "Active",
     "WR",
     "Moore caught two passes for 22 yards on two targets in Saturday's 25-17 loss to the Seahawks.",
-    4
+    5
    ]
   },
   "NHL": {}
@@ -4048,11 +4031,6 @@
     "QB",
     "Klubnik completed two of two pass attempts for 42 yards and a touchdown while logging four snaps in total during Sunday's 35-14 win over the Cardinals."
    ],
-   "New York Jets|Caullin Lacy": [
-    "Active",
-    "WR",
-    ""
-   ],
    "New York Jets|David Bailey": [
     "Questionable",
     "LB",
@@ -4082,6 +4060,11 @@
     "Active",
     "RB",
     "Davis played 18 snaps on special teams and recorded three solo tackles during the Jets' 35-14 win over the Cardinals on Sunday."
+   ],
+   "New York Jets|Isaiah Williams": [
+    "Active",
+    "WR",
+    "Williams wasn't targeted in Sunday's 24-22 loss to the Broncos."
    ],
    "New York Jets|Jack Heflin": [
     "Active",
@@ -5603,17 +5586,17 @@
   }
  },
  "last_counts": {
-  "big_trades": 92,
-  "box_score_rows": 0,
-  "game_injury_rows": 0,
-  "injury_changes": 0,
+  "big_trades": 48,
+  "box_score_rows": 79,
+  "game_injury_rows": 10,
+  "injury_changes": 3,
   "sec_new_reports": 0,
   "sec_symbols": 0,
-  "sports_news": 1,
-  "stock_news": 18,
+  "sports_news": 2,
+  "stock_news": 11,
   "world_news": 14
  },
- "last_run": "2026-12-25T03:58:21+00:00",
+ "last_run": "2026-12-25T04:25:51+00:00",
  "sec": {},
  "sec_cik": {
   "AAPL": 320193,
@@ -5648,35 +5631,8 @@
  },
  "sec_cik_at": "2026-12-21T04:25:56+00:00",
  "sec_cursor": 6,
- "seconds": 6.1,
+ "seconds": 5.4,
  "seen_ids": [
-  "7d57ec4cad08",
-  "a90802420f81",
-  "1354254ca2f8",
-  "9f1a3e7b9bb2",
-  "8f98098b7e69",
-  "1464dc9db790",
-  "0d3683c76173",
-  "1b998a2665b9",
-  "42159c472d2e",
-  "8524f85131a4",
-  "3043d4141b7e",
-  "1b8b965b6631",
-  "4ff203b6bb89",
-  "57452f33b98e",
-  "0213a8e561fd",
-  "0000b80e59cf",
-  "44a30abfc5e6",
-  "801a834d793c",
-  "83ae472e4603",
-  "34b975397104",
-  "afcb23fc56c0",
-  "0742a7ba4ea9",
-  "bcb535af35a0",
-  "1e5a9bf95adf",
-  "e0ba319fe736",
-  "b0169a0ee451",
-  "3bdf6ff7037a",
   "6edb1032818c",
   "fa651bf16b3f",
   "9711023bc7fd",
@@ -20649,9 +20605,36 @@
   "96cba959b660",
   "69c41d181a1d",
   "bdf3dd92ac6d",
-  "baffe8a91205"
+  "baffe8a91205",
+  "f73de53e2512",
+  "c2d872d2f380",
+  "cb7ed9ab1954",
+  "56bdb079eb59",
+  "1bd83d66f79e",
+  "255584b34267",
+  "217a0a786745",
+  "c0f71bfeac79",
+  "c95295fd243e",
+  "1b7f0f473ae8",
+  "a677ee0a704e",
+  "adc62e51c7f1",
+  "90bc7ca4c04a",
+  "2cba5ef9c061",
+  "2f5141b21709",
+  "c03816d9f62c",
+  "89116b72b1ec",
+  "2dd9829439fc",
+  "03e47f50dbab",
+  "7ba97467575f",
+  "063e424ebf25",
+  "178ba42acc38",
+  "b35cdefba64a",
+  "637ba48537e4",
+  "5aa6e9e6f055",
+  "f7308c725203",
+  "4e0b5981f4d3"
  ],
  "standings_at": "2026-12-24T19:39:23+00:00",
- "stock_cursor": 24,
- "trades_since": "2026-12-25T03:59:48.751781Z"
+ "stock_cursor": 36,
+ "trades_since": "2026-12-25T04:27:19.410985Z"
 }
