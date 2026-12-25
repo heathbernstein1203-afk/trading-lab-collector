@@ -401,23 +401,35 @@
  "earnings_at": "2026-12-25T15:00:25+00:00",
  "inj_missing": {
   "NBA": {
+   "Minnesota Timberwolves|Donte DiVincenzo": [
+    "Out",
+    "G",
+    "DiVincenzo (Achilles) is listed as questionable for Friday's game against Oklahoma City.",
+    1
+   ],
+   "New Orleans Pelicans|Zion Williamson": [
+    "Day-To-Day",
+    "F",
+    "Williamson (personal) has been ruled out for Wednesday's game against Oklahoma City, according to the Pelicans.",
+    1
+   ],
    "Philadelphia 76ers|Adem Bona": [
     "Day-To-Day",
     "C",
     "Bona (hamstring) is probable for Friday's game against the Lakers.",
-    7
+    8
    ],
    "Philadelphia 76ers|LeBron James": [
     "Day-To-Day",
     "F",
     "James (back) is probable for Friday's game against the Lakers.",
-    5
+    6
    ],
    "Portland Trail Blazers|Ja Morant": [
     "Day-To-Day",
     "G",
     "Morant (nose) is out for Wednesday's game against the Celtics.",
-    3
+    4
    ]
   },
   "NFL": {
@@ -425,52 +437,65 @@
     "Active",
     "TE",
     "McBride reeled in six of 11 targets for 71 yards during Sunday's 35-14 loss to the Jets.",
-    9
+    10
    ],
    "Buffalo Bills|Ed Oliver": [
     "Active",
     "DT",
     "Oliver recorded six tackles (three solo), including 1.5 sacks, in Sunday's loss to the Patriots.",
-    7
+    8
    ],
    "Chicago Bears|Cairo Santos": [
     "Active",
     "PK",
     "Santos missed his sole field-goal attempt but made all four of the Bears' PAT tries in Sunday's 34-28 loss to the Bills.",
-    2
+    3
    ],
    "Chicago Bears|Kalif Raymond": [
     "Active",
     "WR",
     "Raymond caught three of six targets for 46 yards during the Bears' 34-28 loss to the Bills on Saturday.",
-    2
+    3
+   ],
+   "Cincinnati Bengals|B.J. Hill": [
+    "Active",
+    "DT",
+    "",
+    1
+   ],
+   "Denver Broncos|Justin Strnad": [
+    "Active",
+    "LB",
+    "Strnad (shoulder) has returned to Sunday's game against the Jets, Parker Gabriel of The Denver Post reports.",
+    1
    ],
    "Green Bay Packers|Josh Whyle": [
     "Injured Reserve",
     "TE",
     "Packers head coach Matt LaFleur said Monday that he's not planning on Whyle (concussion) returning from injured reserve this season, Rob Demovsky of ESPN.com reports.",
-    5
-   ],
-   "Philadelphia Eagles|Carson Steele": [
-    "Active",
-    "RB",
-    "The Eagles elevated Steele from the practice squad to the active roster ahead of Thursday's game against the Texans.",
-    11
+    6
    ],
    "San Francisco 49ers|Kaelon Black": [
     "Active",
     "RB",
     "Black rushed nine times for 31 yards and a touchdown and failed to bring in his only target in the 49ers' 31-21 win over the Chargers on Thursday.",
-    4
+    5
    ],
    "Seattle Seahawks|Jalen Milroe": [
     "Active",
     "QB",
     "Milroe played the Seahawks' final 10 offensive snaps of Sunday's 38-10 win over the Giants and threw an incompletion on his lone pass attempt.",
-    3
+    4
    ]
   },
-  "NHL": {}
+  "NHL": {
+   "Winnipeg Jets|Tyrel Bauer": [
+    "Injured Reserve",
+    "D",
+    "Bauer (personal) was granted non-roster status and won't play against Nashville on Tuesday, Ken Wiebe of The Winnipeg Free Press reports.",
+    1
+   ]
+  }
  },
  "injuries": {
   "NBA": {
@@ -552,7 +577,7 @@
    "Chicago Bulls|Patrick Williams": [
     "Day-To-Day",
     "F",
-    "Williams (hamstring) has been ruled out for Wednesday's game at Miami."
+    "Williams (hamstring) is listed as questionable for Saturday's game against Detroit."
    ],
    "Cleveland Cavaliers|Jaylon Tyson": [
     "Out",
@@ -577,12 +602,12 @@
    "Dallas Mavericks|Kyrie Irving": [
     "Out",
     "G",
-    "Head coach Dusty May said Monday that Irving (knee) won't play in either leg of Dallas' upcoming back-to-back set Tuesday and Wednesday, Christian Clark of The Athletic reports."
+    "Irving (knee) has been ruled out for Saturday's game against the Suns."
    ],
    "Dallas Mavericks|Naji Marshall": [
     "Day-To-Day",
     "F",
-    "Marshall (shoulder) has been ruled out for Wednesday's game against the Kings."
+    "Marshall (shoulder) is questionable for Saturday's game against the Suns."
    ],
    "Dallas Mavericks|P.J. Washington": [
     "Out",
@@ -592,7 +617,7 @@
    "Dallas Mavericks|Tarik Biberovic": [
     "Out",
     "F",
-    "Biberovic (heel) has been ruled out for Wednesday's game against the Kings."
+    "Biberovic (heel) is questionable for Saturday's game against Phoenix."
    ],
    "Dallas Mavericks|Tobi Lawal": [
     "Day-To-Day",
@@ -784,11 +809,6 @@
     "G",
     "Hyland (right ankle sprain) is out for Friday's game against the Thunder."
    ],
-   "Minnesota Timberwolves|Donte DiVincenzo": [
-    "Out",
-    "G",
-    "DiVincenzo (Achilles) is listed as questionable for Friday's game against Oklahoma City."
-   ],
    "Minnesota Timberwolves|Joan Beringer": [
     "Out",
     "F",
@@ -813,11 +833,6 @@
     "Out",
     "F",
     "Matkovic (Achilles) is listed as questionable for Saturday's game against Brooklyn."
-   ],
-   "New Orleans Pelicans|Zion Williamson": [
-    "Day-To-Day",
-    "F",
-    "Williamson (personal) has been ruled out for Wednesday's game against Oklahoma City, according to the Pelicans."
    ],
    "New York Knicks|Landry Shamet": [
     "Out",
@@ -1564,7 +1579,7 @@
    "Carolina Panthers|Darren Waller": [
     "Doubtful",
     "TE",
-    "doubtful"
+    "Waller (knee) is listed as doubtful for Sunday's game at Pittsburgh."
    ],
    "Carolina Panthers|Derrick Brown": [
     "Active",
@@ -1629,7 +1644,7 @@
    "Carolina Panthers|Patrick Jones II": [
     "Out",
     "LB",
-    "out"
+    "Jones (ankle) has been ruled out for Sunday's game against the Steelers."
    ],
    "Carolina Panthers|Ryan Fitzgerald": [
     "Active",
@@ -1796,11 +1811,6 @@
     "WR",
     "Iosivas caught one of two passes for 12 yards during the Bengals' 45-20 loss to the Panthers on Sunday."
    ],
-   "Cincinnati Bengals|B.J. Hill": [
-    "Active",
-    "DT",
-    ""
-   ],
    "Cincinnati Bengals|Boye Mafe": [
     "Active",
     "DE",
@@ -1865,6 +1875,11 @@
     "Active",
     "S",
     "Battle (neck) was a full participant at practice Tuesday, Charlie Goldsmith of Fox 19 Now Cincinnati reports."
+   ],
+   "Cincinnati Bengals|Kendall Milton": [
+    "Active",
+    "RB",
+    "The Bengals elevated Milton from the practice squad to the active roster Friday."
    ],
    "Cincinnati Bengals|Kyle Dugger": [
     "Injured Reserve",
@@ -2231,11 +2246,6 @@
     "LB",
     "Cooper (ankle) has been ruled out for Friday's game against Buffalo."
    ],
-   "Denver Broncos|Justin Strnad": [
-    "Active",
-    "LB",
-    "Strnad (shoulder) has returned to Sunday's game against the Jets, Parker Gabriel of The Denver Post reports."
-   ],
    "Denver Broncos|Kage Casey": [
     "Out",
     "OT",
@@ -2265,6 +2275,11 @@
     "Active",
     "RB",
     "Harvey supplied six carries for 18 yards and six catches (on six targets) for 39 yards during Sunday's 31-30 victory in Las Vegas."
+   ],
+   "Denver Broncos|Riley Moss": [
+    "Questionable",
+    "CB",
+    "Moss (migraine) is questionable to return to Friday's game against the Bills, Zac Stevens of TheDNVR.com reports."
    ],
    "Denver Broncos|Sam Ehlinger": [
     "Out",
@@ -2349,7 +2364,7 @@
    "Detroit Lions|Isiah Pacheco": [
     "Questionable",
     "RB",
-    "Pacheco (ankle) was a limited participant in Thursday's practice, Tim Twentyman of the Lions' official site reports."
+    "Pacheco (ankle) was listed as limited on Friday's practice estimate."
    ],
    "Detroit Lions|Jacob Saylors": [
     "Active",
@@ -2944,7 +2959,7 @@
    "Kansas City Chiefs|Felix Anudike-Uzomah": [
     "Out",
     "DE",
-    "out"
+    "Anudike-Uzomah (elbow) has been ruled out for Sunday's game against the 49ers."
    ],
    "Kansas City Chiefs|Garrett Nussmeier": [
     "Active",
@@ -3184,7 +3199,7 @@
    "Los Angeles Chargers|Daiyan Henley": [
     "Out",
     "LB",
-    "out"
+    "Henley (knee) has been ruled out for Sunday's game against the Dolphins."
    ],
    "Los Angeles Chargers|David Njoku": [
     "Questionable",
@@ -3879,7 +3894,7 @@
    "New Orleans Saints|Martin Emerson Jr.": [
     "Out",
     "CB",
-    "out"
+    "Emerson (shin) has been ruled out for Sunday's game against the Cardinals."
    ],
    "New Orleans Saints|Nathan Shepherd": [
     "Active",
@@ -3894,7 +3909,7 @@
    "New Orleans Saints|Pete Werner": [
     "Active",
     "LB",
-    ""
+    "Werner (hamstring) does not have an injury designation for Sunday's game against the Cardinals."
    ],
    "New Orleans Saints|Quincy Riley": [
     "Active",
@@ -3934,7 +3949,7 @@
    "New York Giants|Darnell Mooney": [
     "Questionable",
     "WR",
-    "Mooney (knee) didn't participate in Thursday's practice, Matt Citak of the Giants' official site reports."
+    "Mooney (knee) was listed as a non-participant on Friday's estimated injury report, Dan Salomone of the Giants' official site reports."
    ],
    "New York Giants|Deonte Banks": [
     "Questionable",
@@ -4064,7 +4079,7 @@
    "New York Jets|David Bailey": [
     "Questionable",
     "LB",
-    "Bailey (hamstring) will be a limited practice participant Thursday, though head coach Aaron Glenn is optimistic about the rookie's likelihood of playing Sunday versus New England, Rich Cimini of ESPN.com reports."
+    "Bailey (hamstring) is listed as questionable but is expected to play against the Patriots on Sunday, Rich Cimini of ESPN.com reports."
    ],
    "New York Jets|Dylan Parham": [
     "Questionable",
@@ -4119,7 +4134,7 @@
    "New York Jets|Jeremy Ruckert": [
     "Questionable",
     "TE",
-    "Jets head coach Aaron Glenn said that Ruckert (elbow) will be a limited participant in practice for the second straight day Thursday, Zack Rosenblatt of The Athletic reports."
+    "Ruckert (elbow) is questionable for Sunday's game against the Patriots but is expected to play, Rich Cimini of ESPN.com reports."
    ],
    "New York Jets|Kenyon Sadiq": [
     "Active",
@@ -4444,7 +4459,7 @@
    "San Francisco 49ers|Deommodore Lenoir": [
     "Out",
     "CB",
-    "out"
+    "Lenoir (knee) has been ruled out for Sunday's game against the Chiefs, Harrison Rich of the San Francisco Chronicle reports."
    ],
    "San Francisco 49ers|Dominick Puni": [
     "Out",
@@ -4454,7 +4469,7 @@
    "San Francisco 49ers|Dre Greenlaw": [
     "Questionable",
     "LB",
-    "questionable"
+    "Greenlaw (neck) is listed as questionable for Sunday's game against the Chiefs, Harrison Rich of the San Francisco Chronicle reports."
    ],
    "San Francisco 49ers|Eddy Pineiro": [
     "Active",
@@ -5598,35 +5613,35 @@
     "D",
     "day-to-day"
    ],
+   "Winnipeg Jets|Gabriel Vilardi": [
+    "Injured Reserve",
+    "C",
+    "ir"
+   ],
    "Winnipeg Jets|Nick Bjugstad": [
     "Injured Reserve",
     "C",
     "Bjugstad (pectoral), Dawson Mercer, Nico Daws, Alexander Command and a pair of draft picks were traded to the Jets from the Devils on Friday in exchange for Connor Hellebuyck."
    ],
    "Winnipeg Jets|Nico Daws": [
-    "Day-To-Day",
-    "G",
-    "day-to-day"
-   ],
-   "Winnipeg Jets|Tyrel Bauer": [
     "Injured Reserve",
-    "D",
-    "Bauer (personal) was granted non-roster status and won't play against Nashville on Tuesday, Ken Wiebe of The Winnipeg Free Press reports."
+    "G",
+    "ir"
    ]
   }
  },
  "last_counts": {
-  "big_trades": 45,
+  "big_trades": 99,
   "box_score_rows": 0,
   "game_injury_rows": 0,
-  "injury_changes": 4,
+  "injury_changes": 5,
   "sec_new_reports": 0,
   "sec_symbols": 0,
   "sports_news": 2,
-  "stock_news": 4,
-  "world_news": 11
+  "stock_news": 8,
+  "world_news": 17
  },
- "last_run": "2026-12-25T23:19:29+00:00",
+ "last_run": "2026-12-25T23:47:02+00:00",
  "sec": {},
  "sec_cik": {
   "AAPL": 320193,
@@ -5661,35 +5676,8 @@
  },
  "sec_cik_at": "2026-12-21T04:25:56+00:00",
  "sec_cursor": 6,
- "seconds": 9.2,
+ "seconds": 6.4,
  "seen_ids": [
-  "55d16fb87338",
-  "b42424eb06d3",
-  "4e7a8189fc09",
-  "51192be59d73",
-  "1c1d0a76bee7",
-  "43a97fd03aa1",
-  "9ffdecc6eec9",
-  "2b435c51a9ed",
-  "14d738f4429d",
-  "7556e35be6c1",
-  "9c65b26a502f",
-  "bfc000c3aab5",
-  "c65a2c4ddbf0",
-  "21bc76685211",
-  "4a66e8564db1",
-  "62766e7fbd75",
-  "17c0aa6880fc",
-  "969e8c011387",
-  "d434cf10f22f",
-  "48fa21fa6471",
-  "d43a27c85850",
-  "5a78e9728957",
-  "6f2cbec5af7a",
-  "7ace0bc54160",
-  "a7db8a5fead2",
-  "a11ba4780d7e",
-  "d918f13dbe3c",
   "b3324459783a",
   "a77b56ca4a98",
   "b84f7e133ce6",
@@ -20662,9 +20650,36 @@
   "2777f0f1d0b5",
   "95f6f672df0e",
   "af264598205b",
-  "320a115d9015"
+  "320a115d9015",
+  "e5f53cfbd8ae",
+  "4bc52b9a595d",
+  "dae77a82b4cb",
+  "beebd25cb32e",
+  "0404644914a0",
+  "13f03acce2ae",
+  "623e79f613a4",
+  "4772dd1a4101",
+  "d65161c0a9f9",
+  "e00b525a9a6c",
+  "f54bbe1ffc82",
+  "edc0d5919df8",
+  "085bedcb37ea",
+  "1673696e7fb7",
+  "eb0c1da11c20",
+  "776643c666c5",
+  "0e1ab5275ef7",
+  "26c216b3233d",
+  "d0b9315f490b",
+  "6fdc98e63795",
+  "3a9161c42956",
+  "7f48906cf41d",
+  "766d8b58e855",
+  "c48ad7d221f8",
+  "29b13140800c",
+  "28d4b371e668",
+  "da2939278e4d"
  ],
  "standings_at": "2026-12-25T20:32:38+00:00",
- "stock_cursor": 0,
- "trades_since": "2026-12-25T23:21:05.568116Z"
+ "stock_cursor": 12,
+ "trades_since": "2026-12-25T23:48:37.70303Z"
 }
