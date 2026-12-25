@@ -42761,16 +42761,16 @@
    "kind": "weather",
    "last_seen": 0.995,
    "mid": 0.495,
-   "payout": null,
+   "payout": 6.0,
    "placed": "2026-12-23T20:05:47.091408+00:00",
-   "pnl": null,
+   "pnl": 2.89,
    "price": 0.5,
    "qty": 6,
    "reason": "NWS forecast high 65F (bias +0.7F, sd 3.0, market weight 0.5); model 0.63 vs ask 0.50, edge 11c after fees",
    "series": "KXHIGHLAX",
-   "settled": null,
+   "settled": "2026-12-25T15:01:08.428911+00:00",
    "side": "no",
-   "status": "open",
+   "status": "won",
    "strategy": "weather-forecast",
    "sub": "64\u00b0 to 65\u00b0",
    "ticker": "KXHIGHLAX-26DEC24-B64.5"
@@ -42836,16 +42836,16 @@
    "kind": "weather",
    "last_seen": 0.005,
    "mid": 0.505,
-   "payout": null,
+   "payout": 0.0,
    "placed": "2026-12-23T20:05:47.091408+00:00",
-   "pnl": null,
+   "pnl": -1.59,
    "price": 0.51,
    "qty": 3,
    "reason": "random live outcome for calibration",
    "series": "KXHIGHLAX",
-   "settled": null,
+   "settled": "2026-12-25T15:01:08.428911+00:00",
    "side": "yes",
-   "status": "open",
+   "status": "lost",
    "strategy": "data",
    "sub": "64\u00b0 to 65\u00b0",
    "ticker": "KXHIGHLAX-26DEC24-B64.5"
@@ -43659,7 +43659,7 @@
    "fee": 0.15,
    "id": "202612241721-KXHIGHMIA-26DEC25-T67-yes",
    "kind": "weather",
-   "last_seen": 0.955,
+   "last_seen": 0.935,
    "mid": 0.255,
    "payout": null,
    "placed": "2026-12-24T17:21:01.862090+00:00",
@@ -43684,7 +43684,7 @@
    "fee": 0.07,
    "id": "202612241721-KXHIGHNY-26DEC25-B53.5-no",
    "kind": "weather",
-   "last_seen": 0.76,
+   "last_seen": 0.8,
    "mid": 0.625,
    "payout": null,
    "placed": "2026-12-24T17:21:01.862090+00:00",
@@ -43809,7 +43809,7 @@
    "fee": 0.12,
    "id": "202612241721-KXHIGHNY-26DEC25-B57.5-yes",
    "kind": "weather",
-   "last_seen": 0.01,
+   "last_seen": 0.005,
    "mid": 0.115,
    "payout": null,
    "placed": "2026-12-24T17:21:01.862090+00:00",
@@ -43859,7 +43859,7 @@
    "fee": 0.12,
    "id": "202612241816-KXHIGHAUS-26DEC25-B63.5-no",
    "kind": "weather",
-   "last_seen": 0.395,
+   "last_seen": 0.355,
    "mid": 0.375,
    "payout": null,
    "placed": "2026-12-24T18:16:16.405101+00:00",
@@ -43884,7 +43884,7 @@
    "fee": 0.11,
    "id": "202612241816-KXHIGHCHI-26DEC25-B37.5-no",
    "kind": "weather",
-   "last_seen": 0.495,
+   "last_seen": 0.41,
    "mid": 0.47,
    "payout": null,
    "placed": "2026-12-24T18:16:16.405101+00:00",
@@ -43984,7 +43984,7 @@
    "fee": 0.06,
    "id": "202612241816-KXHIGHCHI-26DEC25-B37.5-yes",
    "kind": "weather",
-   "last_seen": 0.505,
+   "last_seen": 0.59,
    "mid": 0.53,
    "payout": null,
    "placed": "2026-12-24T18:16:16.405101+00:00",
@@ -44059,7 +44059,7 @@
    "fee": 0.19,
    "id": "202612242007-KXHIGHLAX-26DEC25-T67-no",
    "kind": "weather",
-   "last_seen": 0.165,
+   "last_seen": 0.145,
    "mid": 0.12,
    "payout": null,
    "placed": "2026-12-24T20:07:19.435285+00:00",
@@ -44134,7 +44134,7 @@
    "fee": 0.02,
    "id": "202612242007-KXHIGHLAX-26DEC25-T67-yes",
    "kind": "weather",
-   "last_seen": 0.835,
+   "last_seen": 0.855,
    "mid": 0.88,
    "payout": null,
    "placed": "2026-12-24T20:07:19.435285+00:00",
@@ -45026,7 +45026,7 @@
    "ticker": "KXETHD-26DEC2509-T1574.99"
   },
   {
-   "close": null,
+   "close": 0.025,
    "close_time": "2026-12-25T15:00:00Z",
    "cost": 1.98,
    "event": "KXBTCD-26DEC2510",
@@ -45036,22 +45036,22 @@
    "kind": "crypto",
    "last_seen": 0.025,
    "mid": 0.215,
-   "payout": null,
+   "payout": 0.0,
    "placed": "2026-12-25T14:05:30.313741+00:00",
-   "pnl": null,
+   "pnl": -2.09,
    "price": 0.22,
    "qty": 9,
    "reason": "random live outcome for calibration",
    "series": "KXBTCD",
-   "settled": null,
+   "settled": "2026-12-25T15:01:08.428911+00:00",
    "side": "yes",
-   "status": "open",
+   "status": "lost",
    "strategy": "data",
    "sub": "$50,100 or above",
    "ticker": "KXBTCD-26DEC2510-T50099.99"
   },
   {
-   "close": null,
+   "close": 0.815,
    "close_time": "2026-12-25T15:00:00Z",
    "cost": 1.64,
    "event": "KXETHD-26DEC2510",
@@ -45061,22 +45061,72 @@
    "kind": "crypto",
    "last_seen": 0.815,
    "mid": 0.815,
-   "payout": null,
+   "payout": 0.0,
    "placed": "2026-12-25T14:05:30.313741+00:00",
-   "pnl": null,
+   "pnl": -1.67,
    "price": 0.82,
    "qty": 2,
    "reason": "random live outcome for calibration",
    "series": "KXETHD",
+   "settled": "2026-12-25T15:01:08.428911+00:00",
+   "side": "yes",
+   "status": "lost",
+   "strategy": "data",
+   "sub": "$1,580 or above",
+   "ticker": "KXETHD-26DEC2510-T1579.99"
+  },
+  {
+   "close": null,
+   "close_time": "2026-12-25T16:00:00Z",
+   "cost": 1.7,
+   "event": "KXBTCD-26DEC2511",
+   "fair": null,
+   "fee": 0.08,
+   "id": "202612251501-KXBTCD-26DEC2511-T49499.99-yes",
+   "kind": "crypto",
+   "last_seen": 0.335,
+   "mid": 0.335,
+   "payout": null,
+   "placed": "2026-12-25T15:01:08.428911+00:00",
+   "pnl": null,
+   "price": 0.34,
+   "qty": 5,
+   "reason": "random live outcome for calibration",
+   "series": "KXBTCD",
    "settled": null,
    "side": "yes",
    "status": "open",
    "strategy": "data",
-   "sub": "$1,580 or above",
-   "ticker": "KXETHD-26DEC2510-T1579.99"
+   "sub": "$49,500 or above",
+   "ticker": "KXBTCD-26DEC2511-T49499.99"
+  },
+  {
+   "close": null,
+   "close_time": "2026-12-25T16:00:00Z",
+   "cost": 1.82,
+   "event": "KXETHD-26DEC2511",
+   "fair": null,
+   "fee": 0.02,
+   "id": "202612251501-KXETHD-26DEC2511-T1584.99-no",
+   "kind": "crypto",
+   "last_seen": 0.905,
+   "mid": 0.905,
+   "payout": null,
+   "placed": "2026-12-25T15:01:08.428911+00:00",
+   "pnl": null,
+   "price": 0.91,
+   "qty": 2,
+   "reason": "random live outcome for calibration",
+   "series": "KXETHD",
+   "settled": null,
+   "side": "no",
+   "status": "open",
+   "strategy": "data",
+   "sub": "$1,585 or above",
+   "ticker": "KXETHD-26DEC2511-T1584.99"
   }
  ],
- "cash": 665.02,
+ "cash": 667.4,
  "nws_grid": {
   "KXHIGHAUS": "https://api.weather.gov/gridpoints/EWX/159,88/forecast",
   "KXHIGHCHI": "https://api.weather.gov/gridpoints/LOT/72,69/forecast",
@@ -45482,6 +45532,7 @@
   "KXBTCD-26DEC2508",
   "KXBTCD-26DEC2509",
   "KXBTCD-26DEC2510",
+  "KXBTCD-26DEC2511",
   "KXBTCD-26NOV1317",
   "KXBTCD-26NOV1407",
   "KXBTCD-26NOV1408",
@@ -46092,6 +46143,7 @@
   "KXETHD-26DEC2508",
   "KXETHD-26DEC2509",
   "KXETHD-26DEC2510",
+  "KXETHD-26DEC2511",
   "KXETHD-26NOV1317",
   "KXETHD-26NOV1407",
   "KXETHD-26NOV1408",
@@ -46611,7 +46663,7 @@
  ],
  "summary": {
   "data:crypto": {
-   "avg_clv": -0.0087,
+   "avg_clv": -0.0089,
    "avg_fair": null,
    "avg_price": 0.607,
    "buckets": {
@@ -46624,7 +46676,7 @@
      22
     ],
     "20-30c": [
-     95,
+     96,
      23
     ],
     "30-40c": [
@@ -46648,7 +46700,7 @@
      80
     ],
     "80-90c": [
-     162,
+     163,
      139
     ],
     "90-100c": [
@@ -46656,14 +46708,14 @@
      271
     ]
    },
-   "clv_n": 1216,
+   "clv_n": 1218,
    "fair": 0.0,
    "fair_n": 0,
-   "n": 1216,
-   "pnl": -170.88,
-   "roi": -0.071,
-   "staked": 2393.88,
-   "win_rate": 0.598,
+   "n": 1218,
+   "pnl": -174.64,
+   "roi": -0.073,
+   "staked": 2397.64,
+   "win_rate": 0.597,
    "won": 727
   },
   "data:econ": {
@@ -46691,7 +46743,7 @@
    "won": 2
   },
   "data:weather": {
-   "avg_clv": -0.0279,
+   "avg_clv": -0.0295,
    "avg_fair": null,
    "avg_price": 0.476,
    "buckets": {
@@ -46716,7 +46768,7 @@
      19
     ],
     "50-60c": [
-     36,
+     37,
      20
     ],
     "60-70c": [
@@ -46736,20 +46788,20 @@
      39
     ]
    },
-   "clv_n": 292,
+   "clv_n": 293,
    "fair": 0.0,
    "fair_n": 0,
-   "n": 292,
-   "pnl": -59.85,
-   "roi": -0.104,
-   "staked": 576.85,
-   "win_rate": 0.452,
+   "n": 293,
+   "pnl": -61.44,
+   "roi": -0.106,
+   "staked": 578.44,
+   "win_rate": 0.451,
    "won": 132
   },
   "weather-forecast:weather": {
-   "avg_clv": -0.0042,
+   "avg_clv": -0.0024,
    "avg_fair": 0.655,
-   "avg_price": 0.445,
+   "avg_price": 0.446,
    "buckets": {
     "00-10c": [
      1,
@@ -46768,8 +46820,8 @@
      25
     ],
     "40-50c": [
-     83,
-     36
+     84,
+     37
     ],
     "50-60c": [
      77,
@@ -46784,15 +46836,15 @@
      2
     ]
    },
-   "clv_n": 275,
-   "fair_n": 275,
-   "n": 275,
-   "pnl": -63.28,
-   "roi": -0.05,
-   "staked": 1265.28,
-   "win_rate": 0.447,
-   "won": 123
+   "clv_n": 276,
+   "fair_n": 276,
+   "n": 276,
+   "pnl": -60.39,
+   "roi": -0.048,
+   "staked": 1268.39,
+   "win_rate": 0.449,
+   "won": 124
   }
  },
- "updated": "2026-12-25T14:33:20.315255+00:00"
+ "updated": "2026-12-25T15:01:08.428911+00:00"
 }
