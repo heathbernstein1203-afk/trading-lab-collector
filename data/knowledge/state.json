@@ -402,10 +402,17 @@
     "Out",
     "G",
     "Clarkson (right plantar fasciitis) is questionable for Friday's game against the Spurs.",
+    2
+   ]
+  },
+  "NFL": {
+   "Philadelphia Eagles|Saquon Barkley": [
+    "Injured Reserve",
+    "RB",
+    "The Eagles placed Barkley (neck) on injured reserve Wednesday.",
     1
    ]
   },
-  "NFL": {},
   "NHL": {}
  },
  "injuries": {
@@ -606,7 +613,7 @@
     "Head coach Rick Carlise confirmed Sheppard will miss \"months\" after undergoing surgery to repair a torn meniscus in his left knee, Tony East of Forbes.com reports."
    ],
    "Indiana Pacers|Braden Smith": [
-    "Out",
+    "Day-To-Day",
     "G",
     "Smith (illness) is listed as questionable for Wednesday's game against the Suns."
    ],
@@ -746,7 +753,7 @@
     "Matkovic (Achilles) has been ruled out for Wednesday's game against the Thunder."
    ],
    "New Orleans Pelicans|Zion Williamson": [
-    "Out",
+    "Day-To-Day",
     "F",
     "Williamson (personal) has been ruled out for Wednesday's game against Oklahoma City, according to the Pelicans."
    ],
@@ -876,7 +883,7 @@
     "Lillard (calf) is under review by the NBA's fitness-to-play panel over the possibility of a new blood clot in the same calf he dealt with in 2025 and is awaiting clearance, per Shams Charania of ESPN."
    ],
    "Portland Trail Blazers|Ja Morant": [
-    "Out",
+    "Day-To-Day",
     "G",
     "Morant (nose) is out for Wednesday's game against the Celtics."
    ],
@@ -961,7 +968,7 @@
     "Green (ankle) was spotted participating in shooting drills during Tuesday's practice, per Shreyas Laddha of The Salt Lake Tribune."
    ],
    "Washington Wizards|Anthony Davis": [
-    "Out",
+    "Day-To-Day",
     "F",
     "Davis (back) has been ruled out for Wednesday's game against Cleveland."
    ],
@@ -2270,7 +2277,7 @@
    "Detroit Lions|Devin Cochran": [
     "Questionable",
     "OT",
-    "Cochran (knee - meniscus) was a limited practice participant Thursday, as his meniscus is only partially torn, Nolan Bianchi of The Detroit News reports."
+    "Cochran (knee) returned to practice Thursday as a limited participant Thursday after revealing that he required surgery last week to address a partially torn meniscus, Nolan Bianchi of The Detroit News reports."
    ],
    "Detroit Lions|Ennis Rakestraw Jr.": [
     "Active",
@@ -2605,7 +2612,7 @@
    "Houston Texans|Xavier Hutchinson": [
     "Active",
     "WR",
-    "Hutchinson (hip) was a full participant at practice Tuesday."
+    "Hutchinson finished Thursday's 17-13 win against Philadelphia with three catches for five yards on six targets."
    ],
    "Indianapolis Colts|Akeem Davis-Gaither": [
     "Injured Reserve",
@@ -4150,7 +4157,7 @@
    "Philadelphia Eagles|Eli Stowers": [
     "Active",
     "TE",
-    "Stowers (ankle) doesn't have an injury designation for Thursday's game against the Texans."
+    "Stowers did not catch his only target Thursday in a Week 16 loss to Houston."
    ],
    "Philadelphia Eagles|Erik Ezukanma": [
     "Active",
@@ -4197,6 +4204,11 @@
     "G",
     ""
    ],
+   "Philadelphia Eagles|Makai Lemon": [
+    "Active",
+    "WR",
+    "Lemon recorded four receptions for 34 yards on seven targets Thursday in a loss to the Texans."
+   ],
    "Philadelphia Eagles|Moro Ojomo": [
     "Active",
     "DT",
@@ -4211,11 +4223,6 @@
     "Out",
     "CB",
     "inactive"
-   ],
-   "Philadelphia Eagles|Saquon Barkley": [
-    "Injured Reserve",
-    "RB",
-    "The Eagles placed Barkley (neck) on injured reserve Wednesday."
    ],
    "Philadelphia Eagles|Tank Bigsby": [
     "Active",
@@ -5557,17 +5564,17 @@
   }
  },
  "last_counts": {
-  "big_trades": 36,
+  "big_trades": 64,
   "box_score_rows": 0,
   "game_injury_rows": 0,
-  "injury_changes": 0,
+  "injury_changes": 5,
   "sec_new_reports": 0,
   "sec_symbols": 0,
   "sports_news": 0,
-  "stock_news": 5,
-  "world_news": 13
+  "stock_news": 4,
+  "world_news": 19
  },
- "last_run": "2026-12-25T15:28:42+00:00",
+ "last_run": "2026-12-25T15:56:17+00:00",
  "sec": {},
  "sec_cik": {
   "AAPL": 320193,
@@ -5602,31 +5609,8 @@
  },
  "sec_cik_at": "2026-12-21T04:25:56+00:00",
  "sec_cursor": 6,
- "seconds": 4.6,
+ "seconds": 8.8,
  "seen_ids": [
-  "f65c4c035cdc",
-  "a0cdeb33ce45",
-  "bac9321bd2f9",
-  "d4397f5f3df5",
-  "672c0dea74b3",
-  "f759c2fbd5a9",
-  "f181be4e7b41",
-  "49d3f40ab9d6",
-  "d3871025f262",
-  "a3efc857e1da",
-  "ecba5f076294",
-  "953070bcab60",
-  "3973b820b5fe",
-  "07f490518c52",
-  "fef06195ed98",
-  "a771b217b6b2",
-  "f7504b6b2f22",
-  "61fd68526ddf",
-  "32104ac3d23d",
-  "69b76db667a3",
-  "859df4663c1e",
-  "b00a2014d3db",
-  "5da765edea2f",
   "1abaeaff9648",
   "9f990d52fcf3",
   "6cd3d67ff02f",
@@ -20603,9 +20587,32 @@
   "ca60ace8925a",
   "2d59eaa0faf8",
   "5e2918357106",
-  "82e4d4b90b8b"
+  "82e4d4b90b8b",
+  "6acc4bfec923",
+  "0f2d3649703e",
+  "8a755951aefe",
+  "bbe4fd7caab1",
+  "b4f1e880540f",
+  "01cd5b9661fc",
+  "15d48a6f48b9",
+  "c1d2f5c31129",
+  "7a3433be29bb",
+  "b0dd20bc88ef",
+  "b60985ae1b67",
+  "ff1ef19c835b",
+  "375199160471",
+  "e26f4424417f",
+  "50260b1aed73",
+  "54b35ae183ea",
+  "48f91187c876",
+  "6973a0ed917c",
+  "e001440c708f",
+  "a614560c0879",
+  "e73b2b736e81",
+  "948315ea97d9",
+  "bdf99cdf16da"
  ],
  "standings_at": "2026-12-25T08:06:22+00:00",
- "stock_cursor": 36,
- "trades_since": "2026-12-25T15:30:07.514283Z"
+ "stock_cursor": 0,
+ "trades_since": "2026-12-25T15:57:51.117252Z"
 }

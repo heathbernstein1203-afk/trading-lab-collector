@@ -132382,7 +132382,7 @@
    "fair": null,
    "fee": 0.18,
    "id": "202612251119-KXT20MATCH-26DEC251100DUBROYGHKP-GHKP-yes",
-   "last_seen": 0.44,
+   "last_seen": 0.435,
    "league": "",
    "mid": 0.45,
    "payout": null,
@@ -132449,9 +132449,34 @@
    "team": "Miami",
    "ticker": "KXNBAGAME-26DEC25MIABOS-MIA",
    "volume": 248554
+  },
+  {
+   "close": null,
+   "cost": 4.94,
+   "event": "KXNFLGAME-26DEC25BUFDEN",
+   "fair": 0.3739,
+   "fee": 0.22,
+   "id": "202612251556-KXNFLGAME-26DEC25BUFDEN-DEN-yes",
+   "last_seen": 0.375,
+   "league": "NFL",
+   "mid": 0.375,
+   "payout": null,
+   "placed": "2026-12-25T15:56:17.092773+00:00",
+   "pnl": null,
+   "price": 0.38,
+   "qty": 13,
+   "series": "KXNFLGAME",
+   "settled": null,
+   "side": "yes",
+   "spread": 0.01,
+   "start": "2026-12-25T21:30:00+00:00",
+   "status": "open",
+   "team": "Denver",
+   "ticker": "KXNFLGAME-26DEC25BUFDEN-DEN",
+   "volume": 913214
   }
  ],
- "cash": 4858.6,
+ "cash": 4853.44,
  "refills": [
   {
    "added": 635.09,
@@ -132465,7 +132490,6 @@
   }
  ],
  "seen_events": [
-  "KXLALIGAGAME-26NOV21RMARCC",
   "KXLALIGAGAME-26NOV21RVCVCF",
   "KXLALIGAGAME-26NOV21SEVRBB",
   "KXLALIGAGAME-26NOV22BARVIL",
@@ -136256,6 +136280,7 @@
   "KXNFLGAME-26DEC20NYJARI",
   "KXNFLGAME-26DEC21NEKC",
   "KXNFLGAME-26DEC24HOUPHI",
+  "KXNFLGAME-26DEC25BUFDEN",
   "KXNFLGAME-26DEC25GBCHI",
   "KXNFLGAME-26NOV15BUFNYJ",
   "KXNFLGAME-26NOV15CARNO",
@@ -138458,5 +138483,5 @@
    "won": 12
   }
  },
- "updated": "2026-12-25T15:28:42.320694+00:00"
+ "updated": "2026-12-25T15:56:17.092773+00:00"
 }
