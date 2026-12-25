@@ -132557,7 +132557,7 @@
    "fair": 0.3689,
    "fee": 0.22,
    "id": "202612252155-KXNBAGAME-26DEC25DENGSW-GSW-yes",
-   "last_seen": 0.38,
+   "last_seen": 0.375,
    "league": "NBA",
    "mid": 0.375,
    "payout": null,
@@ -132582,7 +132582,7 @@
    "fair": null,
    "fee": 0.12,
    "id": "202612252223-KXT20MATCH-26DEC251830AMLBUTDMELPIR-MELPIR-yes",
-   "last_seen": 0.62,
+   "last_seen": 0.615,
    "league": "",
    "mid": 0.605,
    "payout": null,
@@ -132599,9 +132599,34 @@
    "team": "Melbourne Pirates",
    "ticker": "KXT20MATCH-26DEC251830AMLBUTDMELPIR-MELPIR",
    "volume": 374
+  },
+  {
+   "close": null,
+   "cost": 4.97,
+   "event": "KXT20MATCH-26DEC252300MDVBHU",
+   "fair": null,
+   "fee": 0.11,
+   "id": "202612252319-KXT20MATCH-26DEC252300MDVBHU-BHU-yes",
+   "last_seen": 0.7,
+   "league": "",
+   "mid": 0.7,
+   "payout": null,
+   "placed": "2026-12-25T23:19:29.521741+00:00",
+   "pnl": null,
+   "price": 0.71,
+   "qty": 7,
+   "series": "KXT20MATCH",
+   "settled": null,
+   "side": "yes",
+   "spread": 0.02,
+   "start": "2026-12-26T05:00:00+00:00",
+   "status": "open",
+   "team": "Bhutan",
+   "ticker": "KXT20MATCH-26DEC252300MDVBHU-BHU",
+   "volume": 7139
   }
  ],
- "cash": 4850.08,
+ "cash": 4845.0,
  "refills": [
   {
    "added": 635.09,
@@ -132615,7 +132640,6 @@
   }
  ],
  "seen_events": [
-  "KXLALIGAGAME-26NOV22SANRSO",
   "KXLALIGAGAME-26NOV23LEVELC",
   "KXLALIGAGAME-26NOV27LEVSAN",
   "KXLALIGAGAME-26NOV28ELCATM",
@@ -137007,6 +137031,7 @@
   "KXT20MATCH-26DEC250430BLUSTRWALT",
   "KXT20MATCH-26DEC251100DUBROYGHKP",
   "KXT20MATCH-26DEC251830AMLBUTDMELPIR",
+  "KXT20MATCH-26DEC252300MDVBHU",
   "KXT20MATCH-26NOV132230MUMHYD",
   "KXT20MATCH-26NOV140030APTPURA",
   "KXT20MATCH-26NOV140030BIHARSAU",
@@ -138608,5 +138633,5 @@
    "won": 12
   }
  },
- "updated": "2026-12-25T22:51:30.864643+00:00"
+ "updated": "2026-12-25T23:19:29.521741+00:00"
 }
