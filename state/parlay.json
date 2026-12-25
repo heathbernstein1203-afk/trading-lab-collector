@@ -136744,7 +136744,7 @@
    "fair": null,
    "fee": 0.16,
    "id": "202612220518-KXMVECROSSCATEGORY0-S2026B5PJX3JPR444BFND-3UBWXIIDJ-yes",
-   "last_seen": 0.263,
+   "last_seen": 0.264,
    "legs": 2,
    "mid": 0.245,
    "payout": null,
@@ -137701,7 +137701,7 @@
    "fair": null,
    "fee": 0.07,
    "id": "202612220641-KXMVECROSSCATEGORY0-S2026WZBSWALBR4ZCUFAB-VCM7IBZ2K-yes",
-   "last_seen": 0.05,
+   "last_seen": 0.043,
    "legs": 3,
    "mid": 0.048,
    "payout": null,
@@ -140659,7 +140659,7 @@
    "fair": null,
    "fee": 0.04,
    "id": "202612221308-KXMVECROSSCATEGORY-S20262IMCQ2QZV2KS5A4N-V3O5TXCBL-yes",
-   "last_seen": 0.017,
+   "last_seen": 0.014,
    "legs": 2,
    "mid": 0.023,
    "payout": null,
@@ -149852,7 +149852,7 @@
    "fair": null,
    "fee": 0.15,
    "id": "202612240643-KXMVECROSSCATEGORY-S2026IG4KD2RAW6HR5PJH-QOLICIWY7-yes",
-   "last_seen": 0.212,
+   "last_seen": 0.223,
    "legs": 3,
    "mid": 0.257,
    "payout": null,
@@ -151824,7 +151824,7 @@
    "fair": null,
    "fee": 0.02,
    "id": "202612250358-KXMVECROSSCATEGORY-S2026GIAVFERAVOM3OM7A-L5CAJNVVZ-yes",
-   "last_seen": 0.013,
+   "last_seen": 0.011,
    "legs": 8,
    "mid": 0.013,
    "payout": null,
@@ -152027,7 +152027,7 @@
    "fair": null,
    "fee": 0.17,
    "id": "202612250425-KXMVECROSSCATEGORY0-S2026E5WFHB2N66RPUO2O-2K53GRPR6-yes",
-   "last_seen": 0.186,
+   "last_seen": 0.189,
    "legs": 3,
    "mid": 0.191,
    "payout": null,
@@ -152404,7 +152404,7 @@
    "fair": null,
    "fee": 0.11,
    "id": "202612250453-KXMVECROSSCATEGORY0-S2026WZBSWALBR4ZCUFAB-5RRD3E2M3-yes",
-   "last_seen": 0.073,
+   "last_seen": 0.076,
    "legs": 3,
    "mid": 0.083,
    "payout": null,
@@ -152520,7 +152520,7 @@
    "fair": null,
    "fee": 0.07,
    "id": "202612250453-KXMVECROSSCATEGORY-S2026GQSO3XBR5M3FNTTE-BDET5OSOV-yes",
-   "last_seen": 0.043,
+   "last_seen": 0.044,
    "legs": 3,
    "mid": 0.045,
    "payout": null,
@@ -153268,8 +153268,6 @@
  ],
  "cash": 964.91,
  "logged": [
-  "KXMVECROSSCATEGORY-S2026ZQI7COWHFTKIDEJI-BQT2FWPK5",
-  "KXMVECROSSCATEGORY-S2026ZQI7COWHFTKIDEJI-ZR5JKNTOA",
   "KXMVECROSSCATEGORY-S2026ZQI7DBEI5ZEUB7T4-3G3CE4WBM",
   "KXMVECROSSCATEGORY-S2026ZQI7DBEI5ZEUB7T4-52DRKKUIH",
   "KXMVECROSSCATEGORY-S2026ZQI7DBEI5ZEUB7T4-FK4VBU2TD",
@@ -157360,6 +157358,7 @@
   "KXMVECROSSCATEGORY-S2026ZTO77VTDMBN23CZD-CKY6UOE4W",
   "KXMVECROSSCATEGORY-S2026ZTO7K4XJLJPYFUB5-YSC7XNZ3Z",
   "KXMVECROSSCATEGORY-S2026ZTO7LRQ5K3VT6YUY-MK2IOOR4C",
+  "KXMVECROSSCATEGORY-S2026ZTOCSA32AI2LE44O-ZQWFWNLHF",
   "KXMVECROSSCATEGORY-S2026ZTODU6YKF6P2ZWLC-RLWSFFS75",
   "KXMVECROSSCATEGORY-S2026ZTOF23QGMJID4UOQ-BU7Y7JXQH",
   "KXMVECROSSCATEGORY-S2026ZTOJ4GNK2577ICE2-5GSMUL3IK",
@@ -157560,6 +157559,7 @@
   "KXMVECROSSCATEGORY-S2026ZTSY3GCWYZHJHDPD-ZT7ISP4MB",
   "KXMVECROSSCATEGORY-S2026ZTSYPXIMZBAAKG37-XIWMHSJGY",
   "KXMVECROSSCATEGORY-S2026ZTSZF5H5N6OUJALU-BAJ27EQYL",
+  "KXMVECROSSCATEGORY-S2026ZTSZMRFDXK3CUYMV-KW3VWYMWX",
   "KXMVECROSSCATEGORY-S2026ZTSZSEKNYPQ47FDE-RIR5YMC4P",
   "KXMVECROSSCATEGORY-S2026ZTT3A5GDCMEMQZWR-ZRN4G32N2",
   "KXMVECROSSCATEGORY-S2026ZTT3LDTPDKQNGR4A-PVKYYP777",
@@ -168279,52 +168279,52 @@
    "won": 1999
   },
   "2-3 legs \u00b7 same game": {
-   "n": 262602,
-   "price": 68151.84119999291,
-   "vol": 159135952.9999945,
-   "vol_cost": 16987890.967352323,
-   "vol_paid": 15585836.019999824,
-   "won": 59962
+   "n": 262656,
+   "price": 68169.71549999295,
+   "vol": 159154506.05999443,
+   "vol_cost": 16990545.171420332,
+   "vol_paid": 15588607.67999982,
+   "won": 59980
   },
   "4-6 legs \u00b7 mixed": {
-   "n": 76707,
-   "price": 6568.891000000837,
-   "vol": 87733610.9599918,
-   "vol_cost": 1557283.4080060292,
+   "n": 76709,
+   "price": 6568.958300000838,
+   "vol": 87737715.9999918,
+   "vol_cost": 1557300.5602180292,
    "vol_paid": 254320.12999999998,
    "won": 1165
   },
   "4-6 legs \u00b7 same game": {
-   "n": 354890,
-   "price": 67443.64669998444,
-   "vol": 188610914.53999054,
-   "vol_cost": 10958462.540428242,
-   "vol_paid": 10040347.309999956,
-   "won": 58839
+   "n": 355022,
+   "price": 67471.85819998449,
+   "vol": 188724038.44999048,
+   "vol_cost": 10960242.411252242,
+   "vol_paid": 10041860.769999957,
+   "won": 58869
   },
   "7+ legs \u00b7 mixed": {
-   "n": 194801,
-   "price": 7170.765800002693,
-   "vol": 397159662.190022,
-   "vol_cost": 1834423.0199200658,
+   "n": 194816,
+   "price": 7171.095400002695,
+   "vol": 397164222.30002195,
+   "vol_cost": 1834496.6071290653,
    "vol_paid": 102806.28000000004,
    "won": 766
   },
   "7+ legs \u00b7 same game": {
-   "n": 434232,
-   "price": 65902.18819996534,
-   "vol": 430086487.07006663,
-   "vol_cost": 13821655.861257529,
-   "vol_paid": 12247423.599999899,
-   "won": 57059
+   "n": 434358,
+   "price": 65925.28199996537,
+   "vol": 430250402.98006684,
+   "vol_cost": 13825174.073990535,
+   "vol_paid": 12250412.799999902,
+   "won": 57086
   },
   "all": {
-   "n": 1364965,
-   "price": 221834.31540014772,
-   "vol": 1294072112.2204537,
-   "vol_cost": 47315999.7889031,
-   "vol_paid": 39221433.70000001,
-   "won": 179790
+   "n": 1365294,
+   "price": 221903.89190014766,
+   "vol": 1294376370.2504559,
+   "vol_cost": 47324042.81594905,
+   "vol_paid": 39228708.020000026,
+   "won": 179865
   },
   "topic \u00b7 ?": {
    "n": 336,
@@ -168335,20 +168335,20 @@
    "won": 75
   },
   "topic \u00b7 Commodities": {
-   "n": 59008,
-   "price": 12458.043500000143,
-   "vol": 29672905.51999964,
-   "vol_cost": 2454936.912104013,
-   "vol_paid": 2319640.9000000134,
-   "won": 11309
+   "n": 59009,
+   "price": 12459.019500000144,
+   "vol": 29673826.24999964,
+   "vol_cost": 2455835.544584013,
+   "vol_paid": 2320561.6300000134,
+   "won": 11310
   },
   "topic \u00b7 Crypto": {
-   "n": 525691,
-   "price": 90217.61179998225,
-   "vol": 497328930.77007896,
-   "vol_cost": 27498071.760859117,
-   "vol_paid": 25119539.100000024,
-   "won": 77133
+   "n": 525847,
+   "price": 90246.9368999823,
+   "vol": 497588735.68007904,
+   "vol_cost": 27500148.366024125,
+   "vol_paid": 25121088.180000026,
+   "won": 77161
   },
   "topic \u00b7 Financials": {
    "n": 35998,
@@ -168359,12 +168359,12 @@
    "won": 6236
   },
   "topic \u00b7 Mixed": {
-   "n": 491342,
-   "price": 94413.86649999113,
-   "vol": 317145276.7100321,
-   "vol_cost": 11508452.718309304,
-   "vol_paid": 9311097.909999808,
-   "won": 79778
+   "n": 491514,
+   "price": 94453.14189999121,
+   "vol": 317188809.10003215,
+   "vol_cost": 11513520.507710313,
+   "vol_paid": 9315902.419999806,
+   "won": 79824
   },
   "topic \u00b7 Sports": {
    "n": 252590,
@@ -168388,5 +168388,5 @@
   }
  ],
  "start": 500,
- "updated": "2026-12-25T11:19:44.544532+00:00"
+ "updated": "2026-12-25T11:47:18.592660+00:00"
 }
