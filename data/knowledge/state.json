@@ -400,7 +400,9 @@
   "401873142",
   "401909100",
   "401873143",
-  "401909101"
+  "401909101",
+  "401910187",
+  "401874417"
  ],
  "earnings": {},
  "earnings_at": "2026-12-26T09:01:09+00:00",
@@ -410,19 +412,19 @@
     "Out",
     "G",
     "Mathurin (foot) is questionable for Saturday's game against the Nets.",
-    6
+    7
    ],
    "New Orleans Pelicans|Karlo Matkovic": [
     "Out",
     "F",
     "Matkovic (Achilles) is listed as questionable for Saturday's game against Brooklyn.",
-    5
+    6
    ],
    "Washington Wizards|Deandre Ayton": [
     "Out",
     "C",
     "Ayton had eight points (4-5 FG), 11 rebounds and two blocks over 19 minutes during Friday's 108-105 win over the Knicks.",
-    6
+    7
    ]
   },
   "NFL": {
@@ -430,25 +432,31 @@
     "Active",
     "TE",
     "Large finished with one catch (one target) for 16 yards in Saturday's 34-28 loss to Buffalo.",
-    9
+    10
    ],
    "Chicago Bears|Jahdae Walker": [
     "Active",
     "WR",
     "Walker finished with one reception (one target) for 39 yards in Saturday's 34-28 loss to the Bills.",
-    9
+    10
+   ],
+   "Indianapolis Colts|Will Mallory": [
+    "Injured Reserve",
+    "TE",
+    "Mallory (hamstring) was placed on IR on Saturday.",
+    1
    ],
    "New England Patriots|Matt Pryor": [
     "Active",
     "OT",
     "",
-    4
+    5
    ],
    "Seattle Seahawks|Abraham Lucas": [
     "Active",
     "OT",
     "Lucas (ankle) was a full participant in Wednesday's practice, John Boyle of the Seahawks' official site reports.",
-    5
+    6
    ]
   },
   "NHL": {
@@ -456,37 +464,37 @@
     "Injured Reserve",
     "RW",
     "Kane (lower body) is doubtful for Sunday's matchup against Ottawa, per Ben Pope of the Chicago Sun-Times.",
-    2
+    3
    ],
    "Los Angeles Kings|Kevin Fiala": [
     "Day-To-Day",
     "LW",
     "day-to-day",
-    1
+    2
    ],
    "San Jose Sharks|Ivar Stenberg": [
     "Day-To-Day",
     "LW",
     "Stenberg (lower body) is not expected to miss much more time, Sheng Peng of San Jose Hockey Now reports Wednesday.",
-    2
+    3
    ],
    "Tampa Bay Lightning|Brandon Hagel": [
     "Injured Reserve",
     "LW",
     "Hagel (lower body) is hoping to play against the Panthers on Saturday, Erik Erlendsson of LightningInsider.com reports.",
-    9
+    10
    ],
    "Toronto Maple Leafs|Chris Tanev": [
     "Injured Reserve",
     "D",
     "Tanev (lower body) is day-to-day, according to Mark Masters of TSN on Saturday.",
-    4
+    5
    ],
    "Winnipeg Jets|Elias Salomonsson": [
     "Day-To-Day",
     "D",
     "day-to-day",
-    3
+    4
    ]
   }
  },
@@ -990,12 +998,12 @@
    "Utah Jazz|Darryn Peterson": [
     "Out",
     "G",
-    "Peterson is expected to miss one to two weeks with a strained groin, Tim MacMahon of ESPN.com reports."
+    "Peterson (adductor) will be re-evaluated in one week."
    ],
    "Utah Jazz|Josh Green": [
     "Out",
     "G",
-    "Green (ankle) was spotted participating in shooting drills during Tuesday's practice, per Shreyas Laddha of The Salt Lake Tribune."
+    "Green (ankle) was cleared to return to practice Saturday."
    ],
    "Utah Jazz|Jusuf Nurkic": [
     "Day-To-Day",
@@ -1795,24 +1803,24 @@
     "Mafe (heel) does not have an injury designation for Saturday's game against Indianapolis."
    ],
    "Cincinnati Bengals|Brian Parker II": [
-    "Active",
+    "Out",
     "OT",
-    ""
+    "inactive"
    ],
    "Cincinnati Bengals|Cedric Johnson": [
     "Out",
     "DE",
-    "Johnson (shoulder) has been ruled out for Sunday's game against the Colts, Paul Dehner Jr. of The Athletic reports."
+    "inactive"
    ],
    "Cincinnati Bengals|Chase Brown": [
-    "Questionable",
+    "Out",
     "RB",
-    "Brown (ankle) is expected to play Saturday against the Colts, Ian Rapoport of NFL Network reports."
+    "Brown (ankle) is inactive for Saturday's game against the Colts, Mike Petraglia of CLNSCincy.com reports."
    ],
    "Cincinnati Bengals|Colbie Young": [
-    "Questionable",
+    "Out",
     "WR",
-    "Young (ribs) is listed as questionable for Saturday's game against the Colts."
+    "Young (ribs) is inactive for Saturday's game against the Colts."
    ],
    "Cincinnati Bengals|Dohnte Meyers": [
     "Active",
@@ -1830,9 +1838,9 @@
     "Chase brought in nine of 16 targets for 121 yards and a touchdown in the Bengals' 45-20 loss to the Panthers on Sunday."
    ],
    "Cincinnati Bengals|Jacob Bayer": [
-    "Active",
+    "Out",
     "C",
-    ""
+    "inactive"
    ],
    "Cincinnati Bengals|Jalen Davis": [
     "Active",
@@ -1845,9 +1853,9 @@
     "Burrow (ribs) doesn't carry an injury designation for Saturday's game against the Colts."
    ],
    "Cincinnati Bengals|Jonathan Allen": [
-    "Questionable",
+    "Active",
     "DT",
-    "questionable"
+    ""
    ],
    "Cincinnati Bengals|Jordan Battle": [
     "Active",
@@ -1865,9 +1873,9 @@
     "The Bengals placed Dugger (ankle) on injured reserve Friday."
    ],
    "Cincinnati Bengals|Landon Robinson": [
-    "Active",
+    "Out",
     "DT",
-    ""
+    "inactive"
    ],
    "Cincinnati Bengals|Mike Gesicki": [
     "Active",
@@ -1880,9 +1888,9 @@
     ""
    ],
    "Cincinnati Bengals|Oren Burks": [
-    "Questionable",
+    "Active",
     "LB",
-    "Burks (groin) was activated from injured reserve Friday, and he's questionable to suit up against Indianapolis on Saturday."
+    "Burks (groin) is active for Saturday's game against Indianapolis."
    ],
    "Cincinnati Bengals|PJ Jules": [
     "Active",
@@ -1892,12 +1900,12 @@
    "Cincinnati Bengals|Samaje Perine": [
     "Active",
     "RB",
-    "Perine (hip) doesn't have an injury designation for Saturday's game against the Colts."
+    "Perine will be the Bengals' top running back against the Colts on Saturday due to the absence of Chase Brown (ankle), Charlie Goldsmith of Fox 19 Now Cincinnati reports."
    ],
    "Cincinnati Bengals|Swayze Bozeman": [
     "Out",
     "LB",
-    "Head coach Zac Taylor said Tuesday that Bozeman (neck) won't play in Week 16, Paul Dehner Jr. of The Athletic reports."
+    "inactive"
    ],
    "Cincinnati Bengals|Tahj Brooks": [
     "Active",
@@ -2689,6 +2697,11 @@
     "WR",
     "Dulin caught one pass for seven yards on three targets in Sunday's 20-14 loss to the Titans."
    ],
+   "Indianapolis Colts|C.J. Ravenell": [
+    "Out",
+    "DE",
+    "inactive"
+   ],
    "Indianapolis Colts|CJ Allen": [
     "Injured Reserve",
     "LB",
@@ -2710,9 +2723,9 @@
     "Ogletree (knee) was listed as a full participant in practice Wednesday."
    ],
    "Indianapolis Colts|Easton Kilty": [
-    "Active",
+    "Out",
     "G",
-    ""
+    "inactive"
    ],
    "Indianapolis Colts|Grover Stewart": [
     "Injured Reserve",
@@ -2732,7 +2745,7 @@
    "Indianapolis Colts|Justin Walley": [
     "Out",
     "CB",
-    "Walley (concussion) has been ruled out for Saturday's matchup against Cincinnati, Mike Chappell of Fox 59 News Indianapolis reports."
+    "inactive"
    ],
    "Indianapolis Colts|Kenneth Harris": [
     "Active",
@@ -2755,9 +2768,9 @@
     "McGowan carried the ball four times for 55 yards and a touchdown in Sunday's 20-14 loss to the Titans."
    ],
    "Indianapolis Colts|Shane Buechele": [
-    "Active",
+    "Out",
     "QB",
-    ""
+    "Buechele (coach's decision) is inactive but will be the Colts' emergency third quarterback Saturday against the Bengals."
    ],
    "Indianapolis Colts|Spencer Shrader": [
     "Active",
@@ -2775,14 +2788,9 @@
     "Warren caught eight of 10 targets for 65 yards in Sunday's 20-14 loss to the Titans."
    ],
    "Indianapolis Colts|Wanya Morris": [
-    "Active",
+    "Out",
     "OT",
-    ""
-   ],
-   "Indianapolis Colts|Will Mallory": [
-    "Injured Reserve",
-    "TE",
-    "Mallory (hamstring) was placed on IR on Saturday."
+    "inactive"
    ],
    "Jacksonville Jaguars|Albert Regis": [
     "Active",
@@ -5594,17 +5602,18 @@
   }
  },
  "last_counts": {
-  "big_trades": 161,
-  "box_score_rows": 0,
-  "game_injury_rows": 0,
-  "injury_changes": 1,
+  "big_trades": 111,
+  "box_score_rows": 99,
+  "game_injury_rows": 8,
+  "injury_changes": 11,
   "sec_new_reports": 0,
   "sec_symbols": 0,
-  "sports_news": 3,
-  "stock_news": 9,
-  "world_news": 18
+  "sports_news": 1,
+  "standings_teams": 114,
+  "stock_news": 23,
+  "world_news": 13
  },
- "last_run": "2026-12-26T20:05:42+00:00",
+ "last_run": "2026-12-26T20:33:24+00:00",
  "sec": {},
  "sec_cik": {
   "AAPL": 320193,
@@ -5639,45 +5648,8 @@
  },
  "sec_cik_at": "2026-12-21T04:25:56+00:00",
  "sec_cursor": 6,
- "seconds": 10.1,
+ "seconds": 6.1,
  "seen_ids": [
-  "4221454f96f1",
-  "e6e0248dffbf",
-  "740dc48ddf60",
-  "a1869a0bea9e",
-  "5f60719c5f50",
-  "d1e56e12a6e0",
-  "ffda49b60e45",
-  "bc297c258505",
-  "276be4c2cc9c",
-  "148d3ba68f96",
-  "1f2e9b9f1a7b",
-  "87e9b6fcdc5d",
-  "caeb9a38356c",
-  "6d81569064c9",
-  "dcd6f917b456",
-  "6025472df98a",
-  "e707120449a9",
-  "34b23dad213c",
-  "c9f209f698dc",
-  "53af48528c90",
-  "52b384653e64",
-  "85f66854b670",
-  "da46f815f7af",
-  "0a2addee27e3",
-  "982f1b4d814d",
-  "5e249a827aa0",
-  "68c6a299e766",
-  "91320be9e5ec",
-  "9226021cfdd3",
-  "d1ab651ad29b",
-  "e4d41e033ab6",
-  "c918df28c3b9",
-  "a188c3fe8325",
-  "c34c4b11872e",
-  "19c3ee29c3e7",
-  "c4b4e5dc0615",
-  "c365ff36b4da",
   "a24adaf558fb",
   "897cd49bd1e8",
   "7cd532c53c51",
@@ -20640,9 +20612,46 @@
   "825de79f7f27",
   "76d142b9cb12",
   "23f3ce6b8e65",
-  "24a09fd0f4ec"
+  "24a09fd0f4ec",
+  "5490b6042403",
+  "4574d522ec9b",
+  "c0889c781960",
+  "36608342b261",
+  "cb6eb5b08c43",
+  "639bcf43a132",
+  "41d19a973ada",
+  "9ff2e231f969",
+  "f09f17b38c2b",
+  "bc4095fd71f1",
+  "7213b32450de",
+  "bc84bcd64192",
+  "7b69e2c6bc24",
+  "7edbbf1442e8",
+  "a34c927ed8d4",
+  "e3294dfbc77f",
+  "6dabb1f4855f",
+  "506577273fa4",
+  "5f396575d252",
+  "385fe27e57d8",
+  "e26a16c5582d",
+  "b175222d3581",
+  "fdf252091558",
+  "0c19e902df48",
+  "b8eea6380450",
+  "1e3ef6c7174b",
+  "751a17e7cb8d",
+  "3c5ef18edfcc",
+  "adbb7cdaa35f",
+  "fe1e914ea75e",
+  "d8bc7e451342",
+  "49b1b429421c",
+  "a3dcf8765bf7",
+  "115ef8459dcb",
+  "cfe7cf0dad23",
+  "880ac25add45",
+  "0b4ec1cb7c3a"
  ],
- "standings_at": "2026-12-26T08:33:12+00:00",
- "stock_cursor": 12,
- "trades_since": "2026-12-26T20:07:21.704327Z"
+ "standings_at": "2026-12-26T20:33:24+00:00",
+ "stock_cursor": 24,
+ "trades_since": "2026-12-26T20:34:57.538652Z"
 }
