@@ -135026,7 +135026,7 @@
    "volume": 11921
   },
   {
-   "close": null,
+   "close": 0.805,
    "cost": 4.8,
    "event": "KXNFLGAME-26DEC26CININD",
    "fair": 0.8084,
@@ -135107,7 +135107,7 @@
    "fair": 0.4223,
    "fee": 0.19,
    "id": "202612261624-KXNBAGAME-26DEC26INDUTA-UTA-yes",
-   "last_seen": 0.445,
+   "last_seen": 0.45,
    "league": "NBA",
    "mid": 0.435,
    "payout": null,
@@ -135774,9 +135774,59 @@
    "team": "San Jose",
    "ticker": "KXNHLGAME-26DEC26VGKSJ-SJ",
    "volume": 46154
+  },
+  {
+   "close": null,
+   "cost": 4.62,
+   "event": "KXNBAGAME-26DEC26MEMLAC",
+   "fair": 0.7732,
+   "fee": 0.08,
+   "id": "202612262156-KXNBAGAME-26DEC26MEMLAC-MEM-yes",
+   "last_seen": 0.765,
+   "league": "NBA",
+   "mid": 0.765,
+   "payout": null,
+   "placed": "2026-12-26T21:56:33.298673+00:00",
+   "pnl": null,
+   "price": 0.77,
+   "qty": 6,
+   "series": "KXNBAGAME",
+   "settled": null,
+   "side": "yes",
+   "spread": 0.01,
+   "start": "2026-12-27T03:30:00+00:00",
+   "status": "open",
+   "team": "Memphis",
+   "ticker": "KXNBAGAME-26DEC26MEMLAC-MEM",
+   "volume": 60582
+  },
+  {
+   "close": null,
+   "cost": 4.8,
+   "event": "KXT20MATCH-26DEC262145WFCS",
+   "fair": null,
+   "fee": 0.14,
+   "id": "202612262156-KXT20MATCH-26DEC262145WFCS-CS-yes",
+   "last_seen": 0.595,
+   "league": "",
+   "mid": 0.595,
+   "payout": null,
+   "placed": "2026-12-26T21:56:33.298673+00:00",
+   "pnl": null,
+   "price": 0.6,
+   "qty": 8,
+   "series": "KXT20MATCH",
+   "settled": null,
+   "side": "yes",
+   "spread": 0.01,
+   "start": "2026-12-27T03:45:00+00:00",
+   "status": "open",
+   "team": "Central Stags",
+   "ticker": "KXT20MATCH-26DEC262145WFCS-CS",
+   "volume": 173
   }
  ],
- "cash": 4726.06,
+ "cash": 4716.42,
  "refills": [
   {
    "added": 635.09,
@@ -135790,8 +135840,6 @@
   }
  ],
  "seen_events": [
-  "KXLIGUE1GAME-26NOV22PARANG",
-  "KXLIGUE1GAME-26NOV27STBPAR",
   "KXLIGUE1GAME-26NOV28ANGRCL",
   "KXLIGUE1GAME-26NOV28HACRCS",
   "KXLIGUE1GAME-26NOV28MANLIL",
@@ -136040,6 +136088,7 @@
   "KXNBAGAME-26DEC26CHAATL",
   "KXNBAGAME-26DEC26DETCHI",
   "KXNBAGAME-26DEC26INDUTA",
+  "KXNBAGAME-26DEC26MEMLAC",
   "KXNBAGAME-26DEC26NOPBKN",
   "KXNBAGAME-26DEC26PHXDAL",
   "KXNBAGAME-26DEC26PORWAS",
@@ -140181,6 +140230,7 @@
   "KXT20MATCH-26DEC260700BLUSTRFORT",
   "KXT20MATCH-26DEC260700SODKCCGHKP",
   "KXT20MATCH-26DEC261100ZSPALIFPH",
+  "KXT20MATCH-26DEC262145WFCS",
   "KXT20MATCH-26NOV132230MUMHYD",
   "KXT20MATCH-26NOV140030APTPURA",
   "KXT20MATCH-26NOV140030BIHARSAU",
@@ -141783,5 +141833,5 @@
    "won": 12
   }
  },
- "updated": "2026-12-26T21:28:46.565854+00:00"
+ "updated": "2026-12-26T21:56:33.298673+00:00"
 }
