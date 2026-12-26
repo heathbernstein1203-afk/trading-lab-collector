@@ -132526,7 +132526,7 @@
    "volume": 65637
   },
   {
-   "close": null,
+   "close": 0.345,
    "cost": 4.68,
    "event": "KXNFLGAME-26DEC25LARSEA",
    "fair": 0.3555,
@@ -132624,9 +132624,34 @@
    "team": "Bhutan",
    "ticker": "KXT20MATCH-26DEC252300MDVBHU-BHU",
    "volume": 7139
+  },
+  {
+   "close": null,
+   "cost": 4.56,
+   "event": "KXT20MATCH-26DEC260130CTZBNKSVRCMT",
+   "fair": null,
+   "fee": 0.14,
+   "id": "202612260137-KXT20MATCH-26DEC260130CTZBNKSVRCMT-SVRCMT-yes",
+   "last_seen": 0.555,
+   "league": "",
+   "mid": 0.555,
+   "payout": null,
+   "placed": "2026-12-26T01:37:45.674066+00:00",
+   "pnl": null,
+   "price": 0.57,
+   "qty": 8,
+   "series": "KXT20MATCH",
+   "settled": null,
+   "side": "yes",
+   "spread": 0.03,
+   "start": "2026-12-26T07:30:00+00:00",
+   "status": "open",
+   "team": "Seven Rings Cement",
+   "ticker": "KXT20MATCH-26DEC260130CTZBNKSVRCMT-SVRCMT",
+   "volume": 159
   }
  ],
- "cash": 4855.0,
+ "cash": 4850.3,
  "refills": [
   {
    "added": 635.09,
@@ -132640,7 +132665,6 @@
   }
  ],
  "seen_events": [
-  "KXLALIGAGAME-26NOV23LEVELC",
   "KXLALIGAGAME-26NOV27LEVSAN",
   "KXLALIGAGAME-26NOV28ELCATM",
   "KXLALIGAGAME-26NOV28MCFATH",
@@ -137032,6 +137056,7 @@
   "KXT20MATCH-26DEC251100DUBROYGHKP",
   "KXT20MATCH-26DEC251830AMLBUTDMELPIR",
   "KXT20MATCH-26DEC252300MDVBHU",
+  "KXT20MATCH-26DEC260130CTZBNKSVRCMT",
   "KXT20MATCH-26NOV132230MUMHYD",
   "KXT20MATCH-26NOV140030APTPURA",
   "KXT20MATCH-26NOV140030BIHARSAU",
@@ -138633,5 +138658,5 @@
    "won": 12
   }
  },
- "updated": "2026-12-26T01:10:07.137814+00:00"
+ "updated": "2026-12-26T01:37:45.674066+00:00"
 }
