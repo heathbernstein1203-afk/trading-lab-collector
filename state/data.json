@@ -132607,7 +132607,7 @@
    "fair": null,
    "fee": 0.11,
    "id": "202612252319-KXT20MATCH-26DEC252300MDVBHU-BHU-yes",
-   "last_seen": 0.745,
+   "last_seen": 0.735,
    "league": "",
    "mid": 0.7,
    "payout": null,
@@ -132632,7 +132632,7 @@
    "fair": null,
    "fee": 0.14,
    "id": "202612260137-KXT20MATCH-26DEC260130CTZBNKSVRCMT-SVRCMT-yes",
-   "last_seen": 0.555,
+   "last_seen": 0.56,
    "league": "",
    "mid": 0.555,
    "payout": null,
@@ -132674,9 +132674,34 @@
    "team": "Sydney Sixers",
    "ticker": "KXT20MATCH-26DEC260205BHSS-SS",
    "volume": 59107
+  },
+  {
+   "close": null,
+   "cost": 4.8,
+   "event": "KXT20MATCH-26DEC260300KWNDUBROY",
+   "fair": null,
+   "fee": 0.14,
+   "id": "202612260301-KXT20MATCH-26DEC260300KWNDUBROY-KWN-yes",
+   "last_seen": 0.585,
+   "league": "",
+   "mid": 0.585,
+   "payout": null,
+   "placed": "2026-12-26T03:01:00.575912+00:00",
+   "pnl": null,
+   "price": 0.6,
+   "qty": 8,
+   "series": "KXT20MATCH",
+   "settled": null,
+   "side": "yes",
+   "spread": 0.03,
+   "start": "2026-12-26T09:00:00+00:00",
+   "status": "open",
+   "team": "Karwan",
+   "ticker": "KXT20MATCH-26DEC260300KWNDUBROY-KWN",
+   "volume": 307
   }
  ],
- "cash": 4845.2,
+ "cash": 4840.26,
  "refills": [
   {
    "added": 635.09,
@@ -132690,7 +132715,6 @@
   }
  ],
  "seen_events": [
-  "KXLALIGAGAME-26NOV28ELCATM",
   "KXLALIGAGAME-26NOV28MCFATH",
   "KXLALIGAGAME-26NOV28RBBRVC",
   "KXLALIGAGAME-26NOV28RMAALA",
@@ -137082,6 +137106,7 @@
   "KXT20MATCH-26DEC252300MDVBHU",
   "KXT20MATCH-26DEC260130CTZBNKSVRCMT",
   "KXT20MATCH-26DEC260205BHSS",
+  "KXT20MATCH-26DEC260300KWNDUBROY",
   "KXT20MATCH-26NOV132230MUMHYD",
   "KXT20MATCH-26NOV140030APTPURA",
   "KXT20MATCH-26NOV140030BIHARSAU",
@@ -138683,5 +138708,5 @@
    "won": 12
   }
  },
- "updated": "2026-12-26T02:33:02.370544+00:00"
+ "updated": "2026-12-26T03:01:00.575912+00:00"
 }
