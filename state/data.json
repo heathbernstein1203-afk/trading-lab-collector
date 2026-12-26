@@ -132510,17 +132510,17 @@
    "last_seen": 0.605,
    "league": "NBA",
    "mid": 0.625,
-   "payout": null,
+   "payout": 0.0,
    "placed": "2026-12-25T19:09:41.384597+00:00",
-   "pnl": null,
+   "pnl": -4.53,
    "price": 0.63,
    "qty": 7,
    "series": "KXNBAGAME",
-   "settled": null,
+   "settled": "2026-12-26T03:56:25.404555+00:00",
    "side": "yes",
    "spread": 0.01,
    "start": "2026-12-26T01:00:00+00:00",
-   "status": "open",
+   "status": "lost",
    "team": "Minnesota",
    "ticker": "KXNBAGAME-26DEC25OKCMIN-MIN",
    "volume": 65637
@@ -132551,7 +132551,7 @@
    "volume": 461095
   },
   {
-   "close": null,
+   "close": 0.415,
    "cost": 4.94,
    "event": "KXNBAGAME-26DEC25DENGSW",
    "fair": 0.3689,
@@ -132607,7 +132607,7 @@
    "fair": null,
    "fee": 0.11,
    "id": "202612252319-KXT20MATCH-26DEC252300MDVBHU-BHU-yes",
-   "last_seen": 0.735,
+   "last_seen": 0.725,
    "league": "",
    "mid": 0.7,
    "payout": null,
@@ -138050,8 +138050,8 @@
    "won": 12
   },
   "KXNBAGAME": {
-   "avg_clv": -0.0056,
-   "avg_price": 0.511,
+   "avg_clv": -0.0057,
+   "avg_price": 0.512,
    "buckets": {
     "10-20c": [
      16,
@@ -138074,7 +138074,7 @@
      25
     ],
     "60-70c": [
-     31,
+     32,
      18
     ],
     "70-80c": [
@@ -138090,12 +138090,12 @@
      3
     ]
    },
-   "clv_n": 282,
-   "n": 282,
-   "pnl": 22.3,
-   "roi": 0.029,
-   "staked": 762.7,
-   "win_rate": 0.507,
+   "clv_n": 283,
+   "n": 283,
+   "pnl": 17.77,
+   "roi": 0.023,
+   "staked": 767.23,
+   "win_rate": 0.505,
    "won": 143
   },
   "KXNCAAFGAME": {
@@ -138708,5 +138708,5 @@
    "won": 12
   }
  },
- "updated": "2026-12-26T03:28:46.949837+00:00"
+ "updated": "2026-12-26T03:56:25.404555+00:00"
 }
