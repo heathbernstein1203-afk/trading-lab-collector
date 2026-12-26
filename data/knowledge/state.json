@@ -398,47 +398,42 @@
   "401909098",
   "401909099",
   "401873142",
-  "401909100"
+  "401909100",
+  "401873143"
  ],
  "earnings": {},
  "earnings_at": "2026-12-25T21:01:00+00:00",
  "inj_missing": {
   "NBA": {
-   "Golden State Warriors|Draymond Green": [
-    "Out",
-    "F",
-    "Green (abdomen) is probable for Friday's game against the Nuggets.",
-    4
-   ],
    "Golden State Warriors|Stephen Curry": [
     "Day-To-Day",
     "G",
     "Curry (elbow) is questionable for Friday's game against Denver.",
-    4
+    5
    ],
    "Indiana Pacers|Braden Smith": [
     "Day-To-Day",
     "G",
     "Smith (illness) is listed as questionable for Wednesday's game against the Suns.",
-    2
+    3
    ],
    "LA Clippers|Keaton Wagler": [
     "Day-To-Day",
     "G",
     "Head coach Tyronn Lue said that Wagler is day-to-day due to groin soreness, Tomer Azarly of ClutchPoints.com reports.",
-    5
+    6
    ],
    "Minnesota Timberwolves|Donte DiVincenzo": [
     "Out",
     "G",
     "DiVincenzo (Achilles) is listed as questionable for Friday's game against Oklahoma City.",
-    10
+    11
    ],
    "New Orleans Pelicans|Zion Williamson": [
     "Day-To-Day",
     "F",
     "Williamson (personal) has been ruled out for Wednesday's game against Oklahoma City, according to the Pelicans.",
-    10
+    11
    ]
   },
   "NFL": {
@@ -446,31 +441,31 @@
     "Active",
     "DT",
     "",
-    10
+    11
    ],
    "Denver Broncos|Justin Strnad": [
     "Active",
     "LB",
     "Strnad (shoulder) has returned to Sunday's game against the Jets, Parker Gabriel of The Denver Post reports.",
-    10
+    11
    ],
    "Houston Texans|Josh Pitsenberger": [
     "Active",
     "RB",
     "The Texans elevated Pitsenberger from the practice squad to the active roster ahead of Thursday's game against the Eagles.",
-    9
+    10
    ],
    "Los Angeles Rams|Keagen Trost": [
     "Active",
     "OT",
     "",
-    5
+    6
    ],
    "Philadelphia Eagles|Erik Ezukanma": [
     "Active",
     "WR",
     "The Eagles elevated Ezukanma from the practice squad to the active roster ahead of Thursday's game against the Texans.",
-    9
+    10
    ]
   },
   "NHL": {
@@ -478,7 +473,7 @@
     "Injured Reserve",
     "D",
     "Bauer (personal) was granted non-roster status and won't play against Nashville on Tuesday, Ken Wiebe of The Winnipeg Free Press reports.",
-    10
+    11
    ]
   }
  },
@@ -648,6 +643,11 @@
     "Out",
     "G",
     "Melton (knee) has been ruled out for Friday's game against Denver."
+   ],
+   "Golden State Warriors|Draymond Green": [
+    "Out",
+    "F",
+    "Green (undisclosed) exited Friday's game against Denver, Kenzo Fukuda of ClutchPoints.com reports."
    ],
    "Golden State Warriors|Jimmy Butler III": [
     "Out",
@@ -1399,7 +1399,7 @@
    "Baltimore Ravens|Roger Rosengarten": [
     "Active",
     "OT",
-    ""
+    "Rosengarten (concussion) doesn't have an injury designation for Sunday's Week 16 matchup against the Browns."
    ],
    "Baltimore Ravens|Trey Hendrickson": [
     "Injured Reserve",
@@ -1419,7 +1419,7 @@
    "Buffalo Bills|DJ Moore": [
     "Questionable",
     "WR",
-    "Moore caught three of four targets for 70 yards and a touchdown in Friday's 24-20 win over Denver."
+    "Moore said after Friday's 24-20 win at Denver that the Bills will \"get more detail\" on the left knee injury that he suffered during that contest, Terrin Waack of The Buffalo News reports. \"First call was hyperextension,\" Moore added. \"Pretty severe at the time. Still hurts a little.\""
    ],
    "Buffalo Bills|Dalton Kincaid": [
     "Active",
@@ -3534,7 +3534,7 @@
    "Miami Dolphins|Zayne Anderson": [
     "Out",
     "S",
-    "out"
+    "Anderson (neck) has been ruled out for Sunday's tilt against the Chargers, Marcel Louis-Jacques of ESPN.com reports."
    ],
    "Minnesota Vikings|Aaron Jones Sr.": [
     "Active",
@@ -5611,17 +5611,17 @@
   }
  },
  "last_counts": {
-  "big_trades": 125,
-  "box_score_rows": 24,
+  "big_trades": 99,
+  "box_score_rows": 81,
   "game_injury_rows": 10,
-  "injury_changes": 7,
+  "injury_changes": 0,
   "sec_new_reports": 0,
   "sec_symbols": 0,
-  "sports_news": 3,
-  "stock_news": 10,
-  "world_news": 15
+  "sports_news": 1,
+  "stock_news": 7,
+  "world_news": 7
  },
- "last_run": "2026-12-26T03:56:25+00:00",
+ "last_run": "2026-12-26T04:23:55+00:00",
  "sec": {},
  "sec_cik": {
   "AAPL": 320193,
@@ -5658,21 +5658,6 @@
  "sec_cursor": 6,
  "seconds": 6.7,
  "seen_ids": [
-  "41271c21f6df",
-  "6dc642e92a3e",
-  "fb3d2245a6e7",
-  "03ee7767d649",
-  "5bc7eb0709a2",
-  "abc7489c2a7f",
-  "5d40bdf1fe0a",
-  "5f618695b14c",
-  "4713478e3725",
-  "a46df98da323",
-  "ddef70f67207",
-  "797474a2eeda",
-  "54d981d23c86",
-  "a959d5882e94",
-  "583ae5d8e250",
   "f4d63a0df277",
   "ccb8ba6a5d63",
   "e2db74bde920",
@@ -20657,9 +20642,24 @@
   "724c0f736ee8",
   "ead8cca35c07",
   "61f781f833d0",
-  "dfa1560202c0"
+  "dfa1560202c0",
+  "42046d2256d6",
+  "ea8e2aba436c",
+  "1050b9baf6c0",
+  "52c75898fcbc",
+  "dbd13bcafc93",
+  "a96c89491b47",
+  "bb4aa6e47ed4",
+  "6aaefc57ca9c",
+  "185e4a3d4686",
+  "ef4261d887bf",
+  "1463410989d7",
+  "b5c3bd9cf4fb",
+  "1690dbe7d3cf",
+  "c50b393034b0",
+  "cedc0561c0bb"
  ],
  "standings_at": "2026-12-25T20:32:38+00:00",
- "stock_cursor": 24,
- "trades_since": "2026-12-26T03:57:58.823965Z"
+ "stock_cursor": 36,
+ "trades_since": "2026-12-26T04:25:29.3756Z"
 }
