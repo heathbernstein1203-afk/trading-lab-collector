@@ -135107,7 +135107,7 @@
    "fair": 0.4223,
    "fee": 0.19,
    "id": "202612261624-KXNBAGAME-26DEC26INDUTA-UTA-yes",
-   "last_seen": 0.425,
+   "last_seen": 0.435,
    "league": "NBA",
    "mid": 0.435,
    "payout": null,
@@ -135257,7 +135257,7 @@
    "fair": 0.4884,
    "fee": 0.18,
    "id": "202612261719-KXNHLGAME-26DEC26TBFLA-TB-yes",
-   "last_seen": 0.495,
+   "last_seen": 0.505,
    "league": "NHL",
    "mid": 0.495,
    "payout": null,
@@ -135332,7 +135332,7 @@
    "fair": 0.5985,
    "fee": 0.14,
    "id": "202612261814-KXNBAGAME-26DEC26TORORL-ORL-yes",
-   "last_seen": 0.605,
+   "last_seen": 0.6,
    "league": "NBA",
    "mid": 0.605,
    "payout": null,
@@ -135499,9 +135499,59 @@
    "team": "Winnipeg",
    "ticker": "KXNHLGAME-26DEC26WPGMIN-WPG",
    "volume": 4107
+  },
+  {
+   "close": null,
+   "cost": 5.0,
+   "event": "KXEPLGAME-26DEC26NEWMCI",
+   "fair": null,
+   "fee": 0.27,
+   "id": "202612261842-KXEPLGAME-26DEC26NEWMCI-TIE-yes",
+   "last_seen": 0.245,
+   "league": "",
+   "mid": 0.245,
+   "payout": null,
+   "placed": "2026-12-26T18:42:27.080573+00:00",
+   "pnl": null,
+   "price": 0.25,
+   "qty": 20,
+   "series": "KXEPLGAME",
+   "settled": null,
+   "side": "yes",
+   "spread": 0.01,
+   "start": "2026-12-26T20:00:00+00:00",
+   "status": "open",
+   "team": "Tie",
+   "ticker": "KXEPLGAME-26DEC26NEWMCI-TIE",
+   "volume": 23996
+  },
+  {
+   "close": null,
+   "cost": 4.41,
+   "event": "KXNCAAFGAME-26DEC26MINNUCF",
+   "fair": 0.6304,
+   "fee": 0.12,
+   "id": "202612261842-KXNCAAFGAME-26DEC26MINNUCF-UCF-yes",
+   "last_seen": 0.625,
+   "league": "CFB",
+   "mid": 0.625,
+   "payout": null,
+   "placed": "2026-12-26T18:42:27.080573+00:00",
+   "pnl": null,
+   "price": 0.63,
+   "qty": 7,
+   "series": "KXNCAAFGAME",
+   "settled": null,
+   "side": "yes",
+   "spread": 0.01,
+   "start": "2026-12-27T00:30:00+00:00",
+   "status": "open",
+   "team": "UCF",
+   "ticker": "KXNCAAFGAME-26DEC26MINNUCF-UCF",
+   "volume": 47671
   }
  ],
- "cash": 4747.82,
+ "cash": 4738.02,
  "refills": [
   {
    "added": 635.09,
@@ -135515,7 +135565,6 @@
   }
  ],
  "seen_events": [
-  "KXLIGUE1GAME-26NOV20ESTHAC",
   "KXLIGUE1GAME-26NOV21ASMAUX",
   "KXLIGUE1GAME-26NOV21LILOL",
   "KXLIGUE1GAME-26NOV21NICPSG",
@@ -135953,6 +136002,7 @@
   "KXNCAAFGAME-26DEC24WYOTULN",
   "KXNCAAFGAME-26DEC26ILLUNC",
   "KXNCAAFGAME-26DEC26JMUPITT",
+  "KXNCAAFGAME-26DEC26MINNUCF",
   "KXNCAAFGAME-26DEC26MRSHCMU",
   "KXNCAAFGAME-26DEC26UVANW",
   "KXNCAAFGAME-26NOV13FSUPITT",
@@ -141508,5 +141558,5 @@
    "won": 12
   }
  },
- "updated": "2026-12-26T18:14:44.041441+00:00"
+ "updated": "2026-12-26T18:42:27.080573+00:00"
 }
