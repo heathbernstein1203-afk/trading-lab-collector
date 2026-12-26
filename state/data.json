@@ -132632,7 +132632,7 @@
    "fair": null,
    "fee": 0.14,
    "id": "202612260137-KXT20MATCH-26DEC260130CTZBNKSVRCMT-SVRCMT-yes",
-   "last_seen": 0.525,
+   "last_seen": 0.33,
    "league": "",
    "mid": 0.555,
    "payout": null,
@@ -132657,7 +132657,7 @@
    "fair": null,
    "fee": 0.14,
    "id": "202612260205-KXT20MATCH-26DEC260205BHSS-SS-yes",
-   "last_seen": 0.605,
+   "last_seen": 0.575,
    "league": "",
    "mid": 0.615,
    "payout": null,
@@ -132724,9 +132724,59 @@
    "team": "Melbourne Stars",
    "ticker": "KXT20MATCH-26DEC260515MSPSC-MS",
    "volume": 8217
+  },
+  {
+   "close": null,
+   "cost": 4.76,
+   "event": "KXEPLGAME-26DEC26AVLLEE",
+   "fair": null,
+   "fee": 0.24,
+   "id": "202612260641-KXEPLGAME-26DEC26AVLLEE-TIE-yes",
+   "last_seen": 0.275,
+   "league": "",
+   "mid": 0.275,
+   "payout": null,
+   "placed": "2026-12-26T06:41:50.649338+00:00",
+   "pnl": null,
+   "price": 0.28,
+   "qty": 17,
+   "series": "KXEPLGAME",
+   "settled": null,
+   "side": "yes",
+   "spread": 0.01,
+   "start": "2026-12-26T12:30:00+00:00",
+   "status": "open",
+   "team": "Tie",
+   "ticker": "KXEPLGAME-26DEC26AVLLEE-TIE",
+   "volume": 27541
+  },
+  {
+   "close": null,
+   "cost": 4.95,
+   "event": "KXT20MATCH-26DEC260130PSHMRKPSHPNT",
+   "fair": null,
+   "fee": 0.24,
+   "id": "202612260641-KXT20MATCH-26DEC260130PSHMRKPSHPNT-PSHMRK-yes",
+   "last_seen": 0.32,
+   "league": "",
+   "mid": 0.32,
+   "payout": null,
+   "placed": "2026-12-26T06:41:50.649338+00:00",
+   "pnl": null,
+   "price": 0.33,
+   "qty": 15,
+   "series": "KXT20MATCH",
+   "settled": null,
+   "side": "yes",
+   "spread": 0.02,
+   "start": "2026-12-26T07:30:00+00:00",
+   "status": "open",
+   "team": "Peshawar Markhors",
+   "ticker": "KXT20MATCH-26DEC260130PSHMRKPSHPNT-PSHMRK",
+   "volume": 6798
   }
  ],
- "cash": 4842.23,
+ "cash": 4832.04,
  "refills": [
   {
    "added": 635.09,
@@ -132740,7 +132790,6 @@
   }
  ],
  "seen_events": [
-  "KXLALIGAGAME-26NOV28RBBRVC",
   "KXLALIGAGAME-26NOV28RMAALA",
   "KXLALIGAGAME-26NOV29DEPBAR",
   "KXLALIGAGAME-26NOV29RCCVIL",
@@ -137129,6 +137178,7 @@
   "KXT20MATCH-26DEC251830AMLBUTDMELPIR",
   "KXT20MATCH-26DEC252300MDVBHU",
   "KXT20MATCH-26DEC260130CTZBNKSVRCMT",
+  "KXT20MATCH-26DEC260130PSHMRKPSHPNT",
   "KXT20MATCH-26DEC260205BHSS",
   "KXT20MATCH-26DEC260300KWNDUBROY",
   "KXT20MATCH-26DEC260515MSPSC",
@@ -138733,5 +138783,5 @@
    "won": 12
   }
  },
- "updated": "2026-12-26T06:14:12.316861+00:00"
+ "updated": "2026-12-26T06:41:50.649338+00:00"
 }
