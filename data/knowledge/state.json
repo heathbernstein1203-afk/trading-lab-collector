@@ -2126,7 +2126,7 @@
    "Denver Broncos|Evan Engram": [
     "Active",
     "TE",
-    "Engram caught two of three passes for 30 yards during the Broncos' 31-30 win over the Raiders on Sunday."
+    "Engram failed to haul in any of his four targets during Denver's 24-20 loss to Buffalo on Friday."
    ],
    "Denver Broncos|Eyioma Uwazurike": [
     "Active",
@@ -2376,7 +2376,7 @@
    "Green Bay Packers|Jonnu Smith": [
     "Active",
     "TE",
-    "Smith caught both of two targets for 13 yards during Sunday's 28-7 win versus the Dolphins."
+    "Smith caught five of six targets for 35 yards during the Packers' 21-19 loss to the Bears on Friday."
    ],
    "Green Bay Packers|Jordan Love": [
     "Active",
@@ -3241,7 +3241,7 @@
    "Los Angeles Rams|Colby Parkinson": [
     "Active",
     "TE",
-    "Parkinson could again be one of QB Matthew Stafford's top targets Friday versus the Seahawks, as Davante Adams (hamstring) isn't ready to make his return from IR, Nate Atkins of The Athletic reports."
+    "Parkinson brought in four of five targets for 30 yards during the Rams' 20-13 loss to the Seahawks on Friday."
    ],
    "Los Angeles Rams|Davante Adams": [
     "Injured Reserve",
@@ -4486,7 +4486,7 @@
    "Seattle Seahawks|Cooper Kupp": [
     "Active",
     "WR",
-    "Kupp brought in six of seven targets for 46 yards and a touchdown in the Seahawks' 25-17 win over the Eagles on Saturday."
+    "Kupp caught one of three passes for 12 yards during the Seahawks' 20-13 win over the Rams on Friday."
    ],
    "Seattle Seahawks|DeMarcus Lawrence": [
     "Active",
@@ -4561,7 +4561,7 @@
    "Seattle Seahawks|Rashid Shaheed": [
     "Active",
     "WR",
-    "Shaheed turned his lone carry into 18 yards and returned two kickoffs for 53 yards during the Seahawks' 25-17 win over the Eagles on Saturday."
+    "Shaheed caught both of his targets for 11 yards, turned two carries into nine yards and returned one kickoff for 16 yards during the Seahawks' 20-13 win over the Rams on Friday."
    ],
    "Seattle Seahawks|Sam Darnold": [
     "Active",
@@ -5510,6 +5510,11 @@
     "D",
     "Chychrun (upper body) was placed on injured reserve Monday."
    ],
+   "Washington Capitals|Jordan Kyrou": [
+    "Out",
+    "RW",
+    "out"
+   ],
    "Winnipeg Jets|Dylan DeMelo": [
     "Injured Reserve",
     "D",
@@ -5538,17 +5543,17 @@
   }
  },
  "last_counts": {
-  "big_trades": 57,
+  "big_trades": 26,
   "box_score_rows": 0,
   "game_injury_rows": 0,
   "injury_changes": 1,
   "sec_new_reports": 0,
   "sec_symbols": 0,
-  "sports_news": 2,
-  "stock_news": 9,
-  "world_news": 19
+  "sports_news": 1,
+  "stock_news": 7,
+  "world_news": 21
  },
- "last_run": "2026-12-26T15:29:00+00:00",
+ "last_run": "2026-12-26T15:56:32+00:00",
  "sec": {},
  "sec_cik": {
   "AAPL": 320193,
@@ -5583,37 +5588,8 @@
  },
  "sec_cik_at": "2026-12-21T04:25:56+00:00",
  "sec_cursor": 6,
- "seconds": 5.1,
+ "seconds": 7.9,
  "seen_ids": [
-  "4e05bf32c0dc",
-  "d5862d671072",
-  "447cb23e1bd1",
-  "f888b4f315b3",
-  "6cd873220a88",
-  "6ac832622e8e",
-  "cbf5fb2f307b",
-  "6d0a450d8b3f",
-  "1d4cb6cf031c",
-  "a500bd4223c5",
-  "8d3b14fe6e7d",
-  "28c32cf11188",
-  "62bc16fce867",
-  "7cceea10dfd1",
-  "e2508cdba65f",
-  "701486c8f996",
-  "10b21c1799f2",
-  "57fe27710b5f",
-  "36d9a1cde88c",
-  "db80ecff719a",
-  "6feecb31dd6e",
-  "c5a39d2746eb",
-  "373d50a81b55",
-  "a995f48598db",
-  "9cbf0bc04830",
-  "c8a9a75367f1",
-  "d1bf4df18726",
-  "da6f66b6feb8",
-  "3e056b8a849f",
   "c616fbbb3609",
   "2838c829aca7",
   "c230c35c5055",
@@ -20584,9 +20560,38 @@
   "b4470ac6967c",
   "1fc5629c2b42",
   "3974ba30f920",
-  "e6c87edd1289"
+  "e6c87edd1289",
+  "4ddd6465bb34",
+  "d0d912113baa",
+  "61c860cfed99",
+  "1a8955ab9030",
+  "1d23cc600366",
+  "ee680c50d4b8",
+  "65822f08e164",
+  "b9d065ffab8d",
+  "35598e6eb3c5",
+  "6509f6ce3022",
+  "8300a75c2c68",
+  "11a9a9067375",
+  "5166b826968e",
+  "c6e0e43733fb",
+  "233018641b82",
+  "07e13544dd93",
+  "7c86ac91f45f",
+  "499cb37136db",
+  "f459ed54ee25",
+  "d7b48597487c",
+  "03b3e912ca43",
+  "dead49aa18b1",
+  "dc3be0bb9880",
+  "9f0749cedf78",
+  "13c16ddcd147",
+  "dc684218b0ee",
+  "161357914bad",
+  "e35f5ac6ff7f",
+  "1ae175de8033"
  ],
  "standings_at": "2026-12-26T08:33:12+00:00",
- "stock_cursor": 36,
- "trades_since": "2026-12-26T15:30:31.144488Z"
+ "stock_cursor": 0,
+ "trades_since": "2026-12-26T15:58:10.023907Z"
 }
