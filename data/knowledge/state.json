@@ -405,14 +405,7 @@
  "earnings": {},
  "earnings_at": "2026-12-26T03:01:08+00:00",
  "inj_missing": {
-  "NBA": {
-   "Golden State Warriors|Draymond Green": [
-    "Out",
-    "F",
-    "Green (undisclosed) returned to Friday's game against Denver, Kenzo Fukuda of ClutchPoints.com reports.",
-    11
-   ]
-  },
+  "NBA": {},
   "NFL": {},
   "NHL": {}
  },
@@ -5545,17 +5538,17 @@
   }
  },
  "last_counts": {
-  "big_trades": 15,
+  "big_trades": 11,
   "box_score_rows": 0,
   "game_injury_rows": 0,
-  "injury_changes": 0,
+  "injury_changes": 1,
   "sec_new_reports": 0,
   "sec_symbols": 0,
   "sports_news": 0,
-  "stock_news": 3,
-  "world_news": 11
+  "stock_news": 4,
+  "world_news": 7
  },
- "last_run": "2026-12-26T11:47:00+00:00",
+ "last_run": "2026-12-26T12:14:32+00:00",
  "sec": {},
  "sec_cik": {
   "AAPL": 320193,
@@ -5590,19 +5583,8 @@
  },
  "sec_cik_at": "2026-12-21T04:25:56+00:00",
  "sec_cursor": 6,
- "seconds": 5.0,
+ "seconds": 9.5,
  "seen_ids": [
-  "4bd906bf55df",
-  "fa166bbb6481",
-  "f165d206e4f6",
-  "0c82e48b02ad",
-  "d352e1245937",
-  "2ccbe01c1a18",
-  "7f7ced0bc4d1",
-  "d1afdc819cfc",
-  "29e0906dfb61",
-  "eb9c058daaee",
-  "a1ea6653279d",
   "9a9ac3622968",
   "0cb0e265e2ea",
   "28bd9949e654",
@@ -20591,9 +20573,20 @@
   "e1085f61a52e",
   "d98995444ded",
   "ca62f44a9554",
-  "5b489235cecb"
+  "5b489235cecb",
+  "6203ef1ca8ff",
+  "f32147167105",
+  "74c7d4f40466",
+  "fd1a85f4633b",
+  "22578e042076",
+  "e2d613bb23db",
+  "5cda3f0c2f69",
+  "0b21ba8d3942",
+  "2a30a229a446",
+  "c9639cc2e94b",
+  "e4d6e60ada90"
  ],
  "standings_at": "2026-12-26T08:33:12+00:00",
- "stock_cursor": 36,
- "trades_since": "2026-12-26T11:48:31.80372Z"
+ "stock_cursor": 0,
+ "trades_since": "2026-12-26T12:16:10.238765Z"
 }
