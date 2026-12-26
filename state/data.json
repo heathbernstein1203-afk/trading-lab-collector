@@ -132557,7 +132557,7 @@
    "fair": 0.3689,
    "fee": 0.22,
    "id": "202612252155-KXNBAGAME-26DEC25DENGSW-GSW-yes",
-   "last_seen": 0.405,
+   "last_seen": 0.415,
    "league": "NBA",
    "mid": 0.375,
    "payout": null,
@@ -132585,17 +132585,17 @@
    "last_seen": 0.51,
    "league": "",
    "mid": 0.605,
-   "payout": null,
+   "payout": 7.0,
    "placed": "2026-12-25T22:23:54.558723+00:00",
-   "pnl": null,
+   "pnl": 2.4,
    "price": 0.64,
    "qty": 7,
    "series": "KXT20MATCH",
-   "settled": null,
+   "settled": "2026-12-26T03:28:46.949837+00:00",
    "side": "yes",
    "spread": 0.07,
    "start": "2026-12-26T00:30:00+00:00",
-   "status": "open",
+   "status": "won",
    "team": "Melbourne Pirates",
    "ticker": "KXT20MATCH-26DEC251830AMLBUTDMELPIR-MELPIR",
    "volume": 374
@@ -132701,7 +132701,7 @@
    "volume": 307
   }
  ],
- "cash": 4840.26,
+ "cash": 4847.26,
  "refills": [
   {
    "added": 635.09,
@@ -138430,7 +138430,7 @@
    "won": 21
   },
   "KXT20MATCH": {
-   "avg_clv": -0.0166,
+   "avg_clv": -0.017,
    "avg_price": 0.527,
    "buckets": {
     "10-20c": [
@@ -138454,8 +138454,8 @@
      40
     ],
     "60-70c": [
-     37,
-     22
+     38,
+     23
     ],
     "70-80c": [
      19,
@@ -138470,13 +138470,13 @@
      14
     ]
    },
-   "clv_n": 300,
-   "n": 303,
-   "pnl": -89.91,
-   "roi": -0.109,
-   "staked": 822.91,
-   "win_rate": 0.508,
-   "won": 154
+   "clv_n": 301,
+   "n": 304,
+   "pnl": -87.51,
+   "roi": -0.106,
+   "staked": 827.51,
+   "win_rate": 0.51,
+   "won": 155
   },
   "KXUCLGAME": {
    "avg_clv": -0.005,
@@ -138708,5 +138708,5 @@
    "won": 12
   }
  },
- "updated": "2026-12-26T03:01:00.575912+00:00"
+ "updated": "2026-12-26T03:28:46.949837+00:00"
 }
