@@ -410,17 +410,10 @@
     "Out",
     "F",
     "Green (undisclosed) returned to Friday's game against Denver, Kenzo Fukuda of ClutchPoints.com reports.",
-    6
+    7
    ]
   },
-  "NFL": {
-   "New York Jets|Isaiah Williams": [
-    "Active",
-    "WR",
-    "Williams wasn't targeted in Sunday's 24-22 loss to the Broncos.",
-    11
-   ]
-  },
+  "NFL": {},
   "NHL": {}
  },
  "injuries": {
@@ -5552,17 +5545,17 @@
   }
  },
  "last_counts": {
-  "big_trades": 54,
+  "big_trades": 76,
   "box_score_rows": 0,
   "game_injury_rows": 0,
-  "injury_changes": 0,
+  "injury_changes": 1,
   "sec_new_reports": 0,
   "sec_symbols": 0,
-  "sports_news": 4,
-  "stock_news": 6,
+  "sports_news": 0,
+  "stock_news": 15,
   "world_news": 8
  },
- "last_run": "2026-12-26T09:29:03+00:00",
+ "last_run": "2026-12-26T09:56:39+00:00",
  "sec": {},
  "sec_cik": {
   "AAPL": 320193,
@@ -5597,31 +5590,8 @@
  },
  "sec_cik_at": "2026-12-21T04:25:56+00:00",
  "sec_cursor": 6,
- "seconds": 4.9,
+ "seconds": 5.2,
  "seen_ids": [
-  "750fc558e2b2",
-  "476f99182ece",
-  "3d8b58939e1b",
-  "30607d6d64ee",
-  "ce06ae91805a",
-  "c71571facb51",
-  "a5710433bcf2",
-  "fce872cb6971",
-  "6b26fe917c1f",
-  "e9629c0fb7d2",
-  "cc2dfa92a5ec",
-  "8ddfa748765e",
-  "6a92ee1257e9",
-  "0c50bb125974",
-  "b5280216c2cc",
-  "ea97373dc92e",
-  "4ea447f9d6a4",
-  "a9f7032cb55c",
-  "03efd8a7e21c",
-  "033a27afb4f7",
-  "e8bc5bd8f965",
-  "c099d78de522",
-  "5890550abb51",
   "fec0a73a7712",
   "d58cbfe2f48e",
   "dcbcbe4b8167",
@@ -20598,9 +20568,32 @@
   "7ecf35362ba4",
   "dbb6b674f874",
   "bacae987e12d",
-  "01ed90b5af6e"
+  "01ed90b5af6e",
+  "8c9214400064",
+  "8917be3492de",
+  "aa8acd59f38d",
+  "0fcb477434c5",
+  "4b13bbb4ea4b",
+  "1c3c67614c0b",
+  "319018beff5a",
+  "a0e6331975d1",
+  "6fd3c66a9d39",
+  "88a9c006f106",
+  "9efdf8eec137",
+  "4541471fa3ff",
+  "9f8af7421a34",
+  "a6f2edb420de",
+  "07dc1e4d81bb",
+  "c20b630a55b6",
+  "48deec576dbd",
+  "0b2beac8c7a9",
+  "68831e4a37fe",
+  "2fa12eccbeed",
+  "f79231b509b1",
+  "fc668ffa3007",
+  "8206ebba11b1"
  ],
  "standings_at": "2026-12-26T08:33:12+00:00",
- "stock_cursor": 24,
- "trades_since": "2026-12-26T09:30:34.593045Z"
+ "stock_cursor": 36,
+ "trades_since": "2026-12-26T09:58:11.9239Z"
 }
