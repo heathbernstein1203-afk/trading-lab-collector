@@ -399,7 +399,8 @@
   "401909099",
   "401873142",
   "401909100",
-  "401873143"
+  "401873143",
+  "401909101"
  ],
  "earnings": {},
  "earnings_at": "2026-12-25T21:01:00+00:00",
@@ -409,19 +410,19 @@
     "Day-To-Day",
     "G",
     "Curry (elbow) is questionable for Friday's game against Denver.",
-    8
+    9
    ],
    "Indiana Pacers|Braden Smith": [
     "Day-To-Day",
     "G",
     "Smith (illness) is listed as questionable for Wednesday's game against the Suns.",
-    6
+    7
    ],
    "LA Clippers|Keaton Wagler": [
     "Day-To-Day",
     "G",
     "Head coach Tyronn Lue said that Wagler is day-to-day due to groin soreness, Tomer Azarly of ClutchPoints.com reports.",
-    9
+    10
    ]
   },
   "NFL": {
@@ -429,13 +430,13 @@
     "Active",
     "OT",
     "",
-    9
+    10
    ],
    "New York Jets|Isaiah Williams": [
     "Active",
     "WR",
     "Williams wasn't targeted in Sunday's 24-22 loss to the Broncos.",
-    3
+    4
    ]
   },
   "NHL": {}
@@ -3307,7 +3308,7 @@
    "Los Angeles Rams|Kyren Williams": [
     "Active",
     "RB",
-    "Williams carried the ball six times for 34 yards and caught three of four targets for 15 yards and a touchdown in Sunday's 30-23 win over the Cowboys."
+    "Williams rushed four times for 14 yards and brought in six of nine targets for 32 yards in the Rams' 20-13 loss to the Seahawks on Friday."
    ],
    "Los Angeles Rams|Larrell Murchison": [
     "Out",
@@ -4537,7 +4538,7 @@
    "Seattle Seahawks|Emanuel Wilson": [
     "Active",
     "RB",
-    "Wilson is expected to operate as the Seahawks' RB1 against the Rams on Friday due to the absence of Zach Charbonnet (concussion), Bob Condotta of The Seattle Times reports."
+    "Wilson rushed 24 times for 113 yards and brought in both targets for six yards in the Seahawks' 20-13 win over the Rams on Friday."
    ],
    "Seattle Seahawks|George Holani": [
     "Injured Reserve",
@@ -5574,17 +5575,17 @@
   }
  },
  "last_counts": {
-  "big_trades": 75,
-  "box_score_rows": 0,
-  "game_injury_rows": 0,
-  "injury_changes": 1,
+  "big_trades": 51,
+  "box_score_rows": 28,
+  "game_injury_rows": 9,
+  "injury_changes": 0,
   "sec_new_reports": 0,
   "sec_symbols": 0,
-  "sports_news": 1,
-  "stock_news": 12,
-  "world_news": 12
+  "sports_news": 2,
+  "stock_news": 5,
+  "world_news": 10
  },
- "last_run": "2026-12-26T05:46:37+00:00",
+ "last_run": "2026-12-26T06:14:12+00:00",
  "sec": {},
  "sec_cik": {
   "AAPL": 320193,
@@ -5619,25 +5620,8 @@
  },
  "sec_cik_at": "2026-12-21T04:25:56+00:00",
  "sec_cursor": 6,
- "seconds": 7.6,
+ "seconds": 4.6,
  "seen_ids": [
-  "b8335904f0b4",
-  "fda8b43e0d8c",
-  "c96cfdea3229",
-  "1cef098a3379",
-  "a5fa1354e24e",
-  "99282418a1b7",
-  "8e76e975003c",
-  "11e129ab6590",
-  "843d10c9a0a9",
-  "7d36666a1676",
-  "afd02aed2416",
-  "c13209b5062f",
-  "d185867ca070",
-  "5b0815ae9c10",
-  "94dfc77216b7",
-  "15827f233f7d",
-  "1bc839cd4eef",
   "ea0bfc365aa3",
   "e613dc6089ad",
   "1ca5d2ad36b9",
@@ -20620,9 +20604,26 @@
   "17729594d911",
   "6018a7a352e1",
   "8f28159c6080",
-  "1ba6feb18642"
+  "1ba6feb18642",
+  "c7bbd566048b",
+  "341cc18f1fa7",
+  "be977b3c98aa",
+  "07704a3aa408",
+  "9703906c4651",
+  "86e28b4f6ae0",
+  "2814b0a25a63",
+  "5457e94c4888",
+  "c4ed023bef6b",
+  "633af672c30d",
+  "066921ea1645",
+  "f07e5b926b69",
+  "de39afe8328c",
+  "cbf068efc96d",
+  "7399148af843",
+  "afc4e77a3dae",
+  "fc324bc98629"
  ],
  "standings_at": "2026-12-25T20:32:38+00:00",
- "stock_cursor": 24,
- "trades_since": "2026-12-26T05:48:13.947828Z"
+ "stock_cursor": 36,
+ "trades_since": "2026-12-26T06:15:41.704458Z"
 }
