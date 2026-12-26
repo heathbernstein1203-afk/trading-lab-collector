@@ -406,8 +406,28 @@
  "earnings_at": "2026-12-26T09:01:09+00:00",
  "inj_missing": {
   "NBA": {},
-  "NFL": {},
-  "NHL": {}
+  "NFL": {
+   "Chicago Bears|Hayden Large": [
+    "Active",
+    "TE",
+    "Large finished with one catch (one target) for 16 yards in Saturday's 34-28 loss to Buffalo.",
+    1
+   ],
+   "Chicago Bears|Jahdae Walker": [
+    "Active",
+    "WR",
+    "Walker finished with one reception (one target) for 39 yards in Saturday's 34-28 loss to the Bills.",
+    1
+   ]
+  },
+  "NHL": {
+   "Tampa Bay Lightning|Brandon Hagel": [
+    "Injured Reserve",
+    "LW",
+    "Hagel (lower body) is hoping to play against the Panthers on Saturday, Erik Erlendsson of LightningInsider.com reports.",
+    1
+   ]
+  }
  },
  "injuries": {
   "NBA": {
@@ -1648,16 +1668,6 @@
     "S",
     "The Bears placed Hicks (toe) on injured reserve Thursday."
    ],
-   "Chicago Bears|Hayden Large": [
-    "Active",
-    "TE",
-    "Large finished with one catch (one target) for 16 yards in Saturday's 34-28 loss to Buffalo."
-   ],
-   "Chicago Bears|Jahdae Walker": [
-    "Active",
-    "WR",
-    "Walker finished with one reception (one target) for 39 yards in Saturday's 34-28 loss to the Bills."
-   ],
    "Chicago Bears|Jonah Jackson": [
     "Questionable",
     "G",
@@ -1667,6 +1677,11 @@
     "Out",
     "DT",
     "inactive"
+   ],
+   "Chicago Bears|Kalif Raymond": [
+    "Active",
+    "WR",
+    "Raymond brought in two of three passes for seven yards and returned two punts for eight yards during the Bears' 21-19 win over the Packers on Friday."
    ],
    "Chicago Bears|Kyle Monangai": [
     "Questionable",
@@ -1693,6 +1708,11 @@
     "WR",
     "Odunze caught both his targets for 16 yards and a touchdown in Friday's 21-19 win over the Packers."
    ],
+   "Chicago Bears|Roschon Johnson": [
+    "Active",
+    "RB",
+    "Johnson logged one tackle on special teams during Chicago's 21-19 win over Green Bay on Friday."
+   ],
    "Chicago Bears|Salvon Ahmed": [
     "Out",
     "RB",
@@ -1701,7 +1721,7 @@
    "Chicago Bears|Sam Roush": [
     "Active",
     "TE",
-    "Roush caught all three of his targets for 22 yards during the Bears' 34-28 loss to the Bills on Saturday."
+    "Roush caught two of three targets for 15 yards during the Bears' 21-19 win over the Packers on Friday."
    ],
    "Chicago Bears|Zavier Scott": [
     "Injured Reserve",
@@ -2351,7 +2371,7 @@
    "Green Bay Packers|Chris Brooks": [
     "Active",
     "RB",
-    "Brooks rushed five times for 25 yards while reeling in all three of his targets for 29 yards and a touchdown during Sunday's 28-7 win over Miami."
+    "Brooks recorded one tackle during the Packers' 21-19 loss to the Bears on Friday."
    ],
    "Green Bay Packers|Christian Watson": [
     "Active",
@@ -2416,7 +2436,7 @@
    "Green Bay Packers|MarShawn Lloyd": [
     "Active",
     "RB",
-    "Lloyd is active for Friday's game against the Bears."
+    "Lloyd did not play a single snap during the Packers' 21-19 loss to the Bears on Friday."
    ],
    "Green Bay Packers|Matthew Golden": [
     "Active",
@@ -5385,11 +5405,6 @@
     "D",
     "Krug (ankle) was placed on long-term injured reserve by the Blues on Monday, per PuckPedia."
    ],
-   "Tampa Bay Lightning|Brandon Hagel": [
-    "Injured Reserve",
-    "LW",
-    "Hagel (lower body) is hoping to play against the Panthers on Saturday, Erik Erlendsson of LightningInsider.com reports."
-   ],
    "Tampa Bay Lightning|Conor Geekie": [
     "Injured Reserve",
     "C",
@@ -5543,17 +5558,17 @@
   }
  },
  "last_counts": {
-  "big_trades": 26,
+  "big_trades": 136,
   "box_score_rows": 0,
   "game_injury_rows": 0,
-  "injury_changes": 1,
+  "injury_changes": 2,
   "sec_new_reports": 0,
   "sec_symbols": 0,
-  "sports_news": 1,
-  "stock_news": 7,
-  "world_news": 21
+  "sports_news": 2,
+  "stock_news": 20,
+  "world_news": 24
  },
- "last_run": "2026-12-26T15:56:32+00:00",
+ "last_run": "2026-12-26T16:24:09+00:00",
  "sec": {},
  "sec_cik": {
   "AAPL": 320193,
@@ -5588,54 +5603,8 @@
  },
  "sec_cik_at": "2026-12-21T04:25:56+00:00",
  "sec_cursor": 6,
- "seconds": 7.9,
+ "seconds": 10.4,
  "seen_ids": [
-  "c616fbbb3609",
-  "2838c829aca7",
-  "c230c35c5055",
-  "566c66812c1a",
-  "bbc1772cf235",
-  "c0a0c817c2ff",
-  "f039dfc31794",
-  "ee4e8b5655d9",
-  "a352c50dbf65",
-  "85839f1e4b0d",
-  "9809d755b172",
-  "e48760128006",
-  "86e7a818e57e",
-  "56c052c05b2d",
-  "dcdae0f80b76",
-  "df9dd8066807",
-  "05bafc337adc",
-  "a399947a7237",
-  "8fd0da37b474",
-  "b78dac57f4eb",
-  "57d4844c2db3",
-  "25cd5f6a9864",
-  "a90468600ffa",
-  "ea9023a37dc7",
-  "dad2ecf22462",
-  "a90be6eb494a",
-  "dde6c2946e07",
-  "c61655f8b1b5",
-  "514ada58ba41",
-  "d2a32ef62017",
-  "86d1b9758f27",
-  "b440a4096124",
-  "73f1079748c6",
-  "5f6d9133ba74",
-  "7fc3fababa9f",
-  "098805f6662c",
-  "f826f74b2fb4",
-  "28a6cb022f7a",
-  "a01552505999",
-  "d069e3a4772c",
-  "d94dc7d4cb78",
-  "17609688c224",
-  "9ce02d75916d",
-  "02dda67c7797",
-  "406ce88bcecd",
-  "1e0c8c1ef6d8",
   "4e032db9c669",
   "a281cad5153c",
   "9df36f9ddc60",
@@ -20589,9 +20558,55 @@
   "dc684218b0ee",
   "161357914bad",
   "e35f5ac6ff7f",
-  "1ae175de8033"
+  "1ae175de8033",
+  "e8ae250abc61",
+  "f215cd815ad9",
+  "e7fdb15f33de",
+  "d479907a8c47",
+  "e7d1418d5b9b",
+  "129915a67a7e",
+  "2231b9050b1d",
+  "464f27d98bf8",
+  "c66d60626b24",
+  "a30396db6041",
+  "beeaca00d3b8",
+  "7e5fc04dfb13",
+  "fe57bc1de97f",
+  "87ef94c0ff83",
+  "080bfac7ee1e",
+  "c12978ad79b6",
+  "048453beba8d",
+  "22186dd66161",
+  "1c04953331e4",
+  "36686bfad013",
+  "df4f1a3bdeaa",
+  "0b713fac1a23",
+  "9b25e0f36dbf",
+  "3c36c0afc9be",
+  "328513b8cdda",
+  "8101046845c4",
+  "b260e0a94d8e",
+  "393bfbf05128",
+  "5c3a9eb3d8c8",
+  "0dbef0a22e17",
+  "f944c69169be",
+  "ed4d48bd0a89",
+  "96cd7f1ded7b",
+  "f5ac799d178c",
+  "c350bee53710",
+  "6d5af5b1e16a",
+  "b48ccf2834e3",
+  "455fc13eaf0e",
+  "8f600d71db76",
+  "353cf50154c3",
+  "02dc34f696ab",
+  "dd28d8570ce7",
+  "cd2cc31edf64",
+  "c43bcd92d9ee",
+  "8ec71a690306",
+  "2bc434f7f75c"
  ],
  "standings_at": "2026-12-26T08:33:12+00:00",
- "stock_cursor": 0,
- "trades_since": "2026-12-26T15:58:10.023907Z"
+ "stock_cursor": 12,
+ "trades_since": "2026-12-26T16:25:48.812571Z"
 }
