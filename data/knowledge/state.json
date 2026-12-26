@@ -403,29 +403,35 @@
  "earnings_at": "2026-12-25T15:00:25+00:00",
  "inj_missing": {
   "NBA": {
+   "LA Clippers|Keaton Wagler": [
+    "Day-To-Day",
+    "G",
+    "Head coach Tyronn Lue said that Wagler is day-to-day due to groin soreness, Tomer Azarly of ClutchPoints.com reports.",
+    1
+   ],
    "Minnesota Timberwolves|Donte DiVincenzo": [
     "Out",
     "G",
     "DiVincenzo (Achilles) is listed as questionable for Friday's game against Oklahoma City.",
-    5
+    6
    ],
    "New Orleans Pelicans|Zion Williamson": [
     "Day-To-Day",
     "F",
     "Williamson (personal) has been ruled out for Wednesday's game against Oklahoma City, according to the Pelicans.",
-    5
+    6
    ],
    "Philadelphia 76ers|LeBron James": [
     "Day-To-Day",
     "F",
     "James (back) is probable for Friday's game against the Lakers.",
-    10
+    11
    ],
    "Portland Trail Blazers|Ja Morant": [
     "Day-To-Day",
     "G",
     "Morant (nose) is out for Wednesday's game against the Celtics.",
-    8
+    9
    ]
   },
   "NFL": {
@@ -433,55 +439,61 @@
     "Active",
     "PK",
     "Santos missed his sole field-goal attempt but made all four of the Bears' PAT tries in Sunday's 34-28 loss to the Bills.",
-    7
+    8
    ],
    "Chicago Bears|Kalif Raymond": [
     "Active",
     "WR",
     "Raymond caught three of six targets for 46 yards during the Bears' 34-28 loss to the Bills on Saturday.",
-    7
+    8
    ],
    "Cincinnati Bengals|B.J. Hill": [
     "Active",
     "DT",
     "",
-    5
+    6
    ],
    "Denver Broncos|Justin Strnad": [
     "Active",
     "LB",
     "Strnad (shoulder) has returned to Sunday's game against the Jets, Parker Gabriel of The Denver Post reports.",
-    5
+    6
    ],
    "Green Bay Packers|Josh Whyle": [
     "Injured Reserve",
     "TE",
     "Packers head coach Matt LaFleur said Monday that he's not planning on Whyle (concussion) returning from injured reserve this season, Rob Demovsky of ESPN.com reports.",
-    10
+    11
    ],
    "Houston Texans|Josh Pitsenberger": [
     "Active",
     "RB",
     "The Texans elevated Pitsenberger from the practice squad to the active roster ahead of Thursday's game against the Eagles.",
-    4
+    5
+   ],
+   "Los Angeles Rams|Keagen Trost": [
+    "Active",
+    "OT",
+    "",
+    1
    ],
    "Philadelphia Eagles|Erik Ezukanma": [
     "Active",
     "WR",
     "The Eagles elevated Ezukanma from the practice squad to the active roster ahead of Thursday's game against the Texans.",
-    4
+    5
    ],
    "San Francisco 49ers|Kaelon Black": [
     "Active",
     "RB",
     "Black rushed nine times for 31 yards and a touchdown and failed to bring in his only target in the 49ers' 31-21 win over the Chargers on Thursday.",
-    9
+    10
    ],
    "Seattle Seahawks|Jalen Milroe": [
     "Active",
     "QB",
     "Milroe played the Seahawks' final 10 offensive snaps of Sunday's 38-10 win over the Giants and threw an incompletion on his lone pass attempt.",
-    8
+    9
    ]
   },
   "NHL": {
@@ -489,7 +501,7 @@
     "Injured Reserve",
     "D",
     "Bauer (personal) was granted non-roster status and won't play against Nashville on Tuesday, Ken Wiebe of The Winnipeg Free Press reports.",
-    5
+    6
    ]
   }
  },
@@ -716,24 +728,19 @@
     "Beal (knee) will not be ready for the start of the regular season, NBA writer Justin Russo reports."
    ],
    "LA Clippers|Darius Garland": [
-    "Day-To-Day",
+    "Out",
     "G",
-    "Garland (ankle) appeared to tweak his ankle during Wednesday's 114-109 win over the Warriors, Farbod Esnaashari of SI.com reports."
+    "Garland (ankle) is listed as out for Saturday's game versus Memphis."
    ],
    "LA Clippers|Isaiah Jackson": [
-    "Day-To-Day",
+    "Out",
     "F",
-    "Jackson (illness) has been ruled out for Wednesday's game against the Warriors, NBA writer Justin Russo reports."
+    "Jackson (illness) has been ruled out for Saturday's game against the Grizzlies."
    ],
    "LA Clippers|Jordan Miller": [
     "Out",
     "G",
     "Miller underwent surgery Wednesday to repair a torn left rotator cuff and will be re-evaluated in six months, per Law Murray of The Athletic."
-   ],
-   "LA Clippers|Keaton Wagler": [
-    "Day-To-Day",
-    "G",
-    "Head coach Tyronn Lue said that Wagler is day-to-day due to groin soreness, Tomer Azarly of ClutchPoints.com reports."
    ],
    "Los Angeles Lakers|Luka Doncic": [
     "Out",
@@ -2910,7 +2917,7 @@
    "Jacksonville Jaguars|LeQuint Allen Jr.": [
     "Out",
     "RB",
-    "Allen (shoulder) is listed as out for Sunday's game against Baltimore."
+    "Allen (shoulder) is listed as out for Sunday's game against Dallas."
    ],
    "Jacksonville Jaguars|Parker Washington": [
     "Active",
@@ -3352,15 +3359,15 @@
     "DE",
     "inactive"
    ],
+   "Los Angeles Rams|Emmanuel Forbes Jr.": [
+    "Questionable",
+    "CB",
+    "Forbes (elbow) is questionable to return to Friday's game against the Seahawks."
+   ],
    "Los Angeles Rams|Josh Wallace": [
     "Active",
     "CB",
     "Wallace (hamstring) was a full participant in Wednesday's practice."
-   ],
-   "Los Angeles Rams|Keagen Trost": [
-    "Active",
-    "OT",
-    ""
    ],
    "Los Angeles Rams|Konata Mumpfield": [
     "Active",
@@ -5637,17 +5644,17 @@
   }
  },
  "last_counts": {
-  "big_trades": 72,
+  "big_trades": 59,
   "box_score_rows": 0,
   "game_injury_rows": 0,
-  "injury_changes": 2,
+  "injury_changes": 3,
   "sec_new_reports": 0,
   "sec_symbols": 0,
-  "sports_news": 3,
-  "stock_news": 5,
-  "world_news": 19
+  "sports_news": 0,
+  "stock_news": 13,
+  "world_news": 17
  },
- "last_run": "2026-12-26T01:37:45+00:00",
+ "last_run": "2026-12-26T02:05:21+00:00",
  "sec": {},
  "sec_cik": {
   "AAPL": 320193,
@@ -5682,38 +5689,8 @@
  },
  "sec_cik_at": "2026-12-21T04:25:56+00:00",
  "sec_cursor": 6,
- "seconds": 5.6,
+ "seconds": 5.3,
  "seen_ids": [
-  "5cdea2b77562",
-  "8d700afc3ce0",
-  "431b01ee2a57",
-  "71af052e374d",
-  "eeb285766df1",
-  "b9c7dd8c71bc",
-  "f5c7dc1ef71e",
-  "cdaeb26704e4",
-  "e5ed952940c6",
-  "475466373494",
-  "f2c2e7cf4527",
-  "dc3355a701e5",
-  "176b273b8bfb",
-  "6956e8780ecc",
-  "e4cee81d2d06",
-  "91fa4566b4a5",
-  "088d1627b009",
-  "8768c1dadda4",
-  "c6ccf732bdcc",
-  "f6b9f066fbfd",
-  "4a1e751db81f",
-  "1a7a5b680c17",
-  "21e193a3ce38",
-  "431f6a3e5450",
-  "598db357bb0d",
-  "dbe4c1366c0b",
-  "f1a821001d8a",
-  "c273a5ad0ef6",
-  "e9ee6e831f86",
-  "85cdbeda2097",
   "e376e5c16aaa",
   "385bfae1213b",
   "060771acac90",
@@ -20683,9 +20660,39 @@
   "6fb0dd646d8a",
   "0377510de9c9",
   "f2bbb6291de6",
-  "7937de625c65"
+  "7937de625c65",
+  "9201a91e3497",
+  "df2ff3950662",
+  "2ba3fd88c32f",
+  "f12e17e41fa1",
+  "58a4d17aeeb3",
+  "a9d080324965",
+  "ce799361a02e",
+  "e04681f2afda",
+  "49756125c973",
+  "c7f3d5dca6ed",
+  "690d845d19cb",
+  "78cfe4e759bc",
+  "a8f376630cf7",
+  "0f653739c07d",
+  "174ea6c94c0a",
+  "d7f9fc505b87",
+  "c27fe837ec64",
+  "ea53f9d99707",
+  "cbbd9763859b",
+  "7b9ea7683f33",
+  "22b0df22ce41",
+  "c1c92be2cf55",
+  "1e79b3042725",
+  "ecbbf4cc60fc",
+  "0097401e2642",
+  "c65054f935f6",
+  "8efd55d1efdd",
+  "612cf5fe339c",
+  "38ca0a5fc7ca",
+  "dd2f9a70430e"
  ],
  "standings_at": "2026-12-25T20:32:38+00:00",
- "stock_cursor": 12,
- "trades_since": "2026-12-26T01:39:15.914411Z"
+ "stock_cursor": 24,
+ "trades_since": "2026-12-26T02:06:52.205578Z"
 }

@@ -132557,7 +132557,7 @@
    "fair": 0.3689,
    "fee": 0.22,
    "id": "202612252155-KXNBAGAME-26DEC25DENGSW-GSW-yes",
-   "last_seen": 0.375,
+   "last_seen": 0.405,
    "league": "NBA",
    "mid": 0.375,
    "payout": null,
@@ -132649,9 +132649,34 @@
    "team": "Seven Rings Cement",
    "ticker": "KXT20MATCH-26DEC260130CTZBNKSVRCMT-SVRCMT",
    "volume": 159
+  },
+  {
+   "close": null,
+   "cost": 4.96,
+   "event": "KXT20MATCH-26DEC260205BHSS",
+   "fair": null,
+   "fee": 0.14,
+   "id": "202612260205-KXT20MATCH-26DEC260205BHSS-SS-yes",
+   "last_seen": 0.615,
+   "league": "",
+   "mid": 0.615,
+   "payout": null,
+   "placed": "2026-12-26T02:05:21.260230+00:00",
+   "pnl": null,
+   "price": 0.62,
+   "qty": 8,
+   "series": "KXT20MATCH",
+   "settled": null,
+   "side": "yes",
+   "spread": 0.01,
+   "start": "2026-12-26T08:05:00+00:00",
+   "status": "open",
+   "team": "Sydney Sixers",
+   "ticker": "KXT20MATCH-26DEC260205BHSS-SS",
+   "volume": 59107
   }
  ],
- "cash": 4850.3,
+ "cash": 4845.2,
  "refills": [
   {
    "added": 635.09,
@@ -132665,7 +132690,6 @@
   }
  ],
  "seen_events": [
-  "KXLALIGAGAME-26NOV27LEVSAN",
   "KXLALIGAGAME-26NOV28ELCATM",
   "KXLALIGAGAME-26NOV28MCFATH",
   "KXLALIGAGAME-26NOV28RBBRVC",
@@ -137057,6 +137081,7 @@
   "KXT20MATCH-26DEC251830AMLBUTDMELPIR",
   "KXT20MATCH-26DEC252300MDVBHU",
   "KXT20MATCH-26DEC260130CTZBNKSVRCMT",
+  "KXT20MATCH-26DEC260205BHSS",
   "KXT20MATCH-26NOV132230MUMHYD",
   "KXT20MATCH-26NOV140030APTPURA",
   "KXT20MATCH-26NOV140030BIHARSAU",
@@ -138658,5 +138683,5 @@
    "won": 12
   }
  },
- "updated": "2026-12-26T01:37:45.674066+00:00"
+ "updated": "2026-12-26T02:05:21.260230+00:00"
 }
