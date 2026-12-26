@@ -402,35 +402,36 @@
   "401873143",
   "401909101",
   "401910187",
-  "401874417"
+  "401874417",
+  "401874418"
  ],
  "earnings": {},
  "earnings_at": "2026-12-26T15:28:46+00:00",
  "inj_missing": {
   "NBA": {
-   "New Orleans Pelicans|Bennedict Mathurin": [
+   "Milwaukee Bucks|Nate Ament": [
+    "Day-To-Day",
+    "F",
+    "Ament (back) has been ruled out for Wednesday's meeting with Minnesota, Cameron Ezeir of CBS 58 News reports.",
+    1
+   ],
+   "Milwaukee Bucks|Tyler Herro": [
     "Out",
     "G",
-    "Mathurin (foot) is questionable for Saturday's game against the Nets.",
-    11
+    "Herro (lumbar spine spasm) is out for Wednesday's game against the Timberwolves.",
+    1
    ],
    "New Orleans Pelicans|Karlo Matkovic": [
     "Out",
     "F",
     "Matkovic (Achilles) is listed as questionable for Saturday's game against Brooklyn.",
-    10
+    11
    ],
    "Utah Jazz|Lauri Markkanen": [
     "Day-To-Day",
     "F",
     "Markkanen (calf) is listed as questionable for Saturday's game versus Indiana.",
-    3
-   ],
-   "Washington Wizards|Deandre Ayton": [
-    "Out",
-    "C",
-    "Ayton had eight points (4-5 FG), 11 rebounds and two blocks over 19 minutes during Friday's 108-105 win over the Knicks.",
-    11
+    4
    ]
   },
   "NFL": {
@@ -438,37 +439,49 @@
     "Active",
     "LB",
     "",
-    3
+    4
+   ],
+   "Carolina Panthers|Ja'Tavion Sanders": [
+    "Active",
+    "TE",
+    "Sanders is active for Sunday's game against the Saints, Alex Zietlow of The Charlotte Observer reports.",
+    1
    ],
    "Detroit Lions|Bobby Wagner": [
     "Active",
     "LB",
     "Lions head coach Dan Campbell said Friday that Wagner will make his team debut Sunday against the Titans, Richard Silva of The Detroit News reports.",
-    3
+    4
+   ],
+   "Indianapolis Colts|Johnathan Edwards": [
+    "Active",
+    "CB",
+    "",
+    1
    ],
    "Indianapolis Colts|Will Mallory": [
     "Injured Reserve",
     "TE",
     "Mallory (hamstring) was placed on IR on Saturday.",
-    5
+    6
    ],
    "New England Patriots|Matt Pryor": [
     "Active",
     "OT",
     "",
-    9
+    10
    ],
    "Seattle Seahawks|Abraham Lucas": [
     "Active",
     "OT",
     "Lucas (ankle) was a full participant in Wednesday's practice, John Boyle of the Seahawks' official site reports.",
-    10
+    11
    ],
    "Washington Commanders|Jacory Croskey-Merritt": [
     "Active",
     "RB",
     "Croskey-Merritt carried the ball 12 times for 34 yards in Sunday's 22-21 loss to the Falcons.",
-    2
+    3
    ]
   },
   "NHL": {
@@ -476,49 +489,49 @@
     "Injured Reserve",
     "RW",
     "Kane (lower body) is doubtful for Sunday's matchup against Ottawa, per Ben Pope of the Chicago Sun-Times.",
-    7
+    8
    ],
    "Chicago Blackhawks|Spencer Knight": [
     "Day-To-Day",
     "G",
     "day-to-day",
-    4
+    5
    ],
    "Detroit Red Wings|Ben Chiarot": [
     "Day-To-Day",
     "D",
     "day-to-day",
-    2
+    3
    ],
    "Los Angeles Kings|Kevin Fiala": [
     "Day-To-Day",
     "LW",
     "day-to-day",
-    6
+    7
    ],
    "Philadelphia Flyers|Matvei Michkov": [
     "Day-To-Day",
     "RW",
     "day-to-day",
-    3
+    4
    ],
    "San Jose Sharks|Ivar Stenberg": [
     "Day-To-Day",
     "LW",
     "Stenberg (lower body) is not expected to miss much more time, Sheng Peng of San Jose Hockey Now reports Wednesday.",
-    7
+    8
    ],
    "Toronto Maple Leafs|Chris Tanev": [
     "Injured Reserve",
     "D",
     "Tanev (lower body) is day-to-day, according to Mark Masters of TSN on Saturday.",
-    9
+    10
    ],
    "Winnipeg Jets|Elias Salomonsson": [
     "Day-To-Day",
     "D",
     "day-to-day",
-    8
+    9
    ]
   }
  },
@@ -782,27 +795,32 @@
    "Milwaukee Bucks|Caris LeVert": [
     "Out",
     "G",
-    "LeVert (knee) has been ruled out for Wednesday's game against Minnesota."
+    "LeVert (knee) is probable for Sunday's game against Orlando."
    ],
    "Milwaukee Bucks|Jaime Jaquez Jr.": [
     "Out",
     "F",
-    "Jaquez (ankle) is out for Wednesday's game against Minnesota."
+    "Jaquez (ankle) has been ruled out for Sunday's game against the Magic."
+   ],
+   "Milwaukee Bucks|Kel'el Ware": [
+    "Day-To-Day",
+    "C",
+    "Ware (hamstring) is listed as questionable for Sunday's game against the Magic."
+   ],
+   "Milwaukee Bucks|Kyle Kuzma": [
+    "Out",
+    "F",
+    "Kuzma (abdomen) has been ruled out for Sunday's game against the Magic."
    ],
    "Milwaukee Bucks|Myles Turner": [
     "Out",
     "C",
     "The Bucks announced Monday that Turner sustained a sprained right MCL sprain according to Marc J. Spears of ESPN.com during Saturday's 119-111 win over Oklahoma City. An MRI confirmed the injury, and Turner will undergo treatment before being re-evaluated in six weeks."
    ],
-   "Milwaukee Bucks|Nate Ament": [
-    "Day-To-Day",
-    "F",
-    "Ament (back) has been ruled out for Wednesday's meeting with Minnesota, Cameron Ezeir of CBS 58 News reports."
-   ],
-   "Milwaukee Bucks|Tyler Herro": [
+   "Milwaukee Bucks|Ousmane Dieng": [
     "Out",
-    "G",
-    "Herro (lumbar spine spasm) is out for Wednesday's game against the Timberwolves."
+    "F",
+    "Dieng (finger) won't play in Sunday's game against the Magic."
    ],
    "Minnesota Timberwolves|Anthony Edwards": [
     "Out",
@@ -993,6 +1011,11 @@
     "Day-To-Day",
     "F",
     "Brown (back) scored eight points (3-3 FG, 2-2 3Pt) and added a rebound across 10 minutes off the bench in Saturday's 102-98 preseason loss to the Suns."
+   ],
+   "San Antonio Spurs|Victor Wembanyama": [
+    "Day-To-Day",
+    "F",
+    "Wembanyama tallied 41 points (10-24 FG, 2-6 3Pt, 19-22 FT), 13 rebounds, two steals and two blocks across 35 minutes in Friday's 93-91 win over New York."
    ],
    "Toronto Raptors|Jakob Poeltl": [
     "Out",
@@ -1586,6 +1609,11 @@
     "TE",
     "Waller (knee) is listed as doubtful for Sunday's game at Pittsburgh."
    ],
+   "Carolina Panthers|David Moore": [
+    "Active",
+    "WR",
+    "The Panthers elevated Moore from their practice squad to their active roster Saturday, Darin Gantt of the team's official site reports."
+   ],
    "Carolina Panthers|Derrick Brown": [
     "Active",
     "DT",
@@ -1611,11 +1639,6 @@
     "OT",
     "questionable"
    ],
-   "Carolina Panthers|Ja'Tavion Sanders": [
-    "Active",
-    "TE",
-    "Sanders is active for Sunday's game against the Saints, Alex Zietlow of The Charlotte Observer reports."
-   ],
    "Carolina Panthers|Jalen Coker": [
     "Questionable",
     "WR",
@@ -1624,7 +1647,7 @@
    "Carolina Panthers|Jaycee Horn": [
     "Injured Reserve",
     "CB",
-    "Head coach Dave Canales said Monday that Horn (quadriceps) looks ready to return in Week 16, Mike Kaye of ESPN.com reports."
+    "Horn (quadriceps) has been ruled out for Sunday's matchup versus Pittsburgh, Darin Gantt of the team's official site reports."
    ],
    "Carolina Panthers|John Metchie III": [
     "Active",
@@ -2019,7 +2042,7 @@
    "Cleveland Browns|Quincy Williams": [
     "Active",
     "LB",
-    "Williams (concussion) is listed as questionable for Sunday's game against Baltimore, Chris Easterling of the Akron Beacon Journal reports."
+    "Williams (concussion) has passed through the NFL's five-step concussion protocol and no longer has a designation for Sunday's battle versus Baltimore, Mary Kay Cabot of cleveland.com reports."
    ],
    "Cleveland Browns|Quinshon Judkins": [
     "Active",
@@ -2751,11 +2774,6 @@
     "DT",
     "The Colts placed Stewart (calf) on injured reserve Tuesday."
    ],
-   "Indianapolis Colts|Johnathan Edwards": [
-    "Active",
-    "CB",
-    ""
-   ],
    "Indianapolis Colts|Jonathan Taylor": [
     "Active",
     "RB",
@@ -2795,6 +2813,11 @@
     "Active",
     "PK",
     "Shrader made both of his extra-point tries during the Colts' 20-14 loss to the Titans on Sunday."
+   ],
+   "Indianapolis Colts|Tanor Bortolini": [
+    "Questionable",
+    "C",
+    "questionable"
    ],
    "Indianapolis Colts|Tim Smith": [
     "Active",
@@ -5094,9 +5117,9 @@
     "Zadorov (forearm) was moved to injured reserve Saturday, per the NHL media site."
    ],
    "Boston Bruins|Will Borgen": [
-    "Out",
+    "Injured Reserve",
     "D",
-    "Borgen (undisclosed) won't play Saturday against the Islanders or Sunday against the Devils, according to Russ Macias of The Hockey News."
+    "Borgen (undisclosed) was placed on injured reserve Saturday, per the NHL media site."
    ],
    "Buffalo Sabres|Jason Zucker": [
     "Injured Reserve",
@@ -5179,9 +5202,9 @@
     "out"
    ],
    "Columbus Blue Jackets|Dmitri Voronkov": [
-    "Day-To-Day",
+    "Out",
     "LW",
-    "day-to-day"
+    "out"
    ],
    "Dallas Stars|Jason Robertson": [
     "Out",
@@ -5606,17 +5629,17 @@
   }
  },
  "last_counts": {
-  "big_trades": 132,
-  "box_score_rows": 0,
+  "big_trades": 125,
+  "box_score_rows": 76,
   "game_injury_rows": 0,
-  "injury_changes": 1,
+  "injury_changes": 10,
   "sec_new_reports": 0,
   "sec_symbols": 0,
-  "sports_news": 2,
-  "stock_news": 17,
-  "world_news": 10
+  "sports_news": 3,
+  "stock_news": 8,
+  "world_news": 19
  },
- "last_run": "2026-12-26T22:24:12+00:00",
+ "last_run": "2026-12-26T22:52:10+00:00",
  "sec": {},
  "sec_cik": {
   "AAPL": 320193,
@@ -5651,38 +5674,8 @@
  },
  "sec_cik_at": "2026-12-21T04:25:56+00:00",
  "sec_cursor": 6,
- "seconds": 9.6,
+ "seconds": 5.5,
  "seen_ids": [
-  "9c8da60e9584",
-  "722a2bd6f8c4",
-  "4c439e6c6c32",
-  "dfbf37a577ba",
-  "9fc4a1bdd4ed",
-  "90eb24cd23d5",
-  "adc7c0ab140d",
-  "52978a899687",
-  "2fdb23cc29b9",
-  "a36f19c41c3f",
-  "80583a21486e",
-  "070b3513bbeb",
-  "7ae80bac3b47",
-  "7bdb5cfdd02d",
-  "c6ac19178d8e",
-  "373fa5c8b8fb",
-  "f9b7cb36b7f1",
-  "0b4e0a85e9a6",
-  "093cdb387bcb",
-  "dca954620cb7",
-  "c92de50cc442",
-  "36bff02ac6b2",
-  "e3ff5bf6410c",
-  "ef08aabb60bd",
-  "4969e52653ff",
-  "e482f8db2bbd",
-  "8002ec0e6c66",
-  "fbd1c1e54ebb",
-  "12ff58832271",
-  "a94abc422fdc",
   "955fc7af037d",
   "94fd71114a72",
   "9c1933a68d25",
@@ -20652,9 +20645,39 @@
   "adf06888daeb",
   "4737bca5cc38",
   "02733ebbfa36",
-  "92c220e3298e"
+  "92c220e3298e",
+  "7d676a2163fc",
+  "e97675b39788",
+  "bfc5d689dd6a",
+  "15cb5b88b956",
+  "95b2bab27781",
+  "6eccb4252f43",
+  "475140c11130",
+  "64fa52dc095b",
+  "c6cc440b73e1",
+  "21e00c639277",
+  "c9ea820a0cdd",
+  "fc58dcc62fdf",
+  "64fac82dc44c",
+  "0c867a945a7d",
+  "1640d172fd33",
+  "ca0ed096c40a",
+  "522cd6c0bffc",
+  "61de14befcdb",
+  "3fe6d1465e9a",
+  "4bf8d41274b1",
+  "0ad05f620f9f",
+  "d17731dad80d",
+  "84a40b0a4d63",
+  "986386880461",
+  "1c64986b44e8",
+  "c1576c41aa6c",
+  "3d7e084674a5",
+  "e17f0f319df1",
+  "4975dc38c26d",
+  "588fc82ce4a7"
  ],
  "standings_at": "2026-12-26T20:33:24+00:00",
- "stock_cursor": 24,
- "trades_since": "2026-12-26T22:25:50.960915Z"
+ "stock_cursor": 36,
+ "trades_since": "2026-12-26T22:53:45.217228Z"
 }
