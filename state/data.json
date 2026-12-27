@@ -136407,7 +136407,7 @@
    "fair": 0.2387,
    "fee": 0.25,
    "id": "202612271216-KXNFLGAME-26DEC27ARINO-ARI-yes",
-   "last_seen": 0.255,
+   "last_seen": 0.245,
    "league": "NFL",
    "mid": 0.265,
    "payout": null,
@@ -136899,9 +136899,59 @@
    "team": "Houston",
    "ticker": "KXNBAGAME-26DEC27OKCHOU-HOU",
    "volume": 403859
+  },
+  {
+   "close": null,
+   "cost": 4.95,
+   "event": "KXEPLGAME-26DEC27CRYARS",
+   "fair": null,
+   "fee": 0.31,
+   "id": "202612271502-KXEPLGAME-26DEC27CRYARS-CRY-yes",
+   "last_seen": 0.105,
+   "league": "",
+   "mid": 0.105,
+   "payout": null,
+   "placed": "2026-12-27T15:02:40.004060+00:00",
+   "pnl": null,
+   "price": 0.11,
+   "qty": 45,
+   "series": "KXEPLGAME",
+   "settled": null,
+   "side": "yes",
+   "spread": 0.01,
+   "start": "2026-12-27T19:00:00+00:00",
+   "status": "open",
+   "team": "Crystal Palace",
+   "ticker": "KXEPLGAME-26DEC27CRYARS-CRY",
+   "volume": 123162
+  },
+  {
+   "close": null,
+   "cost": 4.7,
+   "event": "KXEPLGAME-26DEC27MUNNFO",
+   "fair": null,
+   "fee": 0.18,
+   "id": "202612271502-KXEPLGAME-26DEC27MUNNFO-MUN-yes",
+   "last_seen": 0.465,
+   "league": "",
+   "mid": 0.465,
+   "payout": null,
+   "placed": "2026-12-27T15:02:40.004060+00:00",
+   "pnl": null,
+   "price": 0.47,
+   "qty": 10,
+   "series": "KXEPLGAME",
+   "settled": null,
+   "side": "yes",
+   "spread": 0.01,
+   "start": "2026-12-27T16:30:00+00:00",
+   "status": "open",
+   "team": "Manchester United",
+   "ticker": "KXEPLGAME-26DEC27MUNNFO-MUN",
+   "volume": 435205
   }
  ],
- "cash": 4637.32,
+ "cash": 4627.18,
  "refills": [
   {
    "added": 635.09,
@@ -142908,5 +142958,5 @@
    "won": 12
   }
  },
- "updated": "2026-12-27T14:34:57.459373+00:00"
+ "updated": "2026-12-27T15:02:40.004060+00:00"
 }
