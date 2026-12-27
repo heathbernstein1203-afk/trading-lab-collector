@@ -429,7 +429,7 @@
   "401910194"
  ],
  "earnings": {},
- "earnings_at": "2026-12-27T03:30:00+00:00",
+ "earnings_at": "2026-12-27T09:30:20+00:00",
  "inj_missing": {
   "NBA": {},
   "NFL": {
@@ -437,7 +437,7 @@
     "Active",
     "S",
     "",
-    4
+    5
    ]
   },
   "NHL": {}
@@ -485,7 +485,7 @@
     "Traore will be re-evaluated in approximately 8-10 weeks due to a right hamstring strain, Michael Scotto of HoopsHype.com reports."
    ],
    "Charlotte Hornets|Coby White": [
-    "Day-To-Day",
+    "Out",
     "G",
     "White (groin) will be re-evaluated after Sunday's game at Miami, Owen Watterson of Buzz City Breakdown reports."
    ],
@@ -562,7 +562,7 @@
    "Denver Nuggets|Spencer Jones": [
     "Out",
     "F",
-    "Jones (thumb) has been ruled out for Friday's game against Golden State."
+    "Jones (thumb) has been ruled out for Sunday's game against Indiana."
    ],
    "Denver Nuggets|Trevon Brazile": [
     "Out",
@@ -970,7 +970,7 @@
     "Green (ankle) was cleared to return to practice Saturday."
    ],
    "Utah Jazz|Jusuf Nurkic": [
-    "Out",
+    "Day-To-Day",
     "C",
     "Nurkic (foot) has been ruled out for Saturday's game against the Pacers."
    ],
@@ -1294,7 +1294,7 @@
    "Baltimore Ravens|Jacoby Brissett": [
     "Active",
     "QB",
-    "Head coach Jesse Minter said that Brissett will remain the Ravens' starting quarterback for Sunday's game against the Browns, Ryan Mink of the Ravens' official site reports."
+    "Lamar Jackson (thumb) is not expected to return this season, which leaves Brissett as the Ravens' starter for the team's final three games of the 2026 campaign, Adam Schefter of ESPN reports."
    ],
    "Baltimore Ravens|Jaylinn Hawkins": [
     "Out",
@@ -1329,7 +1329,7 @@
    "Baltimore Ravens|Kyle Hamilton": [
     "Questionable",
     "S",
-    "Hamilton (groin) is listed as questionable for Sunday's game against Cleveland."
+    "Hamilton (groin) remains listed questionable but is expected to play in Sunday's game against the Browns, Jamison Hensley of ESPN.com reports."
    ],
    "Baltimore Ravens|Lamar Jackson": [
     "Injured Reserve",
@@ -1339,7 +1339,7 @@
    "Baltimore Ravens|Marlon Humphrey": [
     "Questionable",
     "CB",
-    "Humphrey (concussion) is questionable for Sunday's game against Cleveland."
+    "Humphrey (concussion) remains listed questionable but is expected to play in Sunday's game against the Browns, Jamison Hensley of ESPN.com reports."
    ],
    "Baltimore Ravens|Matt Hibner": [
     "Active",
@@ -2344,7 +2344,7 @@
    "Detroit Lions|Penei Sewell": [
     "Injured Reserve",
     "OT",
-    "The Lions placed Sewell (knee) on injured reserve Saturday."
+    "Sewell's right knee injury is more significant than an MCL sprain and will require surgery at some point, but the left tackle is hoping to return this season before undergoing the procedure, Mike Garafolo and Ian Rapoport of NFL Network report."
    ],
    "Detroit Lions|Sam LaPorta": [
     "Active",
@@ -3879,7 +3879,7 @@
    "New York Giants|Ben Sauls": [
     "Active",
     "PK",
-    "Sauls reverted to the Giants' practice squad Monday, per the NFL's transaction log."
+    "Giants head coach John Harbaugh said that Sauls will be elevated from the practice squad to handle kicking duties in Monday's game at Detroit, Dan Duggan of The Athletic reports."
    ],
    "New York Giants|Cam Skattebo": [
     "Active",
@@ -3909,7 +3909,7 @@
    "New York Giants|Dominic Zvada": [
     "Active",
     "PK",
-    ""
+    "Zvada won't be called upon to handle kicking duties in Monday's game against the Lions, as head coach John Harbaugh noted earlier in the week that Ben Sauls will be elevated from the practice squad to serve as the Giants' kicker \"for this week,\" Dan Duggan of The Athletic reports."
    ],
    "New York Giants|Francis Mauigoa": [
     "Active",
@@ -5591,17 +5591,19 @@
   }
  },
  "last_counts": {
-  "big_trades": 43,
+  "big_trades": 47,
   "box_score_rows": 0,
+  "earnings_days": 0,
+  "earnings_results": 0,
   "game_injury_rows": 0,
-  "injury_changes": 1,
+  "injury_changes": 2,
   "sec_new_reports": 0,
   "sec_symbols": 0,
   "sports_news": 1,
-  "stock_news": 26,
-  "world_news": 25
+  "stock_news": 8,
+  "world_news": 22
  },
- "last_run": "2026-12-27T15:02:40+00:00",
+ "last_run": "2026-12-27T15:30:20+00:00",
  "sec": {},
  "sec_cik": {
   "AAPL": 320193,
@@ -5636,39 +5638,8 @@
  },
  "sec_cik_at": "2026-12-21T04:25:56+00:00",
  "sec_cursor": 6,
- "seconds": 5.8,
+ "seconds": 16.9,
  "seen_ids": [
-  "768011fb7281",
-  "13fcebfb6677",
-  "69f144f31885",
-  "9eb39f3dfc60",
-  "3ef665331999",
-  "751601a2fec4",
-  "75987f9bbc4f",
-  "d5e1b187f724",
-  "20da35bf0062",
-  "c5c30840bdd7",
-  "5c8f2b08c800",
-  "38f12186b101",
-  "41638ea30bd2",
-  "3ee51b5c677d",
-  "2cc3f4a06a67",
-  "fee560c182d5",
-  "c03413e98b86",
-  "6cd3f50b038e",
-  "34354c13cdf1",
-  "e5226dc6c481",
-  "2b4795cf6c8f",
-  "827936bf07a8",
-  "d60a6f98cec1",
-  "e24954f9d718",
-  "882d665eaa16",
-  "b59e0b1b91bc",
-  "e86836a547ae",
-  "881315d7f097",
-  "f62211fe5e75",
-  "33ebf302d9cc",
-  "475da85162af",
   "0c216226548e",
   "76ff32ac6760",
   "f21d527bf995",
@@ -20637,9 +20608,40 @@
   "2b02372dad6d",
   "3664cf561f95",
   "8485c313a721",
-  "c1fab2140d8a"
+  "c1fab2140d8a",
+  "d7e332f7efcd",
+  "ad968eb57cbe",
+  "ec0803bc4a08",
+  "a913164e859d",
+  "dd875237937e",
+  "f18c84c5927a",
+  "d4bb63058991",
+  "ad59489282fb",
+  "8726d700d4f9",
+  "b17af49bf22e",
+  "7feada830a7f",
+  "5266ea8d6fb6",
+  "49bf0f65ffe2",
+  "8fb3f9ff7393",
+  "e458f6e16b76",
+  "63d7d3d678f1",
+  "337fcf455d29",
+  "d0602dd1bb03",
+  "974299469dfd",
+  "04f7af1aa395",
+  "1272da911320",
+  "d64e5365aacd",
+  "c33180d76898",
+  "d620c51615a7",
+  "09620e4b6348",
+  "4e5c77520890",
+  "d2413ae531c5",
+  "0156aa367143",
+  "06e4779f1ba2",
+  "2919f1badeb4",
+  "f2ff22c5d7d4"
  ],
  "standings_at": "2026-12-27T08:34:31+00:00",
- "stock_cursor": 24,
- "trades_since": "2026-12-27T15:04:13.404161Z"
+ "stock_cursor": 36,
+ "trades_since": "2026-12-27T15:31:59.113795Z"
 }
