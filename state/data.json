@@ -135882,7 +135882,7 @@
    "fair": null,
    "fee": 0.2,
    "id": "202612270302-KXT20MATCH-26DEC270300ZSPKWN-ZSP-yes",
-   "last_seen": 0.325,
+   "last_seen": 0.165,
    "league": "",
    "mid": 0.43,
    "payout": null,
@@ -135907,7 +135907,7 @@
    "fair": null,
    "fee": 0.18,
    "id": "202612270329-KXT20MATCH-26DEC270315MRST-ST-yes",
-   "last_seen": 0.465,
+   "last_seen": 0.555,
    "league": "",
    "mid": 0.465,
    "payout": null,
@@ -135999,9 +135999,59 @@
    "team": "Tie",
    "ticker": "KXEPLGAME-26DEC27COVCFC-TIE",
    "volume": 12479
+  },
+  {
+   "close": null,
+   "cost": 4.83,
+   "event": "KXEPLGAME-26DEC27COVCFC",
+   "fair": null,
+   "fee": 0.27,
+   "id": "202612270834-KXEPLGAME-26DEC27COVCFC-TIE-yes",
+   "last_seen": 0.225,
+   "league": "",
+   "mid": 0.225,
+   "payout": null,
+   "placed": "2026-12-27T08:34:31.145272+00:00",
+   "pnl": null,
+   "price": 0.23,
+   "qty": 21,
+   "series": "KXEPLGAME",
+   "settled": null,
+   "side": "yes",
+   "spread": 0.01,
+   "start": "2026-12-27T14:00:00+00:00",
+   "status": "open",
+   "team": "Tie",
+   "ticker": "KXEPLGAME-26DEC27COVCFC-TIE",
+   "volume": 12585
+  },
+  {
+   "close": null,
+   "cost": 4.83,
+   "event": "KXT20MATCH-26DEC270830SRIIND",
+   "fair": null,
+   "fee": 0.27,
+   "id": "202612270834-KXT20MATCH-26DEC270830SRIIND-SRI-yes",
+   "last_seen": 0.225,
+   "league": "",
+   "mid": 0.225,
+   "payout": null,
+   "placed": "2026-12-27T08:34:31.145272+00:00",
+   "pnl": null,
+   "price": 0.23,
+   "qty": 21,
+   "series": "KXT20MATCH",
+   "settled": null,
+   "side": "yes",
+   "spread": 0.01,
+   "start": "2026-12-27T14:30:00+00:00",
+   "status": "open",
+   "team": "Sri Lanka",
+   "ticker": "KXT20MATCH-26DEC270830SRIIND-SRI",
+   "volume": 138211
   }
  ],
- "cash": 4808.26,
+ "cash": 4798.06,
  "refills": [
   {
    "added": 635.09,
@@ -136015,7 +136065,6 @@
   }
  ],
  "seen_events": [
-  "KXLIGUE1GAME-26NOV29OLASM",
   "KXLIGUE1GAME-26NOV29TFCREN",
   "KXLIIGAGAME-26DEC011130HPKMIK",
   "KXLIIGAGAME-26DEC021130LUKKOO",
@@ -140405,6 +140454,7 @@
   "KXT20MATCH-26DEC270000MELPIRKERTGR",
   "KXT20MATCH-26DEC270300ZSPKWN",
   "KXT20MATCH-26DEC270315MRST",
+  "KXT20MATCH-26DEC270830SRIIND",
   "KXT20MATCH-26NOV132230MUMHYD",
   "KXT20MATCH-26NOV140030APTPURA",
   "KXT20MATCH-26NOV140030BIHARSAU",
@@ -142008,5 +142058,5 @@
    "won": 12
   }
  },
- "updated": "2026-12-27T08:06:57.762673+00:00"
+ "updated": "2026-12-27T08:34:31.145272+00:00"
 }
