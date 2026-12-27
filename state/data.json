@@ -135835,17 +135835,17 @@
    "last_seen": 0.15,
    "league": "",
    "mid": 0.445,
-   "payout": null,
+   "payout": 0.0,
    "placed": "2026-12-27T02:06:31.772382+00:00",
-   "pnl": null,
+   "pnl": -5.15,
    "price": 0.45,
    "qty": 11,
    "series": "KXT20MATCH",
-   "settled": null,
+   "settled": "2026-12-27T06:43:49.284548+00:00",
    "side": "yes",
    "spread": 0.01,
    "start": "2026-12-27T04:20:00+00:00",
-   "status": "open",
+   "status": "lost",
    "team": "Otago Volts",
    "ticker": "KXT20MATCH-26DEC262220CKOV-OV",
    "volume": 524
@@ -135949,9 +135949,34 @@
    "team": "Kerala Tigers",
    "ticker": "KXT20MATCH-26DEC270000MELPIRKERTGR-KERTGR",
    "volume": 138
+  },
+  {
+   "close": null,
+   "cost": 4.93,
+   "event": "KXVALORANTGAME-26DEC270630EFFUT",
+   "fair": null,
+   "fee": 0.25,
+   "id": "202612270643-KXVALORANTGAME-26DEC270630EFFUT-EF-yes",
+   "last_seen": 0.285,
+   "league": "",
+   "mid": 0.285,
+   "payout": null,
+   "placed": "2026-12-27T06:43:49.284548+00:00",
+   "pnl": null,
+   "price": 0.29,
+   "qty": 17,
+   "series": "KXVALORANTGAME",
+   "settled": null,
+   "side": "yes",
+   "spread": 0.01,
+   "start": "2026-12-27T12:30:00+00:00",
+   "status": "open",
+   "team": "Eternal Fire",
+   "ticker": "KXVALORANTGAME-26DEC270630EFFUT-EF",
+   "volume": 1940
   }
  ],
- "cash": 4810.54,
+ "cash": 4805.36,
  "refills": [
   {
    "added": 635.09,
@@ -135965,7 +135990,6 @@
   }
  ],
  "seen_events": [
-  "KXLIGUE1GAME-26NOV29AUXOLM",
   "KXLIGUE1GAME-26NOV29OLASM",
   "KXLIGUE1GAME-26NOV29TFCREN",
   "KXLIIGAGAME-26DEC011130HPKMIK",
@@ -140783,6 +140807,7 @@
   "KXVALORANTGAME-26DEC221000EFBBL",
   "KXVALORANTGAME-26DEC231000MISATT",
   "KXVALORANTGAME-26DEC261100TTPCFIC",
+  "KXVALORANTGAME-26DEC270630EFFUT",
   "KXVALORANTGAME-26NOV140000ZFAC",
   "KXVALORANTGAME-26NOV140100LNGKBG",
   "KXVALORANTGAME-26NOV140330FPXYOU",
@@ -141680,7 +141705,7 @@
    "won": 21
   },
   "KXT20MATCH": {
-   "avg_clv": -0.0171,
+   "avg_clv": -0.018,
    "avg_price": 0.527,
    "buckets": {
     "10-20c": [
@@ -141696,7 +141721,7 @@
      12
     ],
     "40-50c": [
-     70,
+     71,
      34
     ],
     "50-60c": [
@@ -141720,12 +141745,12 @@
      14
     ]
    },
-   "clv_n": 310,
-   "n": 313,
-   "pnl": -44.77,
-   "roi": -0.051,
-   "staked": 871.77,
-   "win_rate": 0.524,
+   "clv_n": 311,
+   "n": 314,
+   "pnl": -49.92,
+   "roi": -0.057,
+   "staked": 876.92,
+   "win_rate": 0.522,
    "won": 164
   },
   "KXUCLGAME": {
@@ -141958,5 +141983,5 @@
    "won": 12
   }
  },
- "updated": "2026-12-27T06:16:10.344835+00:00"
+ "updated": "2026-12-27T06:43:49.284548+00:00"
 }
