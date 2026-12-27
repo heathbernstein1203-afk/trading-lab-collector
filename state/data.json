@@ -135782,7 +135782,7 @@
    "fair": 0.7732,
    "fee": 0.08,
    "id": "202612262156-KXNBAGAME-26DEC26MEMLAC-MEM-yes",
-   "last_seen": 0.775,
+   "last_seen": 0.785,
    "league": "NBA",
    "mid": 0.765,
    "payout": null,
@@ -135807,7 +135807,7 @@
    "fair": null,
    "fee": 0.14,
    "id": "202612262156-KXT20MATCH-26DEC262145WFCS-CS-yes",
-   "last_seen": 0.645,
+   "last_seen": 0.565,
    "league": "",
    "mid": 0.595,
    "payout": null,
@@ -135832,7 +135832,7 @@
    "fair": null,
    "fee": 0.2,
    "id": "202612270206-KXT20MATCH-26DEC262220CKOV-OV-yes",
-   "last_seen": 0.445,
+   "last_seen": 0.495,
    "league": "",
    "mid": 0.445,
    "payout": null,
@@ -135857,7 +135857,7 @@
    "fair": null,
    "fee": 0.14,
    "id": "202612270302-KXT20MATCH-26DEC262215NBAA-NB-yes",
-   "last_seen": 0.585,
+   "last_seen": 0.58,
    "league": "",
    "mid": 0.585,
    "payout": null,
@@ -135899,9 +135899,34 @@
    "team": "Z Sports",
    "ticker": "KXT20MATCH-26DEC270300ZSPKWN-ZSP",
    "volume": 217
+  },
+  {
+   "close": null,
+   "cost": 4.7,
+   "event": "KXT20MATCH-26DEC270315MRST",
+   "fair": null,
+   "fee": 0.18,
+   "id": "202612270329-KXT20MATCH-26DEC270315MRST-ST-yes",
+   "last_seen": 0.465,
+   "league": "",
+   "mid": 0.465,
+   "payout": null,
+   "placed": "2026-12-27T03:29:40.573113+00:00",
+   "pnl": null,
+   "price": 0.47,
+   "qty": 10,
+   "series": "KXT20MATCH",
+   "settled": null,
+   "side": "yes",
+   "spread": 0.01,
+   "start": "2026-12-27T09:15:00+00:00",
+   "status": "open",
+   "team": "Sydney Thunder",
+   "ticker": "KXT20MATCH-26DEC270315MRST-ST",
+   "volume": 8247
   }
  ],
- "cash": 4772.26,
+ "cash": 4767.38,
  "refills": [
   {
    "added": 635.09,
@@ -135915,7 +135940,6 @@
   }
  ],
  "seen_events": [
-  "KXLIGUE1GAME-26NOV28NICEST",
   "KXLIGUE1GAME-26NOV28PSGFCL",
   "KXLIGUE1GAME-26NOV29AUXOLM",
   "KXLIGUE1GAME-26NOV29OLASM",
@@ -140306,6 +140330,7 @@
   "KXT20MATCH-26DEC262215NBAA",
   "KXT20MATCH-26DEC262220CKOV",
   "KXT20MATCH-26DEC270300ZSPKWN",
+  "KXT20MATCH-26DEC270315MRST",
   "KXT20MATCH-26NOV132230MUMHYD",
   "KXT20MATCH-26NOV140030APTPURA",
   "KXT20MATCH-26NOV140030BIHARSAU",
@@ -141908,5 +141933,5 @@
    "won": 12
   }
  },
- "updated": "2026-12-27T03:02:02.313562+00:00"
+ "updated": "2026-12-27T03:29:40.573113+00:00"
 }
