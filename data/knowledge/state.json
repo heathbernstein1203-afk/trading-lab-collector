@@ -432,7 +432,14 @@
  "earnings_at": "2026-12-27T03:30:00+00:00",
  "inj_missing": {
   "NBA": {},
-  "NFL": {},
+  "NFL": {
+   "Baltimore Ravens|Rayshawn Jenkins": [
+    "Active",
+    "S",
+    "",
+    1
+   ]
+  },
   "NHL": {}
  },
  "injuries": {
@@ -1324,6 +1331,11 @@
     "S",
     "Hamilton (groin) is listed as questionable for Sunday's game against Cleveland."
    ],
+   "Baltimore Ravens|Lamar Jackson": [
+    "Injured Reserve",
+    "QB",
+    "Jackson (thumb) isn't expected to return to the Ravens' lineup this season, Adam Schefter of ESPN reports."
+   ],
    "Baltimore Ravens|Marlon Humphrey": [
     "Questionable",
     "CB",
@@ -1348,11 +1360,6 @@
     "Out",
     "WR",
     "Bateman was indicted Friday by a Georgia grand jury in a domestic case stemming from a June incident, Jamison Hensley of ESPN.com reports."
-   ],
-   "Baltimore Ravens|Rayshawn Jenkins": [
-    "Active",
-    "S",
-    ""
    ],
    "Baltimore Ravens|Roger Rosengarten": [
     "Active",
@@ -5584,17 +5591,17 @@
   }
  },
  "last_counts": {
-  "big_trades": 55,
+  "big_trades": 93,
   "box_score_rows": 0,
   "game_injury_rows": 0,
-  "injury_changes": 0,
+  "injury_changes": 1,
   "sec_new_reports": 0,
   "sec_symbols": 0,
-  "sports_news": 2,
-  "stock_news": 12,
-  "world_news": 13
+  "sports_news": 0,
+  "stock_news": 7,
+  "world_news": 19
  },
- "last_run": "2026-12-27T13:11:53+00:00",
+ "last_run": "2026-12-27T13:39:39+00:00",
  "sec": {},
  "sec_cik": {
   "AAPL": 320193,
@@ -5629,34 +5636,8 @@
  },
  "sec_cik_at": "2026-12-21T04:25:56+00:00",
  "sec_cursor": 6,
- "seconds": 8.1,
+ "seconds": 5.3,
  "seen_ids": [
-  "9a9f1cd8947c",
-  "abb38906d602",
-  "c61512c4a3eb",
-  "72c0987bd6aa",
-  "cf05d18cda94",
-  "f56f2b1d2a9b",
-  "6026ee35aa2f",
-  "659612ef82fe",
-  "014ecd527c78",
-  "dfaa4a5bb8e5",
-  "6e1be71f48ad",
-  "d260af2a23c9",
-  "c26cdad01edd",
-  "d14131ab6148",
-  "41cc6334d44b",
-  "9e1b1b9cb1ae",
-  "589af0f6859b",
-  "cafb5a2c8c1e",
-  "9abea710d29d",
-  "4ac13e038447",
-  "c916f5608d89",
-  "5f7e3872ec91",
-  "6e00d316a684",
-  "38cb14b6795d",
-  "4b40b68a17e1",
-  "afbfb30a13bc",
   "2227fdbebb0d",
   "b3462f04e3b5",
   "d08fa6af4b5e",
@@ -20630,9 +20611,35 @@
   "7cffbcc34780",
   "b0208f49d2ef",
   "e2093e4038c7",
-  "602f6ff7f61e"
+  "602f6ff7f61e",
+  "36d6f12a7aff",
+  "56b0c035fe76",
+  "6510b1b84f2e",
+  "b0bac910ff6a",
+  "154518b92224",
+  "85a03fcc7be8",
+  "c0d3146af927",
+  "26ae34c71001",
+  "081a82927784",
+  "f150541ac795",
+  "e2299c5226be",
+  "3a8dbe821cf3",
+  "08867ad7499d",
+  "560627b99f3d",
+  "9f9d541ee412",
+  "bf908b5712b1",
+  "e0e1b8a8ee80",
+  "a297740e58bf",
+  "f43f8108500b",
+  "181162166513",
+  "2d9aacfe33f8",
+  "f5d783a1ee0f",
+  "95508d1f13d8",
+  "f29e30544c31",
+  "3c3677135ea6",
+  "cfc606bf5086"
  ],
  "standings_at": "2026-12-27T08:34:31+00:00",
- "stock_cursor": 24,
- "trades_since": "2026-12-27T13:13:30.004026Z"
+ "stock_cursor": 36,
+ "trades_since": "2026-12-27T13:41:12.314921Z"
 }
