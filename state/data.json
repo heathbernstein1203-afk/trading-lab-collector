@@ -136099,9 +136099,59 @@
    "team": "Tie",
    "ticker": "KXEPLGAME-26DEC27COVCFC-TIE",
    "volume": 12804
+  },
+  {
+   "close": null,
+   "cost": 4.83,
+   "event": "KXEPLGAME-26DEC27COVCFC",
+   "fair": null,
+   "fee": 0.27,
+   "id": "202612270958-KXEPLGAME-26DEC27COVCFC-TIE-yes",
+   "last_seen": 0.225,
+   "league": "",
+   "mid": 0.225,
+   "payout": null,
+   "placed": "2026-12-27T09:58:02.783901+00:00",
+   "pnl": null,
+   "price": 0.23,
+   "qty": 21,
+   "series": "KXEPLGAME",
+   "settled": null,
+   "side": "yes",
+   "spread": 0.01,
+   "start": "2026-12-27T14:00:00+00:00",
+   "status": "open",
+   "team": "Tie",
+   "ticker": "KXEPLGAME-26DEC27COVCFC-TIE",
+   "volume": 12938
+  },
+  {
+   "close": null,
+   "cost": 5.0,
+   "event": "KXT20MATCH-26DEC270700ALIFPHGHKP",
+   "fair": null,
+   "fee": 0.18,
+   "id": "202612270958-KXT20MATCH-26DEC270700ALIFPHGHKP-ALIFPH-yes",
+   "last_seen": 0.48,
+   "league": "",
+   "mid": 0.48,
+   "payout": null,
+   "placed": "2026-12-27T09:58:02.783901+00:00",
+   "pnl": null,
+   "price": 0.5,
+   "qty": 10,
+   "series": "KXT20MATCH",
+   "settled": null,
+   "side": "yes",
+   "spread": 0.04,
+   "start": "2026-12-27T13:00:00+00:00",
+   "status": "open",
+   "team": "Alif Pharma",
+   "ticker": "KXT20MATCH-26DEC270700ALIFPHGHKP-ALIFPH",
+   "volume": 191
   }
  ],
- "cash": 4787.86,
+ "cash": 4777.58,
  "refills": [
   {
    "added": 635.09,
@@ -136115,7 +136165,6 @@
   }
  ],
  "seen_events": [
-  "KXLIGUE1GAME-26NOV29TFCREN",
   "KXLIIGAGAME-26DEC011130HPKMIK",
   "KXLIIGAGAME-26DEC021130LUKKOO",
   "KXLIIGAGAME-26DEC021130OULTAM",
@@ -140504,6 +140553,7 @@
   "KXT20MATCH-26DEC270000MELPIRKERTGR",
   "KXT20MATCH-26DEC270300ZSPKWN",
   "KXT20MATCH-26DEC270315MRST",
+  "KXT20MATCH-26DEC270700ALIFPHGHKP",
   "KXT20MATCH-26DEC270830SRIIND",
   "KXT20MATCH-26NOV132230MUMHYD",
   "KXT20MATCH-26NOV140030APTPURA",
@@ -142108,5 +142158,5 @@
    "won": 12
   }
  },
- "updated": "2026-12-27T09:30:00.893489+00:00"
+ "updated": "2026-12-27T09:58:02.783901+00:00"
 }
