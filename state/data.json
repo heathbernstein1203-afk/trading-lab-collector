@@ -136026,7 +136026,7 @@
    "volume": 12585
   },
   {
-   "close": null,
+   "close": 0.125,
    "cost": 4.83,
    "event": "KXT20MATCH-26DEC270830SRIIND",
    "fair": null,
@@ -136824,9 +136824,84 @@
    "team": "Philadelphia",
    "ticker": "KXNHLGAME-26DEC27PHICHI-PHI",
    "volume": 16292
+  },
+  {
+   "close": null,
+   "cost": 4.95,
+   "event": "KXEPLGAME-26DEC27CRYARS",
+   "fair": null,
+   "fee": 0.31,
+   "id": "202612271434-KXEPLGAME-26DEC27CRYARS-CRY-yes",
+   "last_seen": 0.105,
+   "league": "",
+   "mid": 0.105,
+   "payout": null,
+   "placed": "2026-12-27T14:34:57.459373+00:00",
+   "pnl": null,
+   "price": 0.11,
+   "qty": 45,
+   "series": "KXEPLGAME",
+   "settled": null,
+   "side": "yes",
+   "spread": 0.01,
+   "start": "2026-12-27T19:00:00+00:00",
+   "status": "open",
+   "team": "Crystal Palace",
+   "ticker": "KXEPLGAME-26DEC27CRYARS-CRY",
+   "volume": 119569
+  },
+  {
+   "close": null,
+   "cost": 4.7,
+   "event": "KXEPLGAME-26DEC27MUNNFO",
+   "fair": null,
+   "fee": 0.18,
+   "id": "202612271434-KXEPLGAME-26DEC27MUNNFO-MUN-yes",
+   "last_seen": 0.465,
+   "league": "",
+   "mid": 0.465,
+   "payout": null,
+   "placed": "2026-12-27T14:34:57.459373+00:00",
+   "pnl": null,
+   "price": 0.47,
+   "qty": 10,
+   "series": "KXEPLGAME",
+   "settled": null,
+   "side": "yes",
+   "spread": 0.01,
+   "start": "2026-12-27T16:30:00+00:00",
+   "status": "open",
+   "team": "Manchester United",
+   "ticker": "KXEPLGAME-26DEC27MUNNFO-MUN",
+   "volume": 361456
+  },
+  {
+   "close": null,
+   "cost": 4.55,
+   "event": "KXNBAGAME-26DEC27OKCHOU",
+   "fair": 0.9115,
+   "fee": 0.03,
+   "id": "202612271434-KXNBAGAME-26DEC27OKCHOU-HOU-yes",
+   "last_seen": 0.905,
+   "league": "NBA",
+   "mid": 0.905,
+   "payout": null,
+   "placed": "2026-12-27T14:34:57.459373+00:00",
+   "pnl": null,
+   "price": 0.91,
+   "qty": 5,
+   "series": "KXNBAGAME",
+   "settled": null,
+   "side": "yes",
+   "spread": 0.01,
+   "start": "2026-12-27T20:30:00+00:00",
+   "status": "open",
+   "team": "Houston",
+   "ticker": "KXNBAGAME-26DEC27OKCHOU-HOU",
+   "volume": 403859
   }
  ],
- "cash": 4652.04,
+ "cash": 4637.32,
  "refills": [
   {
    "added": 635.09,
@@ -136840,7 +136915,6 @@
   }
  ],
  "seen_events": [
-  "KXLIIGAGAME-26DEC051130JOKLAH",
   "KXLIIGAGAME-26DEC081130LAHTAP",
   "KXLIIGAGAME-26DEC081130TPSJYP",
   "KXLIIGAGAME-26DEC081130VAAHIF",
@@ -137077,6 +137151,7 @@
   "KXNBAGAME-26DEC26PHXDAL",
   "KXNBAGAME-26DEC26PORWAS",
   "KXNBAGAME-26DEC26TORORL",
+  "KXNBAGAME-26DEC27OKCHOU",
   "KXNBAGAME-26NOV13ATLCHI",
   "KXNBAGAME-26NOV13CLEMIA",
   "KXNBAGAME-26NOV13GSWSAS",
@@ -142833,5 +142908,5 @@
    "won": 12
   }
  },
- "updated": "2026-12-27T14:07:15.735632+00:00"
+ "updated": "2026-12-27T14:34:57.459373+00:00"
 }
