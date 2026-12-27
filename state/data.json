@@ -135235,17 +135235,17 @@
    "last_seen": 0.565,
    "league": "NBA",
    "mid": 0.555,
-   "payout": null,
+   "payout": 8.0,
    "placed": "2026-12-26T17:19:32.196533+00:00",
-   "pnl": null,
+   "pnl": 3.38,
    "price": 0.56,
    "qty": 8,
    "series": "KXNBAGAME",
-   "settled": null,
+   "settled": "2026-12-27T01:38:46.654752+00:00",
    "side": "yes",
    "spread": 0.01,
    "start": "2026-12-26T23:00:00+00:00",
-   "status": "open",
+   "status": "won",
    "team": "Brooklyn",
    "ticker": "KXNBAGAME-26DEC26NOPBKN-BKN",
    "volume": 71806
@@ -135807,7 +135807,7 @@
    "fair": null,
    "fee": 0.14,
    "id": "202612262156-KXT20MATCH-26DEC262145WFCS-CS-yes",
-   "last_seen": 0.585,
+   "last_seen": 0.575,
    "league": "",
    "mid": 0.595,
    "payout": null,
@@ -135826,7 +135826,7 @@
    "volume": 173
   }
  ],
- "cash": 4740.42,
+ "cash": 4748.42,
  "refills": [
   {
    "added": 635.09,
@@ -141176,7 +141176,7 @@
   },
   "KXNBAGAME": {
    "avg_clv": -0.0053,
-   "avg_price": 0.512,
+   "avg_price": 0.513,
    "buckets": {
     "10-20c": [
      16,
@@ -141195,8 +141195,8 @@
      22
     ],
     "50-60c": [
-     48,
-     25
+     49,
+     26
     ],
     "60-70c": [
      34,
@@ -141215,13 +141215,13 @@
      3
     ]
    },
-   "clv_n": 287,
-   "n": 287,
-   "pnl": -2.09,
-   "roi": -0.003,
-   "staked": 787.09,
-   "win_rate": 0.498,
-   "won": 143
+   "clv_n": 288,
+   "n": 288,
+   "pnl": 1.29,
+   "roi": 0.002,
+   "staked": 791.71,
+   "win_rate": 0.5,
+   "won": 144
   },
   "KXNCAAFGAME": {
    "avg_clv": -0.0062,
@@ -141833,5 +141833,5 @@
    "won": 12
   }
  },
- "updated": "2026-12-27T01:10:55.562060+00:00"
+ "updated": "2026-12-27T01:38:46.654752+00:00"
 }
