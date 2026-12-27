@@ -135924,9 +135924,34 @@
    "team": "Sydney Thunder",
    "ticker": "KXT20MATCH-26DEC270315MRST-ST",
    "volume": 8247
+  },
+  {
+   "close": null,
+   "cost": 4.68,
+   "event": "KXT20MATCH-26DEC270000MELPIRKERTGR",
+   "fair": null,
+   "fee": 0.16,
+   "id": "202612270452-KXT20MATCH-26DEC270000MELPIRKERTGR-KERTGR-yes",
+   "last_seen": 0.515,
+   "league": "",
+   "mid": 0.515,
+   "payout": null,
+   "placed": "2026-12-27T04:52:56.868874+00:00",
+   "pnl": null,
+   "price": 0.52,
+   "qty": 9,
+   "series": "KXT20MATCH",
+   "settled": null,
+   "side": "yes",
+   "spread": 0.01,
+   "start": "2026-12-27T06:00:00+00:00",
+   "status": "open",
+   "team": "Kerala Tigers",
+   "ticker": "KXT20MATCH-26DEC270000MELPIRKERTGR-KERTGR",
+   "volume": 138
   }
  ],
- "cash": 4781.38,
+ "cash": 4776.54,
  "refills": [
   {
    "added": 635.09,
@@ -135940,7 +135965,6 @@
   }
  ],
  "seen_events": [
-  "KXLIGUE1GAME-26NOV28PSGFCL",
   "KXLIGUE1GAME-26NOV29AUXOLM",
   "KXLIGUE1GAME-26NOV29OLASM",
   "KXLIGUE1GAME-26NOV29TFCREN",
@@ -140329,6 +140353,7 @@
   "KXT20MATCH-26DEC262145WFCS",
   "KXT20MATCH-26DEC262215NBAA",
   "KXT20MATCH-26DEC262220CKOV",
+  "KXT20MATCH-26DEC270000MELPIRKERTGR",
   "KXT20MATCH-26DEC270300ZSPKWN",
   "KXT20MATCH-26DEC270315MRST",
   "KXT20MATCH-26NOV132230MUMHYD",
@@ -141933,5 +141958,5 @@
    "won": 12
   }
  },
- "updated": "2026-12-27T04:25:17.842703+00:00"
+ "updated": "2026-12-27T04:52:56.868874+00:00"
 }
