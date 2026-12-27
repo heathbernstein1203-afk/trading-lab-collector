@@ -136410,17 +136410,17 @@
    "last_seen": 0.235,
    "league": "NFL",
    "mid": 0.265,
-   "payout": null,
+   "payout": 0.0,
    "placed": "2026-12-27T12:16:40.885771+00:00",
-   "pnl": null,
+   "pnl": -5.11,
    "price": 0.27,
    "qty": 18,
    "series": "KXNFLGAME",
-   "settled": null,
+   "settled": "2026-12-27T21:31:54.911660+00:00",
    "side": "yes",
    "spread": 0.01,
    "start": "2026-12-27T18:00:00+00:00",
-   "status": "open",
+   "status": "lost",
    "team": "Arizona",
    "ticker": "KXNFLGAME-26DEC27ARINO-ARI",
    "volume": 265994
@@ -136435,17 +136435,17 @@
    "last_seen": 0.625,
    "league": "NFL",
    "mid": 0.595,
-   "payout": null,
+   "payout": 8.0,
    "placed": "2026-12-27T12:16:40.885771+00:00",
-   "pnl": null,
+   "pnl": 3.06,
    "price": 0.6,
    "qty": 8,
    "series": "KXNFLGAME",
-   "settled": null,
+   "settled": "2026-12-27T21:31:54.911660+00:00",
    "side": "yes",
    "spread": 0.01,
    "start": "2026-12-27T18:00:00+00:00",
-   "status": "open",
+   "status": "won",
    "team": "Carolina",
    "ticker": "KXNFLGAME-26DEC27CARPIT-CAR",
    "volume": 435765
@@ -136485,17 +136485,17 @@
    "last_seen": 0.335,
    "league": "NFL",
    "mid": 0.335,
-   "payout": null,
+   "payout": 0.0,
    "placed": "2026-12-27T12:16:40.885771+00:00",
-   "pnl": null,
+   "pnl": -4.98,
    "price": 0.34,
    "qty": 14,
    "series": "KXNFLGAME",
-   "settled": null,
+   "settled": "2026-12-27T21:31:54.911660+00:00",
    "side": "yes",
    "spread": 0.01,
    "start": "2026-12-27T18:00:00+00:00",
-   "status": "open",
+   "status": "lost",
    "team": "Miami",
    "ticker": "KXNFLGAME-26DEC27LACMIA-MIA",
    "volume": 90689
@@ -136535,17 +136535,17 @@
    "last_seen": 0.375,
    "league": "NFL",
    "mid": 0.375,
-   "payout": null,
+   "payout": 0.0,
    "placed": "2026-12-27T12:16:40.885771+00:00",
-   "pnl": null,
+   "pnl": -5.16,
    "price": 0.38,
    "qty": 13,
    "series": "KXNFLGAME",
-   "settled": null,
+   "settled": "2026-12-27T21:31:54.911660+00:00",
    "side": "yes",
    "spread": 0.01,
    "start": "2026-12-27T18:00:00+00:00",
-   "status": "open",
+   "status": "lost",
    "team": "Atlanta",
    "ticker": "KXNFLGAME-26DEC27TBATL-ATL",
    "volume": 121007
@@ -137001,7 +137001,7 @@
    "volume": 489925
   },
   {
-   "close": null,
+   "close": 0.535,
    "cost": 4.72,
    "event": "KXNFLGAME-26DEC27SFKC",
    "fair": 0.5795,
@@ -137026,7 +137026,7 @@
    "volume": 1539151
   },
   {
-   "close": null,
+   "close": 0.425,
    "cost": 4.92,
    "event": "KXNFLGAME-26DEC27TENLV",
    "fair": 0.4108,
@@ -137382,7 +137382,7 @@
    "fair": 0.2547,
    "fee": 0.27,
    "id": "202612271721-KXNBAGAME-26DEC27MILORL-MIL-yes",
-   "last_seen": 0.26,
+   "last_seen": 0.255,
    "league": "NBA",
    "mid": 0.245,
    "payout": null,
@@ -138382,7 +138382,7 @@
    "fair": 0.7831,
    "fee": 0.08,
    "id": "202612272008-KXNBAGAME-26DEC27PHILAC-PHI-yes",
-   "last_seen": 0.745,
+   "last_seen": 0.775,
    "league": "NBA",
    "mid": 0.775,
    "payout": null,
@@ -138507,7 +138507,7 @@
    "fair": null,
    "fee": 0.18,
    "id": "202612272103-KXAHLGAME-26DEC272000TUCSAN-SAN-yes",
-   "last_seen": 0.45,
+   "last_seen": 0.445,
    "league": "",
    "mid": 0.45,
    "payout": null,
@@ -138549,9 +138549,84 @@
    "team": "San Jose Barracuda",
    "ticker": "KXAHLGAME-26DEC272010SJBBAK-SJB",
    "volume": 159
+  },
+  {
+   "close": null,
+   "cost": 4.77,
+   "event": "KXAHLGAME-26DEC271800ONTCOA",
+   "fair": null,
+   "fee": 0.16,
+   "id": "202612272131-KXAHLGAME-26DEC271800ONTCOA-COA-yes",
+   "last_seen": 0.525,
+   "league": "",
+   "mid": 0.525,
+   "payout": null,
+   "placed": "2026-12-27T21:31:54.911660+00:00",
+   "pnl": null,
+   "price": 0.53,
+   "qty": 9,
+   "series": "KXAHLGAME",
+   "settled": null,
+   "side": "yes",
+   "spread": 0.01,
+   "start": "2026-12-27T23:00:00+00:00",
+   "status": "open",
+   "team": "Coachella Valley Firebirds",
+   "ticker": "KXAHLGAME-26DEC271800ONTCOA-COA",
+   "volume": 325
+  },
+  {
+   "close": null,
+   "cost": 4.6,
+   "event": "KXAHLGAME-26DEC272000TUCSAN",
+   "fair": null,
+   "fee": 0.18,
+   "id": "202612272131-KXAHLGAME-26DEC272000TUCSAN-SAN-yes",
+   "last_seen": 0.445,
+   "league": "",
+   "mid": 0.445,
+   "payout": null,
+   "placed": "2026-12-27T21:31:54.911660+00:00",
+   "pnl": null,
+   "price": 0.46,
+   "qty": 10,
+   "series": "KXAHLGAME",
+   "settled": null,
+   "side": "yes",
+   "spread": 0.03,
+   "start": "2026-12-28T01:00:00+00:00",
+   "status": "open",
+   "team": "San Diego Gulls",
+   "ticker": "KXAHLGAME-26DEC272000TUCSAN-SAN",
+   "volume": 429
+  },
+  {
+   "close": null,
+   "cost": 4.41,
+   "event": "KXAHLGAME-26DEC272010SJBBAK",
+   "fair": null,
+   "fee": 0.12,
+   "id": "202612272131-KXAHLGAME-26DEC272010SJBBAK-SJB-yes",
+   "last_seen": 0.62,
+   "league": "",
+   "mid": 0.62,
+   "payout": null,
+   "placed": "2026-12-27T21:31:54.911660+00:00",
+   "pnl": null,
+   "price": 0.63,
+   "qty": 7,
+   "series": "KXAHLGAME",
+   "settled": null,
+   "side": "yes",
+   "spread": 0.02,
+   "start": "2026-12-28T01:10:00+00:00",
+   "status": "open",
+   "team": "San Jose Barracuda",
+   "ticker": "KXAHLGAME-26DEC272010SJBBAK-SJB",
+   "volume": 159
   }
  ],
- "cash": 4431.84,
+ "cash": 4425.6,
  "refills": [
   {
    "added": 635.09,
@@ -144100,19 +144175,19 @@
    "won": 819
   },
   "KXNFLGAME": {
-   "avg_clv": -0.004,
-   "avg_price": 0.53,
+   "avg_clv": -0.0041,
+   "avg_price": 0.525,
    "buckets": {
     "10-20c": [
      5,
      1
     ],
     "20-30c": [
-     11,
+     12,
      1
     ],
     "30-40c": [
-     21,
+     23,
      8
     ],
     "40-50c": [
@@ -144120,8 +144195,8 @@
      2
     ],
     "50-60c": [
-     9,
-     4
+     10,
+     5
     ],
     "60-70c": [
      14,
@@ -144140,13 +144215,13 @@
      4
     ]
    },
-   "clv_n": 93,
-   "n": 93,
-   "pnl": -49.05,
-   "roi": -0.196,
-   "staked": 250.05,
-   "win_rate": 0.462,
-   "won": 43
+   "clv_n": 97,
+   "n": 97,
+   "pnl": -61.24,
+   "roi": -0.227,
+   "staked": 270.24,
+   "win_rate": 0.454,
+   "won": 44
   },
   "KXNHLGAME": {
    "avg_clv": -0.0042,
@@ -144558,5 +144633,5 @@
    "won": 12
   }
  },
- "updated": "2026-12-27T21:03:55.710735+00:00"
+ "updated": "2026-12-27T21:31:54.911660+00:00"
 }
