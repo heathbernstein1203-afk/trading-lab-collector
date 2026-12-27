@@ -135185,17 +135185,17 @@
    "last_seen": 0.305,
    "league": "CFB",
    "mid": 0.345,
-   "payout": null,
+   "payout": 0.0,
    "placed": "2026-12-26T16:51:56.056468+00:00",
-   "pnl": null,
+   "pnl": -5.13,
    "price": 0.35,
    "qty": 14,
    "series": "KXNCAAFGAME",
-   "settled": null,
+   "settled": "2026-12-27T02:06:31.772382+00:00",
    "side": "yes",
    "spread": 0.01,
    "start": "2026-12-26T22:30:00+00:00",
-   "status": "open",
+   "status": "lost",
    "team": "Central Michigan",
    "ticker": "KXNCAAFGAME-26DEC26MRSHCMU-CMU",
    "volume": 37005
@@ -135260,17 +135260,17 @@
    "last_seen": 0.515,
    "league": "NHL",
    "mid": 0.495,
-   "payout": null,
+   "payout": 0.0,
    "placed": "2026-12-26T17:19:32.196533+00:00",
-   "pnl": null,
+   "pnl": -5.18,
    "price": 0.5,
    "qty": 10,
    "series": "KXNHLGAME",
-   "settled": null,
+   "settled": "2026-12-27T02:06:31.772382+00:00",
    "side": "yes",
    "spread": 0.01,
    "start": "2026-12-26T23:00:00+00:00",
-   "status": "open",
+   "status": "lost",
    "team": "Tampa Bay",
    "ticker": "KXNHLGAME-26DEC26TBFLA-TB",
    "volume": 13801
@@ -135824,9 +135824,34 @@
    "team": "Central Stags",
    "ticker": "KXT20MATCH-26DEC262145WFCS-CS",
    "volume": 173
+  },
+  {
+   "close": null,
+   "cost": 4.95,
+   "event": "KXT20MATCH-26DEC262220CKOV",
+   "fair": null,
+   "fee": 0.2,
+   "id": "202612270206-KXT20MATCH-26DEC262220CKOV-OV-yes",
+   "last_seen": 0.445,
+   "league": "",
+   "mid": 0.445,
+   "payout": null,
+   "placed": "2026-12-27T02:06:31.772382+00:00",
+   "pnl": null,
+   "price": 0.45,
+   "qty": 11,
+   "series": "KXT20MATCH",
+   "settled": null,
+   "side": "yes",
+   "spread": 0.01,
+   "start": "2026-12-27T04:20:00+00:00",
+   "status": "open",
+   "team": "Otago Volts",
+   "ticker": "KXT20MATCH-26DEC262220CKOV-OV",
+   "volume": 524
   }
  ],
- "cash": 4748.42,
+ "cash": 4743.27,
  "refills": [
   {
    "added": 635.09,
@@ -135840,7 +135865,6 @@
   }
  ],
  "seen_events": [
-  "KXLIGUE1GAME-26NOV28ANGRCL",
   "KXLIGUE1GAME-26NOV28HACRCS",
   "KXLIGUE1GAME-26NOV28MANLIL",
   "KXLIGUE1GAME-26NOV28NICEST",
@@ -140231,6 +140255,7 @@
   "KXT20MATCH-26DEC260700SODKCCGHKP",
   "KXT20MATCH-26DEC261100ZSPALIFPH",
   "KXT20MATCH-26DEC262145WFCS",
+  "KXT20MATCH-26DEC262220CKOV",
   "KXT20MATCH-26NOV132230MUMHYD",
   "KXT20MATCH-26NOV140030APTPURA",
   "KXT20MATCH-26NOV140030BIHARSAU",
@@ -141224,8 +141249,8 @@
    "won": 144
   },
   "KXNCAAFGAME": {
-   "avg_clv": -0.0062,
-   "avg_price": 0.562,
+   "avg_clv": -0.0063,
+   "avg_price": 0.561,
    "buckets": {
     "10-20c": [
      38,
@@ -141236,7 +141261,7 @@
      13
     ],
     "30-40c": [
-     31,
+     32,
      12
     ],
     "40-50c": [
@@ -141264,12 +141289,12 @@
      33
     ]
    },
-   "clv_n": 376,
-   "n": 376,
-   "pnl": -23.26,
-   "roi": -0.031,
-   "staked": 754.26,
-   "win_rate": 0.561,
+   "clv_n": 377,
+   "n": 377,
+   "pnl": -28.39,
+   "roi": -0.037,
+   "staked": 759.39,
+   "win_rate": 0.56,
    "won": 211
   },
   "KXNCAAMBGAME": {
@@ -141436,7 +141461,7 @@
      20
     ],
     "40-50c": [
-     81,
+     82,
      37
     ],
     "50-60c": [
@@ -141452,12 +141477,12 @@
      6
     ]
    },
-   "clv_n": 291,
-   "n": 291,
-   "pnl": 34.21,
-   "roi": 0.048,
-   "staked": 715.79,
-   "win_rate": 0.54,
+   "clv_n": 292,
+   "n": 292,
+   "pnl": 29.03,
+   "roi": 0.04,
+   "staked": 720.97,
+   "win_rate": 0.538,
    "won": 157
   },
   "KXSAUDIPLGAME": {
@@ -141833,5 +141858,5 @@
    "won": 12
   }
  },
- "updated": "2026-12-27T01:38:46.654752+00:00"
+ "updated": "2026-12-27T02:06:31.772382+00:00"
 }
