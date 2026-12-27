@@ -432,14 +432,7 @@
  "earnings_at": "2026-12-27T03:30:00+00:00",
  "inj_missing": {
   "NBA": {},
-  "NFL": {
-   "Indianapolis Colts|Seth McGowan": [
-    "Active",
-    "RB",
-    "McGowan carried the ball four times for 55 yards and a touchdown in Sunday's 20-14 loss to the Titans.",
-    11
-   ]
-  },
+  "NFL": {},
   "NHL": {}
  },
  "injuries": {
@@ -4654,7 +4647,7 @@
    "Tampa Bay Buccaneers|Bucky Irving": [
     "Out",
     "RB",
-    "Irving (personal/ankle) has been ruled out for Sunday's game in Atlanta, Scott Smith of the Buccaneers' official site reports."
+    "Irving (personal) isn't expected to play again this season, according to Adam Schefter of ESPN."
    ],
    "Tampa Bay Buccaneers|Cade Otton": [
     "Active",
@@ -5591,17 +5584,17 @@
   }
  },
  "last_counts": {
-  "big_trades": 26,
+  "big_trades": 40,
   "box_score_rows": 0,
   "game_injury_rows": 0,
-  "injury_changes": 2,
+  "injury_changes": 1,
   "sec_new_reports": 0,
   "sec_symbols": 0,
-  "sports_news": 3,
-  "stock_news": 6,
-  "world_news": 7
+  "sports_news": 2,
+  "stock_news": 16,
+  "world_news": 14
  },
- "last_run": "2026-12-27T12:16:40+00:00",
+ "last_run": "2026-12-27T12:44:14+00:00",
  "sec": {},
  "sec_cik": {
   "AAPL": 320193,
@@ -5636,40 +5629,8 @@
  },
  "sec_cik_at": "2026-12-21T04:25:56+00:00",
  "sec_cursor": 6,
- "seconds": 4.7,
+ "seconds": 5.4,
  "seen_ids": [
-  "26efa117f178",
-  "eb32c01ba4c7",
-  "bfaeff022e96",
-  "ad9cc5d5149b",
-  "359a66de82ae",
-  "bf6870914dbf",
-  "97aa277248fb",
-  "06d463cb821c",
-  "02dc590bb7fe",
-  "cf7782705170",
-  "825e1c53480e",
-  "6174aded6931",
-  "ab210d9a6c7d",
-  "60d602f40e55",
-  "2b9ceee154bf",
-  "7443be53b743",
-  "e6d90e346bc3",
-  "cceb6946e2a7",
-  "28dbe2344344",
-  "6ee2df7b1b9c",
-  "ca6bddb71c1f",
-  "202bf2dc1dd5",
-  "ee25523f72ca",
-  "02901c50ed2d",
-  "e413c7970a08",
-  "92536029d7fe",
-  "dfbc233343b1",
-  "b949b5cac7d8",
-  "83191f051458",
-  "48220cbadec0",
-  "eb3d986698f1",
-  "ad2a564d1c4a",
   "805ff3d746ad",
   "0aa1d7e19c72",
   "f1568a6d96d3",
@@ -20637,9 +20598,41 @@
   "00b7b65b0930",
   "cfcf981da16a",
   "8108deb1941c",
-  "e46f69885733"
+  "e46f69885733",
+  "a0b55406f5b9",
+  "913784e3b3ed",
+  "7b628db48410",
+  "799f3f118e72",
+  "d9039083331b",
+  "ec05850c1e6a",
+  "90c8bb1b47d5",
+  "eafa9edbcb69",
+  "a18ccd28bda2",
+  "10fab134c04f",
+  "1929ccc58218",
+  "b4db40982c0a",
+  "226ad127fe02",
+  "cc2f5c173343",
+  "9dc71961cb93",
+  "2a0bdad8f023",
+  "597060a502c0",
+  "2e3172b360cd",
+  "9d955a997026",
+  "81927223a9fb",
+  "53ce1b5fca03",
+  "d1b88df5af52",
+  "fa264b35ac77",
+  "cc5112b29498",
+  "f5fa82c8a563",
+  "079312e2fc00",
+  "7872e96297de",
+  "eb5a456d525b",
+  "c802f968c847",
+  "5e85dc15cacf",
+  "e8445159b5c9",
+  "e0aafe25392b"
  ],
  "standings_at": "2026-12-27T08:34:31+00:00",
- "stock_cursor": 0,
- "trades_since": "2026-12-27T12:18:12.622746Z"
+ "stock_cursor": 12,
+ "trades_since": "2026-12-27T12:45:47.103766Z"
 }
