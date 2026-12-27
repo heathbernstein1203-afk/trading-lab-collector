@@ -431,95 +431,89 @@
  "earnings": {},
  "earnings_at": "2026-12-27T09:30:20+00:00",
  "inj_missing": {
-  "NBA": {},
+  "NBA": {
+   "Milwaukee Bucks|Kel'el Ware": [
+    "Day-To-Day",
+    "C",
+    "Ware (hamstring) is listed as questionable for Sunday's game against the Magic.",
+    1
+   ]
+  },
   "NFL": {
+   "Arizona Cardinals|Reggie Virgil": [
+    "Active",
+    "WR",
+    "Virgil secured five of nine targets for 79 yards and one touchdown during Sunday's 35-14 defeat to the Jets.",
+    1
+   ],
+   "Arizona Cardinals|Riley Wilson": [
+    "Active",
+    "LB",
+    "",
+    1
+   ],
+   "Atlanta Falcons|Mike Ford Jr.": [
+    "Active",
+    "CB",
+    "Ford (back) has been ruled out for the remainder of Sunday's game against the Commanders, Will McFadden of the Falcons' official site reports.",
+    1
+   ],
    "Baltimore Ravens|Rayshawn Jenkins": [
     "Active",
     "S",
     "",
-    7
+    8
+   ],
+   "Cleveland Browns|Denzel Boston": [
+    "Active",
+    "WR",
+    "Boston caught one of five targets for 16 yards during Sunday's 21-13 loss to the Giants.",
+    1
+   ],
+   "Cleveland Browns|Shedeur Sanders": [
+    "Active",
+    "QB",
+    "Sanders completed 15 of 25 passes for 208 yards with no touchdowns and two interceptions and rushed eight times for 22 yards in the Browns' 21-13 loss to the Giants on Sunday. He also committed two fumbles, losing one and recovering the other.",
+    1
+   ],
+   "Los Angeles Chargers|Justin Herbert": [
+    "Active",
+    "QB",
+    "Herbert completed 29 of 45 passes for 291 yards with two touchdowns and no interceptions and rushed three times for eight yards in the Chargers' 31-21 loss to the 49ers on Thursday. He also threw a two-point conversion pass.",
+    1
+   ],
+   "Los Angeles Chargers|Omarion Hampton": [
+    "Active",
+    "RB",
+    "Hampton rushed 12 times for 44 yards and brought in four of five targets for 22 yards in the Chargers' 31-21 loss to the 49ers on Thursday. He also lost a fumble.",
+    1
+   ],
+   "Miami Dolphins|Will Kacmarek": [
+    "Active",
+    "TE",
+    "Kacmarek (ankle) does not have an injury designation for Sunday's game against the Packers, David Furones of the South Florida Sun Sentinel reports.",
+    1
+   ],
+   "New England Patriots|Darius Muasau": [
+    "Active",
+    "LB",
+    "",
+    1
+   ],
+   "Tampa Bay Buccaneers|Anthony Nelson": [
+    "Active",
+    "LB",
+    "",
+    1
+   ],
+   "Tampa Bay Buccaneers|Cody Mauch": [
+    "Active",
+    "G",
+    "Mauch (knee/hamstring) is active for Sunday's game versus Baltimore, Scott Smith of the Buccaneers' official site reports.",
+    1
    ]
   },
-  "NHL": {
-   "Buffalo Sabres|Matt Grzelcyk": [
-    "Injured Reserve",
-    "D",
-    "Grzelcyk (lower body) suffered a \"flare-up\" and could be out for at least \"a few days,\" head coach Lindy Ruff told Rachel Lenzi of The Buffalo News on Tuesday.",
-    2
-   ],
-   "Florida Panthers|Jonah Gadjovich": [
-    "Injured Reserve",
-    "LW",
-    "Gadjovich (neck) took the ice Thursday in a non-contact sweater, George Richards of Florida Hockey Now reports.",
-    2
-   ],
-   "New York Islanders|Alexander Romanov": [
-    "Injured Reserve",
-    "D",
-    "ir",
-    2
-   ],
-   "New York Rangers|Igor Shesterkin": [
-    "Injured Reserve",
-    "G",
-    "Shesterkin will require surgery and a lengthy rehab process to address his season-ending right knee injury, Vince Z. Mercogliano of The Athletic reports Sunday.",
-    2
-   ],
-   "New York Rangers|Joe Veleno": [
-    "Injured Reserve",
-    "C",
-    "Veleno (lower body) skated on his own before Friday's practice session, Colin Stephenson of Newsday reports.",
-    2
-   ],
-   "New York Rangers|Oliver Bjorkstrand": [
-    "Injured Reserve",
-    "RW",
-    "Bjorkstrand (upper body) is expected to be sidelined for 2-3 months, Peter Baugh of The Athletic reports Saturday.",
-    2
-   ],
-   "Philadelphia Flyers|Nikita Grebenkin": [
-    "Injured Reserve",
-    "RW",
-    "Grebenkin (back) underwent successful surgery and is expected to miss at least four months.",
-    2
-   ],
-   "Pittsburgh Penguins|Ryan Graves": [
-    "Injured Reserve",
-    "D",
-    "Graves (lower body) is out indefinitely and was placed on injured reserve Sunday.",
-    2
-   ],
-   "St. Louis Blues|Torey Krug": [
-    "Injured Reserve",
-    "D",
-    "Krug (ankle) was placed on long-term injured reserve by the Blues on Monday, per PuckPedia.",
-    2
-   ],
-   "Toronto Maple Leafs|Max Domi": [
-    "Injured Reserve",
-    "C",
-    "Domi (back) was transferred from the non-roster list to long-term injured reserve Wednesday, per PuckPedia.",
-    2
-   ],
-   "Toronto Maple Leafs|Miles Wood": [
-    "Injured Reserve",
-    "LW",
-    "Wood (undisclosed) was transferred to long-term injured reserve Wednesday, David Alter of The Hockey News reports.",
-    2
-   ],
-   "Vancouver Canucks|Thatcher Demko": [
-    "Injured Reserve",
-    "G",
-    "Co-president of hockey operations Henrik Sedin said Monday that he hopes Demko (hip) will be ready to return before Christmas, Kevin Woodley of NHL.com reports.",
-    2
-   ],
-   "Winnipeg Jets|Nick Bjugstad": [
-    "Injured Reserve",
-    "C",
-    "Bjugstad (pectoral), Dawson Mercer, Nico Daws, Alexander Command and a pair of draft picks were traded to the Jets from the Devils on Friday in exchange for Connor Hellebuyck.",
-    2
-   ]
-  }
+  "NHL": {}
  },
  "injuries": {
   "NBA": {
@@ -782,11 +776,6 @@
     "Out",
     "F",
     "Jaquez (ankle) has been ruled out for Sunday's game against the Magic."
-   ],
-   "Milwaukee Bucks|Kel'el Ware": [
-    "Day-To-Day",
-    "C",
-    "Ware (hamstring) is listed as questionable for Sunday's game against the Magic."
    ],
    "Milwaukee Bucks|Kyle Kuzma": [
     "Out",
@@ -1081,9 +1070,9 @@
   },
   "NFL": {
    "Arizona Cardinals|Andrew Wingard": [
-    "Questionable",
+    "Active",
     "S",
-    "The Cardinals activated Wingard (wrist) from injured reserve Saturday, Josh Weinfuss of ESPN.com reports."
+    ""
    ],
    "Arizona Cardinals|Bam Knight": [
     "Active",
@@ -1109,6 +1098,11 @@
     "Active",
     "TE",
     "Higgins caught his only target for 23 yards during Sunday's 35-14 loss versus the Jets."
+   ],
+   "Arizona Cardinals|Evan Hull": [
+    "Out",
+    "RB",
+    "Hull (coach's decision) is inactive for Sunday's game against the Saints."
    ],
    "Arizona Cardinals|Hayden Conner": [
     "Active",
@@ -1141,24 +1135,29 @@
     "Love (ankle) doesn't have a designation for Sunday's game in New Orleans, Josh Weinfuss of ESPN.com reports."
    ],
    "Arizona Cardinals|Joey Aguilar": [
+    "Out",
+    "QB",
+    "inactive"
+   ],
+   "Arizona Cardinals|Josh Johnson": [
     "Active",
     "QB",
-    ""
+    "Johnson is active as the backup quarterback behind starter Carson Beck in Sunday's game against the Saints."
    ],
    "Arizona Cardinals|Karson Sharar": [
     "Out",
     "LB",
-    "Sharar (concussion) has been ruled out for Sunday's game against the Saints, Dani Sureck of the Cardinals' official site reports."
+    "inactive"
    ],
    "Arizona Cardinals|Ke'Shawn Williams": [
-    "Questionable",
+    "Active",
     "WR",
-    "questionable"
+    ""
    ],
    "Arizona Cardinals|Kedon Slovis": [
     "Out",
     "QB",
-    "Slovis (abdomen) has been ruled out for Sunday's game against the Saints, Dani Sureck of the Cardinals' official site reports."
+    "inactive"
    ],
    "Arizona Cardinals|L.J. Collier": [
     "Injured Reserve",
@@ -1166,24 +1165,14 @@
     "Collier (knee) was placed on injured reserve by the Cardinals on Wednesday, Darren Urban of the team's official site reports."
    ],
    "Arizona Cardinals|Lake McRee": [
-    "Active",
+    "Out",
     "TE",
-    "McRee was signed to the Cardinals' active roster Wednesday."
+    "inactive"
    ],
    "Arizona Cardinals|Phillip Dorsett II": [
     "Active",
     "WR",
     "The Cardinals elevated Dorsett from the practice squad to the active roster Saturday, Josh Weinfuss of ESPN.com reports."
-   ],
-   "Arizona Cardinals|Reggie Virgil": [
-    "Active",
-    "WR",
-    "Virgil secured five of nine targets for 79 yards and one touchdown during Sunday's 35-14 defeat to the Jets."
-   ],
-   "Arizona Cardinals|Riley Wilson": [
-    "Active",
-    "LB",
-    ""
    ],
    "Arizona Cardinals|Simi Fehoko": [
     "Active",
@@ -1201,9 +1190,9 @@
     "Jeremiyah Love (ankle) was activated from injured reserve Friday and will operate under a snap count against the Saints on Sunday, Josh Weinfuss of ESPN.com reports."
    ],
    "Arizona Cardinals|Wydett Williams Jr.": [
-    "Questionable",
+    "Out",
     "S",
-    "questionable"
+    "inactive"
    ],
    "Atlanta Falcons|Andy Dalton": [
     "Active",
@@ -1215,15 +1204,20 @@
     "WR",
     "The Falcons elevated Wells from the practice squad to the active roster Saturday."
    ],
+   "Atlanta Falcons|Austin Hooper": [
+    "Out",
+    "TE",
+    "inactive"
+   ],
    "Atlanta Falcons|Bijan Robinson": [
     "Out",
     "RB",
-    "Robinson (knee) has been ruled out for Sunday's game against the Buccaneers, Will McFadden of the Falcons' official site reports."
+    "inactive"
    ],
    "Atlanta Falcons|Billy Bowman Jr.": [
     "Out",
     "CB",
-    "Bowman (hamstring) has been ruled out for Sunday's game against the Buccaneers, Will McFadden of the Falcons' official site reports."
+    "inactive"
    ],
    "Atlanta Falcons|Brian Robinson Jr.": [
     "Active",
@@ -1231,9 +1225,9 @@
     "Robinson will be the Falcons' top running back for Sunday's game against the Buccaneers due to the absence of Bijan Robinson (knee), Will McFadden of the Falcons' official site reports."
    ],
    "Atlanta Falcons|C.J. Henderson": [
-    "Questionable",
+    "Out",
     "CB",
-    "questionable"
+    "inactive"
    ],
    "Atlanta Falcons|Cameron Thomas": [
     "Active",
@@ -1241,9 +1235,9 @@
     ""
    ],
    "Atlanta Falcons|Cameron Williams": [
-    "Active",
+    "Out",
     "OT",
-    ""
+    "inactive"
    ],
    "Atlanta Falcons|Chris Blair": [
     "Active",
@@ -1268,7 +1262,7 @@
    "Atlanta Falcons|Drake London": [
     "Out",
     "WR",
-    "London (concussion) has been ruled out for Sunday's game against the Buccaneers, Will McFadden of the Falcons' official site reports."
+    "inactive"
    ],
    "Atlanta Falcons|Gervon Dexter Sr.": [
     "Active",
@@ -1276,9 +1270,9 @@
     ""
    ],
    "Atlanta Falcons|Jack Strand": [
-    "Active",
+    "Out",
     "QB",
-    ""
+    "inactive"
    ],
    "Atlanta Falcons|Jahan Dotson": [
     "Active",
@@ -1310,11 +1304,6 @@
     "TE",
     "Pitts (foot) doesn't have a designation for Sunday's game versus the Buccaneers, Will McFadden of the Falcons' official site reports."
    ],
-   "Atlanta Falcons|Mike Ford Jr.": [
-    "Active",
-    "CB",
-    "Ford (back) has been ruled out for the remainder of Sunday's game against the Commanders, Will McFadden of the Falcons' official site reports."
-   ],
    "Atlanta Falcons|Olamide Zaccheaus": [
     "Active",
     "WR",
@@ -1331,14 +1320,14 @@
     "Branch likely will see a larger role in the passing game against the Buccaneers on Sunday due to the absence of Drake London (concussion), Will McFadden of the Falcons' official site reports."
    ],
    "Baltimore Ravens|Adam Randall": [
-    "Active",
+    "Out",
     "RB",
-    ""
+    "inactive"
    ],
    "Baltimore Ravens|Aeneas Peebles": [
-    "Active",
+    "Out",
     "DT",
-    ""
+    "inactive"
    ],
    "Baltimore Ravens|Calais Campbell": [
     "Active",
@@ -1351,9 +1340,9 @@
     "Head coach Jesse Minter said Monday that Walker (knee) faces a three-to-four-week recovery, but he's hopeful the wide receiver won't need surgery, Jeff Zrebiec of The Athletic reports."
    ],
    "Baltimore Ravens|Emery Jones Jr.": [
-    "Active",
+    "Out",
     "OT",
-    ""
+    "inactive"
    ],
    "Baltimore Ravens|Ethan Burke": [
     "Active",
@@ -1378,7 +1367,7 @@
    "Baltimore Ravens|Jaylinn Hawkins": [
     "Out",
     "S",
-    "Hawkins (back) has been ruled out for Sunday's clash against Cleveland."
+    "inactive"
    ],
    "Baltimore Ravens|Joe Fagnano": [
     "Active",
@@ -1386,9 +1375,9 @@
     "Ravens head coach Jesse Minter was non-committal Monday when asked if Fagnano would get the chance to start any of the team's final three games of the season, Jamison Hensley of ESPN.com reports. \"We'll see how it shakes out over the next three weeks.\""
    ],
    "Baltimore Ravens|John Jenkins": [
-    "Active",
+    "Out",
     "DT",
-    ""
+    "inactive"
    ],
    "Baltimore Ravens|Josh Cuevas": [
     "Active",
@@ -1396,19 +1385,19 @@
     "Cuevas (concussion) does not have an injury designation for Sunday's game against the Browns."
    ],
    "Baltimore Ravens|Keondre Jackson": [
-    "Questionable",
+    "Active",
     "S",
-    "questionable"
+    ""
    ],
    "Baltimore Ravens|Keyon Martin": [
-    "Questionable",
+    "Out",
     "CB",
-    "questionable"
+    "inactive"
    ],
    "Baltimore Ravens|Kyle Hamilton": [
-    "Questionable",
+    "Active",
     "S",
-    "Hamilton (groin) remains listed questionable but is expected to play in Sunday's game against the Browns, Jamison Hensley of ESPN.com reports."
+    "Hamilton (groin) is active for Sunday's game against the Browns."
    ],
    "Baltimore Ravens|Lamar Jackson": [
     "Injured Reserve",
@@ -1416,7 +1405,7 @@
     "The Ravens aren't expecting to reinstate Jackson (thumb) from injured reserve before the end of the season, sources around the league tell Adam Schefter of ESPN."
    ],
    "Baltimore Ravens|Marlon Humphrey": [
-    "Questionable",
+    "Active",
     "CB",
     "Humphrey (concussion) remains listed as questionable but is expected to play in Sunday's game against the Browns, Jamison Hensley of ESPN.com reports."
    ],
@@ -1433,7 +1422,7 @@
    "Baltimore Ravens|Nate Wiggins": [
     "Out",
     "CB",
-    "Wiggins (concussion) has been ruled out from suiting up Sunday versus the Browns."
+    "inactive"
    ],
    "Baltimore Ravens|Rashod Bateman": [
     "Out",
@@ -1601,9 +1590,9 @@
     ""
    ],
    "Carolina Panthers|Darren Waller": [
-    "Doubtful",
+    "Out",
     "TE",
-    "Waller (knee) is listed as doubtful for Sunday's game at Pittsburgh."
+    "Waller (knee) is inactive for Sunday's game at Pittsburgh, Darin Gantt of the Panthers' official site reports."
    ],
    "Carolina Panthers|David Moore": [
     "Active",
@@ -1626,19 +1615,19 @@
     "The Panthers placed Franks (wrist) on injured reserve Saturday, Darin Gantt of the team's official site reports."
    ],
    "Carolina Panthers|Haynes King": [
-    "Active",
+    "Out",
     "QB",
-    "King (coach's decision) is inactive but will serve as the emergency third quarterback against the Bengals, Darin Gantt of the Panthers' official site  reports."
+    "inactive"
    ],
    "Carolina Panthers|Ikem Ekwonu": [
-    "Questionable",
+    "Out",
     "OT",
     "The Panthers activated Ekwonu (knee) from the reserve/PUP list Saturday, Darin Gantt of the team's official site reports."
    ],
    "Carolina Panthers|Jalen Coker": [
-    "Questionable",
+    "Active",
     "WR",
-    "Coker (quadriceps) is listed as questionable for Sunday's game at Pittsburgh, Sheena Quick of Fox Sports Radio 1340 reports."
+    "Coker (quadriceps) is listed as active Sunday at Pittsburgh, Joe Person of The Athletic reports."
    ],
    "Carolina Panthers|Jaycee Horn": [
     "Injured Reserve",
@@ -1668,7 +1657,7 @@
    "Carolina Panthers|Patrick Jones II": [
     "Out",
     "LB",
-    "Jones (ankle) has been ruled out for Sunday's game against the Steelers."
+    "inactive"
    ],
    "Carolina Panthers|Ryan Fitzgerald": [
     "Active",
@@ -1676,14 +1665,14 @@
     "Fitzgerald made his only field-goal attempt and went 6-for-6 on extra-point tries during Sunday's 45-20 win over the Bengals."
    ],
    "Carolina Panthers|Sam Hecht": [
-    "Active",
+    "Out",
     "C",
-    ""
+    "inactive"
    ],
    "Carolina Panthers|TeRah Edwards": [
-    "Active",
+    "Out",
     "DT",
-    ""
+    "inactive"
    ],
    "Carolina Panthers|Tetairoa McMillan": [
     "Active",
@@ -1960,10 +1949,10 @@
     "PK",
     "Szmyt made both of his field-goal attempts and his sole PAT in the Browns' 21-13 loss to the Giants."
    ],
-   "Cleveland Browns|Denzel Boston": [
-    "Active",
-    "WR",
-    "Boston caught one of five targets for 16 yards during Sunday's 21-13 loss to the Giants."
+   "Cleveland Browns|Derek Barnett": [
+    "Out",
+    "DE",
+    "inactive"
    ],
    "Cleveland Browns|Dylan Sampson": [
     "Active",
@@ -1981,9 +1970,9 @@
     ""
    ],
    "Cleveland Browns|Isaiah Bond": [
-    "Active",
+    "Out",
     "WR",
-    ""
+    "inactive"
    ],
    "Cleveland Browns|Jared Verse": [
     "Active",
@@ -1996,9 +1985,9 @@
     "Jeudy caught his only target for 14 yards during Sunday's 21-13 loss against the Giants."
    ],
    "Cleveland Browns|Justin Jefferson": [
-    "Active",
+    "Out",
     "LB",
-    ""
+    "inactive"
    ],
    "Cleveland Browns|KC Concepcion": [
     "Active",
@@ -2023,7 +2012,7 @@
    "Cleveland Browns|Mike Hall Jr.": [
     "Out",
     "DT",
-    "Hall (concussion) has been ruled out for Sunday's game against the Ravens, Chris Easterling of the Akron Beacon Journal reports."
+    "inactive"
    ],
    "Cleveland Browns|Myles Harden": [
     "Active",
@@ -2031,9 +2020,9 @@
     ""
    ],
    "Cleveland Browns|Parker Brailsford": [
-    "Active",
+    "Out",
     "C",
-    ""
+    "inactive"
    ],
    "Cleveland Browns|Quincy Williams": [
     "Active",
@@ -2055,10 +2044,10 @@
     "LB",
     ""
    ],
-   "Cleveland Browns|Shedeur Sanders": [
-    "Active",
+   "Cleveland Browns|Taylen Green": [
+    "Out",
     "QB",
-    "Sanders completed 15 of 25 passes for 208 yards with no touchdowns and two interceptions and rushed eight times for 22 yards in the Browns' 21-13 loss to the Giants on Sunday. He also committed two fumbles, losing one and recovering the other."
+    "inactive"
    ],
    "Cleveland Browns|Toriano Pride Jr.": [
     "Active",
@@ -2073,12 +2062,12 @@
    "Cleveland Browns|Tyson Campbell": [
     "Out",
     "CB",
-    "Campbell (knee) has been ruled out for Sunday's game against the Ravens, Chris Easterling of the Akron Beacon Journal reports."
+    "inactive"
    ],
    "Cleveland Browns|Tytus Howard": [
-    "Questionable",
+    "Active",
     "OT",
-    "Howard (knee) is considered day-to-day ahead of the Browns' Week 16 matchup with the Ravens, Daniel Oyefusi of ESPN.com reports."
+    ""
    ],
    "Dallas Cowboys|Alijah Clark": [
     "Active",
@@ -2333,7 +2322,7 @@
    "Detroit Lions|Amon-Ra St. Brown": [
     "Questionable",
     "WR",
-    "St. Brown (ribs) is listed as questionable for Monday's game against the Giants."
+    "St. Brown (ribs) believes he can play in Monday night's game against the Giants, per Adam Schefter of ESPN, but the Lions still aren't sure the star wideout will be available for the contest."
    ],
    "Detroit Lions|Blake Miller": [
     "Out",
@@ -3206,9 +3195,9 @@
     "Zuhn (illness) was not listed on the Raiders' official injury report Wednesday."
    ],
    "Los Angeles Chargers|Alex Harkey": [
-    "Active",
+    "Out",
     "G",
-    ""
+    "inactive"
    ],
    "Los Angeles Chargers|Cameron Dicker": [
     "Active",
@@ -3223,12 +3212,12 @@
    "Los Angeles Chargers|Daiyan Henley": [
     "Out",
     "LB",
-    "Henley (knee) has been ruled out for Sunday's game against the Dolphins."
+    "inactive"
    ],
    "Los Angeles Chargers|David Njoku": [
-    "Questionable",
+    "Active",
     "TE",
-    "Njoku (foot) is questionable for Sunday's game against Miami."
+    "Njoku (foot) is active for Sunday's Week 16 game against the Dolphins."
    ],
    "Los Angeles Chargers|Del'Shawn Phillips": [
     "Active",
@@ -3250,6 +3239,11 @@
     "CB",
     "Molden posted 10 tackles (six solo) during the Chargers' 31-21 loss to the 49ers on Thursday."
    ],
+   "Los Angeles Chargers|Greg Desrosiers Jr.": [
+    "Out",
+    "RB",
+    "inactive"
+   ],
    "Los Angeles Chargers|Isaiah World": [
     "Out",
     "OT",
@@ -3261,14 +3255,9 @@
     ""
    ],
    "Los Angeles Chargers|Jake Browning": [
-    "Active",
+    "Out",
     "QB",
-    ""
-   ],
-   "Los Angeles Chargers|Justin Herbert": [
-    "Active",
-    "QB",
-    "Herbert completed 29 of 45 passes for 291 yards with two touchdowns and no interceptions and rushed three times for eight yards in the Chargers' 31-21 loss to the 49ers on Thursday. He also threw a two-point conversion pass."
+    "inactive"
    ],
    "Los Angeles Chargers|KeAndre Lambert-Smith": [
     "Active",
@@ -3286,14 +3275,14 @@
     "Mack registered three tackles (two solo), including 1.0 sacks, one pass defense and one forced fumble during Thursday's 31-21 loss to San Francisco."
    ],
    "Los Angeles Chargers|Kimani Vidal": [
-    "Questionable",
+    "Active",
     "RB",
-    "Vidal (knee) is listed as questionable for Sunday's game against the Dolphins."
+    "Vidal (knee) is active for Sunday's Week 16 matchup against the Dolphins."
    ],
    "Los Angeles Chargers|Kyu Blu Kelly": [
-    "Active",
+    "Out",
     "CB",
-    ""
+    "inactive"
    ],
    "Los Angeles Chargers|Ladd McConkey": [
     "Active",
@@ -3310,11 +3299,6 @@
     "LB",
     "Wax posted 12 tackles (seven solo) during the Chargers' 31-21 loss to the 49ers on Thursday."
    ],
-   "Los Angeles Chargers|Omarion Hampton": [
-    "Active",
-    "RB",
-    "Hampton rushed 12 times for 44 yards and brought in four of five targets for 22 yards in the Chargers' 31-21 loss to the 49ers on Thursday. He also lost a fumble."
-   ],
    "Los Angeles Chargers|Oronde Gadsden": [
     "Active",
     "TE",
@@ -3325,10 +3309,15 @@
     "WR",
     "Johnston brought in six of nine targets for 62 yards in the Chargers' 31-21 loss to the 49ers on Thursday."
    ],
+   "Los Angeles Chargers|RJ Mickens": [
+    "Out",
+    "S",
+    "Mickens (shin) is inactive for Sunday's game against the Dolphins."
+   ],
    "Los Angeles Chargers|Tre' Harris": [
     "Out",
     "WR",
-    "Harris (back) has been ruled out for Sunday's game against the Dolphins."
+    "inactive"
    ],
    "Los Angeles Rams|Blake Corum": [
     "Active",
@@ -3460,10 +3449,15 @@
     "WR",
     "The Dolphins elevated Henning from the practice squad to the active roster Saturday."
    ],
+   "Miami Dolphins|Alan Herron": [
+    "Out",
+    "OT",
+    "inactive"
+   ],
    "Miami Dolphins|Brady Cook": [
-    "Active",
+    "Out",
     "QB",
-    ""
+    "inactive"
    ],
    "Miami Dolphins|Caleb Douglas": [
     "Active",
@@ -3471,9 +3465,9 @@
     "Douglas caught his only target for 26 yards during Sunday's 28-7 loss to Green Bay."
    ],
    "Miami Dolphins|Carlos Washington Jr.": [
-    "Active",
+    "Out",
     "RB",
-    "Washington did not handle any carries and did not catch his only target during Sunday's 28-7 loss at Green Bay. He returned five kicks for 118 yards."
+    "inactive"
    ],
    "Miami Dolphins|Chris Bell": [
     "Active",
@@ -3503,7 +3497,7 @@
    "Miami Dolphins|Jalen Reagor": [
     "Out",
     "WR",
-    "Reagor (groin) has been ruled out for Sunday's game against the Chargers, Marcel Louis-Jacques of ESPN.com reports."
+    "inactive"
    ],
    "Miami Dolphins|Jalen Tolbert": [
     "Active",
@@ -3518,12 +3512,12 @@
    "Miami Dolphins|Jonah Savaiinaea": [
     "Out",
     "G",
-    "Savaiinaea (ankle) has been ruled out for Sunday's contest against the Chargers, Marcel Louis-Jacques of ESPN.com reports."
+    "inactive"
    ],
    "Miami Dolphins|JuJu Brents": [
-    "Questionable",
+    "Out",
     "CB",
-    "questionable"
+    "inactive"
    ],
    "Miami Dolphins|Justin Joly": [
     "Active",
@@ -3566,19 +3560,14 @@
     "Gordon (ankle) does not have an injury designation for Sunday's game against the Chargers, David Furones of the South Florida Sun Sentinel reports."
    ],
    "Miami Dolphins|Trey Moore": [
-    "Questionable",
+    "Active",
     "LB",
     "The Dolphins activated Moore (ankle) from injured reserve Saturday."
-   ],
-   "Miami Dolphins|Will Kacmarek": [
-    "Active",
-    "TE",
-    "Kacmarek (ankle) does not have an injury designation for Sunday's game against the Packers, David Furones of the South Florida Sun Sentinel reports."
    ],
    "Miami Dolphins|Zayne Anderson": [
     "Out",
     "S",
-    "Anderson (neck) has been ruled out for Sunday's tilt against the Chargers, Marcel Louis-Jacques of ESPN.com reports."
+    "inactive"
    ],
    "Minnesota Vikings|Aaron Jones Sr.": [
     "Active",
@@ -3726,12 +3715,12 @@
     "Latu didn't record any statistics in Monday's 23-20 win over the Chiefs while logging two snaps on offense and 21 on special teams."
    ],
    "New England Patriots|Channing Canada": [
-    "Active",
+    "Out",
     "CB",
-    ""
+    "inactive"
    ],
    "New England Patriots|Christian Gonzalez": [
-    "Questionable",
+    "Active",
     "CB",
     "Gonzalez (illness) has been added to the injury report and is questionable for Sunday's game against the Jets."
    ],
@@ -3741,14 +3730,9 @@
     "Kiner didn't appear on Wednesday's injury report."
    ],
    "New England Patriots|Dametrious Crownover": [
-    "Active",
+    "Out",
     "OT",
-    ""
-   ],
-   "New England Patriots|Darius Muasau": [
-    "Active",
-    "LB",
-    ""
+    "inactive"
    ],
    "New England Patriots|DeMario Douglas": [
     "Active",
@@ -3770,6 +3754,11 @@
     "TE",
     "Raridon tallied three catches (on seven targets) for 75 yards and one touchdown during Monday's 23-20 win in Kansas City."
    ],
+   "New England Patriots|Eric Gregory": [
+    "Out",
+    "DT",
+    "inactive"
+   ],
    "New England Patriots|Hunter Henry": [
     "Active",
     "TE",
@@ -3781,9 +3770,9 @@
     "The Patriots signed Westover to their 53-man roster Wednesday."
    ],
    "New England Patriots|Karon Prunty": [
-    "Active",
+    "Out",
     "CB",
-    ""
+    "inactive"
    ],
    "New England Patriots|Kyle Williams": [
     "Active",
@@ -3811,9 +3800,9 @@
     "The Patriots placed Gilliam (wrist) on injured reserve Saturday."
    ],
    "New England Patriots|Rhamondre Stevenson": [
-    "Questionable",
+    "Active",
     "RB",
-    "Stevenson (knee) is expected to play Sunday at the Jets, Ian Rapoport of NFL Network reports."
+    "Stevenson (knee) is listed as active for Sunday's game against the Jets."
    ],
    "New England Patriots|Romeo Doubs": [
     "Active",
@@ -3821,7 +3810,7 @@
     "Doubs caught all three of his targets for 27 yards in Monday night's 23-20 win over the Chiefs."
    ],
    "New England Patriots|Tommy DeVito": [
-    "Questionable",
+    "Active",
     "QB",
     "DeVito (chest/ribs) is slated to play Sunday against the Jets, according to Adam Schefter of ESPN."
    ],
@@ -3838,12 +3827,12 @@
    "New Orleans Saints|Anfernee Jennings": [
     "Out",
     "LB",
-    "Jennings (hamstring) has been ruled out for Sunday's clash against the Cardinals."
+    "inactive"
    ],
    "New Orleans Saints|Asim Richards": [
-    "Active",
+    "Out",
     "OT",
-    ""
+    "inactive"
    ],
    "New Orleans Saints|Audric Estime": [
     "Active",
@@ -3853,12 +3842,12 @@
    "New Orleans Saints|Barion Brown": [
     "Out",
     "WR",
-    "Saints head coach Kellen Moore said Tuesday that Brown (knee) won't play Sunday against the Cardinals, Mike Triplett of NewOrleans.Football reports."
+    "inactive"
    ],
    "New Orleans Saints|Bryce Lance": [
-    "Active",
+    "Out",
     "WR",
-    ""
+    "inactive"
    ],
    "New Orleans Saints|Charlie Smyth": [
     "Active",
@@ -3921,9 +3910,9 @@
     "The Saints placed Emerson (shin) on injured reserve Saturday, Katherine Terrell of ESPN.com reports."
    ],
    "New Orleans Saints|Nathan Shepherd": [
-    "Active",
+    "Out",
     "DT",
-    ""
+    "inactive"
    ],
    "New Orleans Saints|Noah Fant": [
     "Active",
@@ -3948,7 +3937,7 @@
    "New Orleans Saints|Tyler Shough": [
     "Out",
     "QB",
-    "Head coach Kellen Moore said Monday that Shough (shoulder) has been ruled out for the Saints' Week 16 game against the Cardinals, Katherine Terrell of ESPN.com reports."
+    "inactive"
    ],
    "New Orleans Saints|Zamir White": [
     "Active",
@@ -4111,7 +4100,7 @@
     "Bailey (hamstring) is listed as questionable but is expected to play against the Patriots on Sunday, Rich Cimini of ESPN.com reports."
    ],
    "New York Jets|Dylan Parham": [
-    "Doubtful",
+    "Out",
     "G",
     "Parham (knee) has been downgraded from questionable to doubtful for Sunday's game against the Patriots."
    ],
@@ -4336,7 +4325,7 @@
     "Boswell (back) no longer has an injury designation for Sunday's game against the Panthers, Burt Lauten of the Steelers' official site reports."
    ],
    "Pittsburgh Steelers|Cooper Rush": [
-    "Active",
+    "Out",
     "QB",
     "The Steelers signed Rush from the practice squad to the active roster Saturday, Teresa Varley of the team's official site reports."
    ],
@@ -4351,9 +4340,9 @@
     "Washington will be the Steelers' top tight end against the Panthers on Sunday due to the absence of Pat Freiermuth (knee/hamstring), Chris Halicke of DKPittsburghSports.com reports."
    ],
    "Pittsburgh Steelers|Dean Lowry": [
-    "Active",
+    "Out",
     "DE",
-    "Pittsburgh signed Lowry from its practice squad to its 53-man roster Wednesday, Teresa Varley of the Steelers' official site reports."
+    "inactive"
    ],
    "Pittsburgh Steelers|Donte Kent": [
     "Out",
@@ -4366,9 +4355,9 @@
     "Steelers head coach Mike McCarthy said Wednesday that Allar will back up Will Howard moving forward despite the organization's recent signing of Cooper Rush to the practice squad, Nick Farabaugh of PennLive.com reports."
    ],
    "Pittsburgh Steelers|Eli Heidenreich": [
-    "Active",
+    "Out",
     "RB",
-    ""
+    "inactive"
    ],
    "Pittsburgh Steelers|Esezi Otomewo": [
     "Active",
@@ -4391,9 +4380,9 @@
     "Warren rushed 13 times for 19 yards while catching both of his targets for 10 yards in Sunday's 13-13 tie against the Ravens."
    ],
    "Pittsburgh Steelers|Kaden Wetjen": [
-    "Active",
+    "Out",
     "WR",
-    ""
+    "inactive"
    ],
    "Pittsburgh Steelers|Keeanu Benton": [
     "Injured Reserve",
@@ -4408,7 +4397,7 @@
    "Pittsburgh Steelers|Mason Rudolph": [
     "Out",
     "QB",
-    "The Steelers are expecting Rudolph (hamstring) to miss the remainder of the regular season, Ian Rapoport of NFL Network reports."
+    "inactive"
    ],
    "Pittsburgh Steelers|Max Hurleman": [
     "Active",
@@ -4706,11 +4695,6 @@
     "inactive"
    ],
    "Tampa Bay Buccaneers|Alex Anzalone": [
-    "Questionable",
-    "LB",
-    "Anzalone (ankle) is listed as questionable for Sunday's game against Atlanta."
-   ],
-   "Tampa Bay Buccaneers|Anthony Nelson": [
     "Active",
     "LB",
     ""
@@ -4718,7 +4702,7 @@
    "Tampa Bay Buccaneers|Antoine Winfield Jr.": [
     "Out",
     "S",
-    "Winfield (ankle) has been ruled out for Sunday's game against the Falcons."
+    "inactive"
    ],
    "Tampa Bay Buccaneers|Baker Mayfield": [
     "Active",
@@ -4750,20 +4734,15 @@
     "WR",
     "Godwin failed to catch in his only target during Sunday's 32-20 loss to the Saints."
    ],
-   "Tampa Bay Buccaneers|Cody Mauch": [
-    "Active",
-    "G",
-    "Mauch (knee/hamstring) is active for Sunday's game versus Baltimore, Scott Smith of the Buccaneers' official site reports."
-   ],
    "Tampa Bay Buccaneers|Craig Reynolds": [
     "Active",
     "RB",
     "Reynolds signed to the Buccaneers' active roster Wednesday."
    ],
    "Tampa Bay Buccaneers|Easton Stick": [
-    "Active",
+    "Out",
     "QB",
-    ""
+    "inactive"
    ],
    "Tampa Bay Buccaneers|Elijah Roberts": [
     "Active",
@@ -4774,6 +4753,11 @@
     "Active",
     "WR",
     "Egbuka brought in two of three targets for 21 yards in the Buccaneers' 32-20 loss to the Saints on Sunday."
+   ],
+   "Tampa Bay Buccaneers|Jack Pyburn": [
+    "Out",
+    "LB",
+    "inactive"
    ],
    "Tampa Bay Buccaneers|Jalen McMillan": [
     "Active",
@@ -4791,9 +4775,9 @@
     "Trotter registered 14 tackles (two for loss) in Sunday's 32-20 loss to the Saints."
    ],
    "Tampa Bay Buccaneers|Justin Skule": [
-    "Questionable",
+    "Active",
     "OT",
-    "questionable"
+    ""
    ],
    "Tampa Bay Buccaneers|Kameron Johnson": [
     "Injured Reserve",
@@ -4814,6 +4798,11 @@
     "Active",
     "WR",
     "Johnson carried the ball one time for seven yards, hauled in both of his targets for 16 yards and returned one punt for no gain. He also lost a fumble during Tampa Bay's loss to the Saints on Sunday."
+   ],
+   "Tampa Bay Buccaneers|Trevor Keegan": [
+    "Out",
+    "G",
+    "inactive"
    ],
    "Tampa Bay Buccaneers|Tristan Wirfs": [
     "Injured Reserve",
@@ -5137,6 +5126,11 @@
     "C",
     "day-to-day"
    ],
+   "Buffalo Sabres|Matt Grzelcyk": [
+    "Injured Reserve",
+    "D",
+    "Grzelcyk (lower body) suffered a \"flare-up\" and could be out for at least \"a few days,\" head coach Lindy Ruff told Rachel Lenzi of The Buffalo News on Tuesday."
+   ],
    "Buffalo Sabres|Mattias Samuelsson": [
     "Injured Reserve",
     "D",
@@ -5272,6 +5266,11 @@
     "LW",
     "ir"
    ],
+   "Florida Panthers|Jonah Gadjovich": [
+    "Injured Reserve",
+    "LW",
+    "Gadjovich (neck) took the ice Thursday in a non-contact sweater, George Richards of Florida Hockey Now reports."
+   ],
    "Florida Panthers|Sandis Vilmanis": [
     "Day-To-Day",
     "LW",
@@ -5293,19 +5292,19 @@
     "day-to-day"
    ],
    "Montreal Canadiens|Dylan Larkin": [
-    "Day-To-Day",
+    "Out",
     "C",
-    "day-to-day"
+    "out"
    ],
    "Montreal Canadiens|Ivan Demidov": [
-    "Day-To-Day",
+    "Out",
     "RW",
-    "day-to-day"
+    "out"
    ],
    "Montreal Canadiens|Juraj Slafkovsky": [
-    "Day-To-Day",
+    "Out",
     "LW",
-    "Slafkovsky (lower body) is unlikely to be in the lineup Sunday versus the Stars, Eric Engels of Sportsnet reports."
+    "out"
    ],
    "Montreal Canadiens|Kaiden Guhle": [
     "Injured Reserve",
@@ -5331,6 +5330,11 @@
     "Injured Reserve",
     "D",
     "Kovacevic (ankle) was moved to long-term injured reserve Friday."
+   ],
+   "New York Islanders|Alexander Romanov": [
+    "Injured Reserve",
+    "D",
+    "ir"
    ],
    "New York Islanders|Anthony Duclair": [
     "Injured Reserve",
@@ -5377,6 +5381,21 @@
     "RW",
     "Tolvanen (lower body) is expected to be sidelined for the next three and a half to four months, per Vince Z. Mercogliano of The Athletic."
    ],
+   "New York Rangers|Igor Shesterkin": [
+    "Injured Reserve",
+    "G",
+    "Shesterkin will require surgery and a lengthy rehab process to address his season-ending right knee injury, Vince Z. Mercogliano of The Athletic reports Sunday."
+   ],
+   "New York Rangers|Joe Veleno": [
+    "Injured Reserve",
+    "C",
+    "Veleno (lower body) skated on his own before Friday's practice session, Colin Stephenson of Newsday reports."
+   ],
+   "New York Rangers|Oliver Bjorkstrand": [
+    "Injured Reserve",
+    "RW",
+    "Bjorkstrand (upper body) is expected to be sidelined for 2-3 months, Peter Baugh of The Athletic reports Saturday."
+   ],
    "Ottawa Senators|Warren Foegele": [
     "Injured Reserve",
     "LW",
@@ -5391,6 +5410,11 @@
     "Injured Reserve",
     "G",
     "Vladar (lower body) is expected to be out of action for 3-4 weeks, Kevin Kurz of The Athletic reports Monday."
+   ],
+   "Philadelphia Flyers|Nikita Grebenkin": [
+    "Injured Reserve",
+    "RW",
+    "Grebenkin (back) underwent successful surgery and is expected to miss at least four months."
    ],
    "Philadelphia Flyers|Owen Tippett": [
     "Injured Reserve",
@@ -5421,6 +5445,11 @@
     "Injured Reserve",
     "RW",
     "Rakell (upper body) was placed on injured reserve Friday and is considered week-to-week."
+   ],
+   "Pittsburgh Penguins|Ryan Graves": [
+    "Injured Reserve",
+    "D",
+    "Graves (lower body) is out indefinitely and was placed on injured reserve Sunday."
    ],
    "Pittsburgh Penguins|Samuel Girard": [
     "Injured Reserve",
@@ -5472,6 +5501,11 @@
     "C",
     "General manager Alex Steen said Monday that Dube (neck) will likely be unavailable until at least early January, Lou Korac of NHL.com reports."
    ],
+   "St. Louis Blues|Torey Krug": [
+    "Injured Reserve",
+    "D",
+    "Krug (ankle) was placed on long-term injured reserve by the Blues on Monday, per PuckPedia."
+   ],
    "Tampa Bay Lightning|Conor Geekie": [
     "Injured Reserve",
     "C",
@@ -5501,6 +5535,16 @@
     "Injured Reserve",
     "D",
     "ir"
+   ],
+   "Toronto Maple Leafs|Max Domi": [
+    "Injured Reserve",
+    "C",
+    "Domi (back) was transferred from the non-roster list to long-term injured reserve Wednesday, per PuckPedia."
+   ],
+   "Toronto Maple Leafs|Miles Wood": [
+    "Injured Reserve",
+    "LW",
+    "Wood (undisclosed) was transferred to long-term injured reserve Wednesday, David Alter of The Hockey News reports."
    ],
    "Toronto Maple Leafs|William Villeneuve": [
     "Injured Reserve",
@@ -5546,6 +5590,11 @@
     "Injured Reserve",
     "LW",
     "ir-nr"
+   ],
+   "Vancouver Canucks|Thatcher Demko": [
+    "Injured Reserve",
+    "G",
+    "Co-president of hockey operations Henrik Sedin said Monday that he hopes Demko (hip) will be ready to return before Christmas, Kevin Woodley of NHL.com reports."
    ],
    "Vancouver Canucks|Zeev Buium": [
     "Injured Reserve",
@@ -5597,6 +5646,11 @@
     "C",
     "ir"
    ],
+   "Winnipeg Jets|Nick Bjugstad": [
+    "Injured Reserve",
+    "C",
+    "Bjugstad (pectoral), Dawson Mercer, Nico Daws, Alexander Command and a pair of draft picks were traded to the Jets from the Devils on Friday in exchange for Connor Hellebuyck."
+   ],
    "Winnipeg Jets|Nico Daws": [
     "Injured Reserve",
     "G",
@@ -5605,17 +5659,17 @@
   }
  },
  "last_counts": {
-  "big_trades": 71,
+  "big_trades": 76,
   "box_score_rows": 0,
   "game_injury_rows": 0,
-  "injury_changes": 0,
+  "injury_changes": 66,
   "sec_new_reports": 0,
   "sec_symbols": 0,
   "sports_news": 1,
-  "stock_news": 10,
-  "world_news": 27
+  "stock_news": 16,
+  "world_news": 21
  },
- "last_run": "2026-12-27T16:25:55+00:00",
+ "last_run": "2026-12-27T16:53:53+00:00",
  "sec": {},
  "sec_cik": {
   "AAPL": 320193,
@@ -5650,46 +5704,8 @@
  },
  "sec_cik_at": "2026-12-21T04:25:56+00:00",
  "sec_cursor": 6,
- "seconds": 5.0,
+ "seconds": 8.5,
  "seen_ids": [
-  "027ca8f41305",
-  "f8863c16dc67",
-  "8c8990b328dd",
-  "07533786df8b",
-  "a3c9856f4720",
-  "c27e62e243d6",
-  "aac4cd57b52e",
-  "eab336041148",
-  "f0d271c78481",
-  "0368477c9932",
-  "de9cc98f11b7",
-  "a9140d854e06",
-  "cd33ff8f66a1",
-  "634324370490",
-  "a1c48bc80a17",
-  "69fcb5ffb295",
-  "8bb0e370f242",
-  "1f358f2036b9",
-  "7423a8bdcf3a",
-  "069236e2e72d",
-  "8578ed21d420",
-  "a171635dbf09",
-  "11babae717d4",
-  "e040821cf5fc",
-  "b4f0a8d4483c",
-  "fc78396ea03a",
-  "a794c63a07e2",
-  "3f2298eae54d",
-  "31ba7a70fb0a",
-  "2a4210b25fe2",
-  "d9b5ba259db3",
-  "756839a86bc7",
-  "5d5aaaaa87f9",
-  "560e0f99777d",
-  "cc1ff9350227",
-  "d4c0f33611d7",
-  "8d52ce3ce94f",
-  "c2928348f714",
   "e3016aca380d",
   "9b21326c7322",
   "57c02fe653ee",
@@ -20651,9 +20667,47 @@
   "3f3aed8f65ea",
   "09be8120892f",
   "e5e511b80bf2",
-  "497a02f1571c"
+  "497a02f1571c",
+  "bc6f391dca12",
+  "7420921f665b",
+  "3e4f5e5427e6",
+  "ed7827bd5792",
+  "e6b2fe0152a9",
+  "bc479cf40539",
+  "69fb0c5168b1",
+  "4d08e71060ec",
+  "d8a1bb2a4f24",
+  "78288a6d5bef",
+  "6a7cf8179577",
+  "5b2639c65002",
+  "307fd7111097",
+  "28d3794cc3d1",
+  "f4458b30a77a",
+  "e4a11ea5f775",
+  "41a89409f74d",
+  "cc72d185b38f",
+  "13920c1eea09",
+  "a7bc2e695956",
+  "3da719fcac87",
+  "b90e10a91009",
+  "cb6b44535e60",
+  "7a12ca62386c",
+  "c9a8b9fd86cc",
+  "e93d7aa3cb4e",
+  "bde856e4a403",
+  "890bf9f5e8c0",
+  "121ad5ac11f9",
+  "86bf5b02c3a5",
+  "e7e2a9e74a7b",
+  "bc82f37c71e4",
+  "f429b0c1abc8",
+  "d004abccae28",
+  "ed5ae59085a6",
+  "c0dbacfefb32",
+  "1b1b571dc5c5",
+  "2a17ced6985f"
  ],
  "standings_at": "2026-12-27T08:34:31+00:00",
- "stock_cursor": 12,
- "trades_since": "2026-12-27T16:27:27.0109Z"
+ "stock_cursor": 24,
+ "trades_since": "2026-12-27T16:55:30.226126Z"
 }
