@@ -135860,17 +135860,17 @@
    "last_seen": 0.655,
    "league": "",
    "mid": 0.585,
-   "payout": null,
+   "payout": 8.0,
    "placed": "2026-12-27T03:02:02.313562+00:00",
-   "pnl": null,
+   "pnl": 3.14,
    "price": 0.59,
    "qty": 8,
    "series": "KXT20MATCH",
-   "settled": null,
+   "settled": "2026-12-27T07:11:15.883385+00:00",
    "side": "yes",
    "spread": 0.01,
    "start": "2026-12-27T04:15:00+00:00",
-   "status": "open",
+   "status": "won",
    "team": "Northern Brave Men",
    "ticker": "KXT20MATCH-26DEC262215NBAA-NB",
    "volume": 1421
@@ -135976,7 +135976,7 @@
    "volume": 1940
   }
  ],
- "cash": 4805.36,
+ "cash": 4813.36,
  "refills": [
   {
    "added": 635.09,
@@ -141705,7 +141705,7 @@
    "won": 21
   },
   "KXT20MATCH": {
-   "avg_clv": -0.018,
+   "avg_clv": -0.0177,
    "avg_price": 0.527,
    "buckets": {
     "10-20c": [
@@ -141725,8 +141725,8 @@
      34
     ],
     "50-60c": [
-     70,
-     44
+     71,
+     45
     ],
     "60-70c": [
      39,
@@ -141745,13 +141745,13 @@
      14
     ]
    },
-   "clv_n": 311,
-   "n": 314,
-   "pnl": -49.92,
-   "roi": -0.057,
-   "staked": 876.92,
-   "win_rate": 0.522,
-   "won": 164
+   "clv_n": 312,
+   "n": 315,
+   "pnl": -46.78,
+   "roi": -0.053,
+   "staked": 881.78,
+   "win_rate": 0.524,
+   "won": 165
   },
   "KXUCLGAME": {
    "avg_clv": -0.005,
@@ -141983,5 +141983,5 @@
    "won": 12
   }
  },
- "updated": "2026-12-27T06:43:49.284548+00:00"
+ "updated": "2026-12-27T07:11:15.883385+00:00"
 }
