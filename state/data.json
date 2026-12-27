@@ -135335,17 +135335,17 @@
    "last_seen": 0.625,
    "league": "NBA",
    "mid": 0.605,
-   "payout": null,
+   "payout": 8.0,
    "placed": "2026-12-26T18:14:44.041441+00:00",
-   "pnl": null,
+   "pnl": 2.98,
    "price": 0.61,
    "qty": 8,
    "series": "KXNBAGAME",
-   "settled": null,
+   "settled": "2026-12-27T02:34:27.416601+00:00",
    "side": "yes",
    "spread": 0.01,
    "start": "2026-12-27T00:00:00+00:00",
-   "status": "open",
+   "status": "won",
    "team": "Orlando",
    "ticker": "KXNBAGAME-26DEC26TORORL-ORL",
    "volume": 9215
@@ -135385,17 +135385,17 @@
    "last_seen": 0.585,
    "league": "NHL",
    "mid": 0.575,
-   "payout": null,
+   "payout": 0.0,
    "placed": "2026-12-26T18:14:44.041441+00:00",
-   "pnl": null,
+   "pnl": -4.78,
    "price": 0.58,
    "qty": 8,
    "series": "KXNHLGAME",
-   "settled": null,
+   "settled": "2026-12-27T02:34:27.416601+00:00",
    "side": "yes",
    "spread": 0.01,
    "start": "2026-12-27T00:00:00+00:00",
-   "status": "open",
+   "status": "lost",
    "team": "New Jersey",
    "ticker": "KXNHLGAME-26DEC26NJBUF-NJ",
    "volume": 39301
@@ -135851,7 +135851,7 @@
    "volume": 524
   }
  ],
- "cash": 4743.27,
+ "cash": 4751.27,
  "refills": [
   {
    "added": 635.09,
@@ -141200,7 +141200,7 @@
    "won": 12
   },
   "KXNBAGAME": {
-   "avg_clv": -0.0053,
+   "avg_clv": -0.0052,
    "avg_price": 0.513,
    "buckets": {
     "10-20c": [
@@ -141224,8 +141224,8 @@
      26
     ],
     "60-70c": [
-     34,
-     18
+     35,
+     19
     ],
     "70-80c": [
      39,
@@ -141240,13 +141240,13 @@
      3
     ]
    },
-   "clv_n": 288,
-   "n": 288,
-   "pnl": 1.29,
-   "roi": 0.002,
-   "staked": 791.71,
-   "win_rate": 0.5,
-   "won": 144
+   "clv_n": 289,
+   "n": 289,
+   "pnl": 4.27,
+   "roi": 0.005,
+   "staked": 796.73,
+   "win_rate": 0.502,
+   "won": 145
   },
   "KXNCAAFGAME": {
    "avg_clv": -0.0063,
@@ -141449,7 +141449,7 @@
    "won": 43
   },
   "KXNHLGAME": {
-   "avg_clv": -0.0039,
+   "avg_clv": -0.0038,
    "avg_price": 0.501,
    "buckets": {
     "20-30c": [
@@ -141465,7 +141465,7 @@
      37
     ],
     "50-60c": [
-     96,
+     97,
      62
     ],
     "60-70c": [
@@ -141477,12 +141477,12 @@
      6
     ]
    },
-   "clv_n": 292,
-   "n": 292,
-   "pnl": 29.03,
-   "roi": 0.04,
-   "staked": 720.97,
-   "win_rate": 0.538,
+   "clv_n": 293,
+   "n": 293,
+   "pnl": 24.25,
+   "roi": 0.033,
+   "staked": 725.75,
+   "win_rate": 0.536,
    "won": 157
   },
   "KXSAUDIPLGAME": {
@@ -141858,5 +141858,5 @@
    "won": 12
   }
  },
- "updated": "2026-12-27T02:06:31.772382+00:00"
+ "updated": "2026-12-27T02:34:27.416601+00:00"
 }
