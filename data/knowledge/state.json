@@ -429,7 +429,7 @@
   "401910194"
  ],
  "earnings": {},
- "earnings_at": "2026-12-26T21:29:40+00:00",
+ "earnings_at": "2026-12-27T03:30:00+00:00",
  "inj_missing": {
   "NBA": {},
   "NFL": {
@@ -437,31 +437,31 @@
     "Active",
     "CB",
     "",
-    5
+    6
    ],
    "Cincinnati Bengals|Mitchell Tinsley": [
     "Active",
     "WR",
     "",
-    5
+    6
    ],
    "Indianapolis Colts|Seth McGowan": [
     "Active",
     "RB",
     "McGowan carried the ball four times for 55 yards and a touchdown in Sunday's 20-14 loss to the Titans.",
-    4
+    5
    ],
    "Washington Commanders|Fabian Moreau": [
     "Active",
     "CB",
     "",
-    10
+    11
    ],
    "Washington Commanders|Riley Patterson": [
     "Active",
     "PK",
     "The Commanders claimed Patterson off waivers Monday.",
-    9
+    10
    ]
   },
   "NHL": {}
@@ -5615,17 +5615,19 @@
   }
  },
  "last_counts": {
-  "big_trades": 29,
+  "big_trades": 33,
   "box_score_rows": 0,
+  "earnings_days": 0,
+  "earnings_results": 0,
   "game_injury_rows": 0,
-  "injury_changes": 1,
+  "injury_changes": 0,
   "sec_new_reports": 0,
   "sec_symbols": 0,
-  "sports_news": 0,
-  "stock_news": 6,
-  "world_news": 10
+  "sports_news": 11,
+  "stock_news": 15,
+  "world_news": 5
  },
- "last_run": "2026-12-27T09:02:23+00:00",
+ "last_run": "2026-12-27T09:30:00+00:00",
  "sec": {},
  "sec_cik": {
   "AAPL": 320193,
@@ -5660,39 +5662,8 @@
  },
  "sec_cik_at": "2026-12-21T04:25:56+00:00",
  "sec_cursor": 6,
- "seconds": 8.8,
+ "seconds": 17.2,
  "seen_ids": [
-  "3fe32552f39d",
-  "158be47af0b3",
-  "6fc7e99f3124",
-  "82866267bc4b",
-  "f21f88a5db3b",
-  "97e372e3088d",
-  "5cb536f93e49",
-  "ae7a354703ae",
-  "aa85754eae68",
-  "59f158920257",
-  "903e648a24d0",
-  "1f228a26e5be",
-  "6a10017b3baf",
-  "bbec13abc2cf",
-  "f0c42fc4c259",
-  "b448272c6b51",
-  "5f6cab19b147",
-  "d0398897f712",
-  "d0a4826c69ee",
-  "9ed3aae7dc56",
-  "5cd36a6bf372",
-  "dff453894747",
-  "08d9162e2fd8",
-  "ed10f32337cd",
-  "2d537eaa76f6",
-  "ef5ac9665679",
-  "9f868683823b",
-  "b493b3d5cc0d",
-  "eceec54c912a",
-  "be3af36244f4",
-  "879408fbf324",
   "1f856a864a64",
   "ce7bf0eeacf8",
   "970c76661044",
@@ -20661,9 +20632,40 @@
   "7567ee2a931f",
   "35c23102804f",
   "ce6574f698e6",
-  "2657751c0207"
+  "2657751c0207",
+  "e8f0aa912d78",
+  "e7274d3641f7",
+  "a5984a80c30a",
+  "4ac9e16afeb8",
+  "39e0f2a1acb3",
+  "69e7b6013dcf",
+  "f10178513ab1",
+  "1fa7fcccedc1",
+  "e06494f9d7fa",
+  "cec205187dd9",
+  "04ebd7256333",
+  "956a0f0a0c85",
+  "0ee00ab7509f",
+  "8884b450e231",
+  "9a139da4c711",
+  "b2326c703332",
+  "ae610caeac58",
+  "5e8a75aea01e",
+  "f1b203edd2c7",
+  "d826d6f88272",
+  "0a53e6e22e39",
+  "7f3641088687",
+  "caeaa12e3a0f",
+  "725039932d36",
+  "80fdfd221272",
+  "fde36917a89b",
+  "ea22da90b7d6",
+  "6ab2416bb658",
+  "12f2c79e3600",
+  "139c6e952249",
+  "cd6e7d8af6ea"
  ],
  "standings_at": "2026-12-27T08:34:31+00:00",
- "stock_cursor": 12,
- "trades_since": "2026-12-27T09:04:01.827477Z"
+ "stock_cursor": 24,
+ "trades_since": "2026-12-27T09:31:38.301755Z"
 }
