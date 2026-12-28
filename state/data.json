@@ -139007,7 +139007,7 @@
    "fair": null,
    "fee": 0.18,
    "id": "202612280142-KXT20MATCH-26DEC280130WALTACME-ACME-yes",
-   "last_seen": 0.395,
+   "last_seen": 0.255,
    "league": "",
    "mid": 0.45,
    "payout": null,
@@ -139049,9 +139049,34 @@
    "team": "Adelaide Strikers",
    "ticker": "KXT20MATCH-26DEC280315ADSBH-ADS",
    "volume": 22621
+  },
+  {
+   "close": null,
+   "cost": 4.96,
+   "event": "KXT20MATCH-26DEC280700SVRCMTFORT",
+   "fair": null,
+   "fee": 0.14,
+   "id": "202612280714-KXT20MATCH-26DEC280700SVRCMTFORT-FORT-yes",
+   "last_seen": 0.615,
+   "league": "",
+   "mid": 0.615,
+   "payout": null,
+   "placed": "2026-12-28T07:14:35.228855+00:00",
+   "pnl": null,
+   "price": 0.62,
+   "qty": 8,
+   "series": "KXT20MATCH",
+   "settled": null,
+   "side": "yes",
+   "spread": 0.01,
+   "start": "2026-12-28T13:00:00+00:00",
+   "status": "open",
+   "team": "Fortune",
+   "ticker": "KXT20MATCH-26DEC280700SVRCMTFORT-FORT",
+   "volume": 2693
   }
  ],
- "cash": 4726.3,
+ "cash": 4721.2,
  "refills": [
   {
    "added": 635.09,
@@ -139065,7 +139090,6 @@
   }
  ],
  "seen_events": [
-  "KXLIIGAGAME-26DEC261000KOOTAP",
   "KXLIIGAGAME-26DEC261000SAIMIK",
   "KXLIIGAGAME-26NOV131130JOKTPS",
   "KXLIIGAGAME-26NOV131130JYPKOO",
@@ -143455,6 +143479,7 @@
   "KXT20MATCH-26DEC271100SODKCCDUBROY",
   "KXT20MATCH-26DEC280130WALTACME",
   "KXT20MATCH-26DEC280315ADSBH",
+  "KXT20MATCH-26DEC280700SVRCMTFORT",
   "KXT20MATCH-26NOV132230MUMHYD",
   "KXT20MATCH-26NOV140030APTPURA",
   "KXT20MATCH-26NOV140030BIHARSAU",
@@ -145058,5 +145083,5 @@
    "won": 12
   }
  },
- "updated": "2026-12-28T06:46:54.884724+00:00"
+ "updated": "2026-12-28T07:14:35.228855+00:00"
 }
