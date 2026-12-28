@@ -45,10 +45,10 @@
   "2026-12-25": 118.82,
   "2026-12-26": 19.75,
   "2026-12-27": 59.31,
-  "2026-12-28": 119.66
+  "2026-12-28": 124.6
  },
- "last_balance": 2303.73,
- "last_check": "2026-12-28T11:51:34.549978+00:00",
+ "last_balance": 2258.8,
+ "last_check": "2026-12-28T12:19:19.549025+00:00",
  "orders": [
   {
    "bet": "202611131951-KXNCAAFGAME-26NOV14STANVT-VT-yes",
@@ -3617,6 +3617,24 @@
    "resp": "01a2bc65-7358-7222-af4c-b0d2d2332309",
    "retry": 0,
    "t": "2026-12-28T11:23:49.054991+00:00"
+  },
+  {
+   "bet": "202612281219-KXNCAAWBGAME-26DEC28NDPITT-PITT-no",
+   "ok": false,
+   "price": 0.96,
+   "qty": 41,
+   "resp": "{\"error\":{\"code\":\"order_already_exists\",\"message\":\"order already exists\"}}",
+   "retry": 0,
+   "t": "2026-12-28T12:19:19.549025+00:00"
+  },
+  {
+   "bet": "202612281219-KXNCAAWBGAME-26DEC28FRESBGSU-FRES-no",
+   "ok": true,
+   "price": 0.26,
+   "qty": 19,
+   "resp": "01a2bc98-4710-74cd-88ee-688f224a55e8",
+   "retry": 0,
+   "t": "2026-12-28T12:19:19.549025+00:00"
   }
  ],
  "retry": []

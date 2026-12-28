@@ -139057,7 +139057,7 @@
    "fair": null,
    "fee": 0.14,
    "id": "202612280714-KXT20MATCH-26DEC280700SVRCMTFORT-FORT-yes",
-   "last_seen": 0.615,
+   "last_seen": 0.53,
    "league": "",
    "mid": 0.615,
    "payout": null,
@@ -139099,9 +139099,34 @@
    "team": "Dubai Royals",
    "ticker": "KXT20MATCH-26DEC281100DUBROYZSP-DUBROY",
    "volume": 1024
+  },
+  {
+   "close": null,
+   "cost": 4.94,
+   "event": "KXNCAAWBGAME-26DEC28FRESBGSU",
+   "fair": null,
+   "fee": 0.26,
+   "id": "202612281219-KXNCAAWBGAME-26DEC28FRESBGSU-BGSU-yes",
+   "last_seen": 0.25,
+   "league": "",
+   "mid": 0.25,
+   "payout": null,
+   "placed": "2026-12-28T12:19:19.549025+00:00",
+   "pnl": null,
+   "price": 0.26,
+   "qty": 19,
+   "series": "KXNCAAWBGAME",
+   "settled": null,
+   "side": "yes",
+   "spread": 0.02,
+   "start": "2026-12-28T18:00:00+00:00",
+   "status": "open",
+   "team": "Bowling Green",
+   "ticker": "KXNCAAWBGAME-26DEC28FRESBGSU-BGSU",
+   "volume": 469
   }
  ],
- "cash": 4716.67,
+ "cash": 4711.47,
  "refills": [
   {
    "added": 635.09,
@@ -139115,7 +139140,6 @@
   }
  ],
  "seen_events": [
-  "KXLIIGAGAME-26NOV131130JOKTPS",
   "KXLIIGAGAME-26NOV131130JYPKOO",
   "KXLIIGAGAME-26NOV131130MIKHPK",
   "KXLIIGAGAME-26NOV131130TAMSAI",
@@ -142140,6 +142164,7 @@
   "KXNCAAWBGAME-26DEC23NORFHP",
   "KXNCAAWBGAME-26DEC23PROVGTWN",
   "KXNCAAWBGAME-26DEC23XAVHALL",
+  "KXNCAAWBGAME-26DEC28FRESBGSU",
   "KXNCAAWBGAME-26NOV13AMCCTXST",
   "KXNCAAWBGAME-26NOV13AUBTTU",
   "KXNCAAWBGAME-26NOV13CANCOR",
@@ -145108,5 +145133,5 @@
    "won": 12
   }
  },
- "updated": "2026-12-28T11:51:34.549978+00:00"
+ "updated": "2026-12-28T12:19:19.549025+00:00"
 }
