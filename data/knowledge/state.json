@@ -468,19 +468,13 @@
     "Day-To-Day",
     "G",
     "Reaves (illness) is listed as questionable for Sunday's game against the Grizzlies.",
-    10
-   ],
-   "Memphis Grizzlies|Scotty Pippen Jr.": [
-    "Day-To-Day",
-    "G",
-    "Pippen (back) is listed as questionable for Sunday's game against the Lakers.",
     11
    ],
    "Philadelphia 76ers|Joel Embiid": [
     "Out",
     "C",
     "Embiid (ankle) is listed as questionable for Sunday's game against the Clippers.",
-    9
+    10
    ]
   },
   "NFL": {
@@ -488,79 +482,73 @@
     "Active",
     "TE",
     "Higgins caught his only target for 23 yards during Sunday's 35-14 loss versus the Jets.",
-    6
+    7
    ],
    "Atlanta Falcons|Robert Longerbeam": [
     "Active",
     "CB",
     "",
-    8
+    9
    ],
    "Baltimore Ravens|Calais Campbell": [
     "Active",
     "DE",
     "",
-    8
+    9
    ],
    "Baltimore Ravens|Ethan Burke": [
     "Active",
     "LB",
     "",
-    6
+    7
    ],
    "Cleveland Browns|Mason Graham": [
     "Active",
     "DT",
     "",
-    5
+    6
    ],
    "Cleveland Browns|Tylan Wallace": [
     "Active",
     "WR",
     "Wallace returned two punts for 11 yards during Cleveland's loss to the Giants on Sunday",
-    7
+    8
    ],
-   "Jacksonville Jaguars|Parker Washington": [
+   "Jacksonville Jaguars|Jakobi Meyers": [
     "Active",
     "WR",
-    "Washington caught five of eight targets for 33 yards in Sunday's 16-10 win over the Texans.",
-    5
-   ],
-   "Kansas City Chiefs|Jake Briningstool": [
-    "Active",
-    "TE",
-    "Briningstool didn't garner a target during Sunday's 30-20 loss to Cincinnati.",
-    11
+    "Meyers failed to catch any of his five targets during Sunday's 16-10 win over Houston.",
+    1
    ],
    "Las Vegas Raiders|Dalton Johnson": [
     "Active",
     "S",
     "",
-    7
+    8
    ],
    "Los Angeles Chargers|KeAndre Lambert-Smith": [
     "Active",
     "WR",
     "Lambert-Smith caught one of two passes for 20 yards during the Chargers' 31-21 loss to the 49ers on Sunday. He also recorded one tackle on special teams.",
-    5
+    6
    ],
    "San Francisco 49ers|Fred Warner": [
     "Active",
     "LB",
     "Warner posted three solo tackles and a pass defense during the 49ers' 31-21 win over the Chargers on Sunday.",
-    6
+    7
    ],
    "San Francisco 49ers|Jordan James": [
     "Active",
     "RB",
     "James logged five carries for 20 yards and returned two kickoffs for 54 yards during the 49ers' 31-21 win over the Chargers on Thursday.",
-    10
+    11
    ],
    "San Francisco 49ers|Kyle Juszczyk": [
     "Active",
     "FB",
     "Juszczyk brought in both of his passes for six yards and a touchdown during the 49ers' 31-21 win over the Chargers on Sunday.",
-    10
+    11
    ]
   },
   "NHL": {}
@@ -2172,7 +2160,7 @@
    "Dallas Cowboys|Brandon Aubrey": [
     "Active",
     "PK",
-    "Aubrey made his sole field-goal attempt but missed one of his three PATs in the Cowboys' 30-23 loss to the Rams on Sunday."
+    "Aubrey made his only field-goal attempt and went 3-for-3 on extra-point tries during Sunday night's 30-24 loss to Jacksonville."
    ],
    "Dallas Cowboys|Brevyn Spann-Ford": [
     "Active",
@@ -2984,11 +2972,6 @@
     "RB",
     "Dobbins rushed 14 times for 53 yards and caught his only target for three yards during Sunday's 16-10 win over the Texans."
    ],
-   "Jacksonville Jaguars|Jakobi Meyers": [
-    "Active",
-    "WR",
-    "Meyers failed to catch any of his five targets during Sunday's 16-10 win over Houston."
-   ],
    "Jacksonville Jaguars|Jalen Huskey": [
     "Out",
     "S",
@@ -3019,6 +3002,11 @@
     "RB",
     "inactive"
    ],
+   "Jacksonville Jaguars|Parker Washington": [
+    "Active",
+    "WR",
+    "Washington caught one of seven targets for four yards in Sunday's 30-24 win over the Cowboys."
+   ],
    "Jacksonville Jaguars|Quinn Ewers": [
     "Active",
     "QB",
@@ -3032,7 +3020,7 @@
    "Jacksonville Jaguars|Trevor Lawrence": [
     "Active",
     "QB",
-    "The Jaguars announced Thursday that Lawrence has cleared concussion protocol and will start Sunday's contest at Dallas."
+    "Lawrence (concussion) completed 12 of 24 passes for 141 yards, two touchdowns and one interception in Sunday's 30-24 win over the Cowboys. He also rushed four times for 20 yards."
    ],
    "Jacksonville Jaguars|Zach Durfee": [
     "Injured Reserve",
@@ -5769,17 +5757,17 @@
   }
  },
  "last_counts": {
-  "big_trades": 28,
+  "big_trades": 31,
   "box_score_rows": 0,
   "game_injury_rows": 0,
   "injury_changes": 2,
   "sec_new_reports": 0,
   "sec_symbols": 0,
-  "sports_news": 0,
-  "stock_news": 14,
-  "world_news": 15
+  "sports_news": 1,
+  "stock_news": 7,
+  "world_news": 9
  },
- "last_run": "2026-12-28T05:51:45+00:00",
+ "last_run": "2026-12-28T06:19:25+00:00",
  "sec": {},
  "sec_cik": {
   "AAPL": 320193,
@@ -5814,25 +5802,8 @@
  },
  "sec_cik_at": "2026-12-28T04:28:29+00:00",
  "sec_cursor": 6,
- "seconds": 6.2,
+ "seconds": 5.4,
  "seen_ids": [
-  "509ae0fb30d8",
-  "44123528969b",
-  "802f0cd5f061",
-  "7531aa0a2b1a",
-  "ec013fb0269c",
-  "14763c1275fe",
-  "4d5b3bfc4bfc",
-  "7121c056f561",
-  "164e0dea294a",
-  "7ebdfc9a4e79",
-  "b80b63a79db9",
-  "e5d9a76ea37f",
-  "6b6d4fb6c9a9",
-  "2222c8a5e3aa",
-  "6e2e89292362",
-  "03b0f0eb02b3",
-  "3d6557d167ea",
   "f3d8f9f0a995",
   "ff525fc848eb",
   "ffeeebefb20f",
@@ -20815,9 +20786,26 @@
   "fd3d5f5b214a",
   "86af521a6088",
   "fffff14e1208",
-  "ddee1fe193d6"
+  "ddee1fe193d6",
+  "ea1cae6be63f",
+  "2e5a29256bde",
+  "182429d57c0c",
+  "dec99b813e15",
+  "6566f87c9a90",
+  "9027be5e7a73",
+  "3ae355ab2a16",
+  "1956408f9dd2",
+  "29e5b0615796",
+  "85a2b3cbda60",
+  "61e904c55133",
+  "01520da6ae7b",
+  "c9d6a7eed7a9",
+  "9d4f865d833b",
+  "26f112f6eef8",
+  "d1d06e8a017c",
+  "d5c1e4009c99"
  ],
  "standings_at": "2026-12-27T20:36:20+00:00",
- "stock_cursor": 24,
- "trades_since": "2026-12-28T05:53:17.431429Z"
+ "stock_cursor": 36,
+ "trades_since": "2026-12-28T06:20:55.569343Z"
 }
