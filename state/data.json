@@ -139060,17 +139060,17 @@
    "last_seen": 0.46,
    "league": "",
    "mid": 0.615,
-   "payout": null,
+   "payout": 0.0,
    "placed": "2026-12-28T07:14:35.228855+00:00",
-   "pnl": null,
+   "pnl": -5.1,
    "price": 0.62,
    "qty": 8,
    "series": "KXT20MATCH",
-   "settled": null,
+   "settled": "2026-12-28T16:57:56.350798+00:00",
    "side": "yes",
    "spread": 0.01,
    "start": "2026-12-28T13:00:00+00:00",
-   "status": "open",
+   "status": "lost",
    "team": "Fortune",
    "ticker": "KXT20MATCH-26DEC280700SVRCMTFORT-FORT",
    "volume": 2693
@@ -139082,7 +139082,7 @@
    "fair": null,
    "fee": 0.12,
    "id": "202612281123-KXT20MATCH-26DEC281100DUBROYZSP-DUBROY-yes",
-   "last_seen": 0.705,
+   "last_seen": 0.825,
    "league": "",
    "mid": 0.62,
    "payout": null,
@@ -139107,7 +139107,7 @@
    "fair": null,
    "fee": 0.26,
    "id": "202612281219-KXNCAAWBGAME-26DEC28FRESBGSU-BGSU-yes",
-   "last_seen": 0.225,
+   "last_seen": 0.235,
    "league": "",
    "mid": 0.25,
    "payout": null,
@@ -139207,7 +139207,7 @@
    "fair": 0.3696,
    "fee": 0.22,
    "id": "202612281315-KXNCAAFGAME-26DEC28ARMYVT-VT-yes",
-   "last_seen": 0.335,
+   "last_seen": 0.315,
    "league": "CFB",
    "mid": 0.375,
    "payout": null,
@@ -139832,7 +139832,7 @@
    "fair": null,
    "fee": 0.01,
    "id": "202612281601-KXNCAAWBGAME-26DEC28CPSTAN-STAN-yes",
-   "last_seen": 0.99,
+   "last_seen": 0.985,
    "league": "",
    "mid": 0.985,
    "payout": null,
@@ -145605,8 +145605,8 @@
    "won": 21
   },
   "KXT20MATCH": {
-   "avg_clv": -0.0178,
-   "avg_price": 0.526,
+   "avg_clv": -0.0183,
+   "avg_price": 0.527,
    "buckets": {
     "10-20c": [
      20,
@@ -145629,7 +145629,7 @@
      45
     ],
     "60-70c": [
-     39,
+     40,
      24
     ],
     "70-80c": [
@@ -145645,12 +145645,12 @@
      14
     ]
    },
-   "clv_n": 320,
-   "n": 323,
-   "pnl": -70.8,
-   "roi": -0.077,
-   "staked": 921.8,
-   "win_rate": 0.517,
+   "clv_n": 321,
+   "n": 324,
+   "pnl": -75.9,
+   "roi": -0.082,
+   "staked": 926.9,
+   "win_rate": 0.515,
    "won": 167
   },
   "KXUCLGAME": {
@@ -145883,5 +145883,5 @@
    "won": 12
   }
  },
- "updated": "2026-12-28T16:30:00.234168+00:00"
+ "updated": "2026-12-28T16:57:56.350798+00:00"
 }
