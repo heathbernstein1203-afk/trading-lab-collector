@@ -139010,17 +139010,17 @@
    "last_seen": 0.255,
    "league": "",
    "mid": 0.45,
-   "payout": null,
+   "payout": 0.0,
    "placed": "2026-12-28T01:42:11.728551+00:00",
-   "pnl": null,
+   "pnl": -4.88,
    "price": 0.47,
    "qty": 10,
    "series": "KXT20MATCH",
-   "settled": null,
+   "settled": "2026-12-28T10:28:29.359654+00:00",
    "side": "yes",
    "spread": 0.04,
    "start": "2026-12-28T07:30:00+00:00",
-   "status": "open",
+   "status": "lost",
    "team": "Acme",
    "ticker": "KXT20MATCH-26DEC280130WALTACME-ACME",
    "volume": 606
@@ -139057,7 +139057,7 @@
    "fair": null,
    "fee": 0.14,
    "id": "202612280714-KXT20MATCH-26DEC280700SVRCMTFORT-FORT-yes",
-   "last_seen": 0.61,
+   "last_seen": 0.615,
    "league": "",
    "mid": 0.615,
    "payout": null,
@@ -144805,7 +144805,7 @@
    "won": 21
   },
   "KXT20MATCH": {
-   "avg_clv": -0.0176,
+   "avg_clv": -0.0182,
    "avg_price": 0.526,
    "buckets": {
     "10-20c": [
@@ -144821,7 +144821,7 @@
      12
     ],
     "40-50c": [
-     74,
+     75,
      35
     ],
     "50-60c": [
@@ -144845,12 +144845,12 @@
      14
     ]
    },
-   "clv_n": 318,
-   "n": 321,
-   "pnl": -60.74,
-   "roi": -0.067,
-   "staked": 911.74,
-   "win_rate": 0.52,
+   "clv_n": 319,
+   "n": 322,
+   "pnl": -65.62,
+   "roi": -0.072,
+   "staked": 916.62,
+   "win_rate": 0.519,
    "won": 167
   },
   "KXUCLGAME": {
@@ -145083,5 +145083,5 @@
    "won": 12
   }
  },
- "updated": "2026-12-28T10:00:36.803066+00:00"
+ "updated": "2026-12-28T10:28:29.359654+00:00"
 }
