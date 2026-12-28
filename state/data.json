@@ -139210,17 +139210,17 @@
    "last_seen": 0.345,
    "league": "CFB",
    "mid": 0.375,
-   "payout": null,
+   "payout": 0.0,
    "placed": "2026-12-28T13:15:17.705244+00:00",
-   "pnl": null,
+   "pnl": -5.16,
    "price": 0.38,
    "qty": 13,
    "series": "KXNCAAFGAME",
-   "settled": null,
+   "settled": "2026-12-28T22:32:51.267818+00:00",
    "side": "yes",
    "spread": 0.01,
    "start": "2026-12-28T19:00:00+00:00",
-   "status": "open",
+   "status": "lost",
    "team": "Virginia Tech",
    "ticker": "KXNCAAFGAME-26DEC28ARMYVT-VT",
    "volume": 202483
@@ -139460,17 +139460,17 @@
    "last_seen": 0.985,
    "league": "NCAAMB",
    "mid": 0.985,
-   "payout": null,
+   "payout": 5.0,
    "placed": "2026-12-28T14:10:53.585506+00:00",
-   "pnl": null,
+   "pnl": 0.04,
    "price": 0.99,
    "qty": 5,
    "series": "KXNCAAMBGAME",
-   "settled": null,
+   "settled": "2026-12-28T22:32:51.267818+00:00",
    "side": "no",
    "spread": 0.01,
    "start": "2026-12-28T20:00:00+00:00",
-   "status": "open",
+   "status": "won",
    "team": "Southern University at New Orleans",
    "ticker": "KXNCAAMBGAME-26DEC28SUNOSOU-SUNO",
    "volume": 123914
@@ -139485,17 +139485,17 @@
    "last_seen": 0.985,
    "league": "",
    "mid": 0.985,
-   "payout": null,
+   "payout": 5.0,
    "placed": "2026-12-28T14:10:53.585506+00:00",
-   "pnl": null,
+   "pnl": 0.04,
    "price": 0.99,
    "qty": 5,
    "series": "KXNCAAWBGAME",
-   "settled": null,
+   "settled": "2026-12-28T22:32:51.267818+00:00",
    "side": "no",
    "spread": 0.01,
    "start": "2026-12-28T20:00:00+00:00",
-   "status": "open",
+   "status": "won",
    "team": "Georgia Southern",
    "ticker": "KXNCAAWBGAME-26DEC28GASOUGA-GASO",
    "volume": 10330
@@ -139851,7 +139851,7 @@
    "volume": 1048
   },
   {
-   "close": null,
+   "close": 0.995,
    "cost": 4.83,
    "event": "KXNCAAWBGAME-26DEC28UVMDART",
    "fair": null,
@@ -140432,7 +140432,7 @@
    "fair": 0.4326,
    "fee": 0.19,
    "id": "202612281917-KXNHLGAME-26DEC28SJWPG-SJ-yes",
-   "last_seen": 0.435,
+   "last_seen": 0.445,
    "league": "NHL",
    "mid": 0.435,
    "payout": null,
@@ -140907,7 +140907,7 @@
    "fair": 0.3219,
    "fee": 0.22,
    "id": "202612282137-KXNBAGAME-26DEC28MINDEN-MIN-yes",
-   "last_seen": 0.34,
+   "last_seen": 0.335,
    "league": "NBA",
    "mid": 0.335,
    "payout": null,
@@ -140999,9 +140999,84 @@
    "team": "Rockford Icehogs",
    "ticker": "KXAHLGAME-26DEC281930ROCMIL-ROC",
    "volume": 3529
+  },
+  {
+   "close": null,
+   "cost": 4.62,
+   "event": "KXAHLGAME-26DEC281830CHACLE",
+   "fair": null,
+   "fee": 0.19,
+   "id": "202612282232-KXAHLGAME-26DEC281830CHACLE-CLE-yes",
+   "last_seen": 0.41,
+   "league": "",
+   "mid": 0.41,
+   "payout": null,
+   "placed": "2026-12-28T22:32:51.267818+00:00",
+   "pnl": null,
+   "price": 0.42,
+   "qty": 11,
+   "series": "KXAHLGAME",
+   "settled": null,
+   "side": "yes",
+   "spread": 0.02,
+   "start": "2026-12-28T23:30:00+00:00",
+   "status": "open",
+   "team": "Cleveland Monsters",
+   "ticker": "KXAHLGAME-26DEC281830CHACLE-CLE",
+   "volume": 383
+  },
+  {
+   "close": null,
+   "cost": 4.68,
+   "event": "KXAHLGAME-26DEC281900HENCAL",
+   "fair": null,
+   "fee": 0.16,
+   "id": "202612282232-KXAHLGAME-26DEC281900HENCAL-CAL-yes",
+   "last_seen": 0.515,
+   "league": "",
+   "mid": 0.515,
+   "payout": null,
+   "placed": "2026-12-28T22:32:51.267818+00:00",
+   "pnl": null,
+   "price": 0.52,
+   "qty": 9,
+   "series": "KXAHLGAME",
+   "settled": null,
+   "side": "yes",
+   "spread": 0.01,
+   "start": "2026-12-29T00:00:00+00:00",
+   "status": "open",
+   "team": "Calgary Wranglers",
+   "ticker": "KXAHLGAME-26DEC281900HENCAL-CAL",
+   "volume": 412
+  },
+  {
+   "close": null,
+   "cost": 4.8,
+   "event": "KXAHLGAME-26DEC281930ROCMIL",
+   "fair": null,
+   "fee": 0.23,
+   "id": "202612282232-KXAHLGAME-26DEC281930ROCMIL-ROC-yes",
+   "last_seen": 0.315,
+   "league": "",
+   "mid": 0.315,
+   "payout": null,
+   "placed": "2026-12-28T22:32:51.267818+00:00",
+   "pnl": null,
+   "price": 0.32,
+   "qty": 15,
+   "series": "KXAHLGAME",
+   "settled": null,
+   "side": "yes",
+   "spread": 0.01,
+   "start": "2026-12-29T00:30:00+00:00",
+   "status": "open",
+   "team": "Rockford Icehogs",
+   "ticker": "KXAHLGAME-26DEC281930ROCMIL-ROC",
+   "volume": 3529
   }
  ],
- "cash": 4493.8,
+ "cash": 4489.12,
  "refills": [
   {
    "added": 635.09,
@@ -146399,7 +146474,7 @@
    "won": 150
   },
   "KXNCAAFGAME": {
-   "avg_clv": -0.0063,
+   "avg_clv": -0.0064,
    "avg_price": 0.561,
    "buckets": {
     "10-20c": [
@@ -146411,7 +146486,7 @@
      13
     ],
     "30-40c": [
-     32,
+     33,
      12
     ],
     "40-50c": [
@@ -146439,12 +146514,12 @@
      33
     ]
    },
-   "clv_n": 378,
-   "n": 378,
-   "pnl": -25.92,
-   "roi": -0.034,
-   "staked": 763.92,
-   "win_rate": 0.561,
+   "clv_n": 379,
+   "n": 379,
+   "pnl": -31.08,
+   "roi": -0.04,
+   "staked": 769.08,
+   "win_rate": 0.559,
    "won": 212
   },
   "KXNCAAMBGAME": {
@@ -146484,17 +146559,17 @@
      112
     ],
     "90-100c": [
-     361,
-     351
+     362,
+     352
     ]
    },
-   "clv_n": 1598,
-   "n": 1599,
-   "pnl": -66.65,
+   "clv_n": 1599,
+   "n": 1600,
+   "pnl": -66.61,
    "roi": -0.017,
-   "staked": 3888.65,
+   "staked": 3893.61,
    "win_rate": 0.625,
-   "won": 999
+   "won": 1000
   },
   "KXNCAAWBGAME": {
    "avg_clv": -0.0097,
@@ -146537,17 +146612,17 @@
      108
     ],
     "90-100c": [
-     409,
-     389
+     410,
+     390
     ]
    },
-   "clv_n": 1329,
-   "n": 1354,
-   "pnl": -274.6,
+   "clv_n": 1330,
+   "n": 1355,
+   "pnl": -274.56,
    "roi": -0.082,
-   "staked": 3330.6,
-   "win_rate": 0.606,
-   "won": 821
+   "staked": 3335.56,
+   "win_rate": 0.607,
+   "won": 822
   },
   "KXNFLGAME": {
    "avg_clv": -0.0047,
@@ -147008,5 +147083,5 @@
    "won": 12
   }
  },
- "updated": "2026-12-28T22:04:55.279797+00:00"
+ "updated": "2026-12-28T22:32:51.267818+00:00"
 }
