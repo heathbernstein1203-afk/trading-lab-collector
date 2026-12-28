@@ -138385,17 +138385,17 @@
    "last_seen": 0.805,
    "league": "NBA",
    "mid": 0.775,
-   "payout": null,
+   "payout": 6.0,
    "placed": "2026-12-27T20:08:31.744830+00:00",
-   "pnl": null,
+   "pnl": 1.24,
    "price": 0.78,
    "qty": 6,
    "series": "KXNBAGAME",
-   "settled": null,
+   "settled": "2026-12-28T04:28:29.656388+00:00",
    "side": "yes",
    "spread": 0.01,
    "start": "2026-12-28T02:00:00+00:00",
-   "status": "open",
+   "status": "won",
    "team": "Philadelphia",
    "ticker": "KXNBAGAME-26DEC27PHILAC-PHI",
    "volume": 48919
@@ -139051,7 +139051,7 @@
    "volume": 22621
   }
  ],
- "cash": 4713.3,
+ "cash": 4719.3,
  "refills": [
   {
    "added": 635.09,
@@ -144400,8 +144400,8 @@
    "won": 12
   },
   "KXNBAGAME": {
-   "avg_clv": -0.0052,
-   "avg_price": 0.511,
+   "avg_clv": -0.0051,
+   "avg_price": 0.512,
    "buckets": {
     "10-20c": [
      17,
@@ -144428,8 +144428,8 @@
      19
     ],
     "70-80c": [
-     41,
-     28
+     42,
+     29
     ],
     "80-90c": [
      19,
@@ -144440,13 +144440,13 @@
      3
     ]
    },
-   "clv_n": 302,
-   "n": 302,
-   "pnl": -18.34,
-   "roi": -0.021,
-   "staked": 861.34,
-   "win_rate": 0.493,
-   "won": 149
+   "clv_n": 303,
+   "n": 303,
+   "pnl": -17.1,
+   "roi": -0.02,
+   "staked": 866.1,
+   "win_rate": 0.495,
+   "won": 150
   },
   "KXNCAAFGAME": {
    "avg_clv": -0.0063,
@@ -145058,5 +145058,5 @@
    "won": 12
   }
  },
- "updated": "2026-12-28T04:00:52.390450+00:00"
+ "updated": "2026-12-28T04:28:29.656388+00:00"
 }
