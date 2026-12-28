@@ -465,23 +465,11 @@
  "inj_missing": {
   "NBA": {},
   "NFL": {
-   "Cleveland Browns|Mason Graham": [
-    "Active",
-    "DT",
-    "",
-    11
-   ],
    "Jacksonville Jaguars|CJ Williams": [
     "Active",
     "WR",
     "",
-    5
-   ],
-   "Los Angeles Chargers|KeAndre Lambert-Smith": [
-    "Active",
-    "WR",
-    "Lambert-Smith caught one of two passes for 20 yards during the Chargers' 31-21 loss to the 49ers on Sunday. He also recorded one tackle on special teams.",
-    11
+    6
    ]
   },
   "NHL": {}
@@ -5690,18 +5678,17 @@
   }
  },
  "last_counts": {
-  "big_trades": 40,
+  "big_trades": 23,
   "box_score_rows": 0,
   "game_injury_rows": 0,
-  "injury_changes": 3,
+  "injury_changes": 2,
   "sec_new_reports": 0,
   "sec_symbols": 0,
-  "sports_news": 0,
-  "standings_teams": 114,
-  "stock_news": 9,
-  "world_news": 8
+  "sports_news": 1,
+  "stock_news": 13,
+  "world_news": 10
  },
- "last_run": "2026-12-28T08:37:42+00:00",
+ "last_run": "2026-12-28T09:05:17+00:00",
  "sec": {},
  "sec_cik": {
   "AAPL": 320193,
@@ -5736,32 +5723,8 @@
  },
  "sec_cik_at": "2026-12-28T04:28:29+00:00",
  "sec_cursor": 6,
- "seconds": 4.5,
+ "seconds": 5.9,
  "seen_ids": [
-  "5b97a91b321a",
-  "f98e51fb1bff",
-  "3976e06b4270",
-  "ef455d7046b1",
-  "3e9797e7e22a",
-  "3ff92c3ca979",
-  "469468c0578d",
-  "f9f147e28339",
-  "59e863709e2f",
-  "920c50f5cada",
-  "960e012a960a",
-  "5310479e218b",
-  "16abc41cddfa",
-  "7846ab3a8766",
-  "dfcd860bab74",
-  "9481b9b79b32",
-  "d57b1b56720c",
-  "4ade154233e0",
-  "4d05bbc656ca",
-  "211c7fc38a12",
-  "201d2c4f7544",
-  "084f24a40ed4",
-  "2468ca1d999a",
-  "c9400b1b24c6",
   "fb9ac8db5671",
   "31915afdc615",
   "180c6ea5336c",
@@ -20737,9 +20700,33 @@
   "5176a178b935",
   "aad63ff70b97",
   "cd1852d23fd3",
-  "fd013a695627"
+  "fd013a695627",
+  "3fa56cbc0d06",
+  "56d95170d56c",
+  "fd866cafdcfe",
+  "04e388ec4cef",
+  "72196a47698b",
+  "e3d0e6759e88",
+  "fbced9b9c387",
+  "b45566b1f6a9",
+  "0758ceebe458",
+  "899fe45210dd",
+  "3037f3424a5f",
+  "919f6e265213",
+  "8be9adddf2a3",
+  "f09666ee3fe0",
+  "b375ab76652d",
+  "46c899b1b59f",
+  "98d0a5787b50",
+  "8ee80a9e42f9",
+  "0516fefcacf1",
+  "52e80e0c2c2a",
+  "2c4aadd5b3b6",
+  "ece44a574192",
+  "ca2f4cbc46fd",
+  "db7ed8c9319a"
  ],
  "standings_at": "2026-12-28T08:37:42+00:00",
- "stock_cursor": 0,
- "trades_since": "2026-12-28T08:39:10.776864Z"
+ "stock_cursor": 12,
+ "trades_since": "2026-12-28T09:06:49.716239Z"
 }
