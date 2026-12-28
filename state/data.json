@@ -139035,17 +139035,17 @@
    "last_seen": 0.605,
    "league": "",
    "mid": 0.495,
-   "payout": null,
+   "payout": 0.0,
    "placed": "2026-12-28T03:33:03.313719+00:00",
-   "pnl": null,
+   "pnl": -5.18,
    "price": 0.5,
    "qty": 10,
    "series": "KXT20MATCH",
-   "settled": null,
+   "settled": "2026-12-28T12:47:31.413174+00:00",
    "side": "yes",
    "spread": 0.01,
    "start": "2026-12-28T09:15:00+00:00",
-   "status": "open",
+   "status": "lost",
    "team": "Adelaide Strikers",
    "ticker": "KXT20MATCH-26DEC280315ADSBH-ADS",
    "volume": 22621
@@ -139057,7 +139057,7 @@
    "fair": null,
    "fee": 0.14,
    "id": "202612280714-KXT20MATCH-26DEC280700SVRCMTFORT-FORT-yes",
-   "last_seen": 0.53,
+   "last_seen": 0.46,
    "league": "",
    "mid": 0.615,
    "payout": null,
@@ -139124,9 +139124,34 @@
    "team": "Bowling Green",
    "ticker": "KXNCAAWBGAME-26DEC28FRESBGSU-BGSU",
    "volume": 469
+  },
+  {
+   "close": null,
+   "cost": 4.56,
+   "event": "KXLIIGAGAME-26DEC281130HIFJYP",
+   "fair": null,
+   "fee": 0.14,
+   "id": "202612281247-KXLIIGAGAME-26DEC281130HIFJYP-JYP-yes",
+   "last_seen": 0.56,
+   "league": "",
+   "mid": 0.56,
+   "payout": null,
+   "placed": "2026-12-28T12:47:31.413174+00:00",
+   "pnl": null,
+   "price": 0.57,
+   "qty": 8,
+   "series": "KXLIIGAGAME",
+   "settled": null,
+   "side": "yes",
+   "spread": 0.02,
+   "start": "2026-12-28T16:30:00+00:00",
+   "status": "open",
+   "team": "JYP Jyvaskyla",
+   "ticker": "KXLIIGAGAME-26DEC281130HIFJYP-JYP",
+   "volume": 126
   }
  ],
- "cash": 4711.47,
+ "cash": 4706.77,
  "refills": [
   {
    "added": 635.09,
@@ -144855,7 +144880,7 @@
    "won": 21
   },
   "KXT20MATCH": {
-   "avg_clv": -0.0182,
+   "avg_clv": -0.0178,
    "avg_price": 0.526,
    "buckets": {
     "10-20c": [
@@ -144871,7 +144896,7 @@
      12
     ],
     "40-50c": [
-     75,
+     76,
      35
     ],
     "50-60c": [
@@ -144895,12 +144920,12 @@
      14
     ]
    },
-   "clv_n": 319,
-   "n": 322,
-   "pnl": -65.62,
-   "roi": -0.072,
-   "staked": 916.62,
-   "win_rate": 0.519,
+   "clv_n": 320,
+   "n": 323,
+   "pnl": -70.8,
+   "roi": -0.077,
+   "staked": 921.8,
+   "win_rate": 0.517,
    "won": 167
   },
   "KXUCLGAME": {
@@ -145133,5 +145158,5 @@
    "won": 12
   }
  },
- "updated": "2026-12-28T12:19:19.549025+00:00"
+ "updated": "2026-12-28T12:47:31.413174+00:00"
 }
