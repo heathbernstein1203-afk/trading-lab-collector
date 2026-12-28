@@ -464,17 +464,11 @@
  "earnings_at": "2026-12-27T21:33:03+00:00",
  "inj_missing": {
   "NBA": {
-   "Los Angeles Lakers|Austin Reaves": [
-    "Day-To-Day",
-    "G",
-    "Reaves (illness) is listed as questionable for Sunday's game against the Grizzlies.",
-    11
-   ],
    "Philadelphia 76ers|Joel Embiid": [
     "Out",
     "C",
     "Embiid (ankle) is listed as questionable for Sunday's game against the Clippers.",
-    10
+    11
    ]
   },
   "NFL": {
@@ -482,73 +476,61 @@
     "Active",
     "TE",
     "Higgins caught his only target for 23 yards during Sunday's 35-14 loss versus the Jets.",
-    7
+    8
    ],
    "Atlanta Falcons|Robert Longerbeam": [
     "Active",
     "CB",
     "",
-    9
+    10
    ],
    "Baltimore Ravens|Calais Campbell": [
     "Active",
     "DE",
     "",
-    9
+    10
    ],
    "Baltimore Ravens|Ethan Burke": [
     "Active",
     "LB",
     "",
-    7
+    8
    ],
    "Cleveland Browns|Mason Graham": [
     "Active",
     "DT",
     "",
-    6
+    7
    ],
    "Cleveland Browns|Tylan Wallace": [
     "Active",
     "WR",
     "Wallace returned two punts for 11 yards during Cleveland's loss to the Giants on Sunday",
-    8
+    9
    ],
-   "Jacksonville Jaguars|Jakobi Meyers": [
+   "Jacksonville Jaguars|CJ Williams": [
     "Active",
     "WR",
-    "Meyers failed to catch any of his five targets during Sunday's 16-10 win over Houston.",
+    "",
     1
    ],
    "Las Vegas Raiders|Dalton Johnson": [
     "Active",
     "S",
     "",
-    8
+    9
    ],
    "Los Angeles Chargers|KeAndre Lambert-Smith": [
     "Active",
     "WR",
     "Lambert-Smith caught one of two passes for 20 yards during the Chargers' 31-21 loss to the 49ers on Sunday. He also recorded one tackle on special teams.",
-    6
+    7
    ],
    "San Francisco 49ers|Fred Warner": [
     "Active",
     "LB",
     "Warner posted three solo tackles and a pass defense during the 49ers' 31-21 win over the Chargers on Sunday.",
-    7
-   ],
-   "San Francisco 49ers|Jordan James": [
-    "Active",
-    "RB",
-    "James logged five carries for 20 yards and returned two kickoffs for 54 yards during the 49ers' 31-21 win over the Chargers on Thursday.",
-    11
-   ],
-   "San Francisco 49ers|Kyle Juszczyk": [
-    "Active",
-    "FB",
-    "Juszczyk brought in both of his passes for six yards and a touchdown during the 49ers' 31-21 win over the Chargers on Sunday.",
-    11
+    8
    ]
   },
   "NHL": {}
@@ -2165,7 +2147,7 @@
    "Dallas Cowboys|Brevyn Spann-Ford": [
     "Active",
     "TE",
-    "Spann-Ford is expected to remain the Cowboys' No. 1 tight end for the final three games of the season after Jake Ferguson (knee) was placed on injured reserve Wednesday, Todd Archer of ESPN.com reports."
+    "Spann-Ford caught all six of his targets for 93 yards and a touchdown in Sunday's 30-24 loss to the Jaguars."
    ],
    "Dallas Cowboys|Camden Brown": [
     "Injured Reserve",
@@ -2190,7 +2172,7 @@
    "Dallas Cowboys|Dak Prescott": [
     "Active",
     "QB",
-    "Prescott completed 15 of 25 passes for 181 yards with zero touchdowns or interceptions in Sunday's 30-23 loss to the Rams. He added 48 rushing yards and three touchdowns on seven carries and lost one of two fumbles."
+    "Prescott completed 26 of 41 passes for 287 yards, three touchdowns and two interceptions in Sunday's 30-24 loss to the Jaguars."
    ],
    "Dallas Cowboys|Elijah Klein": [
     "Out",
@@ -2937,11 +2919,6 @@
     "DE",
     "inactive"
    ],
-   "Jacksonville Jaguars|CJ Williams": [
-    "Active",
-    "WR",
-    ""
-   ],
    "Jacksonville Jaguars|Cam Little": [
     "Active",
     "PK",
@@ -2970,7 +2947,12 @@
    "Jacksonville Jaguars|J.K. Dobbins": [
     "Active",
     "RB",
-    "Dobbins rushed 14 times for 53 yards and caught his only target for three yards during Sunday's 16-10 win over the Texans."
+    "Dobbins rushed 13 times for 79 yards and caught his lone target for 10 yards in Sunday's 30-24 win over the Cowboys."
+   ],
+   "Jacksonville Jaguars|Jakobi Meyers": [
+    "Active",
+    "WR",
+    "Meyers caught all four of his targets for 41 yards and a touchdown in Sunday's 30-24 win over the Cowboys. He also rushed once for 15 yards."
    ],
    "Jacksonville Jaguars|Jalen Huskey": [
     "Out",
@@ -5757,17 +5739,17 @@
   }
  },
  "last_counts": {
-  "big_trades": 31,
+  "big_trades": 25,
   "box_score_rows": 0,
   "game_injury_rows": 0,
-  "injury_changes": 2,
+  "injury_changes": 3,
   "sec_new_reports": 0,
   "sec_symbols": 0,
-  "sports_news": 1,
-  "stock_news": 7,
-  "world_news": 9
+  "sports_news": 3,
+  "stock_news": 6,
+  "world_news": 8
  },
- "last_run": "2026-12-28T06:19:25+00:00",
+ "last_run": "2026-12-28T06:46:54+00:00",
  "sec": {},
  "sec_cik": {
   "AAPL": 320193,
@@ -5802,25 +5784,8 @@
  },
  "sec_cik_at": "2026-12-28T04:28:29+00:00",
  "sec_cursor": 6,
- "seconds": 5.4,
+ "seconds": 5.3,
  "seen_ids": [
-  "f3d8f9f0a995",
-  "ff525fc848eb",
-  "ffeeebefb20f",
-  "96b6b8f3f68f",
-  "356a209b4ffd",
-  "a841705504c1",
-  "da1c074cb70e",
-  "04b55b9c48e5",
-  "0ab22c166a53",
-  "67cf758c780e",
-  "8661a027d733",
-  "67436f350015",
-  "55175de547de",
-  "fb7ab6e9f695",
-  "45883b202bb4",
-  "d4ea244c9619",
-  "85370a0c7a2f",
   "44b6ec5ed308",
   "f17798191ea8",
   "d822f607236d",
@@ -20803,9 +20768,26 @@
   "9d4f865d833b",
   "26f112f6eef8",
   "d1d06e8a017c",
-  "d5c1e4009c99"
+  "d5c1e4009c99",
+  "84b27fc6a73c",
+  "f3f1bb09330a",
+  "b0d6197482b8",
+  "550ce1111d9b",
+  "c25a6d224e67",
+  "e403afc871cb",
+  "6c2ee61c3f2c",
+  "623aa0901c1f",
+  "95560e927e73",
+  "8e2375d1c9fa",
+  "db4394415933",
+  "a02f6bfd1363",
+  "218da7fe9c8a",
+  "6a66dcc4baed",
+  "f1b83ebf5fa1",
+  "aae43adc268f",
+  "b33fe4314cb6"
  ],
  "standings_at": "2026-12-27T20:36:20+00:00",
- "stock_cursor": 36,
- "trades_since": "2026-12-28T06:20:55.569343Z"
+ "stock_cursor": 0,
+ "trades_since": "2026-12-28T06:48:25.482232Z"
 }
