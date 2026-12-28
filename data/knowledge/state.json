@@ -460,7 +460,8 @@
   "401910206",
   "401873154",
   "401919767",
-  "401926823"
+  "401926823",
+  "401923267"
  ],
  "earnings": {},
  "earnings_at": "2026-12-28T10:01:57+00:00",
@@ -470,6 +471,12 @@
     "Out",
     "G",
     "DeRozan will be away from the Nuggets while both sides work through a potential separation, Shams Charania of ESPN reports.",
+    2
+   ],
+   "Minnesota Timberwolves|Donte DiVincenzo": [
+    "Day-To-Day",
+    "G",
+    "DiVincenzo (Achilles) has been ruled out for Sunday's game against the Warriors.",
     1
    ]
   },
@@ -478,31 +485,31 @@
     "Injured Reserve",
     "TE",
     "The Cardinals placed Quitoriano (hamstring) on injured reserve Tuesday.",
-    5
+    6
    ],
    "Miami Dolphins|Christian Haynes": [
     "Active",
     "G",
     "",
-    3
+    4
    ],
    "Miami Dolphins|Justin Joly": [
     "Active",
     "TE",
     "Joly played nine special teams snaps during Sunday's 28-7 loss at Green Bay.",
-    4
+    5
    ],
    "New England Patriots|Lan Larison": [
     "Active",
     "RB",
     "Larison recorded a two-yard carry and returned one kick for 35 yards during the Patriots' 23-20 win over the Chiefs on Monday.",
-    4
+    5
    ],
    "Tampa Bay Buccaneers|Elijah Roberts": [
     "Active",
     "DE",
     "",
-    7
+    8
    ]
   },
   "NHL": {
@@ -510,43 +517,55 @@
     "Day-To-Day",
     "C",
     "day-to-day",
-    9
+    10
    ],
    "Calgary Flames|Brennan Othmann": [
     "Injured Reserve",
     "LW",
     "ir",
-    2
+    3
    ],
    "Minnesota Wild|Marcus Foligno": [
     "Day-To-Day",
     "LW",
     "Foligno (undisclosed) is considered questionable for Monday's home clash against the Golden Knights, per Joe Smith of The Athletic.",
-    3
+    4
    ],
    "Pittsburgh Penguins|Connor Dewar": [
     "Day-To-Day",
     "C",
     "day-to-day",
-    4
+    5
    ],
    "Pittsburgh Penguins|Evgeni Malkin": [
     "Day-To-Day",
     "C",
     "day-to-day",
-    4
+    5
+   ],
+   "San Jose Sharks|Igor Chernyshov": [
+    "Injured Reserve",
+    "LW",
+    "Chernyshov (upper body), who has been ruled out for Monday's game against the Canucks, will travel with the team during the Sharks' upcoming three-game road trip, Max Miller of NHL.com reports.",
+    1
+   ],
+   "San Jose Sharks|Quentin Musty": [
+    "Injured Reserve",
+    "LW",
+    "Head coach Ryan Warsofsky said Sunday that Musty (upper body) isn't close to returning, Curtis Pashelka of The San Jose Mercury News reports.",
+    1
    ],
    "Washington Capitals|Jakob Chychrun": [
     "Injured Reserve",
     "D",
     "Chychrun (upper body) was placed on injured reserve Monday.",
-    5
+    6
    ],
    "Winnipeg Jets|Dylan DeMelo": [
     "Injured Reserve",
     "D",
     "DeMelo (lower body) returned to the ice for Thursday's morning skate, but head coach Scott Arniel said that the defenseman is still \"a ways away\" from returning to game action, Ken Wiebe of The Winnipeg Free Press reports.",
-    7
+    8
    ]
   }
  },
@@ -863,14 +882,9 @@
     "Edwards (knee) is aiming for a mid-to-late January return, Shams Charania of ESPN reports."
    ],
    "Minnesota Timberwolves|Bones Hyland": [
-    "Day-To-Day",
+    "Out",
     "G",
-    "Hyland (ankle) is listed as out for Sunday's game versus Golden State."
-   ],
-   "Minnesota Timberwolves|Donte DiVincenzo": [
-    "Day-To-Day",
-    "G",
-    "DiVincenzo (Achilles) has been ruled out for Sunday's game against the Warriors."
+    "Hyland (right ankle sprain) is out for Monday's game against the Nuggets."
    ],
    "Minnesota Timberwolves|Jaylen Clark": [
     "Day-To-Day",
@@ -883,7 +897,7 @@
     "Beringer (knee) has been ruled out for Sunday's game against the Warriors."
    ],
    "Minnesota Timberwolves|Jonathan Kuminga": [
-    "Day-To-Day",
+    "Out",
     "F",
     "Kuminga will not return to Sunday's game against the Warriors due to a right shoulder injury."
    ],
@@ -1672,7 +1686,7 @@
    "Carolina Panthers|Damien Lewis": [
     "Doubtful",
     "G",
-    "Lewis (knee) is set to undergo an MRI after sustaining an injury in Sunday's win over the Steelers, Mike Kaye of ESPN.com reports."
+    "Lewis is week-to-week with a Grade 2 MCL sprain, Ian Rapoport of NFL Network reports."
    ],
    "Carolina Panthers|Darren Waller": [
     "Out",
@@ -3275,9 +3289,9 @@
     "Zuhn (illness) was not listed on the Raiders' official injury report Wednesday."
    ],
    "Las Vegas Raiders|Tyler Linderbaum": [
-    "Questionable",
+    "Out",
     "C",
-    "Linderbaum (elbow) is slated to get an MRI on Monday, Ryan McFadden of ESPN.com reports."
+    "Linderbaum is expected to undergo season-ending bicep surgery, Ryan McFadden of ESPN.com reports Monday."
    ],
    "Los Angeles Chargers|Alex Harkey": [
     "Active",
@@ -4160,9 +4174,9 @@
     "Mitchell did not log a target or a touch during Sunday's 34-0 shutout of the Patriots."
    ],
    "New York Jets|Anez Cooper": [
-    "Injured Reserve",
+    "Questionable",
     "G",
-    "Cooper (shoulder) has been ruled out for Sunday's matchup against the Patriots."
+    "questionable"
    ],
    "New York Jets|Braelon Allen": [
     "Active",
@@ -4235,9 +4249,9 @@
     "Ruckert (elbow) is active for Sunday's game against the Patriots."
    ],
    "New York Jets|Jordan Meredith": [
-    "Active",
+    "Injured Reserve",
     "C",
-    "Meredith (knee) returned to Sunday's game against the Patriots, Brian Costello of the New York Post reports."
+    "ir"
    ],
    "New York Jets|Kenyon Sadiq": [
     "Active",
@@ -5412,9 +5426,9 @@
     "Guhle (upper body) will join the Habs for their three-game road trip, Stu Cowan of The Montreal Gazette reports Thursday."
    ],
    "Nashville Predators|Mavrik Bourque": [
-    "Day-To-Day",
+    "Out",
     "C",
-    "day-to-day"
+    "out"
    ],
    "New Jersey Devils|Brett Pesce": [
     "Injured Reserve",
@@ -5551,20 +5565,10 @@
     "D",
     "ir"
    ],
-   "San Jose Sharks|Igor Chernyshov": [
-    "Injured Reserve",
-    "LW",
-    "Chernyshov (upper body), who has been ruled out for Monday's game against the Canucks, will travel with the team during the Sharks' upcoming three-game road trip, Max Miller of NHL.com reports."
-   ],
    "San Jose Sharks|Michael Misa": [
     "Out",
     "C",
     "out"
-   ],
-   "San Jose Sharks|Quentin Musty": [
-    "Injured Reserve",
-    "LW",
-    "Head coach Ryan Warsofsky said Sunday that Musty (upper body) isn't close to returning, Curtis Pashelka of The San Jose Mercury News reports."
    ],
    "San Jose Sharks|Yaroslav Askarov": [
     "Injured Reserve",
@@ -5764,17 +5768,17 @@
   }
  },
  "last_counts": {
-  "big_trades": 35,
-  "box_score_rows": 0,
+  "big_trades": 55,
+  "box_score_rows": 33,
   "game_injury_rows": 0,
-  "injury_changes": 2,
+  "injury_changes": 6,
   "sec_new_reports": 0,
   "sec_symbols": 0,
-  "sports_news": 3,
-  "stock_news": 19,
-  "world_news": 34
+  "sports_news": 2,
+  "stock_news": 13,
+  "world_news": 24
  },
- "last_run": "2026-12-28T19:45:22+00:00",
+ "last_run": "2026-12-28T20:13:00+00:00",
  "sec": {},
  "sec_cik": {
   "AAPL": 320193,
@@ -5809,47 +5813,8 @@
  },
  "sec_cik_at": "2026-12-28T04:28:29+00:00",
  "sec_cursor": 6,
- "seconds": 6.9,
+ "seconds": 8.0,
  "seen_ids": [
-  "eb48fa24da32",
-  "abd9a69a150d",
-  "046300c07d5c",
-  "98e0d32a151c",
-  "797fd9e26245",
-  "52e6ff6b18a7",
-  "c3fae180f3c1",
-  "c16e74fef207",
-  "d58defbf1f97",
-  "0258d7bc14d2",
-  "05edc7394c06",
-  "6e491d0faa37",
-  "0e7c96d66645",
-  "8d4085c1a201",
-  "06d38eb1b632",
-  "894142bc0e11",
-  "d5c7892f4899",
-  "50df8e053cab",
-  "9c2a70828658",
-  "7e93b2f25a33",
-  "45d277cfb15d",
-  "b0201fd4ef0d",
-  "91b4b9b21f32",
-  "63284a13e1b7",
-  "b0d4ab3f058f",
-  "cff1f486a58f",
-  "ecbab925e975",
-  "d05a4c51d030",
-  "ab1a5b8a20aa",
-  "d2e93d0aaba9",
-  "8ebe16a56d4f",
-  "b1c0c74d7836",
-  "9892d1293f2b",
-  "d0f2eaaa845b",
-  "d5583d3a2081",
-  "aac6984fd74f",
-  "e140e80d9dd1",
-  "eb09bf22e225",
-  "21375a014b3d",
   "588cca0bc8fe",
   "4bd4035807c8",
   "f651ce038949",
@@ -20810,9 +20775,48 @@
   "11e3f0f7024e",
   "9f916c796be1",
   "0e9dfe22fe3f",
-  "950d9eabbd85"
+  "950d9eabbd85",
+  "7832544b1cb8",
+  "aec10b2c9a35",
+  "8aef7a234c61",
+  "1b0dccf513c6",
+  "cd07d0c25a31",
+  "79516ba4764b",
+  "b6b365433a68",
+  "40e358579657",
+  "ff497ad9fae6",
+  "e30077461e40",
+  "36e1af572d4c",
+  "d16393a43df3",
+  "b18027639160",
+  "813359f54261",
+  "c1413f46855c",
+  "29892db85da5",
+  "5d4d474aea5c",
+  "dc59c84c3fb6",
+  "56eccdfd0e9d",
+  "92c63f9dad70",
+  "42f51749fdcf",
+  "a8cd578eb78e",
+  "93bc9172b84a",
+  "2ec8be543791",
+  "699d88053cb6",
+  "3b706450565d",
+  "9a2dc49dfba7",
+  "31138880ba89",
+  "571f549ccb23",
+  "cf2d182fe232",
+  "460473735977",
+  "b3790fe4d374",
+  "7b29a35b9573",
+  "e534ca580014",
+  "2f7f411508fe",
+  "d93af1b62db1",
+  "3db3044d5460",
+  "965b249e615c",
+  "56407a0edf23"
  ],
  "standings_at": "2026-12-28T08:37:42+00:00",
- "stock_cursor": 0,
- "trades_since": "2026-12-28T19:46:56.769401Z"
+ "stock_cursor": 12,
+ "trades_since": "2026-12-28T20:14:37.460209Z"
 }
