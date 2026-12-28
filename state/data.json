@@ -139076,7 +139076,7 @@
    "volume": 2693
   },
   {
-   "close": null,
+   "close": 0.825,
    "cost": 4.41,
    "event": "KXT20MATCH-26DEC281100DUBROYZSP",
    "fair": null,
@@ -139782,7 +139782,7 @@
    "fair": 0.7741,
    "fee": 0.08,
    "id": "202612281601-KXNCAAFGAME-26DEC28DUKEARIZ-ARIZ-yes",
-   "last_seen": 0.775,
+   "last_seen": 0.785,
    "league": "CFB",
    "mid": 0.775,
    "payout": null,
@@ -139874,9 +139874,59 @@
    "team": "Vermont",
    "ticker": "KXNCAAWBGAME-26DEC28UVMDART-UVM",
    "volume": 702
+  },
+  {
+   "close": null,
+   "cost": 4.95,
+   "event": "KXNCAAWBGAME-26DEC28NORFUVA",
+   "fair": null,
+   "fee": 0.01,
+   "id": "202612281725-KXNCAAWBGAME-26DEC28NORFUVA-NORF-no",
+   "last_seen": 0.985,
+   "league": "",
+   "mid": 0.985,
+   "payout": null,
+   "placed": "2026-12-28T17:25:44.727147+00:00",
+   "pnl": null,
+   "price": 0.99,
+   "qty": 5,
+   "series": "KXNCAAWBGAME",
+   "settled": null,
+   "side": "no",
+   "spread": 0.01,
+   "start": "2026-12-28T23:00:00+00:00",
+   "status": "open",
+   "team": "Norfolk St.",
+   "ticker": "KXNCAAWBGAME-26DEC28NORFUVA-NORF",
+   "volume": 14918
+  },
+  {
+   "close": null,
+   "cost": 4.8,
+   "event": "KXNCAAWBGAME-26DEC28SYRDUKE",
+   "fair": null,
+   "fee": 0.02,
+   "id": "202612281725-KXNCAAWBGAME-26DEC28SYRDUKE-DUKE-yes",
+   "last_seen": 0.95,
+   "league": "",
+   "mid": 0.95,
+   "payout": null,
+   "placed": "2026-12-28T17:25:44.727147+00:00",
+   "pnl": null,
+   "price": 0.96,
+   "qty": 5,
+   "series": "KXNCAAWBGAME",
+   "settled": null,
+   "side": "yes",
+   "spread": 0.02,
+   "start": "2026-12-28T23:00:00+00:00",
+   "status": "open",
+   "team": "Duke",
+   "ticker": "KXNCAAWBGAME-26DEC28SYRDUKE-DUKE",
+   "volume": 16148
   }
  ],
- "cash": 4566.55,
+ "cash": 4556.77,
  "refills": [
   {
    "added": 635.09,
@@ -139890,8 +139940,6 @@
   }
  ],
  "seen_events": [
-  "KXLIIGAGAME-26NOV211000LAHVAA",
-  "KXLIIGAGAME-26NOV211000TPSMIK",
   "KXLIIGAGAME-26NOV241130KIEVAA",
   "KXLIIGAGAME-26NOV241130LUKSAI",
   "KXLIIGAGAME-26NOV251130MIKTAP",
@@ -142912,7 +142960,9 @@
   "KXNCAAWBGAME-26DEC28GASOUGA",
   "KXNCAAWBGAME-26DEC28MORGODU",
   "KXNCAAWBGAME-26DEC28NJITDREX",
+  "KXNCAAWBGAME-26DEC28NORFUVA",
   "KXNCAAWBGAME-26DEC28STNHUNH",
+  "KXNCAAWBGAME-26DEC28SYRDUKE",
   "KXNCAAWBGAME-26DEC28UVMDART",
   "KXNCAAWBGAME-26NOV13AMCCTXST",
   "KXNCAAWBGAME-26NOV13AUBTTU",
@@ -145883,5 +145933,5 @@
    "won": 12
   }
  },
- "updated": "2026-12-28T16:57:56.350798+00:00"
+ "updated": "2026-12-28T17:25:44.727147+00:00"
 }
