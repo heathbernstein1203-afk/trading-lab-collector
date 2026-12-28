@@ -138035,17 +138035,17 @@
    "last_seen": 0.815,
    "league": "NBA",
    "mid": 0.785,
-   "payout": null,
+   "payout": 6.0,
    "placed": "2026-12-27T19:12:41.518817+00:00",
-   "pnl": null,
+   "pnl": 1.19,
    "price": 0.79,
    "qty": 6,
    "series": "KXNBAGAME",
-   "settled": null,
+   "settled": "2026-12-28T03:33:03.313719+00:00",
    "side": "yes",
    "spread": 0.01,
    "start": "2026-12-28T01:00:00+00:00",
-   "status": "open",
+   "status": "won",
    "team": "Denver",
    "ticker": "KXNBAGAME-26DEC27INDDEN-DEN",
    "volume": 17591
@@ -139007,7 +139007,7 @@
    "fair": null,
    "fee": 0.18,
    "id": "202612280142-KXT20MATCH-26DEC280130WALTACME-ACME-yes",
-   "last_seen": 0.425,
+   "last_seen": 0.455,
    "league": "",
    "mid": 0.45,
    "payout": null,
@@ -139024,9 +139024,34 @@
    "team": "Acme",
    "ticker": "KXT20MATCH-26DEC280130WALTACME-ACME",
    "volume": 606
+  },
+  {
+   "close": null,
+   "cost": 5.0,
+   "event": "KXT20MATCH-26DEC280315ADSBH",
+   "fair": null,
+   "fee": 0.18,
+   "id": "202612280333-KXT20MATCH-26DEC280315ADSBH-ADS-yes",
+   "last_seen": 0.495,
+   "league": "",
+   "mid": 0.495,
+   "payout": null,
+   "placed": "2026-12-28T03:33:03.313719+00:00",
+   "pnl": null,
+   "price": 0.5,
+   "qty": 10,
+   "series": "KXT20MATCH",
+   "settled": null,
+   "side": "yes",
+   "spread": 0.01,
+   "start": "2026-12-28T09:15:00+00:00",
+   "status": "open",
+   "team": "Adelaide Strikers",
+   "ticker": "KXT20MATCH-26DEC280315ADSBH-ADS",
+   "volume": 22621
   }
  ],
- "cash": 4619.48,
+ "cash": 4620.3,
  "refills": [
   {
    "added": 635.09,
@@ -139040,7 +139065,6 @@
   }
  ],
  "seen_events": [
-  "KXLIIGAGAME-26DEC211130TAPVAA",
   "KXLIIGAGAME-26DEC261000KOOTAP",
   "KXLIIGAGAME-26DEC261000SAIMIK",
   "KXLIIGAGAME-26NOV131130JOKTPS",
@@ -143430,6 +143454,7 @@
   "KXT20MATCH-26DEC270830SRIIND",
   "KXT20MATCH-26DEC271100SODKCCDUBROY",
   "KXT20MATCH-26DEC280130WALTACME",
+  "KXT20MATCH-26DEC280315ADSBH",
   "KXT20MATCH-26NOV132230MUMHYD",
   "KXT20MATCH-26NOV140030APTPURA",
   "KXT20MATCH-26NOV140030BIHARSAU",
@@ -144375,8 +144400,8 @@
    "won": 12
   },
   "KXNBAGAME": {
-   "avg_clv": -0.0052,
-   "avg_price": 0.51,
+   "avg_clv": -0.0051,
+   "avg_price": 0.511,
    "buckets": {
     "10-20c": [
      17,
@@ -144403,8 +144428,8 @@
      19
     ],
     "70-80c": [
-     40,
-     27
+     41,
+     28
     ],
     "80-90c": [
      19,
@@ -144415,13 +144440,13 @@
      3
     ]
    },
-   "clv_n": 300,
-   "n": 300,
-   "pnl": -14.78,
-   "roi": -0.017,
-   "staked": 851.78,
-   "win_rate": 0.493,
-   "won": 148
+   "clv_n": 301,
+   "n": 301,
+   "pnl": -13.59,
+   "roi": -0.016,
+   "staked": 856.59,
+   "win_rate": 0.495,
+   "won": 149
   },
   "KXNCAAFGAME": {
    "avg_clv": -0.0063,
@@ -145033,5 +145058,5 @@
    "won": 12
   }
  },
- "updated": "2026-12-28T03:05:07.691153+00:00"
+ "updated": "2026-12-28T03:33:03.313719+00:00"
 }
