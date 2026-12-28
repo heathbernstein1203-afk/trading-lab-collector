@@ -139057,7 +139057,7 @@
    "fair": null,
    "fee": 0.14,
    "id": "202612280714-KXT20MATCH-26DEC280700SVRCMTFORT-FORT-yes",
-   "last_seen": 0.615,
+   "last_seen": 0.595,
    "league": "",
    "mid": 0.615,
    "payout": null,
@@ -139074,9 +139074,34 @@
    "team": "Fortune",
    "ticker": "KXT20MATCH-26DEC280700SVRCMTFORT-FORT",
    "volume": 2693
+  },
+  {
+   "close": null,
+   "cost": 4.41,
+   "event": "KXT20MATCH-26DEC281100DUBROYZSP",
+   "fair": null,
+   "fee": 0.12,
+   "id": "202612281123-KXT20MATCH-26DEC281100DUBROYZSP-DUBROY-yes",
+   "last_seen": 0.62,
+   "league": "",
+   "mid": 0.62,
+   "payout": null,
+   "placed": "2026-12-28T11:23:49.054991+00:00",
+   "pnl": null,
+   "price": 0.63,
+   "qty": 7,
+   "series": "KXT20MATCH",
+   "settled": null,
+   "side": "yes",
+   "spread": 0.02,
+   "start": "2026-12-28T17:00:00+00:00",
+   "status": "open",
+   "team": "Dubai Royals",
+   "ticker": "KXT20MATCH-26DEC281100DUBROYZSP-DUBROY",
+   "volume": 1024
   }
  ],
- "cash": 4721.2,
+ "cash": 4716.67,
  "refills": [
   {
    "added": 635.09,
@@ -139090,7 +139115,6 @@
   }
  ],
  "seen_events": [
-  "KXLIIGAGAME-26DEC261000SAIMIK",
   "KXLIIGAGAME-26NOV131130JOKTPS",
   "KXLIIGAGAME-26NOV131130JYPKOO",
   "KXLIIGAGAME-26NOV131130MIKHPK",
@@ -143480,6 +143504,7 @@
   "KXT20MATCH-26DEC280130WALTACME",
   "KXT20MATCH-26DEC280315ADSBH",
   "KXT20MATCH-26DEC280700SVRCMTFORT",
+  "KXT20MATCH-26DEC281100DUBROYZSP",
   "KXT20MATCH-26NOV132230MUMHYD",
   "KXT20MATCH-26NOV140030APTPURA",
   "KXT20MATCH-26NOV140030BIHARSAU",
@@ -145083,5 +145108,5 @@
    "won": 12
   }
  },
- "updated": "2026-12-28T10:56:10.760286+00:00"
+ "updated": "2026-12-28T11:23:49.054991+00:00"
 }
