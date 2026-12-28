@@ -465,37 +465,44 @@
  "earnings": {},
  "earnings_at": "2026-12-28T10:01:57+00:00",
  "inj_missing": {
-  "NBA": {},
+  "NBA": {
+   "Denver Nuggets|DeMar DeRozan": [
+    "Out",
+    "G",
+    "DeRozan will be away from the Nuggets while both sides work through a potential separation, Shams Charania of ESPN reports.",
+    1
+   ]
+  },
   "NFL": {
    "Arizona Cardinals|Teagan Quitoriano": [
     "Injured Reserve",
     "TE",
     "The Cardinals placed Quitoriano (hamstring) on injured reserve Tuesday.",
-    4
+    5
    ],
    "Miami Dolphins|Christian Haynes": [
     "Active",
     "G",
     "",
-    2
+    3
    ],
    "Miami Dolphins|Justin Joly": [
     "Active",
     "TE",
     "Joly played nine special teams snaps during Sunday's 28-7 loss at Green Bay.",
-    3
+    4
    ],
    "New England Patriots|Lan Larison": [
     "Active",
     "RB",
     "Larison recorded a two-yard carry and returned one kick for 35 yards during the Patriots' 23-20 win over the Chiefs on Monday.",
-    3
+    4
    ],
    "Tampa Bay Buccaneers|Elijah Roberts": [
     "Active",
     "DE",
     "",
-    6
+    7
    ]
   },
   "NHL": {
@@ -503,43 +510,43 @@
     "Day-To-Day",
     "C",
     "day-to-day",
-    8
+    9
    ],
    "Calgary Flames|Brennan Othmann": [
     "Injured Reserve",
     "LW",
     "ir",
-    1
+    2
    ],
    "Minnesota Wild|Marcus Foligno": [
     "Day-To-Day",
     "LW",
     "Foligno (undisclosed) is considered questionable for Monday's home clash against the Golden Knights, per Joe Smith of The Athletic.",
-    2
+    3
    ],
    "Pittsburgh Penguins|Connor Dewar": [
     "Day-To-Day",
     "C",
     "day-to-day",
-    3
+    4
    ],
    "Pittsburgh Penguins|Evgeni Malkin": [
     "Day-To-Day",
     "C",
     "day-to-day",
-    3
+    4
    ],
    "Washington Capitals|Jakob Chychrun": [
     "Injured Reserve",
     "D",
     "Chychrun (upper body) was placed on injured reserve Monday.",
-    4
+    5
    ],
    "Winnipeg Jets|Dylan DeMelo": [
     "Injured Reserve",
     "D",
     "DeMelo (lower body) returned to the ice for Thursday's morning skate, but head coach Scott Arniel said that the defenseman is still \"a ways away\" from returning to game action, Ken Wiebe of The Winnipeg Free Press reports.",
-    6
+    7
    ]
   }
  },
@@ -649,11 +656,6 @@
     "Day-To-Day",
     "F",
     "Lawal (ankle) is out for Saturday's game against the Suns."
-   ],
-   "Denver Nuggets|DeMar DeRozan": [
-    "Out",
-    "G",
-    "DeRozan will be away from the Nuggets while both sides work through a potential separation, Shams Charania of ESPN reports."
    ],
    "Denver Nuggets|Rui Hachimura": [
     "Day-To-Day",
@@ -968,12 +970,12 @@
    "Orlando Magic|Jase Richardson": [
     "Out",
     "G",
-    "Richardson (concussion) has been ruled out for Sunday's game against the Bucks."
+    "Richardson (concussion) is questionable for Tuesday's game against the Hornets."
    ],
    "Orlando Magic|Jonathan Isaac": [
     "Out",
     "F",
-    "Isaac (knee) won't play Wednesday versus the Cavs."
+    "Isaac (knee) is out for Tuesday's game against Charlotte."
    ],
    "Orlando Magic|Noah Penda": [
     "Out",
@@ -983,7 +985,7 @@
    "Orlando Magic|Paolo Banchero": [
     "Out",
     "F",
-    "Banchero (ankle) has been ruled out for Monday's game against the Kings."
+    "Banchero (ankle) has been ruled out for Tuesday's game at Charlotte."
    ],
    "Philadelphia 76ers|Ariel Hukporti": [
     "Out",
@@ -2100,7 +2102,7 @@
    "Cleveland Browns|Mike Hall Jr.": [
     "Out",
     "DT",
-    "out"
+    "Browns' head coach said Monday that Hall (concussion) is expected to return to practice in preparation for Week 17, NFL reporter Andrew Siciliano reports."
    ],
    "Cleveland Browns|Myles Harden": [
     "Active",
@@ -4340,7 +4342,7 @@
    "Philadelphia Eagles|Jeremiah Trotter Jr.": [
     "Doubtful",
     "LB",
-    "doubtful"
+    "Trotter sustained a torn ACL in the Eagles' Thursday night loss to the Texans, Tim McManus of ESPN.com reports."
    ],
    "Philadelphia Eagles|Jihaad Campbell": [
     "Active",
@@ -5555,9 +5557,9 @@
     "Chernyshov (upper body), who has been ruled out for Monday's game against the Canucks, will travel with the team during the Sharks' upcoming three-game road trip, Max Miller of NHL.com reports."
    ],
    "San Jose Sharks|Michael Misa": [
-    "Day-To-Day",
+    "Out",
     "C",
-    "day-to-day"
+    "out"
    ],
    "San Jose Sharks|Quentin Musty": [
     "Injured Reserve",
@@ -5570,9 +5572,9 @@
     "Askarov (hand) is week-to-week, per Max Miller of NHL.com on Saturday."
    ],
    "San Jose Sharks|Zack Ostapchuk": [
-    "Out",
+    "Injured Reserve",
     "C",
-    "out"
+    "ir"
    ],
    "Seattle Kraken|Berkly Catton": [
     "Injured Reserve",
@@ -5762,17 +5764,17 @@
   }
  },
  "last_counts": {
-  "big_trades": 25,
-  "box_score_rows": 29,
+  "big_trades": 35,
+  "box_score_rows": 0,
   "game_injury_rows": 0,
-  "injury_changes": 30,
+  "injury_changes": 2,
   "sec_new_reports": 0,
   "sec_symbols": 0,
-  "sports_news": 2,
-  "stock_news": 10,
-  "world_news": 21
+  "sports_news": 3,
+  "stock_news": 19,
+  "world_news": 34
  },
- "last_run": "2026-12-28T19:17:46+00:00",
+ "last_run": "2026-12-28T19:45:22+00:00",
  "sec": {},
  "sec_cik": {
   "AAPL": 320193,
@@ -5807,64 +5809,8 @@
  },
  "sec_cik_at": "2026-12-28T04:28:29+00:00",
  "sec_cursor": 6,
- "seconds": 5.8,
+ "seconds": 6.9,
  "seen_ids": [
-  "cc3c69e24863",
-  "d185584b5475",
-  "9acb8cc9694b",
-  "60ea504f35fd",
-  "4f4b60b20b25",
-  "70d45b888c6f",
-  "8bc97a11e93b",
-  "2de41215ac1a",
-  "1c1e9db24709",
-  "a0c2dc46241a",
-  "e68402cd793f",
-  "0c1faf445772",
-  "1d50d7782774",
-  "5ac920a2bb1f",
-  "1c23f22b6563",
-  "4bad8c232a3e",
-  "b214e56f0ae5",
-  "b36c7e7fdc14",
-  "ed57ff367566",
-  "9ee9f337d67e",
-  "d0ccc3b31e78",
-  "474d0d3c291e",
-  "cd4d72b5d122",
-  "1867ac9b39c0",
-  "bec3e453c3b4",
-  "c20118efb0fd",
-  "5eec988f804e",
-  "fd9b1317f989",
-  "bcd1d5e09138",
-  "e38f536e755f",
-  "242f91217c06",
-  "a4233bb64de2",
-  "2e70e420e57e",
-  "5c4e289a114e",
-  "8e7e075d1c0f",
-  "569921a0c61f",
-  "532581d20471",
-  "07c79058b26b",
-  "73b204f1c0d4",
-  "29f7fc1bfa2b",
-  "bab89afd87c5",
-  "4f4153af9c8c",
-  "b623498e4af2",
-  "86e10dc80a29",
-  "6cf5380aeca5",
-  "70790e5fbc81",
-  "e4a039bb9451",
-  "1166dc749292",
-  "9a3f3458afcf",
-  "beffcb954039",
-  "e559de4f27e5",
-  "0eca1970db90",
-  "8b1e808f76e6",
-  "685c630b0173",
-  "33e172d4929e",
-  "569eb4eae47f",
   "eb48fa24da32",
   "abd9a69a150d",
   "046300c07d5c",
@@ -20808,9 +20754,65 @@
   "2a6cd525cdc4",
   "1d1a9f039e42",
   "206bf586fd34",
-  "7f657092754c"
+  "7f657092754c",
+  "a1ca46843cb0",
+  "04621c14671b",
+  "916ceb98443f",
+  "8d375d9d89f4",
+  "901120ea96b8",
+  "bf6ca9a35a4b",
+  "8d71c33137a6",
+  "82b4f8d4755e",
+  "eed833f12687",
+  "b2b9fff2d062",
+  "568d70742315",
+  "8b482de91ecc",
+  "9ea5fc45d782",
+  "5337d2130abd",
+  "1e301171b07a",
+  "fdb95d41f5ff",
+  "d9bd01c0e80e",
+  "3e788905841c",
+  "18e4a83a38ae",
+  "0b009a42259a",
+  "5d0177b95ff7",
+  "9d60cd865e99",
+  "e90af54f3fee",
+  "94718dea9746",
+  "a2d5d17bf9b9",
+  "26f8a95a06cf",
+  "44cc4a2a05bb",
+  "374fbb9eebca",
+  "a8fa706c9d8c",
+  "d323715af4f6",
+  "c8cf3f5ea9ac",
+  "8d959ee05402",
+  "5ac495ea0428",
+  "d9887f54bedf",
+  "cc23ac59bb7e",
+  "167132382c1b",
+  "8b2437429a7f",
+  "5965300ef893",
+  "5698f9d148cf",
+  "9a5cfec8150c",
+  "8b03d8170b0d",
+  "eef9083cef76",
+  "0e10e4caf91d",
+  "3d4b266389af",
+  "742f281c3352",
+  "03b1170f339f",
+  "d04ac8b9a0fc",
+  "3ab53bbaaeb7",
+  "501299f96929",
+  "8e34d6d90293",
+  "0f005bd4f6b0",
+  "c06c7b170117",
+  "11e3f0f7024e",
+  "9f916c796be1",
+  "0e9dfe22fe3f",
+  "950d9eabbd85"
  ],
  "standings_at": "2026-12-28T08:37:42+00:00",
- "stock_cursor": 36,
- "trades_since": "2026-12-28T19:19:20.043011Z"
+ "stock_cursor": 0,
+ "trades_since": "2026-12-28T19:46:56.769401Z"
 }
