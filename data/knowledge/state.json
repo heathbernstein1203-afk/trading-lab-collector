@@ -458,7 +458,8 @@
   "401893011",
   "401910205",
   "401910206",
-  "401873154"
+  "401873154",
+  "401919767"
  ],
  "earnings": {},
  "earnings_at": "2026-12-28T10:01:57+00:00",
@@ -469,25 +470,31 @@
     "Injured Reserve",
     "TE",
     "The Cardinals placed Quitoriano (hamstring) on injured reserve Tuesday.",
-    2
+    3
+   ],
+   "Miami Dolphins|Christian Haynes": [
+    "Active",
+    "G",
+    "",
+    1
    ],
    "Miami Dolphins|Justin Joly": [
     "Active",
     "TE",
     "Joly played nine special teams snaps during Sunday's 28-7 loss at Green Bay.",
-    1
+    2
    ],
    "New England Patriots|Lan Larison": [
     "Active",
     "RB",
     "Larison recorded a two-yard carry and returned one kick for 35 yards during the Patriots' 23-20 win over the Chiefs on Monday.",
-    1
+    2
    ],
    "Tampa Bay Buccaneers|Elijah Roberts": [
     "Active",
     "DE",
     "",
-    4
+    5
    ]
   },
   "NHL": {
@@ -495,109 +502,115 @@
     "Day-To-Day",
     "C",
     "day-to-day",
-    6
+    7
    ],
    "Buffalo Sabres|Matt Grzelcyk": [
     "Injured Reserve",
     "D",
     "Grzelcyk (lower body) suffered a \"flare-up\" and could be out for at least \"a few days,\" head coach Lindy Ruff told Rachel Lenzi of The Buffalo News on Tuesday.",
-    3
+    4
    ],
    "Florida Panthers|Jonah Gadjovich": [
     "Injured Reserve",
     "LW",
     "Gadjovich (neck) took the ice Thursday in a non-contact sweater, George Richards of Florida Hockey Now reports.",
-    3
+    4
+   ],
+   "Minnesota Wild|Marcus Foligno": [
+    "Day-To-Day",
+    "LW",
+    "Foligno (undisclosed) is considered questionable for Monday's home clash against the Golden Knights, per Joe Smith of The Athletic.",
+    1
    ],
    "New York Islanders|Alexander Romanov": [
     "Injured Reserve",
     "D",
     "ir",
-    3
+    4
    ],
    "New York Rangers|Igor Shesterkin": [
     "Injured Reserve",
     "G",
     "Shesterkin will require surgery and a lengthy rehab process to address his season-ending right knee injury, Vince Z. Mercogliano of The Athletic reports Sunday.",
-    3
+    4
    ],
    "New York Rangers|Joe Veleno": [
     "Injured Reserve",
     "C",
     "Veleno (lower body) skated on his own before Friday's practice session, Colin Stephenson of Newsday reports.",
-    3
+    4
    ],
    "New York Rangers|Oliver Bjorkstrand": [
     "Injured Reserve",
     "RW",
     "Bjorkstrand (upper body) is expected to be sidelined for 2-3 months, Peter Baugh of The Athletic reports Saturday.",
-    3
+    4
    ],
    "Philadelphia Flyers|Nikita Grebenkin": [
     "Injured Reserve",
     "RW",
     "Grebenkin (back) underwent successful surgery and is expected to miss at least four months.",
-    3
+    4
    ],
    "Pittsburgh Penguins|Connor Dewar": [
     "Day-To-Day",
     "C",
     "day-to-day",
-    1
+    2
    ],
    "Pittsburgh Penguins|Evgeni Malkin": [
     "Day-To-Day",
     "C",
     "day-to-day",
-    1
+    2
    ],
    "Pittsburgh Penguins|Ryan Graves": [
     "Injured Reserve",
     "D",
     "Graves (lower body) is out indefinitely and was placed on injured reserve Sunday.",
-    3
+    4
    ],
    "St. Louis Blues|Torey Krug": [
     "Injured Reserve",
     "D",
     "Krug (ankle) was placed on long-term injured reserve by the Blues on Monday, per PuckPedia.",
-    3
+    4
    ],
    "Toronto Maple Leafs|Max Domi": [
     "Injured Reserve",
     "C",
     "Domi (back) was transferred from the non-roster list to long-term injured reserve Wednesday, per PuckPedia.",
-    3
+    4
    ],
    "Toronto Maple Leafs|Miles Wood": [
     "Injured Reserve",
     "LW",
     "Wood (undisclosed) was transferred to long-term injured reserve Wednesday, David Alter of The Hockey News reports.",
-    3
+    4
    ],
    "Vancouver Canucks|Thatcher Demko": [
     "Injured Reserve",
     "G",
     "Co-president of hockey operations Henrik Sedin said Monday that he hopes Demko (hip) will be ready to return before Christmas, Kevin Woodley of NHL.com reports.",
-    3
+    4
    ],
    "Washington Capitals|Jakob Chychrun": [
     "Injured Reserve",
     "D",
     "Chychrun (upper body) was placed on injured reserve Monday.",
-    2
+    3
    ],
    "Winnipeg Jets|Dylan DeMelo": [
     "Injured Reserve",
     "D",
     "DeMelo (lower body) returned to the ice for Thursday's morning skate, but head coach Scott Arniel said that the defenseman is still \"a ways away\" from returning to game action, Ken Wiebe of The Winnipeg Free Press reports.",
-    4
+    5
    ],
    "Winnipeg Jets|Nick Bjugstad": [
     "Injured Reserve",
     "C",
     "Bjugstad (pectoral), Dawson Mercer, Nico Daws, Alexander Command and a pair of draft picks were traded to the Jets from the Devils on Friday in exchange for Connor Hellebuyck.",
-    3
+    4
    ]
   }
  },
@@ -899,7 +912,7 @@
     "Jaquez (ankle) has been ruled out for Sunday's game against the Magic."
    ],
    "Milwaukee Bucks|Kyle Kuzma": [
-    "Out",
+    "Day-To-Day",
     "F",
     "Kuzma (abdomen) has been ruled out for Sunday's game against the Magic."
    ],
@@ -1231,9 +1244,9 @@
     ""
    ],
    "Arizona Cardinals|Evan Hull": [
-    "Out",
+    "Active",
     "RB",
-    "Hull (coach's decision) is inactive for Sunday's game against the Saints."
+    ""
    ],
    "Arizona Cardinals|Harrison Wallace III": [
     "Active",
@@ -1266,9 +1279,9 @@
     "Love carried the ball 13 times for 66 yards and caught all three of his targets for 42 yards in Sunday's 41-16 loss to the Saints."
    ],
    "Arizona Cardinals|Joey Aguilar": [
-    "Out",
+    "Active",
     "QB",
-    "inactive"
+    ""
    ],
    "Arizona Cardinals|Jon Gaines II": [
     "Questionable",
@@ -1288,7 +1301,7 @@
    "Arizona Cardinals|Karson Sharar": [
     "Out",
     "LB",
-    "inactive"
+    "out"
    ],
    "Arizona Cardinals|Ke'Shawn Williams": [
     "Active",
@@ -1298,7 +1311,7 @@
    "Arizona Cardinals|Kedon Slovis": [
     "Out",
     "QB",
-    "inactive"
+    "out"
    ],
    "Arizona Cardinals|L.J. Collier": [
     "Injured Reserve",
@@ -1306,9 +1319,9 @@
     "Collier (knee) was placed on injured reserve by the Cardinals on Wednesday, Darren Urban of the team's official site reports."
    ],
    "Arizona Cardinals|Lake McRee": [
-    "Out",
+    "Active",
     "TE",
-    "McRee (coach's decision) is inactive for Sunday's game against New Orleans."
+    ""
    ],
    "Arizona Cardinals|Phillip Dorsett II": [
     "Active",
@@ -1333,7 +1346,7 @@
    "Arizona Cardinals|Wydett Williams Jr.": [
     "Out",
     "S",
-    "Williams (knee) is inactive for Sunday's game against the Saints."
+    "out"
    ],
    "Atlanta Falcons|Andy Dalton": [
     "Active",
@@ -1346,19 +1359,19 @@
     "The Falcons elevated Wells from the practice squad to the active roster Saturday."
    ],
    "Atlanta Falcons|Austin Hooper": [
-    "Out",
+    "Active",
     "TE",
-    "Hooper (coach's decision) is inactive for Sunday's game against the Buccaneers."
+    ""
    ],
    "Atlanta Falcons|Bijan Robinson": [
     "Out",
     "RB",
-    "inactive"
+    "Robinson (knee) remains day-to-day, with head coach Kevin Stefanski saying Monday that a \"better update\" is expected Wednesday, Marc Raimondi of ESPN.com reports."
    ],
    "Atlanta Falcons|Billy Bowman Jr.": [
     "Out",
     "CB",
-    "inactive"
+    "out"
    ],
    "Atlanta Falcons|Brian Robinson Jr.": [
     "Active",
@@ -1368,7 +1381,7 @@
    "Atlanta Falcons|C.J. Henderson": [
     "Out",
     "CB",
-    "Henderson (ankle) is inactive for Sunday's game against the Buccaneers."
+    "out"
    ],
    "Atlanta Falcons|Cameron Thomas": [
     "Active",
@@ -1376,9 +1389,9 @@
     ""
    ],
    "Atlanta Falcons|Cameron Williams": [
-    "Out",
+    "Active",
     "OT",
-    "inactive"
+    ""
    ],
    "Atlanta Falcons|Chris Blair": [
     "Active",
@@ -1403,7 +1416,7 @@
    "Atlanta Falcons|Drake London": [
     "Out",
     "WR",
-    "inactive"
+    "Coach Kevin Stefanski said Monday that London (concussion) is considered day-to-day as this coming Sunday's game against the Saints approaches, Marc Raimondi of ESPN.com reports."
    ],
    "Atlanta Falcons|Gervon Dexter Sr.": [
     "Active",
@@ -1411,9 +1424,9 @@
     ""
    ],
    "Atlanta Falcons|Jack Strand": [
-    "Out",
+    "Active",
     "QB",
-    "Strand (coach's decision) is inactive for Sunday's game against the Browns."
+    ""
    ],
    "Atlanta Falcons|Jahan Dotson": [
     "Active",
@@ -1461,14 +1474,14 @@
     "Branch caught four of five targets for 39 yards in Sunday's loss to Tampa Bay. He added two punt returns for 42 yards and one kickoff return for 31 yards."
    ],
    "Baltimore Ravens|Adam Randall": [
-    "Out",
+    "Active",
     "RB",
-    "Randall (coach's decision) is inactive for Sunday's game against the Browns."
+    ""
    ],
    "Baltimore Ravens|Aeneas Peebles": [
-    "Out",
+    "Active",
     "DT",
-    "inactive"
+    ""
    ],
    "Baltimore Ravens|Derrick Henry": [
     "Active",
@@ -1481,9 +1494,9 @@
     "Sarratt caught his lone target for a 16-yard touchdown in Sunday's 23-20 overtime win over the Browns."
    ],
    "Baltimore Ravens|Emery Jones Jr.": [
-    "Out",
+    "Active",
     "OT",
-    "inactive"
+    ""
    ],
    "Baltimore Ravens|Gage Larvadain": [
     "Active",
@@ -1503,12 +1516,12 @@
    "Baltimore Ravens|Jaylinn Hawkins": [
     "Out",
     "S",
-    "Hawkins (back) has been ruled out for Sunday's clash against Cleveland."
+    "out"
    ],
    "Baltimore Ravens|John Jenkins": [
-    "Out",
+    "Active",
     "DT",
-    "inactive"
+    ""
    ],
    "Baltimore Ravens|Josh Cuevas": [
     "Active",
@@ -1533,7 +1546,7 @@
    "Baltimore Ravens|Keyon Martin": [
     "Out",
     "CB",
-    "Martin (concussion) is inactive for Sunday's game against Cleveland."
+    "out"
    ],
    "Baltimore Ravens|Kyle Hamilton": [
     "Questionable",
@@ -1563,7 +1576,7 @@
    "Baltimore Ravens|Nate Wiggins": [
     "Out",
     "CB",
-    "inactive"
+    "out"
    ],
    "Baltimore Ravens|Roger Rosengarten": [
     "Active",
@@ -1593,7 +1606,7 @@
    "Buffalo Bills|DJ Moore": [
     "Questionable",
     "WR",
-    "Moore said after Friday's 24-20 win at Denver that the Bills will \"get more detail\" on the left knee injury that he suffered during that contest, Terrin Waack of The Buffalo News reports. \"First call was hyperextension,\" Moore added. \"Pretty severe at the time. Still hurts a little.\""
+    "Moore (knee) received positive news after further evaluation of his knee injury, Jay Skurski of The Buffalo News reports."
    ],
    "Buffalo Bills|Dalton Kincaid": [
     "Questionable",
@@ -1621,9 +1634,9 @@
     "Rousseau (knee) is active for Friday's game against the Broncos, Chris Brown of the Bills Radio Network reports."
    ],
    "Buffalo Bills|Jalon Kilgore": [
-    "Out",
+    "Active",
     "S",
-    "inactive"
+    ""
    ],
    "Buffalo Bills|James Cook III": [
     "Active",
@@ -1641,14 +1654,14 @@
     "Bills head coach Joe Brady said Tuesday that Palmer (hamstring) won't be designated for return from injured reserve in Week 15, Matt Parrino of The Syracuse Post-Standard reports."
    ],
    "Buffalo Bills|Jude Bowry": [
-    "Out",
+    "Active",
     "OT",
-    "inactive"
+    ""
    ],
    "Buffalo Bills|Keleki Latu": [
     "Out",
     "TE",
-    "Latu (thumb) has been ruled out for Friday's game against the Broncos."
+    "out"
    ],
    "Buffalo Bills|Keon Coleman": [
     "Active",
@@ -1663,12 +1676,12 @@
    "Buffalo Bills|Landon Jackson": [
     "Out",
     "DE",
-    "Jackson (concussion) has been ruled out for Friday's game against the Broncos."
+    "out"
    ],
    "Buffalo Bills|Mike Danna": [
-    "Out",
+    "Active",
     "DE",
-    "inactive"
+    ""
    ],
    "Buffalo Bills|Ray Davis": [
     "Active",
@@ -1676,9 +1689,9 @@
     "Davis recorded a three-yard carry, failed to haul in his lone target and returned one kickoff for 23 yards during Buffalo's 24-20 win over Denver on Friday."
    ],
    "Buffalo Bills|Skyler Bell": [
-    "Out",
+    "Active",
     "WR",
-    "inactive"
+    ""
    ],
    "Buffalo Bills|T.J. Sanders": [
     "Active",
@@ -1733,7 +1746,7 @@
    "Carolina Panthers|Darren Waller": [
     "Out",
     "TE",
-    "Waller (knee) is inactive for Sunday's game at Pittsburgh, Darin Gantt of the Panthers' official site reports."
+    "out"
    ],
    "Carolina Panthers|David Moore": [
     "Active",
@@ -1756,14 +1769,14 @@
     "The Panthers placed Franks (wrist) on injured reserve Saturday, Darin Gantt of the team's official site reports."
    ],
    "Carolina Panthers|Haynes King": [
-    "Out",
+    "Active",
     "QB",
-    "King (coach's decision) is inactive but will be the emergency third quarterback against the Steelers on Sunday, Darin Gantt of the Panthers' official site reports."
+    ""
    ],
    "Carolina Panthers|Ikem Ekwonu": [
     "Out",
     "OT",
-    "Ekwonu (knee) is inactive for Sunday's game against the Steelers, Darin Gantt of the Panthers' official site reports."
+    "out"
    ],
    "Carolina Panthers|Jalen Coker": [
     "Active",
@@ -1798,7 +1811,7 @@
    "Carolina Panthers|Patrick Jones II": [
     "Out",
     "LB",
-    "inactive"
+    "out"
    ],
    "Carolina Panthers|Ryan Fitzgerald": [
     "Active",
@@ -1806,14 +1819,14 @@
     "Fitzgerald made his only field-goal try and went 1-for-2 on PATs during Sunday's 16-6 win over the Steelers."
    ],
    "Carolina Panthers|Sam Hecht": [
-    "Out",
+    "Active",
     "C",
-    "inactive"
+    ""
    ],
    "Carolina Panthers|TeRah Edwards": [
-    "Out",
+    "Active",
     "DT",
-    "inactive"
+    ""
    ],
    "Carolina Panthers|Tetairoa McMillan": [
     "Active",
@@ -1843,7 +1856,7 @@
    "Chicago Bears|Buddy Johnson": [
     "Out",
     "LB",
-    "Johnson (hamstring) has been ruled out for Friday's game against the Packers."
+    "out"
    ],
    "Chicago Bears|Cairo Santos": [
     "Active",
@@ -1861,14 +1874,14 @@
     "Lewis (ankle) was listed as a full participant in Wednesday's practice."
    ],
    "Chicago Bears|Case Keenum": [
-    "Out",
+    "Active",
     "QB",
-    "Keenum (coach's decision) is inactive but will serve as the Bears' emergency third quarterback against the Packers on Friday."
+    ""
    ],
    "Chicago Bears|Clark Phillips III": [
     "Out",
     "CB",
-    "Phillips (knee) has been ruled out for Friday's game against Green Bay."
+    "out"
    ],
    "Chicago Bears|Coby Bryant": [
     "Injured Reserve",
@@ -1901,9 +1914,9 @@
     "Jackson (back) is questionable to return to Friday's game against the Packers."
    ],
    "Chicago Bears|Jordan van den Berg": [
-    "Out",
+    "Active",
     "DT",
-    "inactive"
+    ""
    ],
    "Chicago Bears|Kalif Raymond": [
     "Active",
@@ -1918,7 +1931,7 @@
    "Chicago Bears|Kyler Gordon": [
     "Out",
     "CB",
-    "Gordon (hamstring) has been ruled out for Friday's game against the Packers."
+    "out"
    ],
    "Chicago Bears|Logan Jones": [
     "Active",
@@ -1941,9 +1954,9 @@
     "Johnson logged one tackle on special teams during Chicago's 21-19 win over Green Bay on Friday."
    ],
    "Chicago Bears|Salvon Ahmed": [
-    "Out",
+    "Active",
     "RB",
-    "Ahmed (coach's decision) is inactive for Friday's Week 16 tilt against Green Bay."
+    ""
    ],
    "Chicago Bears|Sam Roush": [
     "Active",
@@ -1971,9 +1984,9 @@
     "Mafe (heel) does not have an injury designation for Saturday's game against Indianapolis."
    ],
    "Cincinnati Bengals|Brian Parker II": [
-    "Out",
+    "Active",
     "OT",
-    "inactive"
+    ""
    ],
    "Cincinnati Bengals|Cashius Howell": [
     "Injured Reserve",
@@ -1983,7 +1996,7 @@
    "Cincinnati Bengals|Cedric Johnson": [
     "Out",
     "DE",
-    "inactive"
+    "Head coach Zac Taylor indicated Monday that Johnson is still considered week-to-week due to a shoulder injury, Kelsey Conway of The Cincinnati Enquirer reports."
    ],
    "Cincinnati Bengals|Chase Brown": [
     "Out",
@@ -1993,7 +2006,7 @@
    "Cincinnati Bengals|Colbie Young": [
     "Out",
     "WR",
-    "Young (ribs) is inactive for Saturday's game against the Colts."
+    "out"
    ],
    "Cincinnati Bengals|Dax Hill": [
     "Questionable",
@@ -2011,9 +2024,9 @@
     "Chase caught all five of his targets for 30 yards and a touchdown in Saturday's 41-23 win over the Colts."
    ],
    "Cincinnati Bengals|Jacob Bayer": [
-    "Out",
+    "Active",
     "C",
-    "inactive"
+    ""
    ],
    "Cincinnati Bengals|Joe Burrow": [
     "Active",
@@ -2041,9 +2054,9 @@
     "The Bengals placed Dugger (ankle) on injured reserve Friday."
    ],
    "Cincinnati Bengals|Landon Robinson": [
-    "Out",
+    "Active",
     "DT",
-    "inactive"
+    ""
    ],
    "Cincinnati Bengals|Mike Gesicki": [
     "Active",
@@ -2073,7 +2086,7 @@
    "Cincinnati Bengals|Swayze Bozeman": [
     "Out",
     "LB",
-    "inactive"
+    "out"
    ],
    "Cincinnati Bengals|Tahj Brooks": [
     "Active",
@@ -2096,9 +2109,9 @@
     "Boston brought in five of six targets for 79 yards and a touchdown in the Browns' 23-20 overtime loss to the Ravens on Sunday."
    ],
    "Cleveland Browns|Derek Barnett": [
-    "Out",
+    "Active",
     "DE",
-    "inactive"
+    ""
    ],
    "Cleveland Browns|Dylan Sampson": [
     "Active",
@@ -2121,9 +2134,9 @@
     "Fannin brought in five of eight targets for 59 yards in the Browns' 23-20 overtime loss to the Ravens on Sunday."
    ],
    "Cleveland Browns|Isaiah Bond": [
-    "Out",
+    "Active",
     "WR",
-    "Bond (coach's decision) is inactive for Sunday's game against the Ravens."
+    ""
    ],
    "Cleveland Browns|Jared Verse": [
     "Active",
@@ -2136,9 +2149,9 @@
     "Jeudy caught his lone target for 12 yards in Sunday's 23-20 overtime loss to the Ravens."
    ],
    "Cleveland Browns|Justin Jefferson": [
-    "Out",
+    "Active",
     "LB",
-    "inactive"
+    ""
    ],
    "Cleveland Browns|KC Concepcion": [
     "Active",
@@ -2158,7 +2171,7 @@
    "Cleveland Browns|Mike Hall Jr.": [
     "Out",
     "DT",
-    "inactive"
+    "out"
    ],
    "Cleveland Browns|Myles Harden": [
     "Active",
@@ -2166,9 +2179,9 @@
     ""
    ],
    "Cleveland Browns|Parker Brailsford": [
-    "Out",
+    "Active",
     "C",
-    "inactive"
+    ""
    ],
    "Cleveland Browns|Quincy Williams": [
     "Active",
@@ -2196,14 +2209,14 @@
     "Sanders completed 23 of 37 passes for 232 yards with a touchdown and no interceptions and rushed four times for 14 yards in the Browns' 23-20 overtime loss to the Ravens on Sunday. He also committed two fumbles that remained with Cleveland."
    ],
    "Cleveland Browns|Taylen Green": [
-    "Out",
+    "Active",
     "QB",
-    "Green (coach's decision) is inactive but will serve as the Browns' emergency third quarterback against the Ravens on Sunday."
+    ""
    ],
    "Cleveland Browns|Tyson Campbell": [
     "Out",
     "CB",
-    "inactive"
+    "out"
    ],
    "Cleveland Browns|Tytus Howard": [
     "Active",
@@ -2251,9 +2264,9 @@
     "Prescott completed 26 of 41 passes for 287 yards, three touchdowns and two interceptions in Sunday's 30-24 loss to the Jaguars."
    ],
    "Dallas Cowboys|Elijah Klein": [
-    "Out",
+    "Active",
     "G",
-    "inactive"
+    ""
    ],
    "Dallas Cowboys|George Pickens": [
     "Active",
@@ -2286,9 +2299,9 @@
     "Mingo (ankle) does not carry an official injury designation ahead of Sunday's game against the Rams, Todd Archer of ESPN.com reports."
    ],
    "Dallas Cowboys|Justin Barron": [
-    "Out",
+    "Active",
     "LB",
-    "inactive"
+    ""
    ],
    "Dallas Cowboys|KaVontae Turpin": [
     "Active",
@@ -2301,7 +2314,7 @@
     "Schoonmaker (ankle) has been ruled out for the rest of Sunday night's contest against the Jaguars, Tommy Yarrish of the Cowboys' official site reports."
    ],
    "Dallas Cowboys|Malik Hooker": [
-    "Out",
+    "Questionable",
     "S",
     "Hooker (back) is inactive for Sunday night's game against the Jaguars, Todd Archer of ESPN.com reports."
    ],
@@ -2331,9 +2344,9 @@
     "Goodson (knee) is listed as active Sunday against the Jaguars, Patrik Walker of the Cowboys' official site reports."
    ],
    "Dallas Cowboys|Zacch Pickens": [
-    "Out",
+    "Active",
     "DT",
-    "inactive"
+    ""
    ],
    "Denver Broncos|Adam Trautman": [
     "Active",
@@ -2343,7 +2356,7 @@
    "Denver Broncos|Alex Singleton": [
     "Out",
     "LB",
-    "inactive"
+    "out"
    ],
    "Denver Broncos|Bo Nix": [
     "Active",
@@ -2361,9 +2374,9 @@
     ""
    ],
    "Denver Broncos|Dallen Bentley": [
-    "Out",
+    "Active",
     "TE",
-    "inactive"
+    ""
    ],
    "Denver Broncos|Devon Key": [
     "Active",
@@ -2398,12 +2411,12 @@
    "Denver Broncos|Jonathon Cooper": [
     "Out",
     "LB",
-    "Cooper (ankle) has been ruled out for Friday's game against Buffalo."
+    "out"
    ],
    "Denver Broncos|Kage Casey": [
-    "Out",
+    "Active",
     "OT",
-    "inactive"
+    ""
    ],
    "Denver Broncos|Malcolm Roach": [
     "Active",
@@ -2436,14 +2449,14 @@
     "Moss (migraine) is questionable to return to Friday's game against the Bills, Zac Stevens of TheDNVR.com reports."
    ],
    "Denver Broncos|Sam Ehlinger": [
-    "Out",
+    "Active",
     "QB",
-    "Ehlinger (coach's decision) is inactive but will operate as the Broncos' emergency third quarterback against the Bills on Friday."
+    ""
    ],
    "Denver Broncos|Taylor Rapp": [
-    "Out",
+    "Active",
     "S",
-    "inactive"
+    ""
    ],
    "Denver Broncos|Troy Franklin": [
     "Active",
@@ -2451,9 +2464,9 @@
     "Franklin caught two of his three targets for 37 yards in the Broncos' 24-20 loss to the Bills on Friday."
    ],
    "Denver Broncos|Tyler Onyedim": [
-    "Out",
+    "Active",
     "DT",
-    "inactive"
+    ""
    ],
    "Denver Broncos|Wil Lutz": [
     "Active",
@@ -2593,7 +2606,7 @@
    "Green Bay Packers|Brandon Cisse": [
     "Out",
     "CB",
-    "Cisse (ankle) has been ruled out for Friday's game against the Bears, Wes Hodkiewicz of the Packers' official site reports."
+    "out"
    ],
    "Green Bay Packers|Chris Brooks": [
     "Active",
@@ -2611,14 +2624,14 @@
     "Oliver (calf) has been ruled out for Friday's game against the Bears, Wes Hodkiewicz of the Packers' official site reports."
    ],
    "Green Bay Packers|Donovan Jennings": [
-    "Out",
+    "Active",
     "G",
-    "inactive"
+    ""
    ],
    "Green Bay Packers|Jager Burton": [
-    "Out",
+    "Active",
     "C",
-    "inactive"
+    ""
    ],
    "Green Bay Packers|Jonnu Smith": [
     "Active",
@@ -2636,14 +2649,14 @@
     "Jacobs carried the ball 16 times for 29 yards and caught two of four targets for seven yards in Friday's 21-19 loss to Chicago."
    ],
    "Green Bay Packers|Kaleb Johnson": [
-    "Out",
+    "Active",
     "RB",
-    "Johnson (coach's decision) is inactive for Friday's game against Chicago."
+    ""
    ],
    "Green Bay Packers|Kamal Hadden": [
     "Out",
     "CB",
-    "Hadden (hamstring) has been ruled out for Friday's game against the Bears, Wes Hodkiewicz of the Packers' official site reports."
+    "out"
    ],
    "Green Bay Packers|Karl Brooks": [
     "Injured Reserve",
@@ -2691,9 +2704,9 @@
     ""
    ],
    "Green Bay Packers|Travis Glover": [
-    "Out",
+    "Active",
     "OT",
-    "inactive"
+    ""
    ],
    "Green Bay Packers|Trey Smack": [
     "Active",
@@ -2738,7 +2751,7 @@
    "Houston Texans|Ed Ingram": [
     "Out",
     "G",
-    "Ingram (ankle) is officially listed as out for Thursday's game at Philadelphia."
+    "out"
    ],
    "Houston Texans|Emari Demercado": [
     "Active",
@@ -2748,12 +2761,12 @@
    "Houston Texans|Henry To'oTo'o": [
     "Out",
     "LB",
-    "To'oTo'o (hand/shoulder) has been ruled out ahead of Thursday night's game against the Eagles."
+    "out"
    ],
    "Houston Texans|Jaden Crumedy": [
-    "Out",
+    "Active",
     "DT",
-    "inactive"
+    ""
    ],
    "Houston Texans|Jadeveon Clowney": [
     "Active",
@@ -2783,7 +2796,7 @@
    "Houston Texans|Marlin Klein": [
     "Out",
     "TE",
-    "Klein (concussion) is officially listed as out for Thursday's game at Philadelphia."
+    "out"
    ],
    "Houston Texans|Marvin Harrison Jr.": [
     "Active",
@@ -2803,12 +2816,12 @@
    "Houston Texans|Tank Dell": [
     "Out",
     "WR",
-    "Dell (abdomen) is inactive for Thursday night's game against the Eagles."
+    "out"
    ],
    "Houston Texans|Tommy Togiai": [
     "Out",
     "DT",
-    "Togiai (hip) has been ruled out ahead of Thursday night's game against the Eagles."
+    "out"
    ],
    "Houston Texans|Trent Brown": [
     "Active",
@@ -2826,9 +2839,9 @@
     "Marks (ankle) has returned to Thursday's game in Philadelphia, Aaron Wilson of KPRC 2 Houston reports."
    ],
    "Houston Texans|Wyatt Teller": [
-    "Out",
+    "Active",
     "G",
-    "inactive"
+    ""
    ],
    "Houston Texans|Xavier Hutchinson": [
     "Active",
@@ -2871,9 +2884,9 @@
     "Raimann (hip) is questionable to return to Saturday's game against the Bengals."
    ],
    "Indianapolis Colts|C.J. Ravenell": [
-    "Out",
+    "Active",
     "DE",
-    "inactive"
+    ""
    ],
    "Indianapolis Colts|CJ Allen": [
     "Injured Reserve",
@@ -2896,9 +2909,9 @@
     "Ogletree (knee) was listed as a full participant in practice Wednesday."
    ],
    "Indianapolis Colts|Easton Kilty": [
-    "Out",
+    "Active",
     "G",
-    "inactive"
+    ""
    ],
    "Indianapolis Colts|Grover Stewart": [
     "Injured Reserve",
@@ -2913,7 +2926,7 @@
    "Indianapolis Colts|Justin Walley": [
     "Out",
     "CB",
-    "inactive"
+    "out"
    ],
    "Indianapolis Colts|Kenneth Harris": [
     "Active",
@@ -2936,9 +2949,9 @@
     "McGowan rushed five times for 21 yards and caught his only target for 10 yards during Saturday's 41-23 loss to the Bengals."
    ],
    "Indianapolis Colts|Shane Buechele": [
-    "Out",
+    "Active",
     "QB",
-    "Buechele (coach's decision) is inactive but will be the Colts' emergency third quarterback Saturday against the Bengals."
+    ""
    ],
    "Indianapolis Colts|Spencer Shrader": [
     "Active",
@@ -2956,14 +2969,14 @@
     "Warren caught seven of 10 targets for 83 yards and a touchdown in Saturday's 41-23 loss to the Bengals."
    ],
    "Indianapolis Colts|Wanya Morris": [
-    "Out",
+    "Active",
     "OT",
-    "inactive"
+    ""
    ],
    "Jacksonville Jaguars|Albert Regis": [
-    "Out",
+    "Active",
     "DT",
-    "inactive"
+    ""
    ],
    "Jacksonville Jaguars|Ameer Abdullah": [
     "Active",
@@ -2991,9 +3004,9 @@
     "Thomas suffered a hamstring injury during Sunday night's 30-24 loss to the Jaguars."
    ],
    "Jacksonville Jaguars|Bryan Thomas Jr.": [
-    "Out",
+    "Active",
     "DE",
-    "inactive"
+    ""
    ],
    "Jacksonville Jaguars|Cam Little": [
     "Active",
@@ -3031,9 +3044,9 @@
     "Meyers caught all four of his targets for 41 yards and a touchdown in Sunday's 30-24 win over the Cowboys. He also rushed once for 15 yards."
    ],
    "Jacksonville Jaguars|Jalen Huskey": [
-    "Out",
+    "Active",
     "S",
-    "inactive"
+    ""
    ],
    "Jacksonville Jaguars|Jalen McLeod": [
     "Active",
@@ -3051,14 +3064,14 @@
     "Cameron (head) is being evaluated for a concussion Sunday night against the Cowboys."
    ],
    "Jacksonville Jaguars|Kaevon Merriweather": [
-    "Out",
+    "Active",
     "S",
-    "inactive"
+    ""
    ],
    "Jacksonville Jaguars|LeQuint Allen Jr.": [
     "Out",
     "RB",
-    "inactive"
+    "out"
    ],
    "Jacksonville Jaguars|Parker Washington": [
     "Active",
@@ -3101,9 +3114,9 @@
     "Allen caught one pass for nine yards on two targets in Monday night's 23-20 loss to the Patriots."
    ],
    "Kansas City Chiefs|Diego Pounds": [
-    "Out",
+    "Active",
     "OT",
-    "inactive"
+    ""
    ],
    "Kansas City Chiefs|Emmett Johnson": [
     "Active",
@@ -3113,20 +3126,20 @@
    "Kansas City Chiefs|Felix Anudike-Uzomah": [
     "Out",
     "DE",
-    "inactive"
+    "out"
    ],
    "Kansas City Chiefs|Fred Johnson": [
-    "Out",
+    "Active",
     "OT",
-    "inactive"
+    ""
    ],
    "Kansas City Chiefs|Garrett Nussmeier": [
-    "Out",
+    "Active",
     "QB",
     "Nussmeier (coach's decision) is inactive but will serve as the Chiefs' emergency third quarterback against the 49ers on Sunday."
    ],
    "Kansas City Chiefs|Harrison Butker": [
-    "Out",
+    "Active",
     "PK",
     "Butker (coach's decision) is inactive for Sunday's game against the 49ers."
    ],
@@ -3171,9 +3184,9 @@
     ""
    ],
    "Kansas City Chiefs|Marcus Harris": [
-    "Out",
+    "Active",
     "DT",
-    "inactive"
+    ""
    ],
    "Kansas City Chiefs|Melvin Smith Jr.": [
     "Injured Reserve",
@@ -3188,7 +3201,7 @@
    "Kansas City Chiefs|Omarr Norman-Lott": [
     "Out",
     "DT",
-    "inactive"
+    "out"
    ],
    "Kansas City Chiefs|Patrick Mahomes": [
     "Active",
@@ -3241,14 +3254,14 @@
     ""
    ],
    "Las Vegas Raiders|Darrell Luter Jr.": [
-    "Out",
+    "Active",
     "CB",
-    "inactive"
+    ""
    ],
    "Las Vegas Raiders|Dont'e Thornton Jr.": [
-    "Out",
+    "Active",
     "WR",
-    "inactive"
+    ""
    ],
    "Las Vegas Raiders|Fernando Mendoza": [
     "Active",
@@ -3266,9 +3279,9 @@
     "Thomas (head) has been ruled out for the rest of Sunday's contest against the Titans."
    ],
    "Las Vegas Raiders|JJ Pegues": [
-    "Out",
+    "Active",
     "DT",
-    "inactive"
+    ""
    ],
    "Las Vegas Raiders|Jack Bech": [
     "Active",
@@ -3283,7 +3296,7 @@
    "Las Vegas Raiders|Jeremy Chinn": [
     "Out",
     "S",
-    "inactive"
+    "out"
    ],
    "Las Vegas Raiders|Kwity Paye": [
     "Active",
@@ -3298,12 +3311,12 @@
    "Las Vegas Raiders|Maxx Crosby": [
     "Out",
     "DE",
-    "Crosby (shoulder) is inactive for Sunday's game against the Titans."
+    "out"
    ],
    "Las Vegas Raiders|Michael Mayer": [
     "Out",
     "TE",
-    "inactive"
+    "out"
    ],
    "Las Vegas Raiders|Mike Washington Jr.": [
     "Questionable",
@@ -3316,9 +3329,9 @@
     "Johnson (concussion) has been ruled out for the remainder of Sunday's game against the Titans, Sam Warren of The Athletic reports."
    ],
    "Las Vegas Raiders|Thomas Booker IV": [
-    "Out",
+    "Active",
     "DT",
-    "inactive"
+    ""
    ],
    "Las Vegas Raiders|Tre Tucker": [
     "Active",
@@ -3336,9 +3349,9 @@
     "Linderbaum (elbow) is slated to get an MRI on Monday, Ryan McFadden of ESPN.com reports."
    ],
    "Los Angeles Chargers|Alex Harkey": [
-    "Out",
+    "Active",
     "G",
-    "inactive"
+    ""
    ],
    "Los Angeles Chargers|Cameron Dicker": [
     "Active",
@@ -3353,7 +3366,7 @@
    "Los Angeles Chargers|Daiyan Henley": [
     "Out",
     "LB",
-    "inactive"
+    "out"
    ],
    "Los Angeles Chargers|David Njoku": [
     "Active",
@@ -3376,9 +3389,9 @@
     "Molden posted 10 tackles (six solo) during the Chargers' 31-21 loss to the 49ers on Thursday."
    ],
    "Los Angeles Chargers|Greg Desrosiers Jr.": [
-    "Out",
+    "Active",
     "RB",
-    "Desrosiers (coach's decision) is inactive for Sunday's game against Miami."
+    ""
    ],
    "Los Angeles Chargers|Isaiah World": [
     "Out",
@@ -3391,9 +3404,9 @@
     ""
    ],
    "Los Angeles Chargers|Jake Browning": [
-    "Out",
+    "Active",
     "QB",
-    "Browning (coach's decision) is inactive but will operate as the Chargers' emergency third quarterback against the Dolphins on Sunday."
+    ""
    ],
    "Los Angeles Chargers|Justin Herbert": [
     "Active",
@@ -3416,9 +3429,9 @@
     "Vidal (knee) is active for Sunday's Week 16 matchup against the Dolphins."
    ],
    "Los Angeles Chargers|Kyu Blu Kelly": [
-    "Out",
+    "Active",
     "CB",
-    "inactive"
+    ""
    ],
    "Los Angeles Chargers|Ladd McConkey": [
     "Active",
@@ -3448,7 +3461,7 @@
    "Los Angeles Chargers|RJ Mickens": [
     "Out",
     "S",
-    "Mickens (shin) is inactive for Sunday's game against the Dolphins."
+    "out"
    ],
    "Los Angeles Chargers|Teair Tart": [
     "Questionable",
@@ -3458,7 +3471,7 @@
    "Los Angeles Chargers|Tre' Harris": [
     "Out",
     "WR",
-    "inactive"
+    "out"
    ],
    "Los Angeles Rams|Blake Corum": [
     "Active",
@@ -3471,9 +3484,9 @@
     "McManus went 2-for-2 on field goals and 1-for-1 on extra point tries in the Rams' 20-13 loss to Seattle on Friday."
    ],
    "Los Angeles Rams|Brennan Presley": [
-    "Out",
+    "Active",
     "WR",
-    "inactive"
+    ""
    ],
    "Los Angeles Rams|Byron Young": [
     "Active",
@@ -3496,9 +3509,9 @@
     "According to Sarah Barshop of ESPN.com, coach Sean McVay said Monday that it's \"less likely than likely\" Adams (hamstring) will be able to play against the Buccaneers on Sunday."
    ],
    "Los Angeles Rams|Desjuan Johnson": [
-    "Out",
+    "Active",
     "DE",
-    "inactive"
+    ""
    ],
    "Los Angeles Rams|Emmanuel Forbes Jr.": [
     "Questionable",
@@ -3521,9 +3534,9 @@
     "Williams rushed four times for 14 yards and brought in six of nine targets for 32 yards in the Rams' 20-13 loss to the Seahawks on Friday."
    ],
    "Los Angeles Rams|Larrell Murchison": [
-    "Out",
+    "Active",
     "DE",
-    "inactive"
+    ""
    ],
    "Los Angeles Rams|Matthew Stafford": [
     "Active",
@@ -3536,9 +3549,9 @@
     "Klare failed to haul in his lone target during the Rams' 20-13 loss to the Seahawks on Friday."
    ],
    "Los Angeles Rams|Maximus Pulley": [
-    "Out",
+    "Active",
     "S",
-    "inactive"
+    ""
    ],
    "Los Angeles Rams|Myles Garrett": [
     "Active",
@@ -3548,7 +3561,7 @@
    "Los Angeles Rams|Omar Speights": [
     "Out",
     "LB",
-    "inactive"
+    "out"
    ],
    "Los Angeles Rams|Puka Nacua": [
     "Injured Reserve",
@@ -3566,9 +3579,9 @@
     "Atwell brought in his lone target for 15 yards during the Rams' 20-13 loss to the Seahawks on Friday."
    ],
    "Los Angeles Rams|Ty Simpson": [
-    "Out",
+    "Active",
     "QB",
-    "Simpson (coach's decision) is inactive for Friday's game versus the Seahawks, though he is listed as the team's emergency quarterback, Nate Atkins of The Athletic reports."
+    ""
    ],
    "Los Angeles Rams|Tyler Higbee": [
     "Active",
@@ -3591,14 +3604,14 @@
     "The Dolphins elevated Henning from the practice squad to the active roster Saturday."
    ],
    "Miami Dolphins|Alan Herron": [
-    "Out",
+    "Active",
     "OT",
-    "inactive"
+    ""
    ],
    "Miami Dolphins|Brady Cook": [
-    "Out",
+    "Active",
     "QB",
-    "Cook (coach's decision) is inactive but will serve as the Dolphins' emergency third quarterback against the Chargers on Sunday."
+    ""
    ],
    "Miami Dolphins|Caleb Douglas": [
     "Active",
@@ -3606,19 +3619,14 @@
     "Douglas caught eight of 13 targets for 180 yards in Sunday's 22-20 loss to the Chargers."
    ],
    "Miami Dolphins|Carlos Washington Jr.": [
-    "Out",
+    "Active",
     "RB",
-    "Washington (coach's decision) is listed as inactive for Sunday's game against the Chargers."
+    ""
    ],
    "Miami Dolphins|Chris Bell": [
     "Active",
     "WR",
     "Bell caught four of his five targets for 32 yards, logged one carry for 34 yards and fumbled once in the Dolphins' 22-20 loss to the Chargers on Sunday."
-   ],
-   "Miami Dolphins|Christian Haynes": [
-    "Active",
-    "G",
-    ""
    ],
    "Miami Dolphins|Daniel Carlson": [
     "Active",
@@ -3643,7 +3651,7 @@
    "Miami Dolphins|Jalen Reagor": [
     "Out",
     "WR",
-    "inactive"
+    "out"
    ],
    "Miami Dolphins|Jalen Tolbert": [
     "Active",
@@ -3673,12 +3681,12 @@
    "Miami Dolphins|Jonah Savaiinaea": [
     "Out",
     "G",
-    "inactive"
+    "out"
    ],
    "Miami Dolphins|JuJu Brents": [
     "Out",
     "CB",
-    "Brents (knee) is inactive for Sunday's game against the Chargers."
+    "out"
    ],
    "Miami Dolphins|Kaytron Allen": [
     "Active",
@@ -3700,6 +3708,11 @@
     "RB",
     "Gordon (ankle) rushed 16 times for 62 yards and a touchdown while catching three of four targets for six yards in Sunday's 22-20 loss to the Chargers."
    ],
+   "Miami Dolphins|Tre Watson": [
+    "Active",
+    "TE",
+    "The Dolphins signed Watson off the practice squad to the active roster Monday, Marcel Louis-Jacques of ESPN.com reports."
+   ],
    "Miami Dolphins|Trey Moore": [
     "Active",
     "LB",
@@ -3708,7 +3721,7 @@
    "Miami Dolphins|Zayne Anderson": [
     "Out",
     "S",
-    "inactive"
+    "out"
    ],
    "Minnesota Vikings|Aaron Jones Sr.": [
     "Active",
@@ -3721,9 +3734,9 @@
     "Yurosek hauled in his only target for 20 yards during Minnesota's loss to the Lions on Sunday."
    ],
    "Minnesota Vikings|Carson Wentz": [
-    "Out",
+    "Active",
     "QB",
-    "Wentz (coach's decision) is inactive and will be Minnesota's emergency third quarterback Saturday against the Commanders."
+    ""
    ],
    "Minnesota Vikings|Chaz Chambliss": [
     "Active",
@@ -3753,12 +3766,12 @@
    "Minnesota Vikings|James Pierre": [
     "Out",
     "CB",
-    "Pierre (concussion) is inactive for Saturday's matchup against Washington."
+    "out"
    ],
    "Minnesota Vikings|Jeshaun Jones": [
-    "Out",
+    "Active",
     "WR",
-    "inactive"
+    ""
    ],
    "Minnesota Vikings|Jordan Addison": [
     "Active",
@@ -3776,9 +3789,9 @@
     "Oliver (biceps) has been ruled out for Saturday's game against the Commanders, Craig Peters of the Vikings' official site reports."
    ],
    "Minnesota Vikings|Josh Ross": [
-    "Out",
+    "Active",
     "LB",
-    "inactive"
+    ""
    ],
    "Minnesota Vikings|Justin Jefferson": [
     "Active",
@@ -3786,9 +3799,9 @@
     "Jefferson brought in six of 10 targets for 59 yards in the Vikings' 17-10 loss to the Commanders on Saturday."
    ],
    "Minnesota Vikings|Kenny Dyson Jr.": [
-    "Out",
+    "Active",
     "LB",
-    "inactive"
+    ""
    ],
    "Minnesota Vikings|Keshawn Banks": [
     "Active",
@@ -3803,12 +3816,12 @@
    "Minnesota Vikings|Kyle Van Noy": [
     "Out",
     "LB",
-    "inactive"
+    "out"
    ],
    "Minnesota Vikings|Max Brosmer": [
-    "Out",
+    "Active",
     "QB",
-    "inactive"
+    ""
    ],
    "Minnesota Vikings|Myles Price": [
     "Active",
@@ -3846,9 +3859,9 @@
     "Latu didn't record any statistics in Monday's 23-20 win over the Chiefs while logging two snaps on offense and 21 on special teams."
    ],
    "New England Patriots|Channing Canada": [
-    "Out",
+    "Active",
     "CB",
-    "inactive"
+    ""
    ],
    "New England Patriots|Christian Elliss": [
     "Questionable",
@@ -3871,9 +3884,9 @@
     "Durden (chest) is questionable to return to Sunday's game against the Jets."
    ],
    "New England Patriots|Dametrious Crownover": [
-    "Out",
+    "Active",
     "OT",
-    "inactive"
+    ""
    ],
    "New England Patriots|Darius Muasau": [
     "Questionable",
@@ -3901,9 +3914,9 @@
     "Raridon did not get any targets or touches Sunday in a blowout loss to the Jets."
    ],
    "New England Patriots|Eric Gregory": [
-    "Out",
+    "Active",
     "DT",
-    "inactive"
+    ""
    ],
    "New England Patriots|Hunter Henry": [
     "Active",
@@ -3916,9 +3929,9 @@
     "The Patriots signed Westover to their 53-man roster Wednesday."
    ],
    "New England Patriots|Karon Prunty": [
-    "Out",
+    "Active",
     "CB",
-    "inactive"
+    ""
    ],
    "New England Patriots|Kyle Williams": [
     "Active",
@@ -4341,9 +4354,9 @@
     "Dillon rushed 14 times for 44 yards and brought in two of four targets for 14 yards in the Eagles' 17-13 loss to the Texans on Thursday."
    ],
    "Philadelphia Eagles|Ajani Cornelius": [
-    "Out",
+    "Active",
     "OT",
-    "inactive"
+    ""
    ],
    "Philadelphia Eagles|Andrew Mukuba": [
     "Active",
@@ -4363,7 +4376,7 @@
    "Philadelphia Eagles|Darius Cooper": [
     "Out",
     "WR",
-    "inactive"
+    "out"
    ],
    "Philadelphia Eagles|DeVonta Smith": [
     "Active",
@@ -4381,9 +4394,9 @@
     "Moore turned one carry into minus-2 yards during Thursday's 17-13 loss to Houston."
    ],
    "Philadelphia Eagles|Grant Calcaterra": [
-    "Out",
+    "Active",
     "TE",
-    "inactive"
+    ""
    ],
    "Philadelphia Eagles|Jake Elliott": [
     "Active",
@@ -4408,7 +4421,7 @@
    "Philadelphia Eagles|Jonathan Jones": [
     "Out",
     "CB",
-    "Jones (ankle) is inactive for Thursday's game against Houston."
+    "out"
    ],
    "Philadelphia Eagles|Kelee Ringo": [
     "Active",
@@ -4433,7 +4446,7 @@
    "Philadelphia Eagles|Riq Woolen": [
     "Out",
     "CB",
-    "inactive"
+    "out"
    ],
    "Philadelphia Eagles|Smael Mondon Jr.": [
     "Active",
@@ -4453,7 +4466,7 @@
    "Philadelphia Eagles|Will Shipley": [
     "Out",
     "RB",
-    "inactive"
+    "out"
    ],
    "Philadelphia Eagles|Zach Ertz": [
     "Active",
@@ -4716,14 +4729,14 @@
     "Barner brought in all three targets for 12 yards and recorded a one-yard rushing touchdown on his only carry in the Seahawks' 20-13 win over the Rams on Friday."
    ],
    "Seattle Seahawks|Bobby Hart": [
-    "Out",
+    "Active",
     "OT",
-    "inactive"
+    ""
    ],
    "Seattle Seahawks|Chase Lundt": [
-    "Out",
+    "Active",
     "OT",
-    "inactive"
+    ""
    ],
    "Seattle Seahawks|Cooper Kupp": [
     "Active",
@@ -4736,9 +4749,9 @@
     "Lawrence (shoulder) was listed as a full participant in Tuesday's practice estimate, John Boyle of the Seahawks' official site reports."
    ],
    "Seattle Seahawks|Deven Eastern": [
-    "Out",
+    "Active",
     "DT",
-    "inactive"
+    ""
    ],
    "Seattle Seahawks|Emanuel Wilson": [
     "Active",
@@ -4753,7 +4766,7 @@
    "Seattle Seahawks|Irv Charles": [
     "Out",
     "WR",
-    "Charles (ribs) is inactive for Friday's game against the Rams."
+    "out"
    ],
    "Seattle Seahawks|Jarran Reed": [
     "Active",
@@ -4778,7 +4791,7 @@
    "Seattle Seahawks|Josh Jobe": [
     "Out",
     "CB",
-    "inactive"
+    "out"
    ],
    "Seattle Seahawks|Julian Neal": [
     "Injured Reserve",
@@ -4791,9 +4804,9 @@
     "Pritchett (hamstring) was estimated as a full participant on the Seahawks' injury report Tuesday, John Boyle of the Seahawks' official site reports."
    ],
    "Seattle Seahawks|Nick Mullens": [
-    "Out",
+    "Active",
     "QB",
-    "Mullens (coach's decision) is inactive but will operate as the Seahawks' emergency third quarterback against the Rams on Friday."
+    ""
    ],
    "Seattle Seahawks|Quenton Nelson": [
     "Active",
@@ -5427,11 +5440,6 @@
     "D",
     "ir"
    ],
-   "Minnesota Wild|Marcus Foligno": [
-    "Day-To-Day",
-    "LW",
-    "Foligno (undisclosed) is considered questionable for Monday's home clash against the Golden Knights, per Joe Smith of The Athletic."
-   ],
    "Minnesota Wild|Yakov Trenin": [
     "Injured Reserve",
     "C",
@@ -5591,6 +5599,11 @@
     "Injured Reserve",
     "G",
     "Askarov (hand) is week-to-week, per Max Miller of NHL.com on Saturday."
+   ],
+   "San Jose Sharks|Zack Ostapchuk": [
+    "Out",
+    "C",
+    "out"
    ],
    "Seattle Kraken|Berkly Catton": [
     "Injured Reserve",
@@ -5755,17 +5768,17 @@
   }
  },
  "last_counts": {
-  "big_trades": 24,
-  "box_score_rows": 0,
+  "big_trades": 47,
+  "box_score_rows": 36,
   "game_injury_rows": 0,
-  "injury_changes": 5,
+  "injury_changes": 90,
   "sec_new_reports": 0,
   "sec_symbols": 0,
   "sports_news": 4,
-  "stock_news": 27,
-  "world_news": 24
+  "stock_news": 38,
+  "world_news": 35
  },
- "last_run": "2026-12-28T18:21:26+00:00",
+ "last_run": "2026-12-28T18:49:51+00:00",
  "sec": {},
  "sec_cik": {
   "AAPL": 320193,
@@ -5800,85 +5813,8 @@
  },
  "sec_cik_at": "2026-12-28T04:28:29+00:00",
  "sec_cursor": 6,
- "seconds": 7.5,
+ "seconds": 6.8,
  "seen_ids": [
-  "1154a06b92b0",
-  "56fce8f82de5",
-  "8acaff001e72",
-  "d2efcbf5a7f6",
-  "e3e70e9c52f7",
-  "3e4a3eccdaa7",
-  "f85a5f3bd19c",
-  "d698476608f4",
-  "26ac8fb4671f",
-  "2611ce2a59d5",
-  "f76e88003bfc",
-  "69da2010b22e",
-  "7ff365adb70f",
-  "b2825917d2f1",
-  "b02fed0d9389",
-  "241561e7c628",
-  "5dfa49aca963",
-  "05ba00d99b63",
-  "1135813f8e3a",
-  "56b3649997c3",
-  "58f7d7899d94",
-  "e6016331a15c",
-  "88f276ab2a4f",
-  "921c10bc4530",
-  "024a3d8d5363",
-  "b09e760c7faf",
-  "2e2e738160eb",
-  "97930449128a",
-  "0f3fd269c736",
-  "fabbc6c8cdb9",
-  "6ac0ab9b00d7",
-  "cf1b8f08dbcd",
-  "e92e430f525c",
-  "e2d0177ef690",
-  "7fbb495db63e",
-  "24fde6b2fadf",
-  "37764c914342",
-  "b09271413530",
-  "6a352c40bfb3",
-  "c6acd1aa7303",
-  "5c0c77bc14d6",
-  "1ad558c99f0b",
-  "410b2e33b4f9",
-  "7de71692a776",
-  "58e49ab38605",
-  "f2fbdf84f0eb",
-  "577c1df28002",
-  "8343f5b72b20",
-  "daf0f08d80a0",
-  "5ce3b02e92ad",
-  "22b2fc427e2a",
-  "b8fac079744a",
-  "6b2d50619adc",
-  "a89f8b90d1bb",
-  "f6e26ddf3072",
-  "375ffe4f471a",
-  "2d1877c2075e",
-  "620f43331ee4",
-  "ffde4605b988",
-  "52521fccaa83",
-  "18c7a4ad084e",
-  "1e8283886a85",
-  "6b94d3dab4e6",
-  "f87a4f3c3802",
-  "dcc6fba093b5",
-  "b96c37b7c457",
-  "d2b11d024299",
-  "cfde40734d58",
-  "3d1cbc7979e3",
-  "0baa899f7ece",
-  "f6a483870f66",
-  "38a0ad4ec010",
-  "fc8090461400",
-  "3bb38f35dd83",
-  "c12f881abfec",
-  "4c1ba6401c2f",
-  "f39bc2730280",
   "973a643fc02b",
   "d38d895c868d",
   "457510f9f1e4",
@@ -20801,9 +20737,86 @@
   "926e6b0b63c3",
   "5c76e908565c",
   "b7b4529a798f",
-  "2c32b8f8ac68"
+  "2c32b8f8ac68",
+  "54bce93158a4",
+  "7bea07c6ecc7",
+  "a8161c249ff6",
+  "c62577d8d8d5",
+  "336e77cd29af",
+  "9c8a93e7d6c6",
+  "bf1c08862c36",
+  "d836cf16d693",
+  "6fcbe41614ec",
+  "bc214877b395",
+  "0ab835c199bb",
+  "046e207e85d4",
+  "ef02f21d447f",
+  "a0d3d54d1813",
+  "020bbd163d89",
+  "2cffd0f15fed",
+  "05d82f177c71",
+  "13e0a453935c",
+  "2e2910dd3c9f",
+  "851ff82f4076",
+  "903732f815c9",
+  "bd34d1fcc7e9",
+  "11626293c2ae",
+  "382f58bbf2ea",
+  "694cce31948b",
+  "356f28bc0d01",
+  "99ef85015155",
+  "dadca63ec770",
+  "4a1d8be20001",
+  "e0c7f5eae766",
+  "b3174d2431b4",
+  "090887f459e6",
+  "73a3467e9d5e",
+  "628da0544644",
+  "82aead3bdacf",
+  "3ef02357237d",
+  "7ed993acc71d",
+  "9f972c2932b8",
+  "87a27b984b4b",
+  "c8faa69c4bf5",
+  "0f43211c1b02",
+  "734a4c57a65f",
+  "ed3794e1a527",
+  "155dd22d3518",
+  "b0d1cc4f03c2",
+  "ae1c30f0cc08",
+  "07bfbd170841",
+  "5ec027173fab",
+  "7a2e035d17d4",
+  "a4da1b154520",
+  "25a030b123ef",
+  "221500169af5",
+  "b4591c5841da",
+  "ccc851aaf087",
+  "7d015df727b9",
+  "101cc9b14d8f",
+  "7e6f46ba6df1",
+  "ae3ccaa727b7",
+  "04ab7f16fa77",
+  "8114ececde60",
+  "ef51b79d6e7d",
+  "2f432c2a42f4",
+  "e776ecc3192f",
+  "022cfe8e3bb6",
+  "e3fc119cb784",
+  "1aa586e7e6a4",
+  "7a220cd90f32",
+  "dfdf4514abe1",
+  "2a5c7ff2f248",
+  "fcdf3a6fe4ff",
+  "adcfc91345c2",
+  "4437735f75ac",
+  "1064515b0d9c",
+  "d494ee646b8f",
+  "a77891b98032",
+  "7dfc88f87f04",
+  "5e2a88706954"
  ],
  "standings_at": "2026-12-28T08:37:42+00:00",
- "stock_cursor": 12,
- "trades_since": "2026-12-28T18:23:03.37183Z"
+ "stock_cursor": 24,
+ "trades_since": "2026-12-28T18:51:25.713352Z"
 }
