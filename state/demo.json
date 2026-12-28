@@ -48,7 +48,7 @@
   "2026-12-28": 179.44
  },
  "last_balance": 2263.74,
- "last_check": "2026-12-28T16:01:57.650806+00:00",
+ "last_check": "2026-12-28T16:30:00.234168+00:00",
  "orders": [
   {
    "bet": "202611131951-KXNCAAFGAME-26NOV14STANVT-VT-yes",
@@ -3653,7 +3653,44 @@
    "resp": "01a2bcb2-1488-73f8-8cad-bc7fe5f0023e",
    "retry": 0,
    "t": "2026-12-28T12:47:31.413174+00:00"
+  },
+  {
+   "bet": "202612281630-KXNCAAWBGAME-26DEC28UVMDART-UVM-no",
+   "ok": false,
+   "price": 0.32,
+   "qty": 1,
+   "resp": "{\"error\":{\"code\":\"Trading_is_not_currently_allowed_in_Washington_on_markets_in_Sports,_Elections,_Politics,_Culture,_Tech_and_Science,_and_Mentions.\",\"message\":\"Trading is not currently allowed in Washington on markets in Sports, Elections, Politics, Culture, Tech and Science, and Mentions.\"}}",
+   "retry": 0,
+   "t": "2026-12-28T16:30:00.234168+00:00"
   }
  ],
- "retry": []
+ "retry": [
+  {
+   "bet": {
+    "close": null,
+    "cost": 4.8,
+    "event": "KXNCAAWBGAME-26DEC28UVMDART",
+    "fair": null,
+    "fee": 0.23,
+    "id": "202612281630-KXNCAAWBGAME-26DEC28UVMDART-UVM-no",
+    "last_seen": 0.32,
+    "league": "",
+    "limit": null,
+    "payout": null,
+    "placed": "2026-12-28T16:30:00.234168+00:00",
+    "pnl": null,
+    "price": 0.32,
+    "qty": 15,
+    "reason": "Women's college favorite at 0.69 (60-80c): testing whether these are overpriced",
+    "settled": null,
+    "side": "no",
+    "start": "2026-12-28T22:30:00+00:00",
+    "status": "open",
+    "strategy": "wcbb-fade",
+    "team": "Vermont",
+    "ticker": "KXNCAAWBGAME-26DEC28UVMDART-UVM"
+   },
+   "tries": 0
+  }
+ ]
 }
