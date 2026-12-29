@@ -518,25 +518,25 @@
     "Day-To-Day",
     "PF",
     "Green will not play in Monday's game against the Suns, Danny Emerman of SFStandard.com reports.",
-    3
+    4
    ],
    "Golden State Warriors|Kristaps Porzingis": [
     "Out",
     "C",
     "Porzingis announced on his social media that he's stepping away from basketball.",
-    3
+    4
    ],
    "Golden State Warriors|Moses Moody": [
     "Out",
     "G",
     "Moody (knee) participated in parts of Wednesday's practice and will continue to increase his on-court workload during practice in the coming weeks.",
-    3
+    4
    ],
    "Orlando Magic|Jase Richardson": [
     "Out",
     "G",
     "Richardson (concussion) is questionable for Tuesday's game against the Hornets.",
-    2
+    3
    ]
   },
   "NFL": {
@@ -544,13 +544,13 @@
     "Active",
     "S",
     "",
-    1
+    2
    ],
    "Detroit Lions|Cade Mays": [
     "Injured Reserve",
     "C",
     "Mays (ankle) isn't close to returning from injured reserve, Richard Silva of The Detroit News reports.",
-    3
+    4
    ]
   },
   "NHL": {
@@ -558,79 +558,79 @@
     "Day-To-Day",
     "G",
     "day-to-day",
-    7
+    8
    ],
    "Buffalo Sabres|Ukko-Pekka Luukkonen": [
     "Day-To-Day",
     "G",
     "day-to-day",
-    4
+    5
    ],
    "Calgary Flames|Zayne Parekh": [
     "Day-To-Day",
     "D",
     "day-to-day",
-    3
+    4
    ],
    "Chicago Blackhawks|Teuvo Teravainen": [
     "Day-To-Day",
     "C",
     "day-to-day",
-    5
+    6
    ],
    "Colorado Avalanche|Josh Manson": [
     "Injured Reserve",
     "D",
     "Manson (ankle) is day-to-day, per Evan Rawal of the Denver Gazette on Saturday.",
-    3
+    4
    ],
    "Columbus Blue Jackets|Adam Fantilli": [
     "Day-To-Day",
     "C",
     "day-to-day",
-    2
+    3
    ],
    "New Jersey Devils|Cody Glass": [
     "Day-To-Day",
     "C",
     "day-to-day",
-    2
+    3
    ],
    "New Jersey Devils|Johnathan Kovacevic": [
     "Injured Reserve",
     "D",
     "Kovacevic (ankle) was moved to long-term injured reserve Friday.",
-    1
+    2
    ],
    "New York Islanders|Ilya Sorokin": [
     "Day-To-Day",
     "G",
     "day-to-day",
-    9
+    10
    ],
    "New York Islanders|Ryan Pulock": [
     "Injured Reserve",
     "D",
     "Pulock (shoulder) was placed on injured reserve Saturday, retroactive to Nov. 19.",
-    4
+    5
    ],
    "Pittsburgh Penguins|Trevor van Riemsdyk": [
     "Injured Reserve",
     "D",
     "ir",
-    9
+    10
    ],
    "Seattle Kraken|Mackie Samoskevich": [
     "Injured Reserve",
     "RW",
     "ir",
-    2
+    3
    ],
    "Winnipeg Jets|Nico Daws": [
     "Injured Reserve",
     "G",
     "ir",
-    7
+    8
    ]
   }
  },
@@ -2474,9 +2474,9 @@
     "St. Brown brought in five of nine targets for 104 yards in the Lions' 17-10 win over the Giants on Monday night."
    ],
    "Detroit Lions|Blake Miller": [
-    "Out",
+    "Questionable",
     "OT",
-    "out"
+    "questionable"
    ],
    "Detroit Lions|Brian Branch": [
     "Questionable",
@@ -2489,9 +2489,9 @@
     "The Lions elevated Wilson from the practice squad for Monday's game against the Giants."
    ],
    "Detroit Lions|Chris Hubbard": [
-    "Questionable",
+    "Out",
     "G",
-    "Hubbard (knee) will get an MRI on Tuesday, Richard Silva of The Detroit News reports."
+    "out"
    ],
    "Detroit Lions|Christian Izien": [
     "Active",
@@ -4361,7 +4361,7 @@
    "Philadelphia Eagles|Cole Payton": [
     "Active",
     "QB",
-    "Eagles head coach Nick Sirianni said Monday that the offense could run special packages designed for Payton despite his role as QB No. 2, Olivia Reiner of The Philadelphia Inquirer reports."
+    "Eagles head coach Nick Sirianni said Monday that the offense could run special packages for Payton over the final two games of the season, Olivia Reiner of The Philadelphia Inquirer reports."
    ],
    "Philadelphia Eagles|Cooper DeJean": [
     "Active",
@@ -5460,6 +5460,11 @@
     "D",
     "Pesce (throat) underwent successful surgery and is expected to miss the next four weeks, New Jersey announced Sunday."
    ],
+   "New Jersey Devils|Luke Hughes": [
+    "Out",
+    "D",
+    "out"
+   ],
    "New York Islanders|Alexander Romanov": [
     "Injured Reserve",
     "D",
@@ -5758,17 +5763,17 @@
   }
  },
  "last_counts": {
-  "big_trades": 63,
+  "big_trades": 95,
   "box_score_rows": 0,
   "game_injury_rows": 0,
-  "injury_changes": 1,
+  "injury_changes": 3,
   "sec_new_reports": 0,
   "sec_symbols": 0,
-  "sports_news": 4,
-  "stock_news": 14,
-  "world_news": 32
+  "sports_news": 7,
+  "stock_news": 18,
+  "world_news": 10
  },
- "last_run": "2026-12-29T19:52:05+00:00",
+ "last_run": "2026-12-29T20:19:52+00:00",
  "sec": {},
  "sec_cik": {
   "AAPL": 320193,
@@ -5803,43 +5808,8 @@
  },
  "sec_cik_at": "2026-12-28T04:28:29+00:00",
  "sec_cursor": 6,
- "seconds": 6.6,
+ "seconds": 7.5,
  "seen_ids": [
-  "0f712e0cf43b",
-  "2592dbfdffb3",
-  "44a62526bab6",
-  "1a21b6774b65",
-  "58ef5843b99f",
-  "566f55450dcc",
-  "f0bbf4af5fe0",
-  "36527ff66e53",
-  "4c5708d1b7f0",
-  "305741f116c5",
-  "1d318f236bd1",
-  "df20fa8cd32f",
-  "b42a09920d45",
-  "1f8acb8cf96d",
-  "8ca4ef7a3413",
-  "634789e9aa1d",
-  "8799451d831f",
-  "58eeb9ec4b2d",
-  "c4390cc2eb63",
-  "255fb328c1f6",
-  "2a49a6f6c3b5",
-  "9d2c8735d908",
-  "4c21a6a5596e",
-  "4dbe6124de62",
-  "62522acfb39d",
-  "6cc0b28a6e10",
-  "16246a80a59e",
-  "77a9dd9e051b",
-  "4834937c4774",
-  "17c17bf5ca86",
-  "916bbe3f1b5c",
-  "c41ed97e3f13",
-  "bd77b05d484e",
-  "b7c5f6c1dbf7",
-  "0fca11e30b2e",
   "6d1082df0b31",
   "203e76ea1f62",
   "bd2635acd0f0",
@@ -20804,9 +20774,44 @@
   "9465de88bc10",
   "4fd1817da288",
   "0ac675b6155a",
-  "0fa7987cbcce"
+  "0fa7987cbcce",
+  "b74dc38bc03d",
+  "42b0408d3ee6",
+  "60287f5413d1",
+  "f68f69ca827f",
+  "4767810f0d50",
+  "2221213b9965",
+  "02b7766a267c",
+  "cb77756ef515",
+  "e91b2fa40c2f",
+  "2adca4900461",
+  "5ecd7bf54392",
+  "d68bf1a1f3df",
+  "caaa075b1517",
+  "c62869657c9b",
+  "716bc39cc9d6",
+  "bb985e66e2ce",
+  "4fd360c1925b",
+  "5628aa72827e",
+  "f5c9b7cedb8f",
+  "8a452747962d",
+  "2e0f5b41ef98",
+  "910a2df3904b",
+  "b89fe5414d59",
+  "7595184106a3",
+  "0708c66d2916",
+  "72298b650e24",
+  "6145ec64a07c",
+  "066a19345fe4",
+  "02a332896629",
+  "1838b0797dab",
+  "043ba69fd9db",
+  "4ac9b856d394",
+  "5fd3a407efed",
+  "0f5e3ce78891",
+  "3b13856c53df"
  ],
  "standings_at": "2026-12-29T08:44:25+00:00",
- "stock_cursor": 0,
- "trades_since": "2026-12-29T19:53:37.594459Z"
+ "stock_cursor": 12,
+ "trades_since": "2026-12-29T20:21:23.512286Z"
 }
