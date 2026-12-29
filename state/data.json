@@ -141307,7 +141307,7 @@
    "fair": null,
    "fee": 0.12,
    "id": "202612290721-KXT20MATCH-26DEC290700FORTACME-FORT-yes",
-   "last_seen": 0.62,
+   "last_seen": 0.645,
    "league": "",
    "mid": 0.62,
    "payout": null,
@@ -141374,9 +141374,34 @@
    "team": "Karwan",
    "ticker": "KXT20MATCH-26DEC291100DUBROYKWN-KWN",
    "volume": 370
+  },
+  {
+   "close": null,
+   "cost": 4.56,
+   "event": "KXLIIGAGAME-26DEC291130KIEJOK",
+   "fair": null,
+   "fee": 0.14,
+   "id": "202612291158-KXLIIGAGAME-26DEC291130KIEJOK-JOK-yes",
+   "last_seen": 0.56,
+   "league": "",
+   "mid": 0.56,
+   "payout": null,
+   "placed": "2026-12-29T11:58:48.161416+00:00",
+   "pnl": null,
+   "price": 0.57,
+   "qty": 8,
+   "series": "KXLIIGAGAME",
+   "settled": null,
+   "side": "yes",
+   "spread": 0.02,
+   "start": "2026-12-29T16:30:00+00:00",
+   "status": "open",
+   "team": "Jokerit Helsinki",
+   "ticker": "KXLIIGAGAME-26DEC291130KIEJOK-JOK",
+   "volume": 139
   }
  ],
- "cash": 4743.62,
+ "cash": 4738.92,
  "refills": [
   {
    "added": 635.09,
@@ -147383,5 +147408,5 @@
    "won": 12
   }
  },
- "updated": "2026-12-29T11:30:53.654371+00:00"
+ "updated": "2026-12-29T11:58:48.161416+00:00"
 }
