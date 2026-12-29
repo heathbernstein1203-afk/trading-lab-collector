@@ -519,31 +519,43 @@
     "Day-To-Day",
     "G",
     "day-to-day",
-    3
+    4
+   ],
+   "Buffalo Sabres|Ukko-Pekka Luukkonen": [
+    "Day-To-Day",
+    "G",
+    "day-to-day",
+    1
    ],
    "Chicago Blackhawks|Teuvo Teravainen": [
     "Day-To-Day",
     "C",
     "day-to-day",
-    1
+    2
    ],
    "New York Islanders|Ilya Sorokin": [
     "Day-To-Day",
     "G",
     "day-to-day",
-    5
+    6
+   ],
+   "New York Islanders|Ryan Pulock": [
+    "Injured Reserve",
+    "D",
+    "Pulock (shoulder) was placed on injured reserve Saturday, retroactive to Nov. 19.",
+    1
    ],
    "Pittsburgh Penguins|Trevor van Riemsdyk": [
     "Injured Reserve",
     "D",
     "ir",
-    5
+    6
    ],
    "Winnipeg Jets|Nico Daws": [
     "Injured Reserve",
     "G",
     "ir",
-    3
+    4
    ]
   }
  },
@@ -690,9 +702,9 @@
     "Duren (hamstring) has been ruled out for Sunday's game against Portland."
    ],
    "Detroit Pistons|John Collins": [
-    "Day-To-Day",
+    "Out",
     "F",
-    "Collins (ankle) has been ruled out for Sunday's game against the Trail Blazers."
+    "Pistons head coach J.B. Bickerstaff indicated Tuesday that Collins (ankle) will need more time before returning, Hunter Patterson of The Athletic reports."
    ],
    "Detroit Pistons|Taurean Prince": [
     "Out",
@@ -716,7 +728,7 @@
    ],
    "Golden State Warriors|Draymond Green": [
     "Day-To-Day",
-    "F",
+    "PF",
     "Green will not play in Monday's game against the Suns, Danny Emerman of SFStandard.com reports."
    ],
    "Golden State Warriors|Jimmy Butler III": [
@@ -854,6 +866,11 @@
     "C",
     "The Bucks announced Monday that Turner sustained a sprained right MCL sprain according to Marc J. Spears of ESPN.com during Saturday's 119-111 win over Oklahoma City. An MRI confirmed the injury, and Turner will undergo treatment before being re-evaluated in six weeks."
    ],
+   "Milwaukee Bucks|Ryan Rollins": [
+    "Out",
+    "G",
+    "Rollins (lumbar spine spasm) is out for Tuesday's game against the Thunder."
+   ],
    "Minnesota Timberwolves|Anthony Edwards": [
     "Out",
     "G",
@@ -968,6 +985,11 @@
     "Out",
     "C",
     "Hukporti has sustained a season-ending ruptured right Achilles tendon, per Shams Charania of ESPN."
+   ],
+   "Philadelphia 76ers|Jaylen Brown": [
+    "Day-To-Day",
+    "G",
+    "Brown (hamstring) is questionable for Tuesday's game against Sacramento due to left hamstring injury management."
    ],
    "Philadelphia 76ers|Joel Embiid": [
     "Day-To-Day",
@@ -3022,9 +3044,9 @@
     "Johnson rushed four times for 24 yards and caught both of his targets for nine yards in Sunday's 20-9 win over the 49ers."
    ],
    "Kansas City Chiefs|Felix Anudike-Uzomah": [
-    "Doubtful",
+    "Questionable",
     "DE",
-    "doubtful"
+    "questionable"
    ],
    "Kansas City Chiefs|Fred Johnson": [
     "Active",
@@ -3119,7 +3141,7 @@
    "Kansas City Chiefs|Xavier Worthy": [
     "Questionable",
     "WR",
-    "questionable"
+    "Chiefs head coach Andy Reid said that Worthy won't practice Wednesday due to a left shoulder injury, Nate Taylor of ESPN.com reports."
    ],
    "Las Vegas Raiders|Adam Butler": [
     "Active",
@@ -4024,7 +4046,7 @@
    "New York Giants|Devin Singletary": [
     "Active",
     "RB",
-    "Singletary returned one kick for 24 yards during the Giants' 21-13 win over the Browns on Sunday."
+    "Singletary rushed two times for 10 yards in Monday night's 17-10 loss to the Lions."
    ],
    "New York Giants|Dominic Zvada": [
     "Active",
@@ -4089,7 +4111,7 @@
    "New York Giants|Malachi Fields": [
     "Active",
     "WR",
-    "Fields caught one of two targets for five yards during Sunday's 21-13 win versus the Browns."
+    "Fields caught one of four targets for nine yards in Monday night's 17-10 loss to the Lions."
    ],
    "New York Giants|Malik Nabers": [
     "Active",
@@ -5188,11 +5210,6 @@
     "C",
     "Ostlund (lower body) remains 7-10 days from returning to the lineup, Joe Yerdon of Bleacher Report reports Friday."
    ],
-   "Buffalo Sabres|Ukko-Pekka Luukkonen": [
-    "Day-To-Day",
-    "G",
-    "day-to-day"
-   ],
    "Calgary Flames|Kevin Bahl": [
     "Injured Reserve",
     "D",
@@ -5417,11 +5434,6 @@
     "Out",
     "RW",
     "Chaffee (lower body) will miss 1-2 weeks, the Islanders announced Sunday."
-   ],
-   "New York Islanders|Ryan Pulock": [
-    "Injured Reserve",
-    "D",
-    "Pulock (shoulder) was placed on injured reserve Saturday, retroactive to Nov. 19."
    ],
    "New York Rangers|Aidan Thompson": [
     "Injured Reserve",
@@ -5701,17 +5713,17 @@
   }
  },
  "last_counts": {
-  "big_trades": 24,
+  "big_trades": 32,
   "box_score_rows": 0,
   "game_injury_rows": 0,
   "injury_changes": 4,
   "sec_new_reports": 0,
   "sec_symbols": 0,
-  "sports_news": 2,
-  "stock_news": 13,
-  "world_news": 6
+  "sports_news": 3,
+  "stock_news": 10,
+  "world_news": 43
  },
- "last_run": "2026-12-29T18:00:38+00:00",
+ "last_run": "2026-12-29T18:28:28+00:00",
  "sec": {},
  "sec_cik": {
   "AAPL": 320193,
@@ -5746,64 +5758,8 @@
  },
  "sec_cik_at": "2026-12-28T04:28:29+00:00",
  "sec_cursor": 6,
- "seconds": 7.0,
+ "seconds": 7.6,
  "seen_ids": [
-  "a8bde7d6fba7",
-  "2f98098d09f4",
-  "35f23eb6037e",
-  "a540f180d455",
-  "e11f22b5f662",
-  "4b6a38b2011e",
-  "bb64e7edf75d",
-  "367a4614010e",
-  "1db770c9ad84",
-  "7158e76582b4",
-  "1e6489460474",
-  "bf77cd1f3492",
-  "8caca541c8bf",
-  "725c7234ae1e",
-  "fe00e35ccfd7",
-  "7d70ed60659e",
-  "9bb7775b49c8",
-  "026b6b4da430",
-  "5e9d4c959f5f",
-  "215c89ad8354",
-  "7f079c05f435",
-  "b99530e65a37",
-  "2730490f85f9",
-  "d2f958c4bbbf",
-  "66740557719a",
-  "0aa123e0827a",
-  "cdc0f0b4fe50",
-  "ed764cf5ee5c",
-  "e1c9afb2ca4f",
-  "ccbd1d45b61f",
-  "9c7507ba25ae",
-  "724c7ffb9746",
-  "c13004547621",
-  "fbfa476a15b1",
-  "6e3bbbce19e6",
-  "3915bf1b4328",
-  "1dd0e3994805",
-  "6d87d9658f53",
-  "fbf7e788a114",
-  "ee99f7a851e4",
-  "3963185847bb",
-  "3b9398d3cfe2",
-  "7421685c5e96",
-  "c6a026c02d35",
-  "79ae3f6c815d",
-  "37c7215f9c9c",
-  "62c4e2d056a7",
-  "8ad8a260836c",
-  "939849b09eca",
-  "ec1e6ec17d8b",
-  "453b554870f1",
-  "66e41b394c89",
-  "b1c6d477fc43",
-  "bafb5b358ce5",
-  "55b9d80c7e50",
-  "b9beaec0103b",
   "752006def70e",
   "9b2a1f86d4ae",
   "cf8339b5caf2",
@@ -20747,9 +20703,65 @@
   "9f1bb2fc51c2",
   "5dd5f02342fd",
   "5d2784fb1ece",
-  "dbc131da3fb5"
+  "dbc131da3fb5",
+  "9fab75fe8ce4",
+  "667fa09a5172",
+  "a193b34afa26",
+  "ba90329be9f7",
+  "cc5bd904b64c",
+  "1530fd91cf40",
+  "259f70659c23",
+  "aa53f573a5d1",
+  "70a092fb896f",
+  "2d255719cb32",
+  "463329902cb9",
+  "2d596b4a6a3e",
+  "78c1e84deef9",
+  "e52060c1392b",
+  "bcebc6cf219b",
+  "87b17e73ea35",
+  "6f1b10b87b34",
+  "79dcf6653985",
+  "047c219d3d4a",
+  "59d9f70c239b",
+  "3d76d7a02245",
+  "c47735f396a8",
+  "341fe19da93d",
+  "a34ddba2e9ab",
+  "2837561b5762",
+  "fbddacdd5d72",
+  "2aafeafb0425",
+  "b1c0c6d0f596",
+  "7aeeb81c9e8e",
+  "1966c85f461a",
+  "47eda79174b3",
+  "d1c66cb0031b",
+  "b0e065a4e909",
+  "dabbfc5c9eb0",
+  "333bc803cc80",
+  "1f3ca0413707",
+  "2ccb40405d58",
+  "04c2b5271732",
+  "c75885b4c42b",
+  "e0a800c1cd00",
+  "5f0e6e12487b",
+  "be67e612d71b",
+  "1dae6d2ebbb8",
+  "305f8411798c",
+  "dc3514f08883",
+  "cf48a2eaef52",
+  "4f85de72cb54",
+  "d55414a7b9ba",
+  "d9242cb5e0bf",
+  "cc2e91d7961f",
+  "9c2c505d9718",
+  "1ab3924b5dca",
+  "1dba02dd3530",
+  "9a3bf59f320f",
+  "4dacceace9c7",
+  "132955d28f9c"
  ],
  "standings_at": "2026-12-29T08:44:25+00:00",
- "stock_cursor": 0,
- "trades_since": "2026-12-29T18:02:09.346041Z"
+ "stock_cursor": 12,
+ "trades_since": "2026-12-29T18:29:59.965917Z"
 }
