@@ -139785,17 +139785,17 @@
    "last_seen": 0.815,
    "league": "CFB",
    "mid": 0.775,
-   "payout": null,
+   "payout": 6.0,
    "placed": "2026-12-28T16:01:57.650806+00:00",
-   "pnl": null,
+   "pnl": 1.24,
    "price": 0.78,
    "qty": 6,
    "series": "KXNCAAFGAME",
-   "settled": null,
+   "settled": "2026-12-29T01:48:24.578938+00:00",
    "side": "yes",
    "spread": 0.01,
    "start": "2026-12-28T22:00:00+00:00",
-   "status": "open",
+   "status": "won",
    "team": "Arizona",
    "ticker": "KXNCAAFGAME-26DEC28DUKEARIZ-ARIZ",
    "volume": 214425
@@ -141226,7 +141226,7 @@
    "volume": 3529
   }
  ],
- "cash": 4491.54,
+ "cash": 4497.54,
  "refills": [
   {
    "added": 635.09,
@@ -146624,7 +146624,7 @@
    "won": 150
   },
   "KXNCAAFGAME": {
-   "avg_clv": -0.0064,
+   "avg_clv": -0.0063,
    "avg_price": 0.561,
    "buckets": {
     "10-20c": [
@@ -146652,8 +146652,8 @@
      31
     ],
     "70-80c": [
-     51,
-     39
+     52,
+     40
     ],
     "80-90c": [
      45,
@@ -146664,13 +146664,13 @@
      33
     ]
    },
-   "clv_n": 379,
-   "n": 379,
-   "pnl": -31.08,
-   "roi": -0.04,
-   "staked": 769.08,
-   "win_rate": 0.559,
-   "won": 212
+   "clv_n": 380,
+   "n": 380,
+   "pnl": -29.84,
+   "roi": -0.039,
+   "staked": 773.84,
+   "win_rate": 0.561,
+   "won": 213
   },
   "KXNCAAMBGAME": {
    "avg_clv": -0.0054,
@@ -147233,5 +147233,5 @@
    "won": 12
   }
  },
- "updated": "2026-12-29T01:20:45.710011+00:00"
+ "updated": "2026-12-29T01:48:24.578938+00:00"
 }
