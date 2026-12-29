@@ -519,25 +519,31 @@
     "Day-To-Day",
     "G",
     "day-to-day",
-    2
+    3
+   ],
+   "Chicago Blackhawks|Teuvo Teravainen": [
+    "Day-To-Day",
+    "C",
+    "day-to-day",
+    1
    ],
    "New York Islanders|Ilya Sorokin": [
     "Day-To-Day",
     "G",
     "day-to-day",
-    4
+    5
    ],
    "Pittsburgh Penguins|Trevor van Riemsdyk": [
     "Injured Reserve",
     "D",
     "ir",
-    4
+    5
    ],
    "Winnipeg Jets|Nico Daws": [
     "Injured Reserve",
     "G",
     "ir",
-    2
+    3
    ]
   }
  },
@@ -766,7 +772,7 @@
    "LA Clippers|Baba Miller": [
     "Day-To-Day",
     "F",
-    "Miller (foot) is questionable for Tuesday's game against Indiana, per Tomer Azarly of ClutchPoints.com."
+    "Miller (foot) has been upgraded to probable for Tuesday's game at Indiana."
    ],
    "LA Clippers|Bradley Beal": [
     "Out",
@@ -776,12 +782,12 @@
    "LA Clippers|Darius Garland": [
     "Day-To-Day",
     "G",
-    "Garland (ankle) is questionable for Tuesday's game against Indiana, per Tomer Azarly of ClutchPoints.com."
+    "Garland (ankle) has been downgraded to doubtful for Tuesday's game against Indiana, per the Clippers' official injury report."
    ],
    "LA Clippers|Isaiah Jackson": [
     "Out",
     "F",
-    "Jackson (illness) is listed as questionable for Tuesday's game against the Pacers, per Tomer Azarly of ClutchPoints.com."
+    "Jackson (illness) has been upgraded to probable for Tuesday's game against Indiana, per the Clippers' official injury report."
    ],
    "LA Clippers|Jordan Miller": [
     "Out",
@@ -991,7 +997,7 @@
    "Portland Trail Blazers|Damian Lillard": [
     "Out",
     "G",
-    "Lillard (calf) is questionable to play in Tuesday's game against the Nets."
+    "Lillard (calf), who remains listed as questionable, has been cleared to return to game action by the NBA's Fitness-to-Play Panel and is aiming to return Tuesday against the Nets, Chris Haynes of NBA TV reports."
    ],
    "Portland Trail Blazers|Donovan Clingan": [
     "Day-To-Day",
@@ -2711,9 +2717,9 @@
     "questionable"
    ],
    "Houston Texans|Tommy Togiai": [
-    "Questionable",
+    "Out",
     "DT",
-    "questionable"
+    "out"
    ],
    "Houston Texans|Trent Brown": [
     "Active",
@@ -3111,9 +3117,9 @@
     "Kelce gathered in six of 10 targets for 60 yards during Sunday's 20-9 win versus the 49ers."
    ],
    "Kansas City Chiefs|Xavier Worthy": [
-    "Active",
+    "Questionable",
     "WR",
-    "Worthy failed to catch either of his two targets in Sunday's 20-9 win over the 49ers. He added two rushing yards on one carry."
+    "questionable"
    ],
    "Las Vegas Raiders|Adam Butler": [
     "Active",
@@ -4146,9 +4152,9 @@
     "Bailey (hamstring) is listed as active for Sunday's matchup versus the Patriots."
    ],
    "New York Jets|Dylan Parham": [
-    "Doubtful",
+    "Questionable",
     "G",
-    "doubtful"
+    "questionable"
    ],
    "New York Jets|Garrett Wilson": [
     "Active",
@@ -4308,7 +4314,7 @@
    "Philadelphia Eagles|Jeremiah Trotter Jr.": [
     "Out",
     "LB",
-    "Trotter sustained a torn ACL in the Eagles' Thursday night loss to the Texans, Tim McManus of ESPN.com reports."
+    "Trotter (knee) sustained a torn ACL in Thursday's 17-13 loss to the Texans and will miss the remainder of the season, Mike Garafolo of NFL Network reports."
    ],
    "Philadelphia Eagles|Jihaad Campbell": [
     "Active",
@@ -4818,7 +4824,7 @@
    "Tampa Bay Buccaneers|Josiah Trotter": [
     "Out",
     "LB",
-    "Trotter was diagnosed with a torn ACL in his left knee, which he sustained during the Buccaneers' 26-9 win over the Falcons on Sunday, Adam Schefter of ESPN reports."
+    "Trotter was diagnosed with a torn ACL in his left knee after he was forced out of Sunday's 26-9 win over the Falcons, Adam Schefter of ESPN reports."
    ],
    "Tampa Bay Buccaneers|Justin Skule": [
     "Active",
@@ -5212,11 +5218,6 @@
     "RW",
     "Kane (foot) will not play in Tuesday's home clash against the Golden Knights, per Charlie Roumeliotis of WGN Radio."
    ],
-   "Chicago Blackhawks|Teuvo Teravainen": [
-    "Day-To-Day",
-    "C",
-    "day-to-day"
-   ],
    "Colorado Avalanche|Josh Manson": [
     "Injured Reserve",
     "D",
@@ -5548,9 +5549,9 @@
     "day-to-day"
    ],
    "Tampa Bay Lightning|Charle-Edouard D'Astous": [
-    "Day-To-Day",
+    "Out",
     "D",
-    "day-to-day"
+    "out"
    ],
    "Tampa Bay Lightning|Conor Geekie": [
     "Injured Reserve",
@@ -5700,17 +5701,17 @@
   }
  },
  "last_counts": {
-  "big_trades": 46,
+  "big_trades": 24,
   "box_score_rows": 0,
   "game_injury_rows": 0,
-  "injury_changes": 2,
+  "injury_changes": 4,
   "sec_new_reports": 0,
   "sec_symbols": 0,
-  "sports_news": 5,
-  "stock_news": 8,
-  "world_news": 27
+  "sports_news": 2,
+  "stock_news": 13,
+  "world_news": 6
  },
- "last_run": "2026-12-29T17:32:58+00:00",
+ "last_run": "2026-12-29T18:00:38+00:00",
  "sec": {},
  "sec_cik": {
   "AAPL": 320193,
@@ -5745,29 +5746,8 @@
  },
  "sec_cik_at": "2026-12-28T04:28:29+00:00",
  "sec_cursor": 6,
- "seconds": 10.6,
+ "seconds": 7.0,
  "seen_ids": [
-  "b2f9b9013325",
-  "3da0ce94ce5f",
-  "c9d06b03fb66",
-  "55cf2842e886",
-  "38792961c279",
-  "0a4d30d2a5b9",
-  "c4eba2e2c93e",
-  "a06aeed30412",
-  "13c9acf79976",
-  "32913e9b2030",
-  "f8b50b4eadac",
-  "e780569a49c1",
-  "7216ad24d7e7",
-  "08d8bf02fd4c",
-  "584eaacf8cdd",
-  "7f95b4ea9456",
-  "ae55ea4b2445",
-  "5cf77f953bfa",
-  "7f82a6a4d7a0",
-  "439ba0e5d64c",
-  "3dffd832e71c",
   "a8bde7d6fba7",
   "2f98098d09f4",
   "35f23eb6037e",
@@ -20746,9 +20726,30 @@
   "33927b3b7914",
   "a951a5ec1c79",
   "631ddc7d3a45",
-  "984e7c596132"
+  "984e7c596132",
+  "f0ae4922325d",
+  "82f115988947",
+  "120ad6e5f334",
+  "de31b5b6a60f",
+  "c691234ca24c",
+  "ba64afee925b",
+  "c27c20576c25",
+  "dfa9d07a579b",
+  "4574d7fd4505",
+  "d5d91dacd959",
+  "be44b7bd1c15",
+  "7d7ddc066b74",
+  "81e10081b1c9",
+  "144fc59ff9c0",
+  "f28aa300fe95",
+  "b0a5a6ebd3d5",
+  "95990a9e68db",
+  "9f1bb2fc51c2",
+  "5dd5f02342fd",
+  "5d2784fb1ece",
+  "dbc131da3fb5"
  ],
  "standings_at": "2026-12-29T08:44:25+00:00",
- "stock_cursor": 36,
- "trades_since": "2026-12-29T17:34:32.729879Z"
+ "stock_cursor": 0,
+ "trades_since": "2026-12-29T18:02:09.346041Z"
 }
