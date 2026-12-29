@@ -141285,17 +141285,17 @@
    "last_seen": 0.51,
    "league": "",
    "mid": 0.5,
-   "payout": null,
+   "payout": 9.0,
    "placed": "2026-12-29T06:26:04.368266+00:00",
-   "pnl": null,
+   "pnl": 4.25,
    "price": 0.51,
    "qty": 9,
    "series": "KXT20MATCH",
-   "settled": null,
+   "settled": "2026-12-29T10:35:15.539957+00:00",
    "side": "yes",
    "spread": 0.02,
    "start": "2026-12-29T07:30:00+00:00",
-   "status": "open",
+   "status": "won",
    "team": "Citizens Bank",
    "ticker": "KXT20MATCH-26DEC290130BLUSTRCTZBNK-CTZBNK",
    "volume": 13314
@@ -141326,7 +141326,7 @@
    "volume": 1403
   }
  ],
- "cash": 4743.78,
+ "cash": 4752.78,
  "refills": [
   {
    "added": 635.09,
@@ -147055,8 +147055,8 @@
    "won": 21
   },
   "KXT20MATCH": {
-   "avg_clv": -0.0178,
-   "avg_price": 0.527,
+   "avg_clv": -0.0177,
+   "avg_price": 0.526,
    "buckets": {
     "10-20c": [
      20,
@@ -147075,8 +147075,8 @@
      35
     ],
     "50-60c": [
-     72,
-     45
+     73,
+     46
     ],
     "60-70c": [
      41,
@@ -147095,13 +147095,13 @@
      14
     ]
    },
-   "clv_n": 323,
-   "n": 326,
-   "pnl": -78.24,
-   "roi": -0.084,
-   "staked": 936.24,
-   "win_rate": 0.515,
-   "won": 168
+   "clv_n": 324,
+   "n": 327,
+   "pnl": -73.99,
+   "roi": -0.079,
+   "staked": 940.99,
+   "win_rate": 0.517,
+   "won": 169
   },
   "KXUCLGAME": {
    "avg_clv": -0.005,
@@ -147333,5 +147333,5 @@
    "won": 12
   }
  },
- "updated": "2026-12-29T10:07:33.836495+00:00"
+ "updated": "2026-12-29T10:35:15.539957+00:00"
 }
