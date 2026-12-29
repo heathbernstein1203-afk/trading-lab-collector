@@ -141307,7 +141307,7 @@
    "fair": null,
    "fee": 0.12,
    "id": "202612290721-KXT20MATCH-26DEC290700FORTACME-FORT-yes",
-   "last_seen": 0.615,
+   "last_seen": 0.625,
    "league": "",
    "mid": 0.62,
    "payout": null,
@@ -141324,9 +141324,34 @@
    "team": "Fortune",
    "ticker": "KXT20MATCH-26DEC290700FORTACME-FORT",
    "volume": 1403
+  },
+  {
+   "close": null,
+   "cost": 4.25,
+   "event": "KXNCAAMBGAME-26DEC29UVACLEM",
+   "fair": 0.8385,
+   "fee": 0.05,
+   "id": "202612291102-KXNCAAMBGAME-26DEC29UVACLEM-UVA-yes",
+   "last_seen": 0.845,
+   "league": "NCAAMB",
+   "mid": 0.845,
+   "payout": null,
+   "placed": "2026-12-29T11:02:45.013379+00:00",
+   "pnl": null,
+   "price": 0.85,
+   "qty": 5,
+   "series": "KXNCAAMBGAME",
+   "settled": null,
+   "side": "yes",
+   "spread": 0.01,
+   "start": "2026-12-29T17:00:00+00:00",
+   "status": "open",
+   "team": "Virginia",
+   "ticker": "KXNCAAMBGAME-26DEC29UVACLEM-UVA",
+   "volume": 52089
   }
  ],
- "cash": 4752.78,
+ "cash": 4748.48,
  "refills": [
   {
    "added": 635.09,
@@ -141340,7 +141365,6 @@
   }
  ],
  "seen_events": [
-  "KXMLSGAME-26NOV23STLLAFC",
   "KXMLSGAME-26NOV24SJHOU",
   "KXMLSGAME-26NOV27CLBMIA",
   "KXMLSGAME-26NOV27RSLVAN",
@@ -142890,6 +142914,7 @@
   "KXNCAAMBGAME-26DEC28ULMOKLA",
   "KXNCAAMBGAME-26DEC28UWFLTARL",
   "KXNCAAMBGAME-26DEC28WSULSU",
+  "KXNCAAMBGAME-26DEC29UVACLEM",
   "KXNCAAMBGAME-26NOV13ALCNTARL",
   "KXNCAAMBGAME-26NOV13AMCCFSU",
   "KXNCAAMBGAME-26NOV13APPCHAR",
@@ -147333,5 +147358,5 @@
    "won": 12
   }
  },
- "updated": "2026-12-29T10:35:15.539957+00:00"
+ "updated": "2026-12-29T11:02:45.013379+00:00"
 }
