@@ -140310,17 +140310,17 @@
    "last_seen": 0.235,
    "league": "NBA",
    "mid": 0.23,
-   "payout": null,
+   "payout": 0.0,
    "placed": "2026-12-28T19:17:46.242244+00:00",
-   "pnl": null,
+   "pnl": -5.06,
    "price": 0.24,
    "qty": 20,
    "series": "KXNBAGAME",
-   "settled": null,
+   "settled": "2026-12-29T04:06:55.313451+00:00",
    "side": "yes",
    "spread": 0.02,
    "start": "2026-12-29T01:00:00+00:00",
-   "status": "open",
+   "status": "lost",
    "team": "Cleveland",
    "ticker": "KXNBAGAME-26DEC28CLEBOS-CLE",
    "volume": 142069
@@ -141232,7 +141232,7 @@
    "fair": null,
    "fee": 0.19,
    "id": "202612290311-KXT20MATCH-26DEC282230THIRUPCOI-THIRUP-yes",
-   "last_seen": 0.405,
+   "last_seen": 0.34,
    "league": "",
    "mid": 0.405,
    "payout": null,
@@ -146626,14 +146626,14 @@
   },
   "KXNBAGAME": {
    "avg_clv": -0.005,
-   "avg_price": 0.512,
+   "avg_price": 0.511,
    "buckets": {
     "10-20c": [
      17,
      5
     ],
     "20-30c": [
-     41,
+     42,
      15
     ],
     "30-40c": [
@@ -146665,12 +146665,12 @@
      3
     ]
    },
-   "clv_n": 305,
-   "n": 305,
-   "pnl": -18.98,
-   "roi": -0.022,
-   "staked": 875.98,
-   "win_rate": 0.495,
+   "clv_n": 306,
+   "n": 306,
+   "pnl": -24.04,
+   "roi": -0.027,
+   "staked": 881.04,
+   "win_rate": 0.493,
    "won": 151
   },
   "KXNCAAFGAME": {
@@ -147283,5 +147283,5 @@
    "won": 12
   }
  },
- "updated": "2026-12-29T03:39:17.185269+00:00"
+ "updated": "2026-12-29T04:06:55.313451+00:00"
 }
