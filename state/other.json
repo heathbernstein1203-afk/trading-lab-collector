@@ -48726,7 +48726,7 @@
    "ticker": "KXHIGHDEN-26DEC28-B49.5"
   },
   {
-   "close": null,
+   "close": 0.995,
    "close_time": "2026-12-29T07:59:00Z",
    "cost": 2.8,
    "event": "KXHIGHLAX-26DEC28",
@@ -48801,7 +48801,7 @@
    "ticker": "KXETHD-26DEC2716-T1594.99"
   },
   {
-   "close": null,
+   "close": 0.995,
    "close_time": "2026-12-29T07:59:00Z",
    "cost": 1.72,
    "event": "KXHIGHLAX-26DEC28",
@@ -49834,7 +49834,7 @@
    "fee": 0.11,
    "id": "202612281725-KXHIGHMIA-26DEC29-T66-no",
    "kind": "weather",
-   "last_seen": 0.555,
+   "last_seen": 0.585,
    "mid": 0.46,
    "payout": null,
    "placed": "2026-12-28T17:25:44.727147+00:00",
@@ -49959,7 +49959,7 @@
    "fee": 0.06,
    "id": "202612281725-KXHIGHMIA-26DEC29-T66-yes",
    "kind": "weather",
-   "last_seen": 0.445,
+   "last_seen": 0.415,
    "mid": 0.54,
    "payout": null,
    "placed": "2026-12-28T17:25:44.727147+00:00",
@@ -50034,7 +50034,7 @@
    "fee": 0.11,
    "id": "202612281821-KXHIGHAUS-26DEC29-B60.5-no",
    "kind": "weather",
-   "last_seen": 0.43,
+   "last_seen": 0.42,
    "mid": 0.425,
    "payout": null,
    "placed": "2026-12-28T18:21:26.240459+00:00",
@@ -50134,7 +50134,7 @@
    "fee": 0.11,
    "id": "202612281821-KXHIGHAUS-26DEC29-B62.5-yes",
    "kind": "weather",
-   "last_seen": 0.105,
+   "last_seen": 0.085,
    "mid": 0.22,
    "payout": null,
    "placed": "2026-12-28T18:21:26.240459+00:00",
@@ -50159,7 +50159,7 @@
    "fee": 0.02,
    "id": "202612281821-KXHIGHCHI-26DEC29-B40.5-no",
    "kind": "weather",
-   "last_seen": 0.915,
+   "last_seen": 0.91,
    "mid": 0.905,
    "payout": null,
    "placed": "2026-12-28T18:21:26.240459+00:00",
@@ -50259,7 +50259,7 @@
    "fee": 0.07,
    "id": "202612282013-KXHIGHDEN-26DEC29-B44.5-no",
    "kind": "weather",
-   "last_seen": 0.525,
+   "last_seen": 0.535,
    "mid": 0.625,
    "payout": null,
    "placed": "2026-12-28T20:13:00.765369+00:00",
@@ -50876,7 +50876,7 @@
    "ticker": "KXETHD-26DEC2902-T1569.99"
   },
   {
-   "close": null,
+   "close": 0.015,
    "close_time": "2026-12-29T08:00:00Z",
    "cost": 1.68,
    "event": "KXBTCD-26DEC2903",
@@ -50886,22 +50886,22 @@
    "kind": "crypto",
    "last_seen": 0.015,
    "mid": 0.555,
-   "payout": null,
+   "payout": 0.0,
    "placed": "2026-12-29T07:21:19.090938+00:00",
-   "pnl": null,
+   "pnl": -1.74,
    "price": 0.56,
    "qty": 3,
    "reason": "random live outcome for calibration",
    "series": "KXBTCD",
-   "settled": null,
+   "settled": "2026-12-29T08:16:40.437578+00:00",
    "side": "yes",
-   "status": "open",
+   "status": "lost",
    "strategy": "data",
    "sub": "$48,800 or above",
    "ticker": "KXBTCD-26DEC2903-T48799.99"
   },
   {
-   "close": null,
+   "close": 0.995,
    "close_time": "2026-12-29T08:00:00Z",
    "cost": 1.9,
    "event": "KXETHD-26DEC2903",
@@ -50911,22 +50911,72 @@
    "kind": "crypto",
    "last_seen": 0.995,
    "mid": 0.945,
-   "payout": null,
+   "payout": 2.0,
    "placed": "2026-12-29T07:21:19.090938+00:00",
-   "pnl": null,
+   "pnl": 0.09,
    "price": 0.95,
    "qty": 2,
    "reason": "random live outcome for calibration",
    "series": "KXETHD",
-   "settled": null,
+   "settled": "2026-12-29T08:16:40.437578+00:00",
    "side": "no",
-   "status": "open",
+   "status": "won",
    "strategy": "data",
    "sub": "$1,575 or above",
    "ticker": "KXETHD-26DEC2903-T1574.99"
+  },
+  {
+   "close": null,
+   "close_time": "2026-12-29T09:00:00Z",
+   "cost": 1.72,
+   "event": "KXBTCD-26DEC2904",
+   "fair": null,
+   "fee": 0.02,
+   "id": "202612290816-KXBTCD-26DEC2904-T48299.99-yes",
+   "kind": "crypto",
+   "last_seen": 0.855,
+   "mid": 0.855,
+   "payout": null,
+   "placed": "2026-12-29T08:16:40.437578+00:00",
+   "pnl": null,
+   "price": 0.86,
+   "qty": 2,
+   "reason": "random live outcome for calibration",
+   "series": "KXBTCD",
+   "settled": null,
+   "side": "yes",
+   "status": "open",
+   "strategy": "data",
+   "sub": "$48,300 or above",
+   "ticker": "KXBTCD-26DEC2904-T48299.99"
+  },
+  {
+   "close": null,
+   "close_time": "2026-12-29T09:00:00Z",
+   "cost": 1.76,
+   "event": "KXETHD-26DEC2904",
+   "fair": null,
+   "fee": 0.02,
+   "id": "202612290816-KXETHD-26DEC2904-T1544.99-yes",
+   "kind": "crypto",
+   "last_seen": 0.875,
+   "mid": 0.875,
+   "payout": null,
+   "placed": "2026-12-29T08:16:40.437578+00:00",
+   "pnl": null,
+   "price": 0.88,
+   "qty": 2,
+   "reason": "random live outcome for calibration",
+   "series": "KXETHD",
+   "settled": null,
+   "side": "yes",
+   "status": "open",
+   "strategy": "data",
+   "sub": "$1,545 or above",
+   "ticker": "KXETHD-26DEC2904-T1544.99"
   }
  ],
- "cash": 609.25,
+ "cash": 607.73,
  "nws_grid": {
   "KXHIGHAUS": "https://api.weather.gov/gridpoints/EWX/159,88/forecast",
   "KXHIGHCHI": "https://api.weather.gov/gridpoints/LOT/72,69/forecast",
@@ -51421,6 +51471,7 @@
   "KXBTCD-26DEC2901",
   "KXBTCD-26DEC2902",
   "KXBTCD-26DEC2903",
+  "KXBTCD-26DEC2904",
   "KXBTCD-26NOV1317",
   "KXBTCD-26NOV1407",
   "KXBTCD-26NOV1408",
@@ -52120,6 +52171,7 @@
   "KXETHD-26DEC2901",
   "KXETHD-26DEC2902",
   "KXETHD-26DEC2903",
+  "KXETHD-26DEC2904",
   "KXETHD-26NOV1317",
   "KXETHD-26NOV1407",
   "KXETHD-26NOV1408",
@@ -52667,7 +52719,7 @@
  ],
  "summary": {
   "data:crypto": {
-   "avg_clv": -0.008,
+   "avg_clv": -0.0083,
    "avg_fair": null,
    "avg_price": 0.611,
    "buckets": {
@@ -52692,7 +52744,7 @@
      54
     ],
     "50-60c": [
-     95,
+     96,
      56
     ],
     "60-70c": [
@@ -52708,19 +52760,19 @@
      159
     ],
     "90-100c": [
-     351,
-     322
+     352,
+     323
     ]
    },
-   "clv_n": 1394,
+   "clv_n": 1396,
    "fair": 0.0,
    "fair_n": 0,
-   "n": 1394,
-   "pnl": -191.67,
-   "roi": -0.07,
-   "staked": 2723.67,
+   "n": 1396,
+   "pnl": -193.32,
+   "roi": -0.071,
+   "staked": 2727.32,
    "win_rate": 0.601,
-   "won": 838
+   "won": 839
   },
   "data:econ": {
    "avg_clv": -0.0017,
@@ -52850,5 +52902,5 @@
    "won": 133
   }
  },
- "updated": "2026-12-29T07:49:00.163016+00:00"
+ "updated": "2026-12-29T08:16:40.437578+00:00"
 }
