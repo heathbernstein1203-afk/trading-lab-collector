@@ -141282,7 +141282,7 @@
    "fair": null,
    "fee": 0.16,
    "id": "202612290626-KXT20MATCH-26DEC290130BLUSTRCTZBNK-CTZBNK-yes",
-   "last_seen": 0.495,
+   "last_seen": 0.51,
    "league": "",
    "mid": 0.5,
    "payout": null,
@@ -141299,9 +141299,34 @@
    "team": "Citizens Bank",
    "ticker": "KXT20MATCH-26DEC290130BLUSTRCTZBNK-CTZBNK",
    "volume": 13314
+  },
+  {
+   "close": null,
+   "cost": 4.41,
+   "event": "KXT20MATCH-26DEC290700FORTACME",
+   "fair": null,
+   "fee": 0.12,
+   "id": "202612290721-KXT20MATCH-26DEC290700FORTACME-FORT-yes",
+   "last_seen": 0.62,
+   "league": "",
+   "mid": 0.62,
+   "payout": null,
+   "placed": "2026-12-29T07:21:19.090938+00:00",
+   "pnl": null,
+   "price": 0.63,
+   "qty": 7,
+   "series": "KXT20MATCH",
+   "settled": null,
+   "side": "yes",
+   "spread": 0.02,
+   "start": "2026-12-29T13:00:00+00:00",
+   "status": "open",
+   "team": "Fortune",
+   "ticker": "KXT20MATCH-26DEC290700FORTACME-FORT",
+   "volume": 1403
   }
  ],
- "cash": 4748.31,
+ "cash": 4743.78,
  "refills": [
   {
    "added": 635.09,
@@ -141315,7 +141340,6 @@
   }
  ],
  "seen_events": [
-  "KXMLSGAME-26NOV22VANRSL",
   "KXMLSGAME-26NOV23STLLAFC",
   "KXMLSGAME-26NOV24SJHOU",
   "KXMLSGAME-26NOV27CLBMIA",
@@ -145705,6 +145729,7 @@
   "KXT20MATCH-26DEC282230THIRUPCOI",
   "KXT20MATCH-26DEC290130BLUSTRCTZBNK",
   "KXT20MATCH-26DEC290315MSHHU",
+  "KXT20MATCH-26DEC290700FORTACME",
   "KXT20MATCH-26NOV132230MUMHYD",
   "KXT20MATCH-26NOV140030APTPURA",
   "KXT20MATCH-26NOV140030BIHARSAU",
@@ -147308,5 +147333,5 @@
    "won": 12
   }
  },
- "updated": "2026-12-29T06:53:38.665162+00:00"
+ "updated": "2026-12-29T07:21:19.090938+00:00"
 }
