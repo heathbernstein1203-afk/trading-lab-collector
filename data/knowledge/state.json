@@ -515,17 +515,29 @@
   "NBA": {},
   "NFL": {},
   "NHL": {
+   "Boston Bruins|Jeremy Swayman": [
+    "Day-To-Day",
+    "G",
+    "day-to-day",
+    1
+   ],
    "New York Islanders|Ilya Sorokin": [
     "Day-To-Day",
     "G",
     "day-to-day",
-    2
+    3
    ],
    "Pittsburgh Penguins|Trevor van Riemsdyk": [
     "Injured Reserve",
     "D",
     "ir",
-    2
+    3
+   ],
+   "Winnipeg Jets|Nico Daws": [
+    "Injured Reserve",
+    "G",
+    "ir",
+    1
    ]
   }
  },
@@ -4029,9 +4041,9 @@
     ""
    ],
    "New York Giants|J.J. McCarthy": [
-    "Questionable",
+    "Doubtful",
     "QB",
-    "Giants head coach John Harbaugh said after Monday's 17-10 loss to Detroit that the team is still awaiting more information on McCarthy, who injured the thumb on his throwing hand late in the game, Connor Hughes of SNY.tv reports."
+    "McCarthy was diagnosed Monday with a fractured right thumb and is expected to miss the Giants' Week 17 game against the Cowboys and additional time beyond that, Adam Schefter of ESPN reports."
    ],
    "New York Giants|Jalin Hyatt": [
     "Active",
@@ -4041,7 +4053,7 @@
    "New York Giants|Jameis Winston": [
     "Active",
     "QB",
-    "Winston completed two of three passes for 26 yards during Monday's 17-10 loss at Detroit."
+    "Winston will step in as the Giants' starting quarterback Week 17 versus the Cowboys after J.J. McCarthy was diagnosed with a fractured right thumb following his exit in Monday's 17-10 loss to the Lions, Mike Garafolo of NFL Network reports."
    ],
    "New York Giants|Jaxson Dart": [
     "Injured Reserve",
@@ -5014,9 +5026,9 @@
     "Okonkwo caught both of his targets for 26 yards in the Commanders' 17-10 win over the Vikings on Saturday."
    ],
    "Washington Commanders|Deatrich Wise Jr.": [
-    "Questionable",
+    "Injured Reserve",
     "DE",
-    "Wise (shoulder) has been ruled out for the rest of Saturday's game against the Vikings."
+    "ir"
    ],
    "Washington Commanders|Esa Pole": [
     "Active",
@@ -5134,11 +5146,6 @@
     "Injured Reserve",
     "D",
     "Lindholm (upper body) was designated for injured reserve Thursday, per the NHL media site."
-   ],
-   "Boston Bruins|Jeremy Swayman": [
-    "Day-To-Day",
-    "G",
-    "day-to-day"
    ],
    "Boston Bruins|Nikita Zadorov": [
     "Injured Reserve",
@@ -5359,6 +5366,11 @@
     "Injured Reserve",
     "D",
     "Guhle (upper body) will join the Habs for their three-game road trip, Stu Cowan of The Montreal Gazette reports Thursday."
+   ],
+   "Nashville Predators|Mavrik Bourque": [
+    "Injured Reserve",
+    "C",
+    "ir"
    ],
    "Nashville Predators|Ross Colton": [
     "Day-To-Day",
@@ -5684,26 +5696,21 @@
     "Injured Reserve",
     "C",
     "Bjugstad (pectoral), Dawson Mercer, Nico Daws, Alexander Command and a pair of draft picks were traded to the Jets from the Devils on Friday in exchange for Connor Hellebuyck."
-   ],
-   "Winnipeg Jets|Nico Daws": [
-    "Injured Reserve",
-    "G",
-    "ir"
    ]
   }
  },
  "last_counts": {
-  "big_trades": 44,
+  "big_trades": 34,
   "box_score_rows": 0,
   "game_injury_rows": 0,
-  "injury_changes": 2,
+  "injury_changes": 3,
   "sec_new_reports": 0,
   "sec_symbols": 0,
-  "sports_news": 2,
-  "stock_news": 20,
-  "world_news": 28
+  "sports_news": 7,
+  "stock_news": 19,
+  "world_news": 30
  },
- "last_run": "2026-12-29T16:37:28+00:00",
+ "last_run": "2026-12-29T17:05:09+00:00",
  "sec": {},
  "sec_cik": {
   "AAPL": 320193,
@@ -5738,64 +5745,8 @@
  },
  "sec_cik_at": "2026-12-28T04:28:29+00:00",
  "sec_cursor": 6,
- "seconds": 6.9,
+ "seconds": 8.3,
  "seen_ids": [
-  "9cd3c8076a9c",
-  "5b5d00554b8a",
-  "338386bf6ce7",
-  "aa858d11a2ff",
-  "f7d0d5d24d2a",
-  "63fbb3a3395a",
-  "6b10cee3b8ec",
-  "12f74293ca5f",
-  "c3a63f6950bf",
-  "d223b91a2020",
-  "f8142532824b",
-  "7d15d44b29a2",
-  "b5ba9daa6141",
-  "4cc441f58d8e",
-  "87fcdfea2216",
-  "a1b8ae0566ef",
-  "b8797af27e70",
-  "202f113e5d0c",
-  "e0207857ee30",
-  "93dada4ad7b7",
-  "5f354317b54e",
-  "d1b2e78858ca",
-  "bbc3a0a04dca",
-  "de2ea13c7404",
-  "11447f4de5e6",
-  "7878e33c0979",
-  "d3090bfc9984",
-  "b9bb645c71cc",
-  "5d80a839271a",
-  "62e762029b26",
-  "923b78e5cc01",
-  "22b589290ef0",
-  "2f725dcbc186",
-  "7bf9d45e25b3",
-  "7832c570d9dc",
-  "51d7f0622504",
-  "10196f0ab178",
-  "034a57831df7",
-  "40f4f1c5a225",
-  "23937a7829df",
-  "565416f2a877",
-  "3f25dc892772",
-  "cc0dd9d37bae",
-  "de897b3580c9",
-  "1af6b5e01794",
-  "0bb5358ca5d2",
-  "28bac291022f",
-  "4223f9574af2",
-  "1b415eebfb43",
-  "131dbe99c5ff",
-  "5ff72b4fe113",
-  "834a4fe7475e",
-  "e5961a8cef91",
-  "717acb6212f9",
-  "4e85312b9c6a",
-  "36cc3004f2fb",
   "9481402d367e",
   "5e27aacbe05c",
   "e8298f195b2b",
@@ -20739,9 +20690,65 @@
   "830dcaee8a33",
   "d207443fb2ca",
   "8a8d81b8ecda",
-  "05570bdf197a"
+  "05570bdf197a",
+  "e16a6eb82728",
+  "6b039e176e0d",
+  "cb6a24470a84",
+  "106abd9d900a",
+  "179fe7d5456a",
+  "fb92fa538fbf",
+  "11a10d246a9c",
+  "f0fef1204a6c",
+  "2b9b470a3c5e",
+  "d41aa417f72f",
+  "c07e03c35e9f",
+  "4823dc6acdaf",
+  "f9507b48a047",
+  "0b75f093bb31",
+  "dfd05b7ebc86",
+  "4a80f61894bb",
+  "d85f34d29f65",
+  "60c86c3e58d1",
+  "4a08b00abcba",
+  "384a4a08e53b",
+  "b4a5f7d55602",
+  "bbf1792d6774",
+  "eb0d1f44f93f",
+  "f5961c9f839e",
+  "a4fc7839c50e",
+  "6c6c33ce45e6",
+  "87c5d2a26218",
+  "3bc2ac19abfa",
+  "84f8e940f0bb",
+  "f5d131605e52",
+  "acb95a5f763a",
+  "be13a807613c",
+  "7a0986a9ac61",
+  "ea62ad684ca8",
+  "eb6fc6ff599c",
+  "0014c0e79dd4",
+  "f6160d7d4a88",
+  "0bd3185fc59f",
+  "210079272173",
+  "e673e8fa5cea",
+  "2bbad0d40f4f",
+  "d9481a576565",
+  "677d55b78710",
+  "b5ff22bf1ee6",
+  "2f2cc876f7fa",
+  "02122ca52322",
+  "aeffc4d6c3a1",
+  "bc7f1885a9cc",
+  "4a16167bb7c8",
+  "d231f40ff5ca",
+  "b08041309341",
+  "04ffb9d73fc1",
+  "7abc172426bd",
+  "cc0cbd7383ee",
+  "e6a5180bd61c",
+  "6ce9ffaf609d"
  ],
  "standings_at": "2026-12-29T08:44:25+00:00",
- "stock_cursor": 12,
- "trades_since": "2026-12-29T16:38:59.383983Z"
+ "stock_cursor": 24,
+ "trades_since": "2026-12-29T17:06:40.879563Z"
 }
