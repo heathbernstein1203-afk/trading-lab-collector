@@ -140710,17 +140710,17 @@
    "last_seen": 0.685,
    "league": "NHL",
    "mid": 0.685,
-   "payout": null,
+   "payout": 7.0,
    "placed": "2026-12-28T20:40:51.408687+00:00",
-   "pnl": null,
+   "pnl": 2.06,
    "price": 0.69,
    "qty": 7,
    "series": "KXNHLGAME",
-   "settled": null,
+   "settled": "2026-12-29T05:30:29.571696+00:00",
    "side": "yes",
    "spread": 0.01,
    "start": "2026-12-29T02:30:00+00:00",
-   "status": "open",
+   "status": "won",
    "team": "Los Angeles",
    "ticker": "KXNHLGAME-26DEC28LAVAN-LA",
    "volume": 8215
@@ -140810,17 +140810,17 @@
    "last_seen": 0.925,
    "league": "NCAAMB",
    "mid": 0.925,
-   "payout": null,
+   "payout": 5.0,
    "placed": "2026-12-28T21:08:48.295240+00:00",
-   "pnl": null,
+   "pnl": 0.32,
    "price": 0.93,
    "qty": 5,
    "series": "KXNCAAMBGAME",
-   "settled": null,
+   "settled": "2026-12-29T05:30:29.571696+00:00",
    "side": "yes",
    "spread": 0.01,
    "start": "2026-12-29T03:00:00+00:00",
-   "status": "open",
+   "status": "won",
    "team": "Washington",
    "ticker": "KXNCAAMBGAME-26DEC28CORWASH-WASH",
    "volume": 2088
@@ -141276,7 +141276,7 @@
    "volume": 26672
   }
  ],
- "cash": 4727.06,
+ "cash": 4739.06,
  "refills": [
   {
    "added": 635.09,
@@ -146759,17 +146759,17 @@
      113
     ],
     "90-100c": [
-     366,
-     356
+     367,
+     357
     ]
    },
-   "clv_n": 1605,
-   "n": 1606,
-   "pnl": -63.97,
+   "clv_n": 1606,
+   "n": 1607,
+   "pnl": -63.65,
    "roi": -0.016,
-   "staked": 3921.97,
-   "win_rate": 0.626,
-   "won": 1006
+   "staked": 3926.65,
+   "win_rate": 0.627,
+   "won": 1007
   },
   "KXNCAAWBGAME": {
    "avg_clv": -0.0094,
@@ -146894,21 +146894,21 @@
      64
     ],
     "60-70c": [
-     47,
-     33
+     48,
+     34
     ],
     "70-80c": [
      11,
      6
     ]
    },
-   "clv_n": 315,
-   "n": 315,
-   "pnl": 54.5,
-   "roi": 0.065,
-   "staked": 835.5,
-   "win_rate": 0.543,
-   "won": 171
+   "clv_n": 316,
+   "n": 316,
+   "pnl": 56.56,
+   "roi": 0.067,
+   "staked": 840.44,
+   "win_rate": 0.544,
+   "won": 172
   },
   "KXSAUDIPLGAME": {
    "avg_clv": -0.0075,
@@ -147283,5 +147283,5 @@
    "won": 12
   }
  },
- "updated": "2026-12-29T05:02:25.945602+00:00"
+ "updated": "2026-12-29T05:30:29.571696+00:00"
 }
