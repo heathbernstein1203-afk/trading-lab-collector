@@ -50,7 +50,7 @@
   "2026-12-30": 0.0
  },
  "last_balance": 2235.18,
- "last_check": "2026-12-30T00:03:41.896171+00:00",
+ "last_check": "2026-12-30T00:31:22.438958+00:00",
  "orders": [
   {
    "bet": "202611131951-KXNCAAFGAME-26NOV14STANVT-VT-yes",
@@ -3736,6 +3736,15 @@
    "resp": "01a2c2c4-4f58-7bff-9b8f-3109ea4689af",
    "retry": 0,
    "t": "2026-12-29T17:05:09.597480+00:00"
+  },
+  {
+   "bet": "202612300031-KXNCAAMBGAME-26DEC29UICMURR-MURR-yes",
+   "ok": false,
+   "price": 0.86,
+   "qty": 23,
+   "resp": "{\"error\":{\"code\":\"order_already_exists\",\"message\":\"order already exists\"}}",
+   "retry": 0,
+   "t": "2026-12-30T00:31:22.438958+00:00"
   }
  ],
  "retry": []

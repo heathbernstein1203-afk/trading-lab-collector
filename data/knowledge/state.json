@@ -519,7 +519,9 @@
   "401919046",
   "401928847",
   "401874424",
-  "401911068"
+  "401911068",
+  "401929416",
+  "401921752"
  ],
  "earnings": {},
  "earnings_at": "2026-12-29T16:11:24+00:00",
@@ -529,78 +531,84 @@
     "Out",
     "G",
     "McCollum (calf) has been upgraded to probable for Tuesday's game against the Bulls, Kevin Chouinard of the Hawks' official site reports.",
-    4
+    5
    ],
    "Atlanta Hawks|Corey Kispert": [
     "Day-To-Day",
     "F",
     "Kispert (personal) is listed as questionable for Tuesday's game against Chicago.",
-    4
+    5
    ],
    "Charlotte Hornets|Moussa Diabate": [
     "Out",
     "F",
     "Diabate (concussion-like symptoms) is listed as probable for Tuesday's game against Orlando.",
-    3
+    4
    ],
    "Charlotte Hornets|Naz Reid": [
     "Day-To-Day",
     "C",
     "Reid (right patellar tendinopathy) is probable for Tuesday's game against Orlando.",
-    3
+    4
    ],
    "Chicago Bulls|Nic Claxton": [
     "Day-To-Day",
     "C",
     "Claxton (foot) has been upgraded to probable for Tuesday's game at Atlanta.",
-    4
+    5
    ],
    "Chicago Bulls|Zach Collins": [
     "Day-To-Day",
     "F",
     "Collins (illness) has been downgraded to questionable for Tuesday's game at Atlanta.",
-    4
+    5
    ],
    "Indiana Pacers|Jarace Walker": [
     "Day-To-Day",
     "F",
     "Walker (illness) is listed as questionable for Tuesday's game against the Clippers.",
-    4
+    5
    ],
    "Indiana Pacers|Pascal Siakam": [
     "Day-To-Day",
     "F",
     "Siakam (personal reasons) is questionable for Tuesday's game against the Clippers.",
-    4
+    5
    ],
    "LA Clippers|Baba Miller": [
     "Day-To-Day",
     "F",
     "Miller (foot) has been upgraded to probable for Tuesday's game at Indiana.",
-    3
+    4
    ],
    "LA Clippers|Isaiah Jackson": [
     "Out",
     "F",
     "Jackson (illness) has been upgraded to probable for Tuesday's game against Indiana, per the Clippers' official injury report.",
-    3
-   ],
-   "Orlando Magic|Jase Richardson": [
-    "Out",
-    "G",
-    "Richardson (concussion) is questionable for Tuesday's game against the Hornets.",
-    11
+    4
    ],
    "Portland Trail Blazers|Damian Lillard": [
     "Out",
     "G",
     "Lillard (calf), who remains listed as questionable, has been cleared to return to game action by the NBA's Fitness-to-Play Panel and is aiming to return Tuesday against the Nets, Chris Haynes of NBA TV reports.",
-    6
+    7
    ],
    "San Antonio Spurs|Jordan McLaughlin": [
     "Day-To-Day",
     "G",
     "McLaughlin (illness) is questionable for Tuesday's game against the Grizzlies.",
+    2
+   ],
+   "San Antonio Spurs|Victor Wembanyama": [
+    "Day-To-Day",
+    "F",
+    "Wembanyama (left ankle sprain) is questionable for Tuesday's game against the Grizzlies.",
+    1
+   ],
+   "Utah Jazz|Josh Okogie": [
+    "Day-To-Day",
+    "G",
+    "Okogie will not return to Sunday's game against the Kings due to a back injury.",
     1
    ]
   },
@@ -609,104 +617,116 @@
     "Active",
     "RB",
     "Hill rushed 16 times for 102 yards and a touchdown and brought in one of two targets for one yard in the Ravens' 23-20 overtime loss to the Browns on Sunday.",
-    6
+    7
    ],
    "Cleveland Browns|Emmanuel McNeil-Warren": [
     "Active",
     "S",
     "",
-    10
+    11
    ],
    "Detroit Lions|Lucky Jackson": [
     "Active",
     "WR",
     "The Lions elevated Jackson from the practice squad to the active roster Monday.",
-    2
+    3
+   ],
+   "Jacksonville Jaguars|Ameer Abdullah": [
+    "Active",
+    "RB",
+    "Abdullah played eight snaps on special teams but did not show up in the box score otherwise during the Jaguars' 16-10 win over the Texans on Sunday.",
+    1
+   ],
+   "Jacksonville Jaguars|Cole Van Lanen": [
+    "Injured Reserve",
+    "OT",
+    "The Jaguars placed Van Lanen (ankle) on injured reserve Tuesday.",
+    1
+   ],
+   "Las Vegas Raiders|Aidan O'Connell": [
+    "Active",
+    "QB",
+    "O'Connell and the Raiders agreed Wednesday on a three-year, $20 million extension, Ian Rapoport and Mike Garafolo of NFL Network report.",
+    1
+   ],
+   "Los Angeles Chargers|Elijah Molden": [
+    "Active",
+    "CB",
+    "Molden posted 10 tackles (six solo) during the Chargers' 31-21 loss to the 49ers on Thursday.",
+    1
    ],
    "Los Angeles Chargers|Marlowe Wax": [
     "Active",
     "LB",
     "Wax posted 12 tackles (seven solo) during the Chargers' 31-21 loss to the 49ers on Thursday.",
-    5
+    6
    ],
    "Miami Dolphins|Jalen Tolbert": [
     "Active",
     "WR",
     "Tolbert was held without a catch (one target) in Sunday's 28-7 loss to the Packers.",
-    3
+    4
+   ],
+   "Tampa Bay Buccaneers|Bauer Sharp": [
+    "Active",
+    "TE",
+    "Sharp caught his only target for four yards during Sunday's 32-20 loss versus New Orleans. He also recorded one solo tackle in kickoff coverage.",
+    1
    ],
    "Tennessee Titans|JC Latham": [
     "Active",
     "OT",
     "Latham (shoulder) is active for Sunday's game against the Colts.",
-    4
+    5
    ],
    "Tennessee Titans|Peter Skoronski": [
     "Active",
     "G",
     "Skoronski (hamstring) is active for Sunday's game against the Colts.",
-    6
+    7
    ],
    "Washington Commanders|Frankie Luvu": [
     "Active",
     "LB",
     "Luvu (ankle) is active for Saturday's game versus the Vikings.",
-    2
+    3
    ],
    "Washington Commanders|Jacory Croskey-Merritt": [
     "Active",
     "RB",
     "Croskey-Merritt rushed 23 times for 128 yards and a touchdown and brought in his only target for a 14-yard gain in the Commanders' 17-10 win over the Vikings on Saturday.",
-    2
+    3
    ],
    "Washington Commanders|Jordan Magee": [
     "Active",
     "LB",
     "",
-    2
+    3
    ],
    "Washington Commanders|Percy Butler": [
     "Questionable",
     "S",
     "Butler (hamstring) is questionable to return to Saturday's game against Minnesota.",
-    2
+    3
    ]
   },
   "NHL": {
-   "Columbus Blue Jackets|Adam Fantilli": [
-    "Day-To-Day",
-    "C",
-    "day-to-day",
-    11
-   ],
    "Detroit Red Wings|Michael Brandsegg-Nygard": [
     "Day-To-Day",
     "RW",
     "day-to-day",
-    3
+    4
    ],
    "Nashville Predators|Ross Colton": [
     "Day-To-Day",
     "C",
     "day-to-day",
-    1
-   ],
-   "New Jersey Devils|Cody Glass": [
-    "Day-To-Day",
-    "C",
-    "day-to-day",
-    11
+    2
    ],
    "New Jersey Devils|Johnathan Kovacevic": [
     "Injured Reserve",
     "D",
     "Kovacevic (ankle) was moved to long-term injured reserve Friday.",
-    10
-   ],
-   "Seattle Kraken|Mackie Samoskevich": [
-    "Injured Reserve",
-    "RW",
-    "ir",
     11
    ]
   }
@@ -929,9 +949,9 @@
     "Lopez (hamstring) has been ruled out for Monday's game at New Orleans."
    ],
    "Memphis Grizzlies|Kris Murray": [
-    "Day-To-Day",
+    "Out",
     "F",
-    "Murray (back) is questionable for Tuesday's game versus the Spurs."
+    "Murray (back) has been ruled out for Tuesday's game against the Spurs."
    ],
    "Memphis Grizzlies|Lawson Lovering": [
     "Day-To-Day",
@@ -1173,11 +1193,6 @@
     "F",
     "Brown (back) scored eight points (3-3 FG, 2-2 3Pt) and added a rebound across 10 minutes off the bench in Saturday's 102-98 preseason loss to the Suns."
    ],
-   "San Antonio Spurs|Victor Wembanyama": [
-    "Day-To-Day",
-    "F",
-    "Wembanyama (left ankle sprain) is questionable for Tuesday's game against the Grizzlies."
-   ],
    "Toronto Raptors|Immanuel Quickley": [
     "Day-To-Day",
     "G",
@@ -1213,15 +1228,10 @@
     "G",
     "Green (ankle) was cleared to return to practice Saturday."
    ],
-   "Utah Jazz|Josh Okogie": [
-    "Day-To-Day",
-    "G",
-    "Okogie will not return to Sunday's game against the Kings due to a back injury."
-   ],
    "Utah Jazz|Jusuf Nurkic": [
-    "Day-To-Day",
+    "Out",
     "C",
-    "Nurkic (foot) has been ruled out for Sunday's game against the Kings."
+    "Nurkic (foot) has been ruled out for Wednesday's game against the Knicks."
    ],
    "Washington Wizards|Draymond Green": [
     "Day-To-Day",
@@ -1308,7 +1318,7 @@
    "Arizona Cardinals|Jared Harrison-Hunte": [
     "Injured Reserve",
     "DE",
-    "ir"
+    "Harrison-Hunte (hamstring) was placed on injured reserve by the Cardinals on Tuesday."
    ],
    "Arizona Cardinals|Jayden Williams": [
     "Injured Reserve",
@@ -3020,15 +3030,10 @@
     "DT",
     ""
    ],
-   "Jacksonville Jaguars|Ameer Abdullah": [
-    "Active",
-    "RB",
-    "Abdullah played eight snaps on special teams but did not show up in the box score otherwise during the Jaguars' 16-10 win over the Texans on Sunday."
-   ],
    "Jacksonville Jaguars|Antonio Johnson": [
-    "Active",
+    "Questionable",
     "S",
-    ""
+    "questionable"
    ],
    "Jacksonville Jaguars|Bhayshul Tuten": [
     "Active",
@@ -3056,14 +3061,9 @@
     "Little went 3-for-3 on field-goal attempts and made all three of his PATs during Sunday night's 30-24 win over Dallas."
    ],
    "Jacksonville Jaguars|Chris Rodriguez Jr.": [
-    "Active",
+    "Questionable",
     "RB",
-    "Rodriguez rushed once for three yards and failed to catch his only target during Sunday night's 30-24 win over the Cowboys."
-   ],
-   "Jacksonville Jaguars|Cole Van Lanen": [
-    "Injured Reserve",
-    "OT",
-    "The Jaguars placed Van Lanen (ankle) on injured reserve Tuesday."
+    "questionable"
    ],
    "Jacksonville Jaguars|Daniel Faalele": [
     "Questionable",
@@ -3134,6 +3134,16 @@
     "Active",
     "QB",
     "Lawrence (concussion) completed 12 of 24 passes for 141 yards, two touchdowns and one interception in Sunday's 30-24 win over the Cowboys. He also rushed four times for 20 yards."
+   ],
+   "Jacksonville Jaguars|Ventrell Miller": [
+    "Questionable",
+    "LB",
+    "questionable"
+   ],
+   "Jacksonville Jaguars|Wyatt Milum": [
+    "Questionable",
+    "G",
+    "questionable"
    ],
    "Jacksonville Jaguars|Zach Durfee": [
     "Injured Reserve",
@@ -3270,11 +3280,6 @@
     "DT",
     ""
    ],
-   "Las Vegas Raiders|Aidan O'Connell": [
-    "Active",
-    "QB",
-    "O'Connell and the Raiders agreed Wednesday on a three-year, $20 million extension, Ian Rapoport and Mike Garafolo of NFL Network report."
-   ],
    "Las Vegas Raiders|Ashton Jeanty": [
     "Active",
     "RB",
@@ -3358,7 +3363,7 @@
    "Las Vegas Raiders|Michael Mayer": [
     "Injured Reserve",
     "TE",
-    "ir"
+    "The Raiders placed Mayer (knee) on injured reserve Tuesday, Ryan McFadden of ESPN.com reports."
    ],
    "Las Vegas Raiders|Mike Washington Jr.": [
     "Questionable",
@@ -3375,6 +3380,11 @@
     "DT",
     ""
    ],
+   "Las Vegas Raiders|Tim Keenan III": [
+    "Injured Reserve",
+    "DT",
+    "The Raiders designated Keenan (knee) for return from injured reserve Tuesday, Ryan McFadden of ESPN.com reports."
+   ],
    "Las Vegas Raiders|Tre Tucker": [
     "Active",
     "WR",
@@ -3386,9 +3396,9 @@
     "Zuhn (illness) was not listed on the Raiders' official injury report Wednesday."
    ],
    "Las Vegas Raiders|Tyler Linderbaum": [
-    "Out",
+    "Injured Reserve",
     "C",
-    "Linderbaum is expected to undergo season-ending bicep surgery, Ryan McFadden of ESPN.com reports Monday."
+    "ir"
    ],
    "Los Angeles Chargers|Alex Harkey": [
     "Active",
@@ -3429,11 +3439,6 @@
     "Active",
     "CB",
     "Jackson (hamstring) wasn't listed on the Chargers' injury report Wednesday."
-   ],
-   "Los Angeles Chargers|Elijah Molden": [
-    "Active",
-    "CB",
-    "Molden posted 10 tackles (six solo) during the Chargers' 31-21 loss to the 49ers on Thursday."
    ],
    "Los Angeles Chargers|Greg Desrosiers Jr.": [
     "Active",
@@ -3504,6 +3509,11 @@
     "Questionable",
     "S",
     "questionable"
+   ],
+   "Los Angeles Chargers|Rashawn Slater": [
+    "Injured Reserve",
+    "OT",
+    "Slater (ankle) won't return to action before the end of the 2026 season, Noah Furtado of The Athletic reports."
    ],
    "Los Angeles Chargers|Teair Tart": [
     "Injured Reserve",
@@ -4905,11 +4915,6 @@
     "QB",
     "Mayfield completed 23 of 30 passes for 212 yards with one touchdown and no interceptions and rushed three times for 16 yards in the Buccaneers' 26-9 win over the Falcons on Sunday."
    ],
-   "Tampa Bay Buccaneers|Bauer Sharp": [
-    "Active",
-    "TE",
-    "Sharp caught his only target for four yards during Sunday's 32-20 loss versus New Orleans. He also recorded one solo tackle in kickoff coverage."
-   ],
    "Tampa Bay Buccaneers|Bucky Irving": [
     "Out",
     "RB",
@@ -4964,6 +4969,11 @@
     "Active",
     "WR",
     "McMillan did not log any targets or touches in Sunday's 26-9 win over the Falcons."
+   ],
+   "Tampa Bay Buccaneers|Josh Williams": [
+    "Active",
+    "RB",
+    "Williams rushed four times for five yards in Sunday's 26-9 win over the Falcons."
    ],
    "Tampa Bay Buccaneers|Josiah Trotter": [
     "Out",
@@ -5800,17 +5810,17 @@
   }
  },
  "last_counts": {
-  "big_trades": 47,
-  "box_score_rows": 0,
+  "big_trades": 52,
+  "box_score_rows": 68,
   "game_injury_rows": 0,
-  "injury_changes": 7,
+  "injury_changes": 14,
   "sec_new_reports": 0,
   "sec_symbols": 0,
-  "sports_news": 2,
-  "stock_news": 5,
-  "world_news": 19
+  "sports_news": 3,
+  "stock_news": 16,
+  "world_news": 11
  },
- "last_run": "2026-12-30T00:03:41+00:00",
+ "last_run": "2026-12-30T00:31:22+00:00",
  "sec": {},
  "sec_cik": {
   "AAPL": 320193,
@@ -5845,38 +5855,8 @@
  },
  "sec_cik_at": "2026-12-28T04:28:29+00:00",
  "sec_cursor": 6,
- "seconds": 9.3,
+ "seconds": 19.3,
  "seen_ids": [
-  "d2d90d8534f1",
-  "59bf7f4f4ffb",
-  "6dc89ed52614",
-  "769957d7d079",
-  "4613e3952dc1",
-  "3b7b6c6cddf2",
-  "bb9ec27327b9",
-  "36b88370a75f",
-  "800fb6f64a08",
-  "6d31c7569040",
-  "b83b38dd43b7",
-  "52033799b6ba",
-  "3186195fc5b5",
-  "e9ef197aac22",
-  "cbe275e62438",
-  "edd140960253",
-  "29804e235dce",
-  "8ecc514bd4aa",
-  "eef0d28e537a",
-  "ab7c932de06d",
-  "561d78229183",
-  "47cdad42220e",
-  "83f4ec9973a5",
-  "1b5062ff9e55",
-  "0f9761df75d7",
-  "354953cbe4c4",
-  "0759da0ec5d6",
-  "7594def26960",
-  "054377b276aa",
-  "043a57f1b861",
   "41f888fe2168",
   "cc217da5ae8f",
   "271baa246dc8",
@@ -20846,9 +20826,39 @@
   "086ef66c10cd",
   "e71356d8e91e",
   "a952d8b217f4",
-  "8dd5bd28fafc"
+  "8dd5bd28fafc",
+  "66a76f88b5fc",
+  "5baa1ec2bad3",
+  "dc059c05c9a3",
+  "29147e5bdb0a",
+  "108e756aa8a5",
+  "173028242c89",
+  "894fd5517635",
+  "98e5a9763f82",
+  "698370470198",
+  "6123a96b1cdd",
+  "403bbec15368",
+  "47390b4d1792",
+  "4a68afd31500",
+  "2dd775909602",
+  "e71199f513bb",
+  "33b8b2a424bc",
+  "b6da7bbdb6ab",
+  "63b379d68a23",
+  "99f48a798a54",
+  "6f04c5a6aa0c",
+  "e847b91fa9dd",
+  "b2976efc1be6",
+  "72480f8611d4",
+  "3b014a4658f2",
+  "311ac49ac487",
+  "75d200c0656c",
+  "e4cb2d0034c3",
+  "8664124fda31",
+  "46bd41e7dab2",
+  "3d0a6e53c669"
  ],
  "standings_at": "2026-12-29T20:47:37+00:00",
- "stock_cursor": 12,
- "trades_since": "2026-12-30T00:05:15.845338Z"
+ "stock_cursor": 24,
+ "trades_since": "2026-12-30T00:33:03.540552Z"
 }
