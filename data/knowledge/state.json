@@ -610,7 +610,7 @@
   "401910219"
  ],
  "earnings": {},
- "earnings_at": "2026-12-30T04:15:22+00:00",
+ "earnings_at": "2026-12-30T10:17:32+00:00",
  "inj_missing": {
   "NBA": {},
   "NFL": {
@@ -618,13 +618,25 @@
     "Injured Reserve",
     "CB",
     "The Chiefs placed Smith (hand) on injured reserve Wednesday, Mike Garafolo of NFL Network reports.",
+    2
+   ],
+   "Los Angeles Chargers|Donte Jackson": [
+    "Active",
+    "CB",
+    "Jackson (hamstring) wasn't listed on the Chargers' injury report Wednesday.",
+    1
+   ],
+   "Los Angeles Chargers|Isaiah World": [
+    "Out",
+    "OT",
+    "World (knee) has been ruled out for Sunday's matchup against Miami.",
     1
    ],
    "Los Angeles Chargers|Isas Waxter": [
     "Active",
     "CB",
     "",
-    1
+    2
    ]
   },
   "NHL": {}
@@ -765,6 +777,11 @@
     "Day-To-Day",
     "F",
     "Smith (knee) is questionable for Wednesday's game against the Pelicans."
+   ],
+   "Detroit Pistons|Ugonna Onyenso": [
+    "Day-To-Day",
+    "C",
+    "Onyenso agreed to a two-way contract with the Pistons on Thursday."
    ],
    "Golden State Warriors|Anthony Davis": [
     "Out",
@@ -1120,6 +1137,11 @@
     "Day-To-Day",
     "PF",
     "Green was traded to the Wizards on Tuesday as part of a deal that sends Anthony Davis to the Warriors, per Shams Charania of ESPN."
+   ],
+   "Washington Wizards|Felix Okpara": [
+    "Day-To-Day",
+    "F",
+    "Okpara (illness) is available for Friday's game against Toronto."
    ],
    "Washington Wizards|Jamir Watkins": [
     "Out",
@@ -3283,10 +3305,20 @@
     "C",
     "Linderbaum (biceps) was placed on injured reserve by the Raiders on Tuesday."
    ],
+   "Los Angeles Chargers|Alec Ingold": [
+    "Injured Reserve",
+    "FB",
+    "Ingold (shoulder) won't be available for the Chargers' final two games of the season after the team used its eighth and final designation for return from injured reserve on cornerback Deane Leonard (groin) on Tuesday, Alanis Thames of ESPN.com reports."
+   ],
    "Los Angeles Chargers|Alex Harkey": [
     "Active",
     "G",
     ""
+   ],
+   "Los Angeles Chargers|Brenen Thompson": [
+    "Injured Reserve",
+    "WR",
+    "Thompson (hamstring) won't be available for the Chargers' final two games of the season after the team used its eighth and final designation for return from injured reserve on cornerback Deane Leonard (groin) on Tuesday, Alanis Thames of ESPN.com reports."
    ],
    "Los Angeles Chargers|Cameron Dicker": [
     "Active",
@@ -3318,20 +3350,10 @@
     "WR",
     "Davis failed to catch either of his targets but added 60 yards as a kick returner during Sunday's 22-20 win over Miami."
    ],
-   "Los Angeles Chargers|Donte Jackson": [
-    "Active",
-    "CB",
-    "Jackson (hamstring) wasn't listed on the Chargers' injury report Wednesday."
-   ],
    "Los Angeles Chargers|Greg Desrosiers Jr.": [
     "Active",
     "RB",
     ""
-   ],
-   "Los Angeles Chargers|Isaiah World": [
-    "Out",
-    "OT",
-    "World (knee) has been ruled out for Sunday's matchup against Miami."
    ],
    "Los Angeles Chargers|Jake Browning": [
     "Active",
@@ -5683,17 +5705,19 @@
   }
  },
  "last_counts": {
-  "big_trades": 53,
+  "big_trades": 24,
   "box_score_rows": 0,
+  "earnings_days": 0,
+  "earnings_results": 0,
   "game_injury_rows": 0,
-  "injury_changes": 3,
+  "injury_changes": 4,
   "sec_new_reports": 0,
   "sec_symbols": 0,
-  "sports_news": 5,
-  "stock_news": 8,
-  "world_news": 20
+  "sports_news": 3,
+  "stock_news": 18,
+  "world_news": 23
  },
- "last_run": "2026-12-30T15:49:44+00:00",
+ "last_run": "2026-12-30T16:17:32+00:00",
  "sec": {},
  "sec_cik": {
   "AAPL": 320193,
@@ -5728,52 +5752,8 @@
  },
  "sec_cik_at": "2026-12-28T04:28:29+00:00",
  "sec_cursor": 6,
- "seconds": 6.6,
+ "seconds": 13.5,
  "seen_ids": [
-  "777111e3deb9",
-  "1129f55e083f",
-  "2f385c3b3799",
-  "c3640553e7b3",
-  "b5c40df0879f",
-  "cc54d13e7db2",
-  "cd20190c5536",
-  "b4d3b1b5293e",
-  "98651365c0a1",
-  "b42f054be646",
-  "7491cb00e236",
-  "271b332bee80",
-  "65b31726cdd7",
-  "173ba259a53d",
-  "ef63e46bf471",
-  "962c54418f52",
-  "6df551f03d0a",
-  "5e329d95d26e",
-  "6f3f1fd88d67",
-  "b2dec8a058eb",
-  "dbaaa3bd69fa",
-  "497ce84c3362",
-  "e2bb95c5e2f2",
-  "0f39aaffb1bf",
-  "5741b59931e3",
-  "c73ce2461e4f",
-  "efff6ea6ab1e",
-  "31cd7d064615",
-  "bebeb06f12b2",
-  "a699f1a735a0",
-  "6b7afb4bc98c",
-  "948578524c54",
-  "0c4c7f5608b6",
-  "f191ed6537b6",
-  "081bdb872f98",
-  "abe87038beba",
-  "842a9a862c7f",
-  "d61207633b76",
-  "0b68630b26f3",
-  "7b099bb3690c",
-  "43d6c6f2460d",
-  "b46d415f3ae4",
-  "104034d366a7",
-  "1d4a436c2228",
   "62e27e2b4585",
   "3ad9127cfa95",
   "46e35d3e7e1e",
@@ -20729,9 +20709,53 @@
   "a4b459e05e00",
   "a1a4b98af80f",
   "4c6b13330b97",
-  "6b6f64f1ea04"
+  "6b6f64f1ea04",
+  "7a19f17431a8",
+  "99238ba59dda",
+  "b9f2d84f33c3",
+  "b1429a806030",
+  "4e4059c13d16",
+  "978a3b23a60e",
+  "11fc231a2f06",
+  "a95b44e7a84d",
+  "d8c4ecec60ae",
+  "f45cc79a7cf3",
+  "352c0a5d1a6d",
+  "9d355c9e51e7",
+  "a16dc6f3cdf0",
+  "34018bf2fd9b",
+  "b1f6bb2b4463",
+  "976ce47ee2c0",
+  "85c54ac8e76d",
+  "ecc31d7c844c",
+  "a9b480cda0b6",
+  "068172379451",
+  "475539f2297d",
+  "db81a3b158dc",
+  "c5975d992916",
+  "210525028e5b",
+  "e863048f3ff3",
+  "170dd52b3f1b",
+  "133b4ce0d11c",
+  "a132c87c78d2",
+  "7517000fa353",
+  "a404e9134661",
+  "8d344efd9ec6",
+  "9809dfa1f0ac",
+  "8aa519961abf",
+  "a2f3b311a701",
+  "e630c02e077f",
+  "77daf0207a56",
+  "afd8acaf511a",
+  "8b69302590c4",
+  "0560a7cb08d1",
+  "5fcf53300c1a",
+  "a3693ff8b7dc",
+  "c6f5049430a5",
+  "17779d4549c7",
+  "03c97c6eca14"
  ],
  "standings_at": "2026-12-30T08:51:38+00:00",
- "stock_cursor": 36,
- "trades_since": "2026-12-30T15:51:15.865673Z"
+ "stock_cursor": 0,
+ "trades_since": "2026-12-30T16:19:00.220728Z"
 }
