@@ -604,133 +604,111 @@
   "401893028",
   "401893029",
   "401874426",
-  "401917594"
+  "401917594",
+  "401926140",
+  "401911344"
  ],
  "earnings": {},
  "earnings_at": "2026-12-29T22:13:43+00:00",
  "inj_missing": {
   "NBA": {
-   "Golden State Warriors|Al Horford": [
-    "Day-To-Day",
-    "C",
-    "Horford will not play in Monday's game against the Suns for rest purposes, Nick Friedell of The Athletic reports.",
-    11
-   ],
    "Los Angeles Lakers|Luka Doncic": [
     "Day-To-Day",
     "G",
     "Doncic (quadriceps) is listed as questionable for Tuesday's game against the Rockets.",
-    7
+    8
    ],
    "Oklahoma City Thunder|Alex Caruso": [
     "Day-To-Day",
     "G",
     "Caruso (undisclosed) exited to the locker room in the third quarter of Tuesday's game against the Bucks, Steve McGehee of News 9 Oklahoma City reports.",
-    6
+    7
    ],
    "Philadelphia 76ers|Joel Embiid": [
     "Day-To-Day",
     "C",
     "Embiid (ankle) is listed as questionable for Tuesday's game against the Kings.",
-    7
+    8
    ],
    "Philadelphia 76ers|LeBron James": [
     "Day-To-Day",
     "F",
     "James (back) is listed as questionable for Tuesday's game against the Kings.",
-    7
+    8
    ],
    "Portland Trail Blazers|Donovan Clingan": [
     "Day-To-Day",
     "C",
     "Clingan (ankle) is listed as questionable for Tuesday's game against the Nets.",
-    10
+    11
    ]
   },
   "NFL": {
-   "Arizona Cardinals|Hjalte Froholdt": [
-    "Injured Reserve",
-    "C",
-    "The Cardinals placed Froholdt (knee) on injured reserve Wednesday, Darren Urban of the Cardinals' official site reports.",
-    11
-   ],
    "Arizona Cardinals|L.J. Collier": [
     "Injured Reserve",
     "DE",
     "Collier (knee) was placed on injured reserve by the Cardinals on Wednesday, Darren Urban of the team's official site reports.",
-    10
-   ],
-   "Atlanta Falcons|Robert Longerbeam": [
-    "Active",
-    "CB",
-    "",
     11
    ],
    "Baltimore Ravens|Elijah Sarratt": [
     "Active",
     "WR",
     "Sarratt caught his lone target for a 16-yard touchdown in Sunday's 23-20 overtime win over the Browns.",
-    8
-   ],
-   "Baltimore Ravens|Jacoby Brissett": [
-    "Active",
-    "QB",
-    "Brissett completed 22 of 33 passes for 217 yards with a touchdown and an interception and added four rushes for 13 yards in the Ravens' 23-20 overtime win over the Browns on Sunday. He also committed two fumbles but recovered each.",
-    11
+    9
    ],
    "Cleveland Browns|Sam Williams": [
     "Active",
     "LB",
     "",
-    8
+    9
    ],
    "Detroit Lions|Cade Mays": [
     "Injured Reserve",
     "C",
     "Mays (ankle) isn't close to returning from injured reserve, Richard Silva of The Detroit News reports.",
-    6
+    7
    ],
    "Los Angeles Chargers|Del'Shawn Phillips": [
     "Active",
     "LB",
     "Phillips posted eight tackles (three solo) during Thursday's 31-21 loss to the 49ers.",
-    10
+    11
    ],
    "Los Angeles Chargers|Khalil Mack": [
     "Active",
     "LB",
     "Mack registered three tackles (two solo), including 1.0 sacks, one pass defense and one forced fumble during Thursday's 31-21 loss to San Francisco.",
-    10
+    11
    ],
    "Miami Dolphins|Dante Trader Jr.": [
     "Active",
     "S",
     "Trader (groin/quadriceps) does not have an injury designation for Sunday's game against the Chargers, Marcel Louis-Jacques of ESPN.com reports.",
-    10
+    11
    ],
    "New England Patriots|Cameron Latu": [
     "Active",
     "TE",
     "Latu didn't record any statistics in Monday's 23-20 win over the Chiefs while logging two snaps on offense and 21 on special teams.",
-    9
+    10
    ],
    "New York Giants|Jevon Holland": [
     "Active",
     "S",
     "Holland (shoulder) has returned to Sunday's game against the Browns, Charlotte Carroll of The Athletic reports.",
-    6
+    7
    ],
    "San Francisco 49ers|Jacob Cowing": [
     "Active",
     "WR",
     "",
-    7
+    8
    ],
    "Tampa Bay Buccaneers|Vita Vea": [
     "Injured Reserve",
     "DT",
     "Head coach Todd Bowles said that Vea was placed on injured reserve Wednesday due to a knee injury, Brianna Dix of the Buccaneers' official site reports.",
-    8
+    9
    ]
   },
   "NHL": {
@@ -738,19 +716,7 @@
     "Out",
     "RW",
     "out",
-    9
-   ],
-   "Vegas Golden Knights|Rasmus Andersson": [
-    "Day-To-Day",
-    "D",
-    "day-to-day",
-    11
-   ],
-   "Vegas Golden Knights|Victor Olofsson": [
-    "Day-To-Day",
-    "LW",
-    "day-to-day",
-    11
+    10
    ]
   }
  },
@@ -1127,7 +1093,7 @@
     "Hukporti has sustained a season-ending ruptured right Achilles tendon, per Shams Charania of ESPN."
    ],
    "Philadelphia 76ers|Jaylen Brown": [
-    "Out",
+    "Day-To-Day",
     "G",
     "Brown (left hamstring) is out for Tuesday's game against Sacramento, per Kris Rhim of ESPN.com."
    ],
@@ -5803,17 +5769,17 @@
   }
  },
  "last_counts": {
-  "big_trades": 101,
-  "box_score_rows": 240,
-  "game_injury_rows": 22,
-  "injury_changes": 9,
+  "big_trades": 76,
+  "box_score_rows": 67,
+  "game_injury_rows": 0,
+  "injury_changes": 7,
   "sec_new_reports": 0,
   "sec_symbols": 0,
   "sports_news": 12,
   "stock_news": 7,
   "world_news": 12
  },
- "last_run": "2026-12-30T05:36:59+00:00",
+ "last_run": "2026-12-30T06:04:40+00:00",
  "sec": {},
  "sec_cik": {
   "AAPL": 320193,
@@ -5848,39 +5814,8 @@
  },
  "sec_cik_at": "2026-12-28T04:28:29+00:00",
  "sec_cursor": 6,
- "seconds": 10.8,
+ "seconds": 12.3,
  "seen_ids": [
-  "c113c9a8bf66",
-  "1b0e1174dbbe",
-  "9b5234adca76",
-  "25185da5deb4",
-  "1e61227c52eb",
-  "eb3b53a26cc2",
-  "110160b3b227",
-  "d1c3104a27d3",
-  "a0343b95f2ab",
-  "570d866472d4",
-  "3ae4613cca7a",
-  "11bb7ae94a8e",
-  "af79ef648ee6",
-  "38caf6b0d5b3",
-  "a414b6095d3c",
-  "671c21ed4d3c",
-  "f9dfa686dde4",
-  "f3572dee0cd5",
-  "8414daa87410",
-  "e97ef4c80515",
-  "4571827c8c8d",
-  "f6f31066859e",
-  "73161a85f966",
-  "179e905bc58c",
-  "f037baeeec27",
-  "ceb6d96b44f9",
-  "615f54a2d5fa",
-  "1833cbcdf9c8",
-  "c5388ee1f3ad",
-  "86197e84cd32",
-  "0bffad770ed5",
   "72270098b837",
   "357dabd4d778",
   "678fdd60bcea",
@@ -20849,9 +20784,40 @@
   "236fb371ec6c",
   "9e3b42e8c096",
   "fff69b5d658e",
-  "a5e90486bd2e"
+  "a5e90486bd2e",
+  "6b5edb929fbb",
+  "b1460637c47c",
+  "d8d734d6d7a6",
+  "559386451ce0",
+  "a597171cbfd9",
+  "0bef72ee83a1",
+  "6f443b4e7f13",
+  "18c687f34619",
+  "c76cd6743c29",
+  "e702ecb3a6f8",
+  "d3f3914a1815",
+  "40c1077da146",
+  "ab2d06afe223",
+  "f7f5aad90b29",
+  "a5a829a50f68",
+  "dbede8068fdb",
+  "d24adac06aa4",
+  "15ea5319fc17",
+  "2dc98d340ee0",
+  "98bc2bc794f3",
+  "eea87e481e0c",
+  "b22b52a87163",
+  "25a36f38b5c6",
+  "e1036ad7ec0d",
+  "fd8fe446ccd3",
+  "f5da64e7d45a",
+  "c91f99361893",
+  "2c77e67b0a19",
+  "ce44fb19cdd2",
+  "9e7e42323847",
+  "263eb9a004ee"
  ],
  "standings_at": "2026-12-29T20:47:37+00:00",
- "stock_cursor": 12,
- "trades_since": "2026-12-30T05:38:34.348602Z"
+ "stock_cursor": 24,
+ "trades_since": "2026-12-30T06:06:17.085501Z"
 }
