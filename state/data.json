@@ -145835,17 +145835,17 @@
    "last_seen": 0.65,
    "league": "",
    "mid": 0.52,
-   "payout": null,
+   "payout": 9.0,
    "placed": "2026-12-30T00:03:41.896171+00:00",
-   "pnl": null,
+   "pnl": 4.07,
    "price": 0.53,
    "qty": 9,
    "series": "KXT20MATCH",
-   "settled": null,
+   "settled": "2026-12-30T08:23:53.364930+00:00",
    "side": "yes",
    "spread": 0.02,
    "start": "2026-12-30T05:45:00+00:00",
-   "status": "open",
+   "status": "won",
    "team": "Central Stags",
    "ticker": "KXT20MATCH-26DEC292345CSNB-CS",
    "volume": 1040
@@ -145857,7 +145857,7 @@
    "fair": null,
    "fee": 0.23,
    "id": "202612300317-KXT20MATCH-26DEC300315STPSC-ST-yes",
-   "last_seen": 0.345,
+   "last_seen": 0.35,
    "league": "",
    "mid": 0.34,
    "payout": null,
@@ -145882,7 +145882,7 @@
    "fair": null,
    "fee": 0.2,
    "id": "202612300700-KXT20MATCH-26DEC300700WALTSVRCMT-WALT-yes",
-   "last_seen": 0.425,
+   "last_seen": 0.43,
    "league": "",
    "mid": 0.435,
    "payout": null,
@@ -145901,7 +145901,7 @@
    "volume": 164
   }
  ],
- "cash": 4557.16,
+ "cash": 4566.16,
  "refills": [
   {
    "added": 635.09,
@@ -151630,7 +151630,7 @@
    "won": 21
   },
   "KXT20MATCH": {
-   "avg_clv": -0.0174,
+   "avg_clv": -0.0169,
    "avg_price": 0.527,
    "buckets": {
     "10-20c": [
@@ -151650,8 +151650,8 @@
      36
     ],
     "50-60c": [
-     75,
-     47
+     76,
+     48
     ],
     "60-70c": [
      42,
@@ -151670,13 +151670,13 @@
      14
     ]
    },
-   "clv_n": 329,
-   "n": 332,
-   "pnl": -72.19,
-   "roi": -0.075,
-   "staked": 965.19,
-   "win_rate": 0.518,
-   "won": 172
+   "clv_n": 330,
+   "n": 333,
+   "pnl": -68.12,
+   "roi": -0.07,
+   "staked": 970.12,
+   "win_rate": 0.52,
+   "won": 173
   },
   "KXUCLGAME": {
    "avg_clv": -0.005,
@@ -151908,5 +151908,5 @@
    "won": 12
   }
  },
- "updated": "2026-12-30T07:56:01.023216+00:00"
+ "updated": "2026-12-30T08:23:53.364930+00:00"
 }
