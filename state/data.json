@@ -145435,17 +145435,17 @@
    "last_seen": 0.465,
    "league": "NBA",
    "mid": 0.455,
-   "payout": null,
+   "payout": 10.0,
    "placed": "2026-12-29T21:43:30.762065+00:00",
-   "pnl": null,
+   "pnl": 5.22,
    "price": 0.46,
    "qty": 10,
    "series": "KXNBAGAME",
-   "settled": null,
+   "settled": "2026-12-30T06:32:38.474112+00:00",
    "side": "yes",
    "spread": 0.01,
    "start": "2026-12-30T03:30:00+00:00",
-   "status": "open",
+   "status": "won",
    "team": "Los Angeles L",
    "ticker": "KXNBAGAME-26DEC29HOULAL-LAL",
    "volume": 276080
@@ -145535,17 +145535,17 @@
    "last_seen": 0.605,
    "league": "",
    "mid": 0.46,
-   "payout": null,
+   "payout": 0.0,
    "placed": "2026-12-29T22:11:24.062984+00:00",
-   "pnl": null,
+   "pnl": -4.88,
    "price": 0.47,
    "qty": 10,
    "series": "KXT20MATCH",
-   "settled": null,
+   "settled": "2026-12-30T06:32:38.474112+00:00",
    "side": "yes",
    "spread": 0.02,
    "start": "2026-12-30T03:45:00+00:00",
-   "status": "open",
+   "status": "lost",
    "team": "Auckland Aces",
    "ticker": "KXT20MATCH-26DEC292145AACK-AA",
    "volume": 112
@@ -145876,7 +145876,7 @@
    "volume": 10065
   }
  ],
- "cash": 4542.31,
+ "cash": 4552.31,
  "refills": [
   {
    "added": 635.09,
@@ -151241,8 +151241,8 @@
      14
     ],
     "40-50c": [
-     51,
-     23
+     52,
+     24
     ],
     "50-60c": [
      52,
@@ -151265,13 +151265,13 @@
      3
     ]
    },
-   "clv_n": 316,
-   "n": 316,
-   "pnl": -21.42,
-   "roi": -0.023,
-   "staked": 929.42,
-   "win_rate": 0.497,
-   "won": 157
+   "clv_n": 317,
+   "n": 317,
+   "pnl": -16.2,
+   "roi": -0.017,
+   "staked": 934.2,
+   "win_rate": 0.498,
+   "won": 158
   },
   "KXNCAAFGAME": {
    "avg_clv": -0.006,
@@ -151605,7 +151605,7 @@
    "won": 21
   },
   "KXT20MATCH": {
-   "avg_clv": -0.0178,
+   "avg_clv": -0.0173,
    "avg_price": 0.527,
    "buckets": {
     "10-20c": [
@@ -151621,7 +151621,7 @@
      12
     ],
     "40-50c": [
-     77,
+     78,
      35
     ],
     "50-60c": [
@@ -151645,12 +151645,12 @@
      14
     ]
    },
-   "clv_n": 327,
-   "n": 330,
-   "pnl": -72.13,
-   "roi": -0.076,
-   "staked": 955.13,
-   "win_rate": 0.518,
+   "clv_n": 328,
+   "n": 331,
+   "pnl": -77.01,
+   "roi": -0.08,
+   "staked": 960.01,
+   "win_rate": 0.517,
    "won": 171
   },
   "KXUCLGAME": {
@@ -151883,5 +151883,5 @@
    "won": 12
   }
  },
- "updated": "2026-12-30T06:04:40.003733+00:00"
+ "updated": "2026-12-30T06:32:38.474112+00:00"
 }
