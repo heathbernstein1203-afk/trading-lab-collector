@@ -618,25 +618,25 @@
     "Injured Reserve",
     "CB",
     "The Chiefs placed Smith (hand) on injured reserve Wednesday, Mike Garafolo of NFL Network reports.",
-    2
+    3
    ],
    "Los Angeles Chargers|Donte Jackson": [
     "Active",
     "CB",
     "Jackson (hamstring) wasn't listed on the Chargers' injury report Wednesday.",
-    1
+    2
    ],
    "Los Angeles Chargers|Isaiah World": [
     "Out",
     "OT",
     "World (knee) has been ruled out for Sunday's matchup against Miami.",
-    1
+    2
    ],
    "Los Angeles Chargers|Isas Waxter": [
     "Active",
     "CB",
     "",
-    2
+    3
    ]
   },
   "NHL": {}
@@ -1042,6 +1042,11 @@
     "Out",
     "C",
     "Williams underwent surgery Thursday to repair a torn labrum in his left shoulder and will miss an extended period of time, Shams Charania of ESPN reports."
+   ],
+   "Portland Trail Blazers|Chris Youngblood": [
+    "Day-To-Day",
+    "G",
+    "Youngblood (heel) contributed zero points (0-2 FG, 0-2 3Pt) and two rebounds over eight minutes during Thursday's 118-109 victory over the Jazz."
    ],
    "Portland Trail Blazers|Shaedon Sharpe": [
     "Out",
@@ -2778,7 +2783,7 @@
    "Houston Texans|Tommy Togiai": [
     "Out",
     "DT",
-    "Coach DeMeco Ryans said Tuesday that Togiai (hip) will not play Monday night against the Packers, Aaron Wilson of KPRC 2 Houston reports."
+    "Texans head coach DeMeco Ryans said Tuesday that Togiai (hip) won't play Week 17 versus the Packers, Aaron Wilson of KPRC 2 Houston reports."
    ],
    "Houston Texans|Trent Brown": [
     "Active",
@@ -2836,9 +2841,9 @@
     "Dulin caught two of five targets for 23 yards and rushed one time for seven yards in Saturday's 41-23 loss to the Bengals."
    ],
    "Indianapolis Colts|Bernhard Raimann": [
-    "Questionable",
+    "Out",
     "OT",
-    "Raimann (hip) is questionable to return to Saturday's game against the Bengals."
+    "out"
    ],
    "Indianapolis Colts|C.J. Ravenell": [
     "Active",
@@ -5705,19 +5710,17 @@
   }
  },
  "last_counts": {
-  "big_trades": 24,
+  "big_trades": 23,
   "box_score_rows": 0,
-  "earnings_days": 0,
-  "earnings_results": 0,
   "game_injury_rows": 0,
-  "injury_changes": 4,
+  "injury_changes": 2,
   "sec_new_reports": 0,
   "sec_symbols": 0,
-  "sports_news": 3,
-  "stock_news": 18,
-  "world_news": 23
+  "sports_news": 1,
+  "stock_news": 20,
+  "world_news": 30
  },
- "last_run": "2026-12-30T16:17:32+00:00",
+ "last_run": "2026-12-30T16:45:21+00:00",
  "sec": {},
  "sec_cik": {
   "AAPL": 320193,
@@ -5752,59 +5755,8 @@
  },
  "sec_cik_at": "2026-12-28T04:28:29+00:00",
  "sec_cursor": 6,
- "seconds": 13.5,
+ "seconds": 10.2,
  "seen_ids": [
-  "62e27e2b4585",
-  "3ad9127cfa95",
-  "46e35d3e7e1e",
-  "c80d6d480583",
-  "73f6e173c829",
-  "e22f51e1d766",
-  "519639db46c6",
-  "54ccdf747e8e",
-  "597cbf228c1c",
-  "e4344ab5f0c1",
-  "7d30362a9073",
-  "0172f02b8526",
-  "6d3766a23060",
-  "05d00159d46a",
-  "9305e636d964",
-  "a7fc48222d91",
-  "e12e9d91f283",
-  "a99fbe59f64d",
-  "7cdc768a5992",
-  "318b610c0799",
-  "5c30dca8ed0e",
-  "ef1635f82511",
-  "7b091ff66b6e",
-  "46ffa72dc004",
-  "892014bad52c",
-  "dc1677ff5c46",
-  "7814d975d06e",
-  "94b464661a21",
-  "0e0018ce6d4c",
-  "6ba42e63141d",
-  "c631315fc075",
-  "27eac21f6fc6",
-  "d7f812161f04",
-  "46e9588d79f4",
-  "0745865226d1",
-  "cc23b5b161e1",
-  "67120da3b56a",
-  "93657caad1da",
-  "4ffd5cff1724",
-  "7f3a1de7a377",
-  "396e1855efd8",
-  "8bca5f021d1b",
-  "a550e598af85",
-  "98fb2c734acd",
-  "048d3e13e3c4",
-  "68d9a632c90a",
-  "95dca95a5ffd",
-  "571192be0cb3",
-  "f4563f6e3e9d",
-  "2e749d2a14b7",
-  "c76e860e7af1",
   "08a5d07f7a59",
   "c2b38135dea0",
   "6c8c7cfe945d",
@@ -20753,9 +20705,60 @@
   "a3693ff8b7dc",
   "c6f5049430a5",
   "17779d4549c7",
-  "03c97c6eca14"
+  "03c97c6eca14",
+  "44e916775b75",
+  "dfad10d80952",
+  "8734223e92cd",
+  "55aad3c29512",
+  "04e6d829fa4b",
+  "c90c6757481c",
+  "ebdfe987e250",
+  "a436f6893512",
+  "15176ebbe599",
+  "33b3b00588c9",
+  "093f6b7c6b52",
+  "2f7fc2a4ebd9",
+  "e696d1e1d17e",
+  "d5875321a1de",
+  "acc038d1a7f5",
+  "71fb0d2a7051",
+  "59481cc33e86",
+  "bd745b5bf92f",
+  "9910dcb07535",
+  "ee763840e145",
+  "7ba56a817a82",
+  "1b41badb94c8",
+  "4b2446d5a34b",
+  "31d35d247b8b",
+  "c61945fdc14e",
+  "313b152871cc",
+  "ce6d1eb44d2c",
+  "e95f83613c77",
+  "b5c3c0fb5355",
+  "ca62103add9a",
+  "0442c42d7dfc",
+  "d6267336d381",
+  "3f9380b5171e",
+  "105220f55b96",
+  "964902c16d34",
+  "e4195b98da9a",
+  "03551e92d5f3",
+  "943583957c2d",
+  "1387f969ebc6",
+  "f6cebb32f905",
+  "9d91849bbabc",
+  "29bcfc27588f",
+  "35bb75eb15ba",
+  "b69627a07e62",
+  "1b1f3955d88e",
+  "e62cb2dc9f97",
+  "ae7605a4a388",
+  "161a66a09cf8",
+  "f8742ebe952e",
+  "85fa09d73fd3",
+  "3a89fbae0f34"
  ],
  "standings_at": "2026-12-30T08:51:38+00:00",
- "stock_cursor": 0,
- "trades_since": "2026-12-30T16:19:00.220728Z"
+ "stock_cursor": 12,
+ "trades_since": "2026-12-30T16:46:55.945463Z"
 }
