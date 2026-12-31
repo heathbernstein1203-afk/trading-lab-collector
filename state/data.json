@@ -152326,7 +152326,7 @@
    "volume": 257860
   },
   {
-   "close": null,
+   "close": 0.615,
    "cost": 4.9,
    "event": "KXT20MATCH-26DEC310130FORTCTZBNK",
    "fair": null,
@@ -152457,7 +152457,7 @@
    "fair": null,
    "fee": 0.18,
    "id": "202612310326-KXT20MATCH-26DEC310315MSADS-ADS-yes",
-   "last_seen": 0.465,
+   "last_seen": 0.445,
    "league": "",
    "mid": 0.455,
    "payout": null,
@@ -152499,9 +152499,34 @@
    "team": "Blue Star",
    "ticker": "KXT20MATCH-26DEC310700BLUSTRACME-BLUSTR",
    "volume": 515
+  },
+  {
+   "close": null,
+   "cost": 4.94,
+   "event": "KXSAUDIPLGAME-26DEC31ITTFAY",
+   "fair": null,
+   "fee": 0.26,
+   "id": "202612310737-KXSAUDIPLGAME-26DEC31ITTFAY-FAY-yes",
+   "last_seen": 0.255,
+   "league": "",
+   "mid": 0.255,
+   "payout": null,
+   "placed": "2026-12-31T07:37:14.253333+00:00",
+   "pnl": null,
+   "price": 0.26,
+   "qty": 19,
+   "series": "KXSAUDIPLGAME",
+   "settled": null,
+   "side": "yes",
+   "spread": 0.01,
+   "start": "2026-12-31T13:10:00+00:00",
+   "status": "open",
+   "team": "Al-Fayha",
+   "ticker": "KXSAUDIPLGAME-26DEC31ITTFAY-FAY",
+   "volume": 1662
   }
  ],
- "cash": 4575.13,
+ "cash": 4569.93,
  "refills": [
   {
    "added": 635.09,
@@ -152515,7 +152540,6 @@
   }
  ],
  "seen_events": [
-  "KXNBAGAME-26DEC30WASTOR",
   "KXNBAGAME-26NOV13ATLCHI",
   "KXNBAGAME-26NOV13CLEMIA",
   "KXNBAGAME-26NOV13GSWSAS",
@@ -156632,6 +156656,7 @@
   "KXSAUDIPLGAME-26DEC18KHADIR",
   "KXSAUDIPLGAME-26DEC21ITJSHA",
   "KXSAUDIPLGAME-26DEC21RIYHIL",
+  "KXSAUDIPLGAME-26DEC31ITTFAY",
   "KXSAUDIPLGAME-26NOV20AASALN",
   "KXSAUDIPLGAME-26NOV26FAIDIR",
   "KXSAUDIPLGAME-26NOV26FATRIY",
@@ -158508,5 +158533,5 @@
    "won": 12
   }
  },
- "updated": "2026-12-31T07:09:27.066246+00:00"
+ "updated": "2026-12-31T07:37:14.253333+00:00"
 }
