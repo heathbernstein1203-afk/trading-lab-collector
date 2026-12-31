@@ -152332,7 +152332,7 @@
    "fair": null,
    "fee": 0.23,
    "id": "202612310135-KXT20MATCH-26DEC310130FORTCTZBNK-CTZBNK-yes",
-   "last_seen": 0.395,
+   "last_seen": 0.615,
    "league": "",
    "mid": 0.345,
    "payout": null,
@@ -152457,7 +152457,7 @@
    "fair": null,
    "fee": 0.18,
    "id": "202612310326-KXT20MATCH-26DEC310315MSADS-ADS-yes",
-   "last_seen": 0.455,
+   "last_seen": 0.465,
    "league": "",
    "mid": 0.455,
    "payout": null,
@@ -152474,9 +152474,34 @@
    "team": "Adelaide Strikers",
    "ticker": "KXT20MATCH-26DEC310315MSADS-ADS",
    "volume": 12802
+  },
+  {
+   "close": null,
+   "cost": 4.59,
+   "event": "KXT20MATCH-26DEC310700BLUSTRACME",
+   "fair": null,
+   "fee": 0.16,
+   "id": "202612310709-KXT20MATCH-26DEC310700BLUSTRACME-BLUSTR-yes",
+   "last_seen": 0.5,
+   "league": "",
+   "mid": 0.5,
+   "payout": null,
+   "placed": "2026-12-31T07:09:27.066246+00:00",
+   "pnl": null,
+   "price": 0.51,
+   "qty": 9,
+   "series": "KXT20MATCH",
+   "settled": null,
+   "side": "yes",
+   "spread": 0.02,
+   "start": "2026-12-31T13:00:00+00:00",
+   "status": "open",
+   "team": "Blue Star",
+   "ticker": "KXT20MATCH-26DEC310700BLUSTRACME-BLUSTR",
+   "volume": 515
   }
  ],
- "cash": 4579.88,
+ "cash": 4575.13,
  "refills": [
   {
    "added": 635.09,
@@ -152490,7 +152515,6 @@
   }
  ],
  "seen_events": [
-  "KXNBAGAME-26DEC30PHIPHX",
   "KXNBAGAME-26DEC30WASTOR",
   "KXNBAGAME-26NOV13ATLCHI",
   "KXNBAGAME-26NOV13CLEMIA",
@@ -156880,6 +156904,7 @@
   "KXT20MATCH-26DEC300700WALTSVRCMT",
   "KXT20MATCH-26DEC310130FORTCTZBNK",
   "KXT20MATCH-26DEC310315MSADS",
+  "KXT20MATCH-26DEC310700BLUSTRACME",
   "KXT20MATCH-26NOV132230MUMHYD",
   "KXT20MATCH-26NOV140030APTPURA",
   "KXT20MATCH-26NOV140030BIHARSAU",
@@ -158483,5 +158508,5 @@
    "won": 12
   }
  },
- "updated": "2026-12-31T06:41:47.627515+00:00"
+ "updated": "2026-12-31T07:09:27.066246+00:00"
 }
