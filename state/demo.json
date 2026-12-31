@@ -51,7 +51,7 @@
   "2026-12-31": 179.7
  },
  "last_balance": 2265.01,
- "last_check": "2026-12-31T12:43:57.929551+00:00",
+ "last_check": "2026-12-31T13:12:08.026441+00:00",
  "orders": [
   {
    "bet": "202611131951-KXNCAAFGAME-26NOV14STANVT-VT-yes",
@@ -3881,7 +3881,116 @@
    "resp": "01a2cc08-7cb0-76fd-b75f-c8998198d7ce",
    "retry": 0,
    "t": "2026-12-31T12:16:12.301496+00:00"
+  },
+  {
+   "bet": "202612311312-KXNCAAWBGAME-26DEC31ALBYMASSL-ALBY-no",
+   "ok": false,
+   "price": 0.3,
+   "qty": 1,
+   "resp": "{\"error\":{\"code\":\"Trading_is_not_currently_allowed_in_Washington_on_markets_in_Sports,_Elections,_Politics,_Culture,_Tech_and_Science,_and_Mentions.\",\"message\":\"Trading is not currently allowed in Washington on markets in Sports, Elections, Politics, Culture, Tech and Science, and Mentions.\"}}",
+   "retry": 0,
+   "t": "2026-12-31T13:12:08.026441+00:00"
+  },
+  {
+   "bet": "202612311312-KXNCAAWBGAME-26DEC31TARLJAC-JAC-no",
+   "ok": false,
+   "price": 0.21,
+   "qty": 1,
+   "resp": "{\"error\":{\"code\":\"Trading_is_not_currently_allowed_in_Washington_on_markets_in_Sports,_Elections,_Politics,_Culture,_Tech_and_Science,_and_Mentions.\",\"message\":\"Trading is not currently allowed in Washington on markets in Sports, Elections, Politics, Culture, Tech and Science, and Mentions.\"}}",
+   "retry": 0,
+   "t": "2026-12-31T13:12:08.026441+00:00"
+  },
+  {
+   "bet": "202612311312-KXNCAAWBGAME-26DEC31UNIINST-UNI-no",
+   "ok": false,
+   "price": 0.3,
+   "qty": 1,
+   "resp": "{\"error\":{\"code\":\"Trading_is_not_currently_allowed_in_Washington_on_markets_in_Sports,_Elections,_Politics,_Culture,_Tech_and_Science,_and_Mentions.\",\"message\":\"Trading is not currently allowed in Washington on markets in Sports, Elections, Politics, Culture, Tech and Science, and Mentions.\"}}",
+   "retry": 0,
+   "t": "2026-12-31T13:12:08.026441+00:00"
   }
  ],
- "retry": []
+ "retry": [
+  {
+   "bet": {
+    "close": null,
+    "cost": 4.8,
+    "event": "KXNCAAWBGAME-26DEC31ALBYMASSL",
+    "fair": null,
+    "fee": 0.24,
+    "id": "202612311312-KXNCAAWBGAME-26DEC31ALBYMASSL-ALBY-no",
+    "last_seen": 0.3,
+    "league": "",
+    "limit": null,
+    "payout": null,
+    "placed": "2026-12-31T13:12:08.026441+00:00",
+    "pnl": null,
+    "price": 0.3,
+    "qty": 16,
+    "reason": "Women's college favorite at 0.71 (60-80c): testing whether these are overpriced",
+    "settled": null,
+    "side": "no",
+    "start": "2026-12-31T19:00:00+00:00",
+    "status": "open",
+    "strategy": "wcbb-fade",
+    "team": "University at Albany",
+    "ticker": "KXNCAAWBGAME-26DEC31ALBYMASSL-ALBY"
+   },
+   "tries": 0
+  },
+  {
+   "bet": {
+    "close": null,
+    "cost": 4.83,
+    "event": "KXNCAAWBGAME-26DEC31TARLJAC",
+    "fair": null,
+    "fee": 0.27,
+    "id": "202612311312-KXNCAAWBGAME-26DEC31TARLJAC-JAC-no",
+    "last_seen": 0.21,
+    "league": "",
+    "limit": null,
+    "payout": null,
+    "placed": "2026-12-31T13:12:08.026441+00:00",
+    "pnl": null,
+    "price": 0.21,
+    "qty": 23,
+    "reason": "Women's college favorite at 0.80 (60-80c): testing whether these are overpriced",
+    "settled": null,
+    "side": "no",
+    "start": "2026-12-31T19:00:00+00:00",
+    "status": "open",
+    "strategy": "wcbb-fade",
+    "team": "Jacksonville",
+    "ticker": "KXNCAAWBGAME-26DEC31TARLJAC-JAC"
+   },
+   "tries": 0
+  },
+  {
+   "bet": {
+    "close": null,
+    "cost": 4.8,
+    "event": "KXNCAAWBGAME-26DEC31UNIINST",
+    "fair": null,
+    "fee": 0.24,
+    "id": "202612311312-KXNCAAWBGAME-26DEC31UNIINST-UNI-no",
+    "last_seen": 0.3,
+    "league": "",
+    "limit": null,
+    "payout": null,
+    "placed": "2026-12-31T13:12:08.026441+00:00",
+    "pnl": null,
+    "price": 0.3,
+    "qty": 16,
+    "reason": "Women's college favorite at 0.70 (60-80c): testing whether these are overpriced",
+    "settled": null,
+    "side": "no",
+    "start": "2026-12-31T19:00:00+00:00",
+    "status": "open",
+    "strategy": "wcbb-fade",
+    "team": "Northern Iowa",
+    "ticker": "KXNCAAWBGAME-26DEC31UNIINST-UNI"
+   },
+   "tries": 0
+  }
+ ]
 }
