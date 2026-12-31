@@ -193632,9 +193632,38 @@
    "title": "yes Sahaja Yamalapalli,yes Illawarra Hawks",
    "topic": "Sports",
    "volume": 1368.37
+  },
+  {
+   "bucket": "7+ legs \u00b7 same game",
+   "close": null,
+   "close_time": "2027-01-03T01:15:00Z",
+   "cost": 0.74,
+   "event": "KXMVECROSSCATEGORY-S2026OBO74RVWI2GYXQFW",
+   "fair": null,
+   "fee": 0.05,
+   "id": "202612310832-KXMVECROSSCATEGORY-S2026OBO74RVWI2GYXQFW-UZDEHLHA2-yes",
+   "last_seen": 0.037,
+   "legs": 7,
+   "mid": 0.037,
+   "payout": null,
+   "placed": "2026-12-31T08:32:59.613147+00:00",
+   "pnl": null,
+   "price": 0.037,
+   "qty": 20,
+   "same_game": true,
+   "series": "KXMVECROSSCATEGORY",
+   "settled": null,
+   "side": "yes",
+   "status": "open",
+   "strategy": "parlay",
+   "sub": "yes Joe Burrow: 30+,yes Mike Gesicki: 3+,yes Mark Andrews: 10+,yes Matt Hibner: 10+,yes Chase Brown: 10+,yes Derrick Hen",
+   "ticker": "KXMVECROSSCATEGORY-S2026OBO74RVWI2GYXQFW-UZDEHLHA2",
+   "title": "yes Joe Burrow: 30+,yes Mike Gesicki: 3+,yes Mark Andrews: 10+,yes Matt Hibner: 10+,yes Chase Brown: 10+,yes Derrick Henry: 60+,yes Baltimore over 14.5 points",
+   "topic": "Sports",
+   "volume": 16132.96
   }
  ],
- "cash": 1213.0,
+ "cash": 1212.21,
  "logged": [
   "KXMVECROSSCATEGORY-S2026ZSUBYHXGAYNZ3FPD-2OL5SU25O",
   "KXMVECROSSCATEGORY-S2026ZSUBYHXGAYNZ3FPD-44QGHPJUL",
@@ -208639,20 +208668,20 @@
  ],
  "market": {
   "2-3 legs \u00b7 mixed": {
-   "n": 50459,
-   "price": 7940.8950000007735,
-   "vol": 37251898.88999924,
-   "vol_cost": 2446586.274457032,
+   "n": 50460,
+   "price": 7941.016000000774,
+   "vol": 37251913.43999924,
+   "vol_cost": 2446588.0350070316,
    "vol_paid": 1068018.570000002,
    "won": 2324
   },
   "2-3 legs \u00b7 same game": {
-   "n": 329833,
-   "price": 85585.61099999289,
-   "vol": 201935292.60999942,
-   "vol_cost": 21056030.596706104,
-   "vol_paid": 19294456.919999875,
-   "won": 75387
+   "n": 329858,
+   "price": 85591.01609999288,
+   "vol": 201961421.30999947,
+   "vol_cost": 21056671.130982097,
+   "vol_paid": 19295073.86999987,
+   "won": 75393
   },
   "4-6 legs \u00b7 mixed": {
    "n": 91438,
@@ -208663,36 +208692,36 @@
    "won": 1377
   },
   "4-6 legs \u00b7 same game": {
-   "n": 459977,
-   "price": 87126.48279998954,
-   "vol": 249262855.64001015,
-   "vol_cost": 13855692.276596583,
-   "vol_paid": 12612572.229999956,
-   "won": 76349
+   "n": 460031,
+   "price": 87140.02439998947,
+   "vol": 249296657.9100102,
+   "vol_cost": 13856086.63086658,
+   "vol_paid": 12612953.319999957,
+   "won": 76366
   },
   "7+ legs \u00b7 mixed": {
-   "n": 235332,
-   "price": 8952.078400003214,
-   "vol": 479400262.23004234,
-   "vol_cost": 2230654.2990020104,
+   "n": 235334,
+   "price": 8952.147200003215,
+   "vol": 479400650.4300423,
+   "vol_cost": 2230664.6053220103,
    "vol_paid": 131992.88,
    "won": 1109
   },
   "7+ legs \u00b7 same game": {
-   "n": 567721,
-   "price": 83040.2634999673,
-   "vol": 615250624.4501299,
-   "vol_cost": 17887715.03452294,
-   "vol_paid": 15876651.899999758,
-   "won": 72459
+   "n": 567846,
+   "price": 83085.35169996724,
+   "vol": 615328432.3701296,
+   "vol_cost": 17892691.351760928,
+   "vol_paid": 15882111.529999753,
+   "won": 72510
   },
   "all": {
-   "n": 1734760,
-   "price": 280483.73280036025,
-   "vol": 1685773972.7104468,
-   "vol_cost": 59331726.03014501,
-   "vol_paid": 49275524.269999355,
-   "won": 229005
+   "n": 1734967,
+   "price": 280547.9575003602,
+   "vol": 1685912114.3504453,
+   "vol_cost": 59337749.302799046,
+   "vol_paid": 49281981.939999364,
+   "won": 229079
   },
   "topic \u00b7 ?": {
    "n": 336,
@@ -208703,36 +208732,36 @@
    "won": 75
   },
   "topic \u00b7 Commodities": {
-   "n": 72224,
-   "price": 15127.431300000148,
-   "vol": 38767974.26999861,
-   "vol_cost": 2884931.4527869797,
-   "vol_paid": 2691028.1700000125,
-   "won": 13694
+   "n": 72230,
+   "price": 15129.875600000147,
+   "vol": 38773998.50999861,
+   "vol_cost": 2884945.59424698,
+   "vol_paid": 2691039.7000000123,
+   "won": 13697
   },
   "topic \u00b7 Crypto": {
-   "n": 698321,
-   "price": 118294.98799998498,
-   "vol": 697844860.7501962,
-   "vol_cost": 35177757.97450168,
-   "vol_paid": 32088083.109999865,
-   "won": 101880
+   "n": 698335,
+   "price": 118299.23449998497,
+   "vol": 697852481.1201962,
+   "vol_cost": 35177843.88710367,
+   "vol_paid": 32088152.199999865,
+   "won": 101885
   },
   "topic \u00b7 Financials": {
-   "n": 43207,
-   "price": 8453.129000000177,
-   "vol": 17850108.900000345,
-   "vol_cost": 863316.1913969995,
-   "vol_paid": 785747.8699999995,
-   "won": 7437
+   "n": 43209,
+   "price": 8453.960200000178,
+   "vol": 17850792.880000345,
+   "vol_cost": 863416.1538729995,
+   "vol_paid": 785863.6699999996,
+   "won": 7438
   },
   "topic \u00b7 Mixed": {
-   "n": 620301,
-   "price": 117029.66019999108,
-   "vol": 416798710.34006166,
-   "vol_cost": 14334189.397005776,
-   "vol_paid": 11579746.479999624,
-   "won": 99255
+   "n": 620486,
+   "price": 117086.36289999097,
+   "vol": 416922523.3900616,
+   "vol_cost": 14340012.653121768,
+   "vol_paid": 11586007.72999962,
+   "won": 99320
   },
   "topic \u00b7 Sports": {
    "n": 300371,
@@ -208761,5 +208790,5 @@
   }
  ],
  "start": 500,
- "updated": "2026-12-31T08:05:00.915645+00:00"
+ "updated": "2026-12-31T08:32:59.613147+00:00"
 }
