@@ -683,82 +683,107 @@
     "Active",
     "CB",
     "The Bills signed Couch to the active roster Tuesday.",
-    7
+    8
    ],
    "Carolina Panthers|Derrick Brown": [
     "Active",
     "DT",
     "Brown (calf) does not carry an injury designation into Sunday's game against Cincinnati.",
-    1
+    2
    ],
    "Carolina Panthers|Xavier Legette": [
     "Injured Reserve",
     "WR",
     "Legette (knee) isn't eligible to play in Carolina's remaining four games of the regular season after the Panthers used their eighth and final designation to return from injured reserve on cornerback Jaycee Horn (quadriceps) on Wednesday, Darin Gantt of the team's official site reports.",
-    1
+    2
    ],
    "Chicago Bears|Logan Jones": [
     "Active",
     "C",
     "Jones will be Chicago's starting center Friday versus the Packers, Peggy Kusinski of ESPN Chicago reports.",
-    2
+    3
    ],
    "Chicago Bears|Zavier Scott": [
     "Injured Reserve",
     "RB",
     "Scott (thumb) has been ruled out for Friday's game against the Packers.",
-    2
+    3
    ],
    "Cincinnati Bengals|Mike Gesicki": [
     "Active",
     "TE",
     "Gesicki caught one of three targets for an 11-yard touchdown in Saturday's 41-23 win over the Colts.",
-    2
+    3
    ],
    "Cincinnati Bengals|Tee Higgins": [
     "Active",
     "WR",
     "Higgins caught one of two targets for a three-yard touchdown in Saturday's 41-23 win over the Colts.",
-    3
+    4
+   ],
+   "Denver Broncos|Malcolm Roach": [
+    "Active",
+    "DT",
+    "",
+    1
+   ],
+   "Green Bay Packers|Karl Brooks": [
+    "Injured Reserve",
+    "DT",
+    "The Packers placed Brooks (knee) on injured reserve Saturday.",
+    1
    ],
    "Indianapolis Colts|Alec Pierce": [
     "Injured Reserve",
     "WR",
     "Colts head coach Shane Steichen said Tuesday that Pierce (heel) is \"progressing well\" but won't be ready to resume practicing in Week 16, Jake Arthur of Roundtable.io reports.",
-    3
+    4
    ],
    "Indianapolis Colts|Grover Stewart": [
     "Injured Reserve",
     "DT",
     "The Colts placed Stewart (calf) on injured reserve Tuesday.",
-    3
+    4
    ],
    "Kansas City Chiefs|Bryson Eason": [
     "Active",
     "DT",
     "Eason (illness) was a full participant in Kansas City's practice Wednesday.",
-    2
+    3
+   ],
+   "New England Patriots|Christian Gonzalez": [
+    "Active",
+    "CB",
+    "Gonzalez (illness) is active for Sunday's game against the Jets.",
+    1
    ],
    "New Orleans Saints|Isaiah Stalbird": [
     "Active",
     "LB",
     "",
-    1
+    2
    ],
    "New Orleans Saints|Kaden Elliss": [
     "Active",
     "LB",
     "Elliss (knee) was a full participant in Thursday's practice.",
-    1
+    2
    ],
    "New Orleans Saints|Kelvin Banks Jr.": [
     "Active",
     "OT",
     "Banks (toe) does not carry an official injury designation ahead of Sunday's game at Tampa Bay.",
-    2
+    3
    ]
   },
-  "NHL": {}
+  "NHL": {
+   "Pittsburgh Penguins|Samuel Girard": [
+    "Injured Reserve",
+    "D",
+    "ir",
+    1
+   ]
+  }
  },
  "injuries": {
   "NBA": {
@@ -1282,10 +1307,20 @@
     "F",
     "Jackson-Davis (ankle) has been ruled out for Monday's game against New Orleans, Vivek Jacob of the Raptors' official site reports."
    ],
+   "Utah Jazz|Chucky Hepburn": [
+    "Day-To-Day",
+    "G",
+    "The Raptors waived Hepburn (hamstring) on Monday, per Ryan Wolstat of the Toronto Sun."
+   ],
    "Utah Jazz|Darryn Peterson": [
     "Out",
     "G",
     "Peterson (adductor) will be re-evaluated in one week."
+   ],
+   "Utah Jazz|Harrison Ingram": [
+    "Day-To-Day",
+    "F",
+    "Ingram was converted to a two-way contract by the Jazz on Saturday, Keith Smith of Spotrac.com reports."
    ],
    "Utah Jazz|Jaxson Hayes": [
     "Day-To-Day",
@@ -2529,14 +2564,14 @@
     "LB",
     "Cooper (ankle) was a limited participant in Wednesday's practice, Aric DiLalla of the Broncos' official site reports."
    ],
+   "Denver Broncos|Jordan Turner": [
+    "Active",
+    "LB",
+    "Turner recorded 10 tackles (six solo) and one forced fumble during the Broncos' 24-20 loss to the Bills on Christmas."
+   ],
    "Denver Broncos|Kage Casey": [
     "Active",
     "OT",
-    ""
-   ],
-   "Denver Broncos|Malcolm Roach": [
-    "Active",
-    "DT",
     ""
    ],
    "Denver Broncos|Marvin Mims Jr.": [
@@ -2754,6 +2789,11 @@
     "G",
     ""
    ],
+   "Green Bay Packers|Evan Williams": [
+    "Active",
+    "S",
+    "Williams recorded 11 tackles (six solo), including 1.0 sacks, during the Packers' 21-19 loss to the Bears on Christmas Day."
+   ],
    "Green Bay Packers|Jager Burton": [
     "Active",
     "C",
@@ -2784,11 +2824,6 @@
     "CB",
     "questionable"
    ],
-   "Green Bay Packers|Karl Brooks": [
-    "Injured Reserve",
-    "DT",
-    "The Packers placed Brooks (knee) on injured reserve Saturday."
-   ],
    "Green Bay Packers|Kevin Zeitler": [
     "Questionable",
     "G",
@@ -2812,7 +2847,7 @@
    "Green Bay Packers|Micah Parsons": [
     "Active",
     "DE",
-    "Parsons (knee) does not have an injury designation for Sunday's game against the Dolphins."
+    "Parsons recorded six tackles (three solo), including 2.0 sacks, and a forced fumble during Green Bay's 21-19 loss to Chicago on Christmas Day."
    ],
    "Green Bay Packers|Savion Williams": [
     "Active",
@@ -3989,11 +4024,6 @@
     "LB",
     "Elliss (concussion) will not practice Wednesday, Andrew Callahan of the Boston Herald reports."
    ],
-   "New England Patriots|Christian Gonzalez": [
-    "Active",
-    "CB",
-    "Gonzalez (illness) is active for Sunday's game against the Jets."
-   ],
    "New England Patriots|Corey Kiner": [
     "Active",
     "RB",
@@ -4053,6 +4083,11 @@
     "Active",
     "CB",
     ""
+   ],
+   "New England Patriots|Kevin Byard": [
+    "Active",
+    "S",
+    "Byard recorded 15 tackles (eight solo), including 1.0 sacks, and one fumble recovery during the Patriots' 34-0 loss to the Jets in Week 16."
    ],
    "New England Patriots|Kyle Williams": [
     "Active",
@@ -5327,7 +5362,7 @@
    "Washington Commanders|Stefon Diggs": [
     "Questionable",
     "WR",
-    "Diggs (illness) wasn't on the field for the open portion of Wednesday's practice, Ben Standig of The Team 980 Washington D.C. reports."
+    "Diggs (illness) was on the field for the start of practice Thursday, Martenzie Johnson of WashingtonSun.com reports."
    ],
    "Washington Commanders|Tanoa Togiai": [
     "Active",
@@ -5711,11 +5746,6 @@
     "D",
     "Graves (lower body) is out indefinitely and was placed on injured reserve Sunday."
    ],
-   "Pittsburgh Penguins|Samuel Girard": [
-    "Injured Reserve",
-    "D",
-    "ir"
-   ],
    "San Jose Sharks|Michael Misa": [
     "Day-To-Day",
     "C",
@@ -5919,19 +5949,17 @@
   }
  },
  "last_counts": {
-  "big_trades": 34,
+  "big_trades": 46,
   "box_score_rows": 0,
-  "earnings_days": 0,
-  "earnings_results": 0,
   "game_injury_rows": 0,
-  "injury_changes": 7,
+  "injury_changes": 5,
   "sec_new_reports": 0,
   "sec_symbols": 0,
-  "sports_news": 3,
-  "stock_news": 15,
-  "world_news": 32
+  "sports_news": 2,
+  "stock_news": 24,
+  "world_news": 28
  },
- "last_run": "2026-12-31T16:28:21+00:00",
+ "last_run": "2026-12-31T16:56:08+00:00",
  "sec": {},
  "sec_cik": {
   "AAPL": 320193,
@@ -5966,62 +5994,8 @@
  },
  "sec_cik_at": "2026-12-28T04:28:29+00:00",
  "sec_cursor": 6,
- "seconds": 16.6,
+ "seconds": 8.0,
  "seen_ids": [
-  "8376efe59ab6",
-  "af2cc17e7970",
-  "e2d2558bdbf9",
-  "b77a5e998eda",
-  "b641418d50ea",
-  "480b7dfd958c",
-  "110606dd4793",
-  "ef96e7e650e8",
-  "17b5dcb98bb0",
-  "16c8972b2d57",
-  "78cf4cab8a43",
-  "924ecac08e30",
-  "e9539e8d1a4a",
-  "3ba35fac1aac",
-  "001489bf077a",
-  "4fad30c3a5d6",
-  "886d4f273513",
-  "a58bbe572924",
-  "5e970b256fcc",
-  "244a1119316f",
-  "75d8f4ccdf3c",
-  "44d0bec514b9",
-  "bab994d5f0e9",
-  "06f53cec6303",
-  "88d90872ff2e",
-  "6404de23ad8e",
-  "9bc6023e3b4a",
-  "8bbb050c5d21",
-  "cf5320428a3d",
-  "fc4e462d5d47",
-  "08ad235aeaf6",
-  "45cb052d6550",
-  "bbe406ed9527",
-  "4b7985f4614d",
-  "7d7a6fbacbbc",
-  "2ed9b0f8116a",
-  "e6ccca15ccd1",
-  "821e01684fb2",
-  "2c2f7803d990",
-  "9433a8909204",
-  "e643cdd4f932",
-  "f959211b694b",
-  "4216c64d3c43",
-  "197361b6ddda",
-  "0d9d5a5c07c0",
-  "be3604ffd1c9",
-  "eb943e054b7f",
-  "54e508343e4e",
-  "287377587b05",
-  "d52585ffe5f8",
-  "1aa7c2b3eee0",
-  "8df8a698f3c1",
-  "bf234101409a",
-  "aeb07c69468c",
   "1ee7d1812090",
   "2ad3119d4b4f",
   "027fd3ceda2d",
@@ -20967,9 +20941,63 @@
   "4a4a741f3142",
   "6d20852935d7",
   "625ff075280d",
-  "3a51254d042f"
+  "3a51254d042f",
+  "35939cd7ac7e",
+  "fafabf500ef7",
+  "7c90e902c5ab",
+  "190f6aaf6725",
+  "75ad619c1b29",
+  "accfd1dbd286",
+  "25e1aea21a92",
+  "30dcaf09ebb4",
+  "24386adf9794",
+  "25e050fd69fc",
+  "abb482f3e4be",
+  "dadb0d4c850a",
+  "4725a4479ef2",
+  "e6a447be14f3",
+  "9c27c1d1fea8",
+  "33dae35d7a4a",
+  "6c0911626a68",
+  "88a5961e2c37",
+  "613c54e8a3e7",
+  "20bb667a5aa2",
+  "572e8b109960",
+  "7a39e3ab3d30",
+  "bb80ab3268ae",
+  "97204391a1e1",
+  "ecc1f4b3311f",
+  "18966dbddc7a",
+  "b73d3b948c49",
+  "cad7c23bab6e",
+  "574f3fca1c58",
+  "289274108c59",
+  "68f6e707a9ef",
+  "32a84d6fb8df",
+  "7b0fae5ae82b",
+  "e524181de538",
+  "0e7532f8f2c3",
+  "55f3a1913dc4",
+  "d58faf7ddfe9",
+  "d6b07efeb650",
+  "5cba9cf31161",
+  "d596178cb65c",
+  "8cffc24a82e2",
+  "c388902e52f4",
+  "0bc751db2762",
+  "1402e67e9921",
+  "d179893534a9",
+  "393111d87b7e",
+  "ce7d65ad17c5",
+  "82f2003c4661",
+  "af9b1ff83b60",
+  "8fa03651c391",
+  "a541df14f53c",
+  "9660d6641ecf",
+  "fd57ccb14ba5",
+  "32b4e6070624"
  ],
  "standings_at": "2026-12-31T09:00:57+00:00",
- "stock_cursor": 0,
- "trades_since": "2026-12-31T16:29:53.477364Z"
+ "stock_cursor": 12,
+ "trades_since": "2026-12-31T16:57:40.122327Z"
 }
