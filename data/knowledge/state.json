@@ -677,103 +677,116 @@
  "earnings": {},
  "earnings_at": "2026-12-31T10:28:21+00:00",
  "inj_missing": {
-  "NBA": {},
+  "NBA": {
+   "Washington Wizards|Felix Okpara": [
+    "Day-To-Day",
+    "F",
+    "Okpara (illness) is available for Friday's game against Toronto.",
+    1
+   ]
+  },
   "NFL": {
    "Buffalo Bills|Te'Cory Couch": [
     "Active",
     "CB",
     "The Bills signed Couch to the active roster Tuesday.",
-    9
+    10
    ],
    "Carolina Panthers|Derrick Brown": [
     "Active",
     "DT",
     "Brown (calf) does not carry an injury designation into Sunday's game against Cincinnati.",
-    3
+    4
    ],
    "Carolina Panthers|Xavier Legette": [
     "Injured Reserve",
     "WR",
     "Legette (knee) isn't eligible to play in Carolina's remaining four games of the regular season after the Panthers used their eighth and final designation to return from injured reserve on cornerback Jaycee Horn (quadriceps) on Wednesday, Darin Gantt of the team's official site reports.",
-    3
+    4
    ],
    "Chicago Bears|Logan Jones": [
     "Active",
     "C",
     "Jones will be Chicago's starting center Friday versus the Packers, Peggy Kusinski of ESPN Chicago reports.",
-    4
+    5
    ],
    "Chicago Bears|Zavier Scott": [
     "Injured Reserve",
     "RB",
     "Scott (thumb) has been ruled out for Friday's game against the Packers.",
-    4
+    5
    ],
    "Cincinnati Bengals|Mike Gesicki": [
     "Active",
     "TE",
     "Gesicki caught one of three targets for an 11-yard touchdown in Saturday's 41-23 win over the Colts.",
-    4
+    5
    ],
    "Cincinnati Bengals|Tee Higgins": [
     "Active",
     "WR",
     "Higgins caught one of two targets for a three-yard touchdown in Saturday's 41-23 win over the Colts.",
-    5
+    6
    ],
    "Denver Broncos|Malcolm Roach": [
     "Active",
     "DT",
     "",
-    2
+    3
    ],
    "Green Bay Packers|Karl Brooks": [
     "Injured Reserve",
     "DT",
     "The Packers placed Brooks (knee) on injured reserve Saturday.",
-    2
+    3
    ],
    "Indianapolis Colts|Alec Pierce": [
     "Injured Reserve",
     "WR",
     "Colts head coach Shane Steichen said Tuesday that Pierce (heel) is \"progressing well\" but won't be ready to resume practicing in Week 16, Jake Arthur of Roundtable.io reports.",
-    5
+    6
    ],
    "Indianapolis Colts|Grover Stewart": [
     "Injured Reserve",
     "DT",
     "The Colts placed Stewart (calf) on injured reserve Tuesday.",
-    5
+    6
    ],
    "Kansas City Chiefs|Bryson Eason": [
     "Active",
     "DT",
     "Eason (illness) was a full participant in Kansas City's practice Wednesday.",
-    4
+    5
    ],
    "New England Patriots|Christian Gonzalez": [
     "Active",
     "CB",
     "Gonzalez (illness) is active for Sunday's game against the Jets.",
-    2
+    3
    ],
    "New Orleans Saints|Isaiah Stalbird": [
     "Active",
     "LB",
     "",
-    3
+    4
    ],
    "New Orleans Saints|Kaden Elliss": [
     "Active",
     "LB",
     "Elliss (knee) was a full participant in Thursday's practice.",
-    3
+    4
    ],
    "New Orleans Saints|Kelvin Banks Jr.": [
     "Active",
     "OT",
     "Banks (toe) does not carry an official injury designation ahead of Sunday's game at Tampa Bay.",
-    4
+    5
+   ],
+   "Washington Commanders|Austin Ekeler": [
+    "Active",
+    "RB",
+    "Ekeler rushed six times for nine yards and caught one of his three targets for 16 yards in the Commanders' 17-10 win over the Vikings on Saturday.",
+    1
    ]
   },
   "NHL": {
@@ -781,13 +794,19 @@
     "Day-To-Day",
     "G",
     "day-to-day",
+    2
+   ],
+   "Dallas Stars|Tyler Seguin": [
+    "Injured Reserve",
+    "C",
+    "Seguin (lower body) might be able to return in 10-14 days, per Stars radio analyst Bruce LeVine on Saturday.",
     1
    ],
    "Pittsburgh Penguins|Samuel Girard": [
     "Injured Reserve",
     "D",
     "ir",
-    2
+    3
    ]
   }
  },
@@ -1352,11 +1371,6 @@
     "Out",
     "PF",
     "Green was traded to the Wizards on Tuesday as part of a deal that sends Anthony Davis to the Warriors, per Shams Charania of ESPN."
-   ],
-   "Washington Wizards|Felix Okpara": [
-    "Day-To-Day",
-    "F",
-    "Okpara (illness) is available for Friday's game against Toronto."
    ],
    "Washington Wizards|Jamir Watkins": [
     "Out",
@@ -2773,7 +2787,7 @@
    "Green Bay Packers|Aaron Banks": [
     "Injured Reserve",
     "G",
-    "The Packers placed Banks (undisclosed) on injured reserve Wednesday."
+    "Head coach Matt LaFleur said Thursday that Banks' placement on injured reserve Wednesday was due to a knee injury, Matt Schneidman of The Athletic reports."
    ],
    "Green Bay Packers|Brandon Cisse": [
     "Questionable",
@@ -5280,11 +5294,6 @@
     "QB",
     ""
    ],
-   "Washington Commanders|Austin Ekeler": [
-    "Active",
-    "RB",
-    "Ekeler rushed six times for nine yards and caught one of his three targets for 16 yards in the Commanders' 17-10 win over the Vikings on Saturday."
-   ],
    "Washington Commanders|Austin Keys": [
     "Questionable",
     "LB",
@@ -5345,6 +5354,11 @@
     "S",
     "Cross accumulated 11 tackles (nine solo) and one pass defensed in the Commanders' 17-10 win over the Vikings on Saturday."
    ],
+   "Washington Commanders|Percy Butler": [
+    "Out",
+    "S",
+    "out"
+   ],
    "Washington Commanders|Quan Martin": [
     "Questionable",
     "S",
@@ -5386,9 +5400,9 @@
     "questionable"
    ],
    "Washington Commanders|Treylon Burks": [
-    "Questionable",
+    "Out",
     "WR",
-    "Burks (quadriceps) isn't participating in Wednesday's practice, Martenzie Johnson of WashingtonSun.com reports."
+    "out"
    ],
    "Washington Commanders|Van Jefferson": [
     "Active",
@@ -5497,6 +5511,11 @@
     "LW",
     "out"
    ],
+   "Dallas Stars|Arttu Hyry": [
+    "Day-To-Day",
+    "RW",
+    "day-to-day"
+   ],
    "Dallas Stars|Jason Robertson": [
     "Injured Reserve",
     "LW",
@@ -5516,11 +5535,6 @@
     "Injured Reserve",
     "C",
     "Faksa (lower body) will likely be out for at least two months, according to Robert Tiffin of NHL.com on Monday."
-   ],
-   "Dallas Stars|Tyler Seguin": [
-    "Injured Reserve",
-    "C",
-    "Seguin (lower body) might be able to return in 10-14 days, per Stars radio analyst Bruce LeVine on Saturday."
    ],
    "Detroit Red Wings|Mason Appleton": [
     "Injured Reserve",
@@ -5955,17 +5969,17 @@
   }
  },
  "last_counts": {
-  "big_trades": 51,
+  "big_trades": 29,
   "box_score_rows": 0,
   "game_injury_rows": 0,
-  "injury_changes": 1,
+  "injury_changes": 3,
   "sec_new_reports": 0,
   "sec_symbols": 0,
-  "sports_news": 2,
-  "stock_news": 18,
-  "world_news": 8
+  "sports_news": 5,
+  "stock_news": 16,
+  "world_news": 36
  },
- "last_run": "2026-12-31T17:23:39+00:00",
+ "last_run": "2026-12-31T17:51:30+00:00",
  "sec": {},
  "sec_cik": {
   "AAPL": 320193,
@@ -6000,65 +6014,8 @@
  },
  "sec_cik_at": "2026-12-28T04:28:29+00:00",
  "sec_cursor": 6,
- "seconds": 7.1,
+ "seconds": 9.1,
  "seen_ids": [
-  "e3fe3ab1ac54",
-  "1ba1e4eb1c59",
-  "92ddcb0b26c5",
-  "bc832bbadcde",
-  "23c9e38f7f07",
-  "c49727a6222d",
-  "c63e7ac29829",
-  "b8372dfb418d",
-  "1d70ea3b2a43",
-  "2b55e94a38db",
-  "9b9cdda555a6",
-  "ec45389985ec",
-  "729500913a46",
-  "d195252e50ee",
-  "8781e532312a",
-  "e8fa66dea742",
-  "0cc91a5c7684",
-  "8a36370f80b4",
-  "3d67284a21e7",
-  "845785124e11",
-  "7201064187f3",
-  "a69e4e4f9ecf",
-  "573d84581212",
-  "addfce43e124",
-  "65a22f470d96",
-  "293a107bfc4a",
-  "6804fd4c7a1e",
-  "0ef5ac6e076d",
-  "3477a8b13560",
-  "13f28ef731b6",
-  "a2b562344fe6",
-  "8dc8cc1a5e6c",
-  "0f5ed7072eed",
-  "62493a60fc3a",
-  "15772102f933",
-  "c63f563f047a",
-  "31237dff5ed8",
-  "bdfd883c1bfb",
-  "3e8045735267",
-  "29976bc011ba",
-  "7f8bfd8f7709",
-  "961a15af9640",
-  "84631a245cdd",
-  "dd16f4e03bdd",
-  "9584a2ef1454",
-  "73b7f9d17b84",
-  "53a22e4de1e9",
-  "853b1172ea46",
-  "a72a523ff914",
-  "bdf4a1b3cd30",
-  "e7705e264a72",
-  "2b53fbab1215",
-  "f96772a74694",
-  "d6c7b5651a27",
-  "f3de6b49a2ed",
-  "40044a5ca481",
-  "72c048f6de1c",
   "3d05b097b595",
   "f122e03b5832",
   "8b82aae2d1a9",
@@ -21001,9 +20958,66 @@
   "c6a0fb3fcf15",
   "340b55b3c29b",
   "43f044b59f59",
-  "4563f41d473c"
+  "4563f41d473c",
+  "8a3ff94f6a2c",
+  "2f1002290fdf",
+  "9c4435a4e57f",
+  "6dd7112074ba",
+  "4db3e5742f1b",
+  "203defc34070",
+  "0c85b3c39ffb",
+  "0a0377b4a33b",
+  "a88bae2c3cc8",
+  "0a5282057396",
+  "cc60f8f3edb5",
+  "c5aac23d0a2d",
+  "cd27f5031a2d",
+  "4f580744e0ec",
+  "bca714eb3927",
+  "e446cbceef4b",
+  "fe7b821371d5",
+  "d2c63f996cb0",
+  "7d390371fd10",
+  "68dabb885cdc",
+  "d69308dabfc5",
+  "27382db4d438",
+  "19aa18d10a18",
+  "0f3b8216c55c",
+  "59edf415b661",
+  "d93fe0c92bc4",
+  "84a19b603817",
+  "1848842578db",
+  "839400509af6",
+  "b11b866798e7",
+  "87bf54934f14",
+  "537bd159ca3f",
+  "8143e7ae1056",
+  "6aae01117e1c",
+  "27efa4758d01",
+  "ccf23e8bb9d0",
+  "96afb658605c",
+  "402e2bcd9b87",
+  "746234bf61ba",
+  "acac1a5344c3",
+  "f76f64ace25f",
+  "65605079a4c1",
+  "1cbe7b3ac16f",
+  "e6909f37c2bb",
+  "fd3ba729dcec",
+  "85ab6e76a524",
+  "ca377c804028",
+  "e9e5b98d4729",
+  "e764ded74dd2",
+  "6edc0d23ddf6",
+  "44c55ed609ba",
+  "a6ae6dd67e72",
+  "10db81fc6ecc",
+  "ca5ad52a72d9",
+  "fa174b50231e",
+  "6b8017b0e84d",
+  "565fd2ed979e"
  ],
  "standings_at": "2026-12-31T09:00:57+00:00",
- "stock_cursor": 24,
- "trades_since": "2026-12-31T17:25:11.778393Z"
+ "stock_cursor": 36,
+ "trades_since": "2026-12-31T17:53:04.718926Z"
 }
