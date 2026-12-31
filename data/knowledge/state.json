@@ -678,85 +678,92 @@
  "earnings_at": "2026-12-31T04:24:48+00:00",
  "inj_missing": {
   "NBA": {},
-  "NFL": {},
+  "NFL": {
+   "Buffalo Bills|Te'Cory Couch": [
+    "Active",
+    "CB",
+    "The Bills signed Couch to the active roster Tuesday.",
+    1
+   ]
+  },
   "NHL": {
    "Buffalo Sabres|Matt Grzelcyk": [
     "Injured Reserve",
     "D",
     "Grzelcyk (lower body) suffered a \"flare-up\" and could be out for at least \"a few days,\" head coach Lindy Ruff told Rachel Lenzi of The Buffalo News on Tuesday.",
-    2
+    3
    ],
    "Florida Panthers|Jonah Gadjovich": [
     "Injured Reserve",
     "LW",
     "Gadjovich (neck) took the ice Thursday in a non-contact sweater, George Richards of Florida Hockey Now reports.",
-    2
+    3
    ],
    "New York Islanders|Alexander Romanov": [
     "Injured Reserve",
     "D",
     "ir",
-    2
+    3
    ],
    "New York Rangers|Igor Shesterkin": [
     "Injured Reserve",
     "G",
     "Shesterkin will require surgery and a lengthy rehab process to address his season-ending right knee injury, Vince Z. Mercogliano of The Athletic reports Sunday.",
-    2
+    3
    ],
    "New York Rangers|Joe Veleno": [
     "Injured Reserve",
     "C",
     "Veleno (lower body) skated on his own before Friday's practice session, Colin Stephenson of Newsday reports.",
-    2
+    3
    ],
    "New York Rangers|Oliver Bjorkstrand": [
     "Injured Reserve",
     "RW",
     "Bjorkstrand (upper body) is expected to be sidelined for 2-3 months, Peter Baugh of The Athletic reports Saturday.",
-    2
+    3
    ],
    "Philadelphia Flyers|Nikita Grebenkin": [
     "Injured Reserve",
     "RW",
     "Grebenkin (back) underwent successful surgery and is expected to miss at least four months.",
-    2
+    3
    ],
    "Pittsburgh Penguins|Ryan Graves": [
     "Injured Reserve",
     "D",
     "Graves (lower body) is out indefinitely and was placed on injured reserve Sunday.",
-    2
+    3
    ],
    "St. Louis Blues|Torey Krug": [
     "Injured Reserve",
     "D",
     "Krug (ankle) was placed on long-term injured reserve by the Blues on Monday, per PuckPedia.",
-    2
+    3
    ],
    "Toronto Maple Leafs|Max Domi": [
     "Injured Reserve",
     "C",
     "Domi (back) was transferred from the non-roster list to long-term injured reserve Wednesday, per PuckPedia.",
-    2
+    3
    ],
    "Toronto Maple Leafs|Miles Wood": [
     "Injured Reserve",
     "LW",
     "Wood (undisclosed) was transferred to long-term injured reserve Wednesday, David Alter of The Hockey News reports.",
-    2
+    3
    ],
    "Vancouver Canucks|Thatcher Demko": [
     "Injured Reserve",
     "G",
     "Co-president of hockey operations Henrik Sedin said Monday that he hopes Demko (hip) will be ready to return before Christmas, Kevin Woodley of NHL.com reports.",
-    2
+    3
    ],
    "Winnipeg Jets|Nick Bjugstad": [
     "Injured Reserve",
     "C",
     "Bjugstad (pectoral), Dawson Mercer, Nico Daws, Alexander Command and a pair of draft picks were traded to the Jets from the Devils on Friday in exchange for Connor Hellebuyck.",
-    2
+    3
    ]
   }
  },
@@ -1724,6 +1731,11 @@
     "TE",
     "Knox (ankle) did not participate in practice Wednesday, C. Isaiah Smalls II of the Miami Herald reports."
    ],
+   "Buffalo Bills|DeWayne Carter": [
+    "Questionable",
+    "DT",
+    "questionable"
+   ],
    "Buffalo Bills|Greg Gaines": [
     "Injured Reserve",
     "DT",
@@ -1803,11 +1815,6 @@
     "Active",
     "DT",
     ""
-   ],
-   "Buffalo Bills|Te'Cory Couch": [
-    "Active",
-    "CB",
-    "The Bills signed Couch to the active roster Tuesday."
    ],
    "Buffalo Bills|Terrel Bernard": [
     "Questionable",
@@ -3560,9 +3567,9 @@
     "Johnston caught six of seven targets for 34 yards and a touchdown in Sunday's 22-20 win over the Dolphins."
    ],
    "Los Angeles Chargers|RJ Mickens": [
-    "Questionable",
+    "Active",
     "S",
-    "questionable"
+    ""
    ],
    "Los Angeles Chargers|Rashawn Slater": [
     "Injured Reserve",
@@ -3747,7 +3754,7 @@
    "Miami Dolphins|Jacob Rodriguez": [
     "Questionable",
     "LB",
-    "Dolphins head coach Jeff Hafley said that Rodriguez (quadriceps) is \"feeling good\" and will be a limited participant in Wednesday's practice, C. Isaiah Smalls II of the Miami Herald reports."
+    "Dolphins head coach Jeff Hafley said that Rodriguez (hand/quadriceps) is \"feeling good\" and will be a limited participant in Wednesday's practice, C. Isaiah Smalls II of the Miami Herald reports."
    ],
    "Miami Dolphins|Jalen Reagor": [
     "Questionable",
@@ -3972,7 +3979,7 @@
    "New England Patriots|Christian Elliss": [
     "Questionable",
     "LB",
-    "Elliss (head) will not practice Wednesday, Andrew Callahan of the Boston Herald reports."
+    "Elliss (concussion) will not practice Wednesday, Andrew Callahan of the Boston Herald reports."
    ],
    "New England Patriots|Christian Gonzalez": [
     "Active",
@@ -5377,9 +5384,9 @@
     "Borgen (undisclosed) was placed on injured reserve Saturday, per the NHL media site."
    ],
    "Buffalo Sabres|Jack Quinn": [
-    "Out",
+    "Day-To-Day",
     "RW",
-    "Quinn (undisclosed) will miss Wednesday's game against Florida, per Mike Harrington of The Buffalo News."
+    "day-to-day"
    ],
    "Buffalo Sabres|Josh Norris": [
     "Injured Reserve",
@@ -5512,9 +5519,9 @@
     "Anderson (lower body) is considered week-to-week; Zach Dooley of the Kings' official site reports Monday."
    ],
    "Los Angeles Kings|Quinton Byfield": [
-    "Out",
+    "Day-To-Day",
     "RW",
-    "Byfield (undisclosed) won't play Wednesday versus the Maple Leafs."
+    "day-to-day"
    ],
    "Minnesota Wild|Yakov Trenin": [
     "Injured Reserve",
@@ -5839,17 +5846,17 @@
   }
  },
  "last_counts": {
-  "big_trades": 69,
+  "big_trades": 13,
   "box_score_rows": 0,
   "game_injury_rows": 0,
-  "injury_changes": 0,
+  "injury_changes": 4,
   "sec_new_reports": 0,
   "sec_symbols": 0,
-  "sports_news": 1,
-  "stock_news": 11,
-  "world_news": 17
+  "sports_news": 3,
+  "stock_news": 16,
+  "world_news": 20
  },
- "last_run": "2026-12-31T13:12:08+00:00",
+ "last_run": "2026-12-31T13:39:53+00:00",
  "sec": {},
  "sec_cik": {
   "AAPL": 320193,
@@ -5884,47 +5891,8 @@
  },
  "sec_cik_at": "2026-12-28T04:28:29+00:00",
  "sec_cursor": 6,
- "seconds": 6.8,
+ "seconds": 5.8,
  "seen_ids": [
-  "7ee2858908f3",
-  "992168f5f2d1",
-  "22a3cba7d48e",
-  "12f085db3b63",
-  "5b6a3f8bbfa5",
-  "6f78b57da557",
-  "e0a58c77c797",
-  "30f4e3be7987",
-  "d5ac150f81a6",
-  "2807fef1239d",
-  "392f6e15c006",
-  "757db429e369",
-  "35cf633d7392",
-  "3259e92a8cff",
-  "99c593c5e026",
-  "12ef14adad7e",
-  "9427354dc2ee",
-  "48e54d39baed",
-  "fa105c30d80c",
-  "758b9010361c",
-  "4197106bd623",
-  "96f5fb6aac5c",
-  "8a8966967063",
-  "89f81a570026",
-  "4a9ad963010a",
-  "a823f0acec9e",
-  "85b6415c05f8",
-  "6e832cb5cb20",
-  "0b34eab74683",
-  "1998fd430413",
-  "1cb842b02753",
-  "f443e53e00f0",
-  "bb9d74e2037a",
-  "43b60b0229b0",
-  "5b361c3e6641",
-  "a4cb076dfe0c",
-  "c01c1851fe90",
-  "2b28a3ce5901",
-  "e83552f0526c",
   "2a6ed09c5055",
   "da6790105fbd",
   "dcff2ae20077",
@@ -20885,9 +20853,48 @@
   "32b76130c3be",
   "b24e207153a8",
   "8297c3dc7a15",
-  "46b192b77734"
+  "46b192b77734",
+  "8666dacdb24b",
+  "4a08d6beabd6",
+  "dbc2aa6df6b7",
+  "ffda7c62209a",
+  "e03f70e6c784",
+  "384f4e6bdf02",
+  "2673dbf2794a",
+  "2ad493bea5b1",
+  "29781643df7f",
+  "c945d03b2773",
+  "f82058333527",
+  "bc2b287fced5",
+  "cb4454376077",
+  "3ecda81748c2",
+  "e29be84dbe08",
+  "91182337cfdc",
+  "7fcd0f7e076b",
+  "8e97fab0f446",
+  "356dbfb8b630",
+  "9d6bd444e77a",
+  "539802a928cf",
+  "e0a48426a2fb",
+  "f3d5aad93068",
+  "ad451fae89e5",
+  "52819f711373",
+  "e51c50010d97",
+  "a857e4a0e969",
+  "d6bc3310fa34",
+  "0ba580a4da44",
+  "1811e7e19c92",
+  "43d2dabee03f",
+  "c186368e2e70",
+  "97e46e81e523",
+  "cfbab9dcf680",
+  "1ad0d6fca90c",
+  "820669e96c06",
+  "c9b9ab828493",
+  "753d0a648eac",
+  "6c35952f6d10"
  ],
  "standings_at": "2026-12-31T09:00:57+00:00",
- "stock_cursor": 12,
- "trades_since": "2026-12-31T13:13:38.696594Z"
+ "stock_cursor": 24,
+ "trades_since": "2026-12-31T13:41:20.117204Z"
 }
