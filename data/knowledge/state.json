@@ -675,7 +675,7 @@
   "401893034"
  ],
  "earnings": {},
- "earnings_at": "2026-12-31T04:24:48+00:00",
+ "earnings_at": "2026-12-31T10:28:21+00:00",
  "inj_missing": {
   "NBA": {},
   "NFL": {
@@ -683,55 +683,79 @@
     "Active",
     "CB",
     "The Bills signed Couch to the active roster Tuesday.",
-    6
+    7
+   ],
+   "Carolina Panthers|Derrick Brown": [
+    "Active",
+    "DT",
+    "Brown (calf) does not carry an injury designation into Sunday's game against Cincinnati.",
+    1
+   ],
+   "Carolina Panthers|Xavier Legette": [
+    "Injured Reserve",
+    "WR",
+    "Legette (knee) isn't eligible to play in Carolina's remaining four games of the regular season after the Panthers used their eighth and final designation to return from injured reserve on cornerback Jaycee Horn (quadriceps) on Wednesday, Darin Gantt of the team's official site reports.",
+    1
    ],
    "Chicago Bears|Logan Jones": [
     "Active",
     "C",
     "Jones will be Chicago's starting center Friday versus the Packers, Peggy Kusinski of ESPN Chicago reports.",
-    1
+    2
    ],
    "Chicago Bears|Zavier Scott": [
     "Injured Reserve",
     "RB",
     "Scott (thumb) has been ruled out for Friday's game against the Packers.",
-    1
+    2
    ],
    "Cincinnati Bengals|Mike Gesicki": [
     "Active",
     "TE",
     "Gesicki caught one of three targets for an 11-yard touchdown in Saturday's 41-23 win over the Colts.",
-    1
+    2
    ],
    "Cincinnati Bengals|Tee Higgins": [
     "Active",
     "WR",
     "Higgins caught one of two targets for a three-yard touchdown in Saturday's 41-23 win over the Colts.",
-    2
+    3
    ],
    "Indianapolis Colts|Alec Pierce": [
     "Injured Reserve",
     "WR",
     "Colts head coach Shane Steichen said Tuesday that Pierce (heel) is \"progressing well\" but won't be ready to resume practicing in Week 16, Jake Arthur of Roundtable.io reports.",
-    2
+    3
    ],
    "Indianapolis Colts|Grover Stewart": [
     "Injured Reserve",
     "DT",
     "The Colts placed Stewart (calf) on injured reserve Tuesday.",
-    2
+    3
    ],
    "Kansas City Chiefs|Bryson Eason": [
     "Active",
     "DT",
     "Eason (illness) was a full participant in Kansas City's practice Wednesday.",
+    2
+   ],
+   "New Orleans Saints|Isaiah Stalbird": [
+    "Active",
+    "LB",
+    "",
+    1
+   ],
+   "New Orleans Saints|Kaden Elliss": [
+    "Active",
+    "LB",
+    "Elliss (knee) was a full participant in Thursday's practice.",
     1
    ],
    "New Orleans Saints|Kelvin Banks Jr.": [
     "Active",
     "OT",
     "Banks (toe) does not carry an official injury designation ahead of Sunday's game at Tampa Bay.",
-    1
+    2
    ]
   },
   "NHL": {}
@@ -793,6 +817,11 @@
     "F",
     "Smith (calf) will be re-evaluated in one week, K.C. Johnson of Chicago Sports Network reports."
    ],
+   "Chicago Bulls|Tobe Awaka": [
+    "Day-To-Day",
+    "F",
+    "Awaka did not see the floor in Saturday's 115-106 loss to the Pistons."
+   ],
    "Cleveland Cavaliers|Jaylon Tyson": [
     "Out",
     "G",
@@ -806,7 +835,7 @@
    "Dallas Mavericks|Cooper Flagg": [
     "Day-To-Day",
     "F",
-    "Flagg racked up 39 points (13-29 FG, 5-8 3Pt, 8-8 FT), 11 rebounds, 10 assists, three steals and three blocks across 37 minutes during Tuesday's 115-99 win over Miami."
+    "Flagg is expected to \"miss the start of 2027\" due to a muscle strain/deep bruise in his right arm, per NBA reporter Marc Stein."
    ],
    "Dallas Mavericks|Dereck Lively II": [
     "Out",
@@ -1845,15 +1874,10 @@
     "TE",
     "Waller (knee) was deemed a limited participant in Wednesday's practice walkthrough."
    ],
-   "Carolina Panthers|Derrick Brown": [
-    "Active",
-    "DT",
-    "Brown (calf) does not carry an injury designation into Sunday's game against Cincinnati."
-   ],
    "Carolina Panthers|Devin Lloyd": [
     "Active",
     "LB",
-    "Lloyd (groin) does not carry an injury designation for Sunday's game against the Steelers."
+    "Lloyd tallied 10 tackles (two solo) and three pass defenses (including one interception) during the Panthers' 16-6 win over the Steelers in Week 16."
    ],
    "Carolina Panthers|Feleipe Franks": [
     "Injured Reserve",
@@ -1895,6 +1919,11 @@
     "QB",
     "Pickett took the field for the Panthers' final eight offensive snaps of Sunday's 45-20 win over the Bengals, completing his lone pass attempt for 17 yards while losing two yards on two kneeldowns."
    ],
+   "Carolina Panthers|Mike Jackson": [
+    "Active",
+    "CB",
+    "Jackson recorded three tackles (two solo) and two interceptions during Carolina's 16-6 win over Pittsburgh in Week 16."
+   ],
    "Carolina Panthers|Mitchell Evans": [
     "Active",
     "TE",
@@ -1935,15 +1964,15 @@
     "G",
     "questionable"
    ],
+   "Carolina Panthers|Tre'von Moehrig": [
+    "Active",
+    "S",
+    "Moehrig recorded eight tackles (five solo) and two pass defenses (including one interception) in the Panthers' 16-6 win over the Steelers in Week 16."
+   ],
    "Carolina Panthers|Trevor Etienne": [
     "Active",
     "RB",
     "Etienne recorded 44 yards as a kick returner and 12 yards as a punt returner during Sunday's 16-6 win over the Steelers."
-   ],
-   "Carolina Panthers|Xavier Legette": [
-    "Injured Reserve",
-    "WR",
-    "Legette (knee) isn't eligible to play in Carolina's remaining four games of the regular season after the Panthers used their eighth and final designation to return from injured reserve on cornerback Jaycee Horn (quadriceps) on Wednesday, Darin Gantt of the team's official site reports."
    ],
    "Chicago Bears|Buddy Johnson": [
     "Questionable",
@@ -2153,7 +2182,7 @@
    "Cincinnati Bengals|Joe Burrow": [
     "Active",
     "QB",
-    "A win over the Ravens on Thursday would clinch the AFC North division for the Bengals, and in that scenario, Ian Rapoport of NFL Network believes that Burrow could be rested for Week 18 against the Browns."
+    "Burrow could be a candidate to receive rest in Week 18 versus the Browns if the Bengals are able to clinch the AFC North with a win over the Ravens on Thursday, Ian Rapoport of NFL Network opines."
    ],
    "Cincinnati Bengals|Joe Flacco": [
     "Active",
@@ -4100,6 +4129,11 @@
     "WR",
     "Lance was inactive (coach's decision) for Sunday's game against the Cardinals."
    ],
+   "New Orleans Saints|Carl Granderson": [
+    "Active",
+    "DE",
+    "Granderson recorded seven tackles (five solo), including 1.0 sacks, during the Saints' 41-16 win over the Cardinals in Week 16."
+   ],
    "New Orleans Saints|Charlie Smyth": [
     "Active",
     "PK",
@@ -4115,6 +4149,11 @@
     "CB",
     ""
    ],
+   "New Orleans Saints|Danny Stutsman": [
+    "Active",
+    "LB",
+    "Stutsman recorded 10 tackles (five solo) and a fumble recovery during the Saints' 41-16 win over the Cardinals in Week 16."
+   ],
    "New Orleans Saints|David Edwards": [
     "Questionable",
     "G",
@@ -4124,11 +4163,6 @@
     "Active",
     "WR",
     "Vele caught both of his targets for 16 yards in Sunday's 41-16 win over the Cardinals."
-   ],
-   "New Orleans Saints|Isaiah Stalbird": [
-    "Active",
-    "LB",
-    ""
    ],
    "New Orleans Saints|Jalen Moreno-Cropper": [
     "Active",
@@ -4154,11 +4188,6 @@
     "Active",
     "TE",
     "Johnson reeled in his only target for a 42-yard touchdown during Sunday's 41-16 win over the Cardinals."
-   ],
-   "New Orleans Saints|Kaden Elliss": [
-    "Active",
-    "LB",
-    "Elliss (knee) was a full participant in Thursday's practice."
    ],
    "New Orleans Saints|Martin Emerson Jr.": [
     "Injured Reserve",
@@ -5578,9 +5607,9 @@
     "Duclair (lower body) was placed on injured reserve Sunday and will be sidelined for 4-6 weeks."
    ],
    "New York Islanders|Ben Hutton": [
-    "Day-To-Day",
+    "Injured Reserve",
     "D",
-    "Hutton sustained an upper-body injury and won't return to Wednesday's game against Washington."
+    "ir"
    ],
    "New York Islanders|Bo Horvat": [
     "Injured Reserve",
@@ -5598,9 +5627,9 @@
     "Chaffee (lower body) will miss 1-2 weeks, the Islanders announced Sunday."
    ],
    "New York Islanders|Ryan Pulock": [
-    "Out",
+    "Injured Reserve",
     "D",
-    "Pulock sustained a shoulder injury Wednesday versus the Capitals and could require season-ending surgery, Andrew Gross of Newsday reports."
+    "ir"
    ],
    "New York Islanders|Victor Eklund": [
     "Day-To-Day",
@@ -5890,17 +5919,19 @@
   }
  },
  "last_counts": {
-  "big_trades": 31,
+  "big_trades": 34,
   "box_score_rows": 0,
+  "earnings_days": 0,
+  "earnings_results": 0,
   "game_injury_rows": 0,
-  "injury_changes": 5,
+  "injury_changes": 7,
   "sec_new_reports": 0,
   "sec_symbols": 0,
-  "sports_news": 5,
-  "stock_news": 18,
-  "world_news": 10
+  "sports_news": 3,
+  "stock_news": 15,
+  "world_news": 32
  },
- "last_run": "2026-12-31T16:00:29+00:00",
+ "last_run": "2026-12-31T16:28:21+00:00",
  "sec": {},
  "sec_cik": {
   "AAPL": 320193,
@@ -5935,58 +5966,8 @@
  },
  "sec_cik_at": "2026-12-28T04:28:29+00:00",
  "sec_cursor": 6,
- "seconds": 8.1,
+ "seconds": 16.6,
  "seen_ids": [
-  "6f9c9c880469",
-  "8f55805b4108",
-  "1a0c24c41697",
-  "c3ea2315fbc6",
-  "00ba4a8234ab",
-  "73abb1ab777a",
-  "bf408f740557",
-  "18921730f727",
-  "5f14807ba65c",
-  "b65e39ce2e25",
-  "2a6fdcb4046e",
-  "06a2903684f5",
-  "66ec5ad42adb",
-  "7b9fb4fdf12f",
-  "db17870d16a2",
-  "71c247baeb57",
-  "3329e2021685",
-  "e112abc7dfb2",
-  "862ecca986f2",
-  "bc72ba12878b",
-  "885e9779f013",
-  "13ff01731561",
-  "ae9f50b3ffd1",
-  "edd6ad0918b7",
-  "d39fd3476d59",
-  "77dd3c4a40c8",
-  "3051b8c4ea2d",
-  "1415fc0ccd98",
-  "5cf6d2001cc2",
-  "07bb265682d2",
-  "3fc1a50ecef5",
-  "34cc7724d6ce",
-  "7a3b04a207ee",
-  "8ecdcfa6c4a8",
-  "ea4b889063de",
-  "643194ad6feb",
-  "d56c4cd09c01",
-  "540621aee808",
-  "c95101730810",
-  "58b56148a47d",
-  "bf09b5907f0c",
-  "ec6dde3fed54",
-  "7ff97e2ed3b2",
-  "5474fe1bfe33",
-  "19e28c3ae00e",
-  "3da5113966f6",
-  "219c7d028b2f",
-  "aaf91ad5e864",
-  "fae07b0bba5a",
-  "f521c09dc87d",
   "8376efe59ab6",
   "af2cc17e7970",
   "e2d2558bdbf9",
@@ -20936,9 +20917,59 @@
   "23062700be07",
   "90b52490b9a9",
   "8142429d0d02",
-  "40b11368cb8d"
+  "40b11368cb8d",
+  "385fde5c2370",
+  "5b876ddc9a6f",
+  "2ba631e60f15",
+  "5abbff66cddf",
+  "093ccbc93722",
+  "23cfcb06adae",
+  "c95c521bdab2",
+  "3d1210e55d82",
+  "e80919a0ef8d",
+  "90401efa18b2",
+  "19bb7a3a6ec9",
+  "c362f9dae7b9",
+  "e980ea4d27b6",
+  "3183de2c3a92",
+  "40cb3722fea3",
+  "8ea2a001966b",
+  "44d3c3989c36",
+  "4abd522e5ac4",
+  "69ada58fe3ed",
+  "d1b308968227",
+  "55e844bb8ded",
+  "fdd9ee210c3d",
+  "30f39b59fab9",
+  "765b5af5943e",
+  "bf99bb7ca853",
+  "de4de100bc92",
+  "3c70384cbcc4",
+  "b85b1c1c4f79",
+  "8a6f6d3b42ac",
+  "5d33ff83e29b",
+  "8b3839e64837",
+  "c8966ce978dc",
+  "a941ffa26ea8",
+  "38102b431743",
+  "f69eb6bde9ba",
+  "3b7d92bb014f",
+  "cd643040b2f4",
+  "b56564c97af1",
+  "d5f5c5dce3e4",
+  "0f32863b1ac9",
+  "7cee98186379",
+  "60d990f4a0d7",
+  "ad2e6c0e2b77",
+  "737eb3c952cf",
+  "5be540d913ab",
+  "0112287479f8",
+  "4a4a741f3142",
+  "6d20852935d7",
+  "625ff075280d",
+  "3a51254d042f"
  ],
  "standings_at": "2026-12-31T09:00:57+00:00",
- "stock_cursor": 36,
- "trades_since": "2026-12-31T16:02:04.314459Z"
+ "stock_cursor": 0,
+ "trades_since": "2026-12-31T16:29:53.477364Z"
 }
