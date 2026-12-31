@@ -152335,17 +152335,17 @@
    "last_seen": 0.615,
    "league": "",
    "mid": 0.345,
-   "payout": null,
+   "payout": 14.0,
    "placed": "2026-12-31T01:35:02.886114+00:00",
-   "pnl": null,
+   "pnl": 8.87,
    "price": 0.35,
    "qty": 14,
    "series": "KXT20MATCH",
-   "settled": null,
+   "settled": "2026-12-31T10:24:48.714937+00:00",
    "side": "yes",
    "spread": 0.01,
    "start": "2026-12-31T07:30:00+00:00",
-   "status": "open",
+   "status": "won",
    "team": "Citizens Bank",
    "ticker": "KXT20MATCH-26DEC310130FORTCTZBNK-CTZBNK",
    "volume": 919
@@ -152482,7 +152482,7 @@
    "fair": null,
    "fee": 0.16,
    "id": "202612310709-KXT20MATCH-26DEC310700BLUSTRACME-BLUSTR-yes",
-   "last_seen": 0.53,
+   "last_seen": 0.605,
    "league": "",
    "mid": 0.5,
    "payout": null,
@@ -152507,7 +152507,7 @@
    "fair": null,
    "fee": 0.26,
    "id": "202612310737-KXSAUDIPLGAME-26DEC31ITTFAY-FAY-yes",
-   "last_seen": 0.255,
+   "last_seen": 0.245,
    "league": "",
    "mid": 0.255,
    "payout": null,
@@ -152532,7 +152532,7 @@
    "fair": null,
    "fee": 0.27,
    "id": "202612310929-KXSAUDIPLGAME-26DEC31AKHHAZ-TIE-yes",
-   "last_seen": 0.25,
+   "last_seen": 0.255,
    "league": "",
    "mid": 0.245,
    "payout": null,
@@ -152551,7 +152551,7 @@
    "volume": 1278
   }
  ],
- "cash": 4564.66,
+ "cash": 4578.66,
  "refills": [
   {
    "added": 635.09,
@@ -158280,8 +158280,8 @@
    "won": 21
   },
   "KXT20MATCH": {
-   "avg_clv": -0.0157,
-   "avg_price": 0.526,
+   "avg_clv": -0.0148,
+   "avg_price": 0.525,
    "buckets": {
     "10-20c": [
      20,
@@ -158292,8 +158292,8 @@
      8
     ],
     "30-40c": [
-     41,
-     13
+     42,
+     14
     ],
     "40-50c": [
      80,
@@ -158320,13 +158320,13 @@
      14
     ]
    },
-   "clv_n": 332,
-   "n": 335,
-   "pnl": -53.4,
-   "roi": -0.054,
-   "staked": 980.4,
-   "win_rate": 0.522,
-   "won": 175
+   "clv_n": 333,
+   "n": 336,
+   "pnl": -44.53,
+   "roi": -0.045,
+   "staked": 985.53,
+   "win_rate": 0.524,
+   "won": 176
   },
   "KXUCLGAME": {
    "avg_clv": -0.005,
@@ -158558,5 +158558,5 @@
    "won": 12
   }
  },
- "updated": "2026-12-31T09:56:53.983483+00:00"
+ "updated": "2026-12-31T10:24:48.714937+00:00"
 }
