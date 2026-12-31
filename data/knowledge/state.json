@@ -678,116 +678,85 @@
  "earnings_at": "2026-12-30T22:22:27+00:00",
  "inj_missing": {
   "NBA": {},
-  "NFL": {
-   "Arizona Cardinals|Josh Johnson": [
-    "Active",
-    "QB",
-    "Johnson is active as the backup quarterback behind starter Carson Beck in Sunday's game against the Saints.",
-    11
-   ],
-   "Cleveland Browns|Dylan Sampson": [
-    "Active",
-    "RB",
-    "Sampson rushed eight times for 28 yards and brought in four of five targets for 18 yards in the Browns' 23-20 overtime loss to the Ravens on Sunday.",
-    11
-   ],
-   "Cleveland Browns|KC Concepcion": [
-    "Active",
-    "WR",
-    "Concepcion brought in three of seven targets for 25 yards in the Browns' 23-20 overtime loss to the Ravens on Sunday. He also returned one punt for eight yards.",
-    11
-   ],
-   "New York Jets|Tyler Baron": [
-    "Out",
-    "DE",
-    "Baron (knee) has been ruled out for Sunday's battle against New England.",
-    11
-   ],
-   "Pittsburgh Steelers|Donte Kent": [
-    "Out",
-    "CB",
-    "Kent (knee) has been ruled out from facing the Panthers on Sunday.",
-    11
-   ]
-  },
+  "NFL": {},
   "NHL": {
    "Buffalo Sabres|Matt Grzelcyk": [
     "Injured Reserve",
     "D",
     "Grzelcyk (lower body) suffered a \"flare-up\" and could be out for at least \"a few days,\" head coach Lindy Ruff told Rachel Lenzi of The Buffalo News on Tuesday.",
-    1
+    2
    ],
    "Florida Panthers|Jonah Gadjovich": [
     "Injured Reserve",
     "LW",
     "Gadjovich (neck) took the ice Thursday in a non-contact sweater, George Richards of Florida Hockey Now reports.",
-    1
+    2
    ],
    "New York Islanders|Alexander Romanov": [
     "Injured Reserve",
     "D",
     "ir",
-    1
+    2
    ],
    "New York Rangers|Igor Shesterkin": [
     "Injured Reserve",
     "G",
     "Shesterkin will require surgery and a lengthy rehab process to address his season-ending right knee injury, Vince Z. Mercogliano of The Athletic reports Sunday.",
-    1
+    2
    ],
    "New York Rangers|Joe Veleno": [
     "Injured Reserve",
     "C",
     "Veleno (lower body) skated on his own before Friday's practice session, Colin Stephenson of Newsday reports.",
-    1
+    2
    ],
    "New York Rangers|Oliver Bjorkstrand": [
     "Injured Reserve",
     "RW",
     "Bjorkstrand (upper body) is expected to be sidelined for 2-3 months, Peter Baugh of The Athletic reports Saturday.",
-    1
+    2
    ],
    "Philadelphia Flyers|Nikita Grebenkin": [
     "Injured Reserve",
     "RW",
     "Grebenkin (back) underwent successful surgery and is expected to miss at least four months.",
-    1
+    2
    ],
    "Pittsburgh Penguins|Ryan Graves": [
     "Injured Reserve",
     "D",
     "Graves (lower body) is out indefinitely and was placed on injured reserve Sunday.",
-    1
+    2
    ],
    "St. Louis Blues|Torey Krug": [
     "Injured Reserve",
     "D",
     "Krug (ankle) was placed on long-term injured reserve by the Blues on Monday, per PuckPedia.",
-    1
+    2
    ],
    "Toronto Maple Leafs|Max Domi": [
     "Injured Reserve",
     "C",
     "Domi (back) was transferred from the non-roster list to long-term injured reserve Wednesday, per PuckPedia.",
-    1
+    2
    ],
    "Toronto Maple Leafs|Miles Wood": [
     "Injured Reserve",
     "LW",
     "Wood (undisclosed) was transferred to long-term injured reserve Wednesday, David Alter of The Hockey News reports.",
-    1
+    2
    ],
    "Vancouver Canucks|Thatcher Demko": [
     "Injured Reserve",
     "G",
     "Co-president of hockey operations Henrik Sedin said Monday that he hopes Demko (hip) will be ready to return before Christmas, Kevin Woodley of NHL.com reports.",
-    1
+    2
    ],
    "Winnipeg Jets|Nick Bjugstad": [
     "Injured Reserve",
     "C",
     "Bjugstad (pectoral), Dawson Mercer, Nico Daws, Alexander Command and a pair of draft picks were traded to the Jets from the Devils on Friday in exchange for Connor Hellebuyck.",
-    1
+    2
    ]
   }
  },
@@ -5876,12 +5845,11 @@
   "injury_changes": 5,
   "sec_new_reports": 0,
   "sec_symbols": 0,
-  "sports_news": 1,
-  "standings_teams": 114,
+  "sports_news": 6,
   "stock_news": 6,
-  "world_news": 5
+  "world_news": 17
  },
- "last_run": "2026-12-31T09:00:57+00:00",
+ "last_run": "2026-12-31T09:29:06+00:00",
  "sec": {},
  "sec_cik": {
   "AAPL": 320193,
@@ -5916,37 +5884,8 @@
  },
  "sec_cik_at": "2026-12-28T04:28:29+00:00",
  "sec_cursor": 6,
- "seconds": 6.4,
+ "seconds": 5.7,
  "seen_ids": [
-  "c607ed66fac5",
-  "39c33065eca6",
-  "005d3e996253",
-  "285df002e643",
-  "781ce53554e7",
-  "30a85d9fbc45",
-  "29f1f6fc4ad5",
-  "573e7b14f7fe",
-  "cd83dd8ec3bd",
-  "555aadcd8c13",
-  "9229f2546f1a",
-  "2be7f1499364",
-  "f9aa55b69909",
-  "59db73cf5271",
-  "f55b58b5230d",
-  "0f482e0762e5",
-  "4fd88c4b8cf8",
-  "819348282112",
-  "b891c67d0ea6",
-  "96c3e05d92d9",
-  "12c67088bb71",
-  "449299bf18a8",
-  "22a68db229b7",
-  "f818b7899b00",
-  "3c0fe13d1ffe",
-  "43d2a3243d19",
-  "374404567f19",
-  "8fa35146bd65",
-  "17dbd78ece59",
   "a03181fe2d03",
   "c09729d68267",
   "a5b909ad9aad",
@@ -20917,9 +20856,38 @@
   "f33c11a8bf42",
   "6e4aa85776d2",
   "5047a9ef66f8",
-  "3075590f2280"
+  "3075590f2280",
+  "ae24668e9d62",
+  "ef450a3c6634",
+  "200ce44347b4",
+  "ebcfc1fc3c44",
+  "f3ddfe34c6dd",
+  "04d65b9ef818",
+  "813a43a60097",
+  "6f801aef4098",
+  "11292745a60e",
+  "ee1a0ebf53b6",
+  "b0019db5eec8",
+  "57631b17fcb4",
+  "1374c10d5a17",
+  "9a60352623f6",
+  "581b25ca3627",
+  "661002489f5f",
+  "98ef3410537f",
+  "5771dc678f09",
+  "cc7a1b894c38",
+  "9800eb4cece9",
+  "30cad394c147",
+  "4fb5baf0c438",
+  "1f64e04401a3",
+  "1e9e3fd1fc35",
+  "fb8c154fcfa9",
+  "3451199cfa82",
+  "6fba909bcd92",
+  "d30c63412d51",
+  "ffbfb3c385bc"
  ],
  "standings_at": "2026-12-31T09:00:57+00:00",
- "stock_cursor": 0,
+ "stock_cursor": 12,
  "trades_since": "2026-12-31T08:00:05.423231Z"
 }
