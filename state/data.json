@@ -150710,17 +150710,17 @@
    "last_seen": 0.325,
    "league": "NBA",
    "mid": 0.345,
-   "payout": null,
+   "payout": 0.0,
    "placed": "2026-12-30T20:00:07.593889+00:00",
-   "pnl": null,
+   "pnl": -5.13,
    "price": 0.35,
    "qty": 14,
    "series": "KXNBAGAME",
-   "settled": null,
+   "settled": "2026-12-31T05:18:22.092370+00:00",
    "side": "yes",
    "spread": 0.01,
    "start": "2026-12-31T02:00:00+00:00",
-   "status": "open",
+   "status": "lost",
    "team": "Utah",
    "ticker": "KXNBAGAME-26DEC30NYKUTA-UTA",
    "volume": 19635
@@ -151060,17 +151060,17 @@
    "last_seen": 0.935,
    "league": "NCAAMB",
    "mid": 0.935,
-   "payout": null,
+   "payout": 5.0,
    "placed": "2026-12-30T20:56:04.572748+00:00",
-   "pnl": null,
+   "pnl": 0.28,
    "price": 0.94,
    "qty": 5,
    "series": "KXNCAAMBGAME",
-   "settled": null,
+   "settled": "2026-12-31T05:18:22.092370+00:00",
    "side": "no",
    "spread": 0.01,
    "start": "2026-12-31T02:30:00+00:00",
-   "status": "open",
+   "status": "won",
    "team": "East Carolina",
    "ticker": "KXNCAAMBGAME-26DEC30ECUMEM-ECU",
    "volume": 9813
@@ -151110,17 +151110,17 @@
    "last_seen": 0.525,
    "league": "NHL",
    "mid": 0.515,
-   "payout": null,
+   "payout": 0.0,
    "placed": "2026-12-30T20:56:04.572748+00:00",
-   "pnl": null,
+   "pnl": -4.84,
    "price": 0.52,
    "qty": 9,
    "series": "KXNHLGAME",
-   "settled": null,
+   "settled": "2026-12-31T05:18:22.092370+00:00",
    "side": "yes",
    "spread": 0.01,
    "start": "2026-12-31T02:30:00+00:00",
-   "status": "open",
+   "status": "lost",
    "team": "Seattle",
    "ticker": "KXNHLGAME-26DEC30SEAVAN-SEA",
    "volume": 19126
@@ -151260,17 +151260,17 @@
    "last_seen": 0.205,
    "league": "",
    "mid": 0.205,
-   "payout": null,
+   "payout": 0.0,
    "placed": "2026-12-30T21:24:10.972695+00:00",
-   "pnl": null,
+   "pnl": -5.1,
    "price": 0.21,
    "qty": 23,
    "series": "KXNCAAWBGAME",
-   "settled": null,
+   "settled": "2026-12-31T05:18:22.092370+00:00",
    "side": "yes",
    "spread": 0.01,
    "start": "2026-12-31T03:00:00+00:00",
-   "status": "open",
+   "status": "lost",
    "team": "San Jose St.",
    "ticker": "KXNCAAWBGAME-26DEC30GCSJSU-SJSU",
    "volume": 314
@@ -152332,7 +152332,7 @@
    "fair": null,
    "fee": 0.23,
    "id": "202612310135-KXT20MATCH-26DEC310130FORTCTZBNK-CTZBNK-yes",
-   "last_seen": 0.365,
+   "last_seen": 0.385,
    "league": "",
    "mid": 0.345,
    "payout": null,
@@ -152476,7 +152476,7 @@
    "volume": 12802
   }
  ],
- "cash": 4458.88,
+ "cash": 4463.88,
  "refills": [
   {
    "added": 635.09,
@@ -157825,8 +157825,8 @@
    "won": 12
   },
   "KXNBAGAME": {
-   "avg_clv": -0.0051,
-   "avg_price": 0.518,
+   "avg_clv": -0.0052,
+   "avg_price": 0.517,
    "buckets": {
     "10-20c": [
      17,
@@ -157837,7 +157837,7 @@
      15
     ],
     "30-40c": [
-     47,
+     48,
      14
     ],
     "40-50c": [
@@ -157865,12 +157865,12 @@
      3
     ]
    },
-   "clv_n": 326,
-   "n": 326,
-   "pnl": -6.67,
-   "roi": -0.007,
-   "staked": 973.67,
-   "win_rate": 0.512,
+   "clv_n": 327,
+   "n": 327,
+   "pnl": -11.8,
+   "roi": -0.012,
+   "staked": 978.8,
+   "win_rate": 0.511,
    "won": 167
   },
   "KXNCAAFGAME": {
@@ -157959,17 +157959,17 @@
      118
     ],
     "90-100c": [
-     392,
-     382
+     393,
+     383
     ]
    },
-   "clv_n": 1693,
-   "n": 1694,
-   "pnl": -101.86,
+   "clv_n": 1694,
+   "n": 1695,
+   "pnl": -101.58,
    "roi": -0.023,
-   "staked": 4356.86,
+   "staked": 4361.58,
    "win_rate": 0.625,
-   "won": 1059
+   "won": 1060
   },
   "KXNCAAWBGAME": {
    "avg_clv": -0.0093,
@@ -157984,7 +157984,7 @@
      20
     ],
     "20-30c": [
-     126,
+     127,
      32
     ],
     "30-40c": [
@@ -158016,12 +158016,12 @@
      409
     ]
    },
-   "clv_n": 1404,
-   "n": 1430,
-   "pnl": -291.21,
-   "roi": -0.079,
-   "staked": 3703.21,
-   "win_rate": 0.606,
+   "clv_n": 1405,
+   "n": 1431,
+   "pnl": -296.31,
+   "roi": -0.08,
+   "staked": 3708.31,
+   "win_rate": 0.605,
    "won": 866
   },
   "KXNFLGAME": {
@@ -158090,7 +158090,7 @@
      40
     ],
     "50-60c": [
-     108,
+     109,
      66
     ],
     "60-70c": [
@@ -158102,12 +158102,12 @@
      6
     ]
    },
-   "clv_n": 330,
-   "n": 330,
-   "pnl": 12.59,
-   "roi": 0.014,
-   "staked": 908.41,
-   "win_rate": 0.53,
+   "clv_n": 331,
+   "n": 331,
+   "pnl": 7.75,
+   "roi": 0.008,
+   "staked": 913.25,
+   "win_rate": 0.529,
    "won": 175
   },
   "KXSAUDIPLGAME": {
@@ -158483,5 +158483,5 @@
    "won": 12
   }
  },
- "updated": "2026-12-31T04:50:39.839347+00:00"
+ "updated": "2026-12-31T05:18:22.092370+00:00"
 }
