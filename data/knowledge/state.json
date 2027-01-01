@@ -752,7 +752,7 @@
     "Active",
     "WR",
     "Bell caught four of his five targets for 32 yards, logged one carry for 34 yards and fumbled once in the Dolphins' 22-20 loss to the Chargers on Sunday.",
-    1
+    2
    ]
   },
   "NHL": {
@@ -760,73 +760,79 @@
     "Injured Reserve",
     "D",
     "Grzelcyk (lower body) suffered a \"flare-up\" and could be out for at least \"a few days,\" head coach Lindy Ruff told Rachel Lenzi of The Buffalo News on Tuesday.",
+    2
+   ],
+   "Detroit Red Wings|Sam Montembeault": [
+    "Injured Reserve",
+    "G",
+    "Montembeault (lower body) was reassigned to AHL Grand Rapids on a conditioning assignment Thursday.",
     1
    ],
    "Florida Panthers|Jonah Gadjovich": [
     "Injured Reserve",
     "LW",
     "Gadjovich (neck) took the ice Thursday in a non-contact sweater, George Richards of Florida Hockey Now reports.",
-    1
+    2
    ],
    "New York Islanders|Alexander Romanov": [
     "Injured Reserve",
     "D",
     "ir",
-    1
+    2
    ],
    "New York Rangers|Igor Shesterkin": [
     "Injured Reserve",
     "G",
     "Shesterkin will require surgery and a lengthy rehab process to address his season-ending right knee injury, Vince Z. Mercogliano of The Athletic reports Sunday.",
-    1
+    2
    ],
    "New York Rangers|Oliver Bjorkstrand": [
     "Injured Reserve",
     "RW",
     "Bjorkstrand (upper body) is expected to be sidelined for 2-3 months, Peter Baugh of The Athletic reports Saturday.",
-    1
+    2
    ],
    "Philadelphia Flyers|Nikita Grebenkin": [
     "Injured Reserve",
     "RW",
     "Grebenkin (back) underwent successful surgery and is expected to miss at least four months.",
-    1
+    2
    ],
    "Pittsburgh Penguins|Ryan Graves": [
     "Injured Reserve",
     "D",
     "Graves (lower body) is out indefinitely and was placed on injured reserve Sunday.",
-    1
+    2
    ],
    "St. Louis Blues|Torey Krug": [
     "Injured Reserve",
     "D",
     "Krug (ankle) was placed on long-term injured reserve by the Blues on Monday, per PuckPedia.",
-    1
+    2
    ],
    "Toronto Maple Leafs|Max Domi": [
     "Injured Reserve",
     "C",
     "Domi (back) was transferred from the non-roster list to long-term injured reserve Wednesday, per PuckPedia.",
-    1
+    2
    ],
    "Toronto Maple Leafs|Miles Wood": [
     "Injured Reserve",
     "LW",
     "Wood (undisclosed) was transferred to long-term injured reserve Wednesday, David Alter of The Hockey News reports.",
-    1
+    2
    ],
    "Vancouver Canucks|Thatcher Demko": [
     "Injured Reserve",
     "G",
     "Co-president of hockey operations Henrik Sedin said Monday that he hopes Demko (hip) will be ready to return before Christmas, Kevin Woodley of NHL.com reports.",
-    1
+    2
    ],
    "Winnipeg Jets|Nick Bjugstad": [
     "Injured Reserve",
     "C",
     "Bjugstad (pectoral), Dawson Mercer, Nico Daws, Alexander Command and a pair of draft picks were traded to the Jets from the Devils on Friday in exchange for Connor Hellebuyck.",
-    1
+    2
    ]
   }
  },
@@ -5611,11 +5617,6 @@
     "C",
     "Appleton (undisclosed) was placed on injured reserve Friday."
    ],
-   "Detroit Red Wings|Sam Montembeault": [
-    "Injured Reserve",
-    "G",
-    "Montembeault (lower body) was reassigned to AHL Grand Rapids on a conditioning assignment Thursday."
-   ],
    "Detroit Red Wings|Viktor Arvidsson": [
     "Injured Reserve",
     "LW",
@@ -5954,17 +5955,17 @@
   }
  },
  "last_counts": {
-  "big_trades": 34,
+  "big_trades": 67,
   "box_score_rows": 0,
   "game_injury_rows": 0,
-  "injury_changes": 3,
+  "injury_changes": 0,
   "sec_new_reports": 0,
   "sec_symbols": 0,
-  "sports_news": 1,
-  "stock_news": 4,
-  "world_news": 16
+  "sports_news": 2,
+  "stock_news": 12,
+  "world_news": 24
  },
- "last_run": "2027-01-01T16:05:52+00:00",
+ "last_run": "2027-01-01T16:33:34+00:00",
  "sec": {},
  "sec_cik": {
   "AAPL": 320193,
@@ -5999,46 +6000,8 @@
  },
  "sec_cik_at": "2026-12-28T04:28:29+00:00",
  "sec_cursor": 6,
- "seconds": 7.7,
+ "seconds": 6.4,
  "seen_ids": [
-  "a232b1229a64",
-  "a6466290ccfa",
-  "d14c51b99fcf",
-  "b07d0961747e",
-  "b1a0590fc1d7",
-  "04dd715b3928",
-  "730533189f60",
-  "721cbe1b74b6",
-  "0144a1b24dd3",
-  "0d1c62d78d27",
-  "06064c2f9cfe",
-  "0af8f71e385c",
-  "85f20e941e19",
-  "b5c3591fad73",
-  "fe8ac939326a",
-  "721a9a9dd152",
-  "429603ca1d33",
-  "2c2b0b726d31",
-  "cf8bb3c67ba4",
-  "ce4054656b15",
-  "9cbc5569e6e8",
-  "5450a9e5e333",
-  "629e4e19d528",
-  "ff36d194c300",
-  "d4a1573d689f",
-  "96b6e484a63b",
-  "45e060aa1454",
-  "3c9e94e87b95",
-  "3c45738befd8",
-  "fa6af3276dff",
-  "5dc0765a9091",
-  "fe44565b33ba",
-  "a126a62513ea",
-  "7b3713679f11",
-  "671510f8be49",
-  "61268c2dee10",
-  "789e2388a150",
-  "41db5b8ab862",
   "2361e4249726",
   "1c07821d1160",
   "16a38167922c",
@@ -21000,9 +20963,47 @@
   "6f3e3c6d3af6",
   "ed6882c57a5f",
   "7b0e9dc4771e",
-  "486732b125f5"
+  "486732b125f5",
+  "e84b0126311f",
+  "8c1784a46ffe",
+  "3e620c0f02f8",
+  "499d3bca11bb",
+  "63f061d49630",
+  "d5ab8abb8c1a",
+  "f2e9f69e5fb7",
+  "f2ba28e1eb89",
+  "b2920fe360cb",
+  "b2081ef3d6b4",
+  "3e7278e0a928",
+  "99a04d000a13",
+  "93bbd1bfe57a",
+  "eda57bb49029",
+  "22d1b1b31046",
+  "7b3a063fc625",
+  "bdaa90b332ef",
+  "ef1a8793dc3e",
+  "abe19ae862e4",
+  "c157f1fad4d5",
+  "03522b8be7c4",
+  "686a4f20fd9a",
+  "06922db4670b",
+  "a3cf19104f24",
+  "6312b6bda3f2",
+  "1573b7b4c3e8",
+  "379de36f99a3",
+  "b6d681a46696",
+  "c8634e82f00e",
+  "56c7829bc7ed",
+  "7f50e0024d84",
+  "cda9bb66dc59",
+  "9fb52494475e",
+  "c9b7bb4962f4",
+  "e36f5e3944b5",
+  "542548bde0b3",
+  "8dca9f54ca29",
+  "bec03ad11ce2"
  ],
  "standings_at": "2027-01-01T09:12:00+00:00",
- "stock_cursor": 36,
- "trades_since": "2027-01-01T16:07:25.444871Z"
+ "stock_cursor": 0,
+ "trades_since": "2027-01-01T16:35:05.922781Z"
 }
