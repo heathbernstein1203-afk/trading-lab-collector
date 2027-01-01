@@ -159610,17 +159610,17 @@
    "last_seen": 0.435,
    "league": "",
    "mid": 0.365,
-   "payout": null,
+   "payout": 13.0,
    "placed": "2027-01-01T03:09:30.402962+00:00",
-   "pnl": null,
+   "pnl": 7.97,
    "price": 0.37,
    "qty": 13,
    "series": "KXWTAMATCH",
-   "settled": null,
+   "settled": "2027-01-01T11:57:20.522150+00:00",
    "side": "yes",
    "spread": 0.01,
    "start": "2027-01-01T09:00:00+00:00",
-   "status": "open",
+   "status": "won",
    "team": "Maja Chwalinska",
    "ticker": "KXWTAMATCH-27JAN01CHWBEN-CHW",
    "volume": 4134
@@ -159635,17 +159635,17 @@
    "last_seen": 0.605,
    "league": "",
    "mid": 0.515,
-   "payout": null,
+   "payout": 9.0,
    "placed": "2027-01-01T03:37:01.789287+00:00",
-   "pnl": null,
+   "pnl": 4.16,
    "price": 0.52,
    "qty": 9,
    "series": "KXT20MATCH",
-   "settled": null,
+   "settled": "2027-01-01T11:57:20.522150+00:00",
    "side": "yes",
    "spread": 0.01,
    "start": "2027-01-01T08:45:00+00:00",
-   "status": "open",
+   "status": "won",
    "team": "Walton",
    "ticker": "KXT20MATCH-27JAN010245WALTCTZBNK-WALT",
    "volume": 122
@@ -159832,7 +159832,7 @@
    "fair": null,
    "fee": 0.21,
    "id": "202701010651-KXSAUDIPLGAME-27JAN01ABHFAT-ABH-yes",
-   "last_seen": 0.445,
+   "last_seen": 0.455,
    "league": "",
    "mid": 0.405,
    "payout": null,
@@ -159907,7 +159907,7 @@
    "fair": null,
    "fee": 0.16,
    "id": "202701010746-KXT20MATCH-27JAN010745BLUSTRSVRCMT-BLUSTR-yes",
-   "last_seen": 0.47,
+   "last_seen": 0.495,
    "league": "",
    "mid": 0.525,
    "payout": null,
@@ -160057,7 +160057,7 @@
    "fair": null,
    "fee": 0.18,
    "id": "202701011034-KXSAUDIPLGAME-27JAN01ALNHIL-HIL-yes",
-   "last_seen": 0.545,
+   "last_seen": 0.555,
    "league": "",
    "mid": 0.495,
    "payout": null,
@@ -160101,7 +160101,7 @@
    "volume": 1794906
   }
  ],
- "cash": 4747.34,
+ "cash": 4769.34,
  "refills": [
   {
    "added": 635.09,
@@ -165830,7 +165830,7 @@
    "won": 21
   },
   "KXT20MATCH": {
-   "avg_clv": -0.0139,
+   "avg_clv": -0.0136,
    "avg_price": 0.525,
    "buckets": {
     "10-20c": [
@@ -165850,8 +165850,8 @@
      38
     ],
     "50-60c": [
-     78,
-     50
+     79,
+     51
     ],
     "60-70c": [
      42,
@@ -165870,13 +165870,13 @@
      14
     ]
    },
-   "clv_n": 336,
-   "n": 339,
-   "pnl": -31.84,
-   "roi": -0.032,
-   "staked": 999.84,
-   "win_rate": 0.528,
-   "won": 179
+   "clv_n": 337,
+   "n": 340,
+   "pnl": -27.68,
+   "roi": -0.028,
+   "staked": 1004.68,
+   "win_rate": 0.529,
+   "won": 180
   },
   "KXUCLGAME": {
    "avg_clv": -0.005,
@@ -166067,8 +166067,8 @@
    "won": 157
   },
   "KXWTAMATCH": {
-   "avg_clv": -0.007,
-   "avg_price": 0.55,
+   "avg_clv": -0.0045,
+   "avg_price": 0.544,
    "buckets": {
     "10-20c": [
      2,
@@ -166079,8 +166079,8 @@
      2
     ],
     "30-40c": [
-     5,
-     2
+     6,
+     3
     ],
     "40-50c": [
      2,
@@ -166099,14 +166099,14 @@
      5
     ]
    },
-   "clv_n": 27,
-   "n": 29,
-   "pnl": -5.98,
-   "roi": -0.07,
-   "staked": 85.98,
-   "win_rate": 0.586,
-   "won": 17
+   "clv_n": 28,
+   "n": 30,
+   "pnl": 1.99,
+   "roi": 0.022,
+   "staked": 91.01,
+   "win_rate": 0.6,
+   "won": 18
   }
  },
- "updated": "2027-01-01T11:29:52.376931+00:00"
+ "updated": "2027-01-01T11:57:20.522150+00:00"
 }
