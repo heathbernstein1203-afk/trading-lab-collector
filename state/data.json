@@ -159660,17 +159660,17 @@
    "last_seen": 0.335,
    "league": "",
    "mid": 0.465,
-   "payout": null,
+   "payout": 0.0,
    "placed": "2027-01-01T03:37:01.789287+00:00",
-   "pnl": null,
+   "pnl": -4.88,
    "price": 0.47,
    "qty": 10,
    "series": "KXT20MATCH",
-   "settled": null,
+   "settled": "2027-01-01T12:52:34.899187+00:00",
    "side": "yes",
    "spread": 0.01,
    "start": "2027-01-01T09:15:00+00:00",
-   "status": "open",
+   "status": "lost",
    "team": "Hobart Hurricanes",
    "ticker": "KXT20MATCH-27JAN010315HHUBH-HHU",
    "volume": 3684
@@ -159826,7 +159826,7 @@
    "volume": 8167
   },
   {
-   "close": null,
+   "close": 0.485,
    "cost": 4.92,
    "event": "KXSAUDIPLGAME-27JAN01ABHFAT",
    "fair": null,
@@ -159907,7 +159907,7 @@
    "fair": null,
    "fee": 0.16,
    "id": "202701010746-KXT20MATCH-27JAN010745BLUSTRSVRCMT-BLUSTR-yes",
-   "last_seen": 0.465,
+   "last_seen": 0.485,
    "league": "",
    "mid": 0.525,
    "payout": null,
@@ -160249,9 +160249,34 @@
    "team": "Siena",
    "ticker": "KXNCAAWBGAME-27JAN01SIEIONA-SIE",
    "volume": 3551
+  },
+  {
+   "close": null,
+   "cost": 4.95,
+   "event": "KXNCAAWBGAME-27JAN01MICHPUR",
+   "fair": null,
+   "fee": 0.01,
+   "id": "202701011252-KXNCAAWBGAME-27JAN01MICHPUR-MICH-yes",
+   "last_seen": 0.985,
+   "league": "",
+   "mid": 0.985,
+   "payout": null,
+   "placed": "2027-01-01T12:52:34.899187+00:00",
+   "pnl": null,
+   "price": 0.99,
+   "qty": 5,
+   "series": "KXNCAAWBGAME",
+   "settled": null,
+   "side": "yes",
+   "spread": 0.01,
+   "start": "2027-01-01T17:00:00+00:00",
+   "status": "open",
+   "team": "Michigan",
+   "ticker": "KXNCAAWBGAME-27JAN01MICHPUR-MICH",
+   "volume": 38012
   }
  ],
- "cash": 4740.26,
+ "cash": 4735.3,
  "refills": [
   {
    "added": 635.09,
@@ -160265,7 +160290,6 @@
   }
  ],
  "seen_events": [
-  "KXNCAAFGAME-26DEC05WAKEMIA",
   "KXNCAAFGAME-26DEC05WEBSDST",
   "KXNCAAFGAME-26DEC11MERMTST",
   "KXNCAAFGAME-26DEC12NAVYARMY",
@@ -163882,6 +163906,7 @@
   "KXNCAAWBGAME-27JAN01CAMPWM",
   "KXNCAAWBGAME-27JAN01ELONDREX",
   "KXNCAAWBGAME-27JAN01HOFNE",
+  "KXNCAAWBGAME-27JAN01MICHPUR",
   "KXNCAAWBGAME-27JAN01MRSTCAN",
   "KXNCAAWBGAME-27JAN01ORSTPRIN",
   "KXNCAAWBGAME-27JAN01SIEIONA",
@@ -165980,7 +166005,7 @@
    "won": 21
   },
   "KXT20MATCH": {
-   "avg_clv": -0.0136,
+   "avg_clv": -0.014,
    "avg_price": 0.525,
    "buckets": {
     "10-20c": [
@@ -165996,7 +166021,7 @@
      14
     ],
     "40-50c": [
-     81,
+     82,
      38
     ],
     "50-60c": [
@@ -166020,12 +166045,12 @@
      14
     ]
    },
-   "clv_n": 337,
-   "n": 340,
-   "pnl": -27.68,
-   "roi": -0.028,
-   "staked": 1004.68,
-   "win_rate": 0.529,
+   "clv_n": 338,
+   "n": 341,
+   "pnl": -32.56,
+   "roi": -0.032,
+   "staked": 1009.56,
+   "win_rate": 0.528,
    "won": 180
   },
   "KXUCLGAME": {
@@ -166258,5 +166283,5 @@
    "won": 18
   }
  },
- "updated": "2027-01-01T12:24:59.649658+00:00"
+ "updated": "2027-01-01T12:52:34.899187+00:00"
 }
