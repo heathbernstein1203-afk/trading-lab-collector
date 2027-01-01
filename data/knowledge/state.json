@@ -748,23 +748,18 @@
   "401924034",
   "401920284",
   "401924849",
-  "401924032"
+  "401924032",
+  "401921197"
  ],
  "earnings": {},
  "earnings_at": "2027-01-01T11:01:37+00:00",
  "inj_missing": {
   "NBA": {
-   "Golden State Warriors|Anthony Davis": [
-    "Day-To-Day",
-    "F",
-    "Davis (trade pending) will not play in Wednesday's game against the Rockets, Anthony Slater of ESPN.com reports.",
-    11
-   ],
    "Washington Wizards|Alex Sarr": [
     "Day-To-Day",
     "C",
     "Sarr (thumb) is listed as questionable for Friday's game against the Spurs.",
-    2
+    3
    ]
   },
   "NFL": {
@@ -772,37 +767,55 @@
     "Active",
     "WR",
     "",
-    7
+    8
+   ],
+   "Detroit Lions|Christian Izien": [
+    "Active",
+    "S",
+    "Izien (quadriceps) is active for Monday's game against the Giants.",
+    1
    ],
    "Kansas City Chiefs|Garrett Nussmeier": [
     "Active",
     "QB",
     "Nussmeier (coach's decision) is inactive but will serve as the Chiefs' emergency third quarterback against the 49ers on Sunday.",
-    7
+    8
    ],
    "Minnesota Vikings|Jordan Mason": [
     "Active",
     "RB",
     "Mason rushed 10 times for 52 yards and brought in both targets for 13 yards in the Vikings' 17-10 loss to the Commanders on Saturday.",
-    4
+    5
+   ],
+   "New England Patriots|Hunter Henry": [
+    "Active",
+    "TE",
+    "Henry caught two of three targets for 17 yards in Sunday's 34-0 loss to the Jets.",
+    1
+   ],
+   "New York Giants|Malik Nabers": [
+    "Active",
+    "WR",
+    "Nabers secured three of eight targets for 34 yards and rushed once for two yards in the Giants' 17-10 loss to the Lions on Monday night.",
+    1
    ],
    "Tampa Bay Buccaneers|Alex Anzalone": [
     "Active",
     "LB",
     "Anzalone (ankle) is active for Sunday's game against the Falcons.",
-    3
+    4
    ],
    "Tampa Bay Buccaneers|Justin Skule": [
     "Active",
     "OT",
     "Skule (calf) is active for Sunday's game against the Falcons.",
-    3
+    4
    ],
    "Tampa Bay Buccaneers|Sean Tucker": [
     "Active",
     "RB",
     "Tucker rushed 30 times for 125 yards and a touchdown and brought in three of four targets for four yards in the Buccaneers' 26-9 win over the Falcons on Sunday.",
-    3
+    4
    ]
   },
   "NHL": {
@@ -810,37 +823,37 @@
     "Day-To-Day",
     "RW",
     "day-to-day",
-    6
+    7
    ],
    "Nashville Predators|Ross Colton": [
     "Day-To-Day",
     "C",
     "day-to-day",
-    7
+    8
    ],
    "Nashville Predators|Ryan O'Reilly": [
     "Out",
     "C",
     "out",
-    6
+    7
    ],
    "New Jersey Devils|Luke Hughes": [
     "Day-To-Day",
     "D",
     "day-to-day",
-    2
+    3
    ],
    "San Jose Sharks|Michael Misa": [
     "Day-To-Day",
     "C",
     "Misa (upper body) is expected to be a game-time decision Friday versus Philadelphia, per Curtis Pashelka of The San Jose Mercury News.",
-    2
+    3
    ],
    "San Jose Sharks|Yaroslav Askarov": [
     "Injured Reserve",
     "G",
     "Askarov (hand) is considered day-to-day, Sheng Peng of San Jose Hockey Now reports Thursday.",
-    6
+    7
    ]
   }
  },
@@ -931,10 +944,15 @@
     "C",
     ""
    ],
+   "Cleveland Cavaliers|Jarrett Allen": [
+    "Day-To-Day",
+    "C",
+    "Allen (right knee injury management) is questionable for Saturday's game against the Hornets."
+   ],
    "Cleveland Cavaliers|Jaylon Tyson": [
     "Out",
     "G",
-    "Tyson (ankle) will remain on the inactive list for Thursday's game against the Clippers."
+    "Tyson (right ankle injury management) is questionable for Saturday's game against the Hornets."
    ],
    "Cleveland Cavaliers|Nae'Qwan Tomlin": [
     "Out",
@@ -2759,9 +2777,9 @@
     "Miller (knee) was a full practice participant Thursday."
    ],
    "Detroit Lions|Brian Branch": [
-    "Questionable",
+    "Out",
     "S",
-    "Branch (concussion) did not participate in Wednesday's walkthrough practice."
+    "out"
    ],
    "Detroit Lions|Brock Wright": [
     "Active",
@@ -2777,11 +2795,6 @@
     "Out",
     "G",
     "Lions head coach Dan Campbell said Tuesday that Hubbard will miss the remainder of the season after sustaining a knee injury in Monday's 17-10 win over the Giants, Tim Twentyman of the Lions' official site reports."
-   ],
-   "Detroit Lions|Christian Izien": [
-    "Active",
-    "S",
-    "Izien (quadriceps) is active for Monday's game against the Giants."
    ],
    "Detroit Lions|DJ Wonnum": [
     "Questionable",
@@ -2844,9 +2857,14 @@
     ""
    ],
    "Detroit Lions|Kelvin Beachum": [
-    "Questionable",
+    "Out",
     "OT",
-    "questionable"
+    "out"
+   ],
+   "Detroit Lions|Kerby Joseph": [
+    "Out",
+    "S",
+    "out"
    ],
    "Detroit Lions|Larry Borom": [
     "Questionable",
@@ -3096,7 +3114,7 @@
    "Houston Texans|Tank Dell": [
     "Questionable",
     "WR",
-    "Dell (abdomen) didn't practice Thursday."
+    "Dell (abdomen) didn't practice Friday."
    ],
    "Houston Texans|Tommy Togiai": [
     "Out",
@@ -3561,7 +3579,7 @@
    "Las Vegas Raiders|Jalen Nailor": [
     "Questionable",
     "WR",
-    "questionable"
+    "Nailor (personal/illness) is listed as questionable for Sunday's game at Arizona, Josh Weinfuss of ESPN.com reports."
    ],
    "Las Vegas Raiders|Jeremy Chinn": [
     "Questionable",
@@ -3599,9 +3617,9 @@
     "Dean logged 13 tackles (nine solo), including 1.0 sacks, and one forced fumble during the Raiders' 17-10 victory over the Titans on Sunday."
    ],
    "Las Vegas Raiders|Taron Johnson": [
-    "Out",
+    "Injured Reserve",
     "CB",
-    "out"
+    "ir"
    ],
    "Las Vegas Raiders|Thomas Booker IV": [
     "Active",
@@ -4133,6 +4151,11 @@
     "CB",
     ""
    ],
+   "New England Patriots|Charles Woods": [
+    "Questionable",
+    "CB",
+    "questionable"
+   ],
    "New England Patriots|Christian Elliss": [
     "Questionable",
     "LB",
@@ -4188,11 +4211,6 @@
     "LB",
     "questionable"
    ],
-   "New England Patriots|Hunter Henry": [
-    "Active",
-    "TE",
-    "Henry caught two of three targets for 17 yards in Sunday's 34-0 loss to the Jets."
-   ],
    "New England Patriots|Karon Prunty": [
     "Active",
     "CB",
@@ -4204,7 +4222,7 @@
     "Byard recorded 15 tackles (eight solo), including 1.0 sacks, and one fumble recovery during the Patriots' 34-0 loss to the Jets in Week 16."
    ],
    "New England Patriots|Kyle Williams": [
-    "Questionable",
+    "Active",
     "WR",
     "Williams (knee) was limited in practice Thursday."
    ],
@@ -4219,9 +4237,9 @@
     "Hollins did not garner a target during Sunday's 34-0 loss to the Jets."
    ],
    "New England Patriots|Morgan Moses": [
-    "Questionable",
+    "Active",
     "OT",
-    "questionable"
+    ""
    ],
    "New England Patriots|Namdi Obiazor": [
     "Questionable",
@@ -4388,6 +4406,11 @@
     "RB",
     "Giants head coach John Harbaugh downplayed Skattebo's reduced playing time in Monday's 17-10 loss to the Lions and reiterated that the second-year player remains atop the depth chart, Jordan Raanan of ESPN.com reports. \"He's our starting running back. We plan on leaning on him a ton,\" Harbaugh said."
    ],
+   "New York Giants|Carson Wentz": [
+    "Active",
+    "QB",
+    "The Giants have claimed Wentz off waivers from the Vikinngs, Evan Barnes of Newsday reports."
+   ],
    "New York Giants|Darnell Mooney": [
     "Questionable",
     "WR",
@@ -4429,9 +4452,9 @@
     ""
    ],
    "New York Giants|J.J. McCarthy": [
-    "Out",
+    "Injured Reserve",
     "QB",
-    "Head coach John Harbaugh confirmed Tuesday that McCarthy fractured his right thumb in Monday's 17-10 loss to the Lions, but the Giants expect him to avoid surgery and potentially return in \"a couple weeks,\" Ryan Dunleavy of the New York Post reports."
+    "McCarthy (thumb) was placed on injured reserve Friday, Pat Leonard of the New York Daily News reports."
    ],
    "New York Giants|Jalin Hyatt": [
     "Active",
@@ -4462,11 +4485,6 @@
     "Active",
     "WR",
     "Fields caught one of four targets for nine yards in Monday night's 17-10 loss to the Lions."
-   ],
-   "New York Giants|Malik Nabers": [
-    "Active",
-    "WR",
-    "Nabers secured three of eight targets for 34 yards and rushed once for two yards in the Giants' 17-10 loss to the Lions on Monday night."
    ],
    "New York Giants|Micah McFadden": [
     "Active",
@@ -4879,7 +4897,7 @@
     "Cooks did not garner a target during Sunday's 20-9 loss to the Chiefs."
    ],
    "San Francisco 49ers|Christian McCaffrey": [
-    "Doubtful",
+    "Out",
     "RB",
     "McCaffrey (abdomen) wasn't spotted during the portion of Friday's practice open to the media, Matt Barrows of The Athletic reports."
    ],
@@ -4889,9 +4907,9 @@
     "Stribling (ankle) practiced in a limited capacity Thursday."
    ],
    "San Francisco 49ers|Deebo Samuel Sr.": [
-    "Questionable",
+    "Out",
     "WR",
-    "Samuel (shoulder) worked on the side during the portion of Friday's practice open to the media, Nick Wagoner of ESPN.com reports."
+    "Samuel (shoulder) has been ruled out for Sunday's game against the Eagles, Nick Wagoner of ESPN.com reports."
    ],
    "San Francisco 49ers|Demarcus Robinson": [
     "Active",
@@ -4959,9 +4977,9 @@
     ""
    ],
    "San Francisco 49ers|Mike Evans": [
-    "Questionable",
+    "Out",
     "WR",
-    "Evans (Achilles) wasn't present for Friday's practice, Matt Barrows of The Athletic reports."
+    "Evans (Achilles) has been ruled out for Sunday's game against the Eagles, Nick Wagoner of ESPN.com reports."
    ],
    "San Francisco 49ers|Mykel Williams": [
     "Questionable",
@@ -5121,7 +5139,7 @@
    "Seattle Seahawks|Zach Charbonnet": [
     "Active",
     "RB",
-    ""
+    "Charbonnet (concussion) doesn't have a designation for Sunday's game at Carolina, Curtis Crabtree of Fox 13 Seattle reports."
    ],
    "Tampa Bay Buccaneers|A'Shawn Robinson": [
     "Questionable",
@@ -6028,18 +6046,17 @@
   }
  },
  "last_counts": {
-  "big_trades": 80,
-  "box_score_rows": 58,
+  "big_trades": 58,
+  "box_score_rows": 33,
   "game_injury_rows": 0,
-  "injury_changes": 5,
+  "injury_changes": 14,
   "sec_new_reports": 0,
   "sec_symbols": 0,
-  "sports_news": 5,
-  "standings_teams": 114,
-  "stock_news": 4,
+  "sports_news": 9,
+  "stock_news": 9,
   "world_news": 14
  },
- "last_run": "2027-01-01T21:38:10+00:00",
+ "last_run": "2027-01-01T22:06:10+00:00",
  "sec": {},
  "sec_cik": {
   "AAPL": 320193,
@@ -6074,40 +6091,8 @@
  },
  "sec_cik_at": "2026-12-28T04:28:29+00:00",
  "sec_cursor": 6,
- "seconds": 9.2,
+ "seconds": 5.7,
  "seen_ids": [
-  "a87ca1096a1f",
-  "36d5f1b1053c",
-  "e524f57f3ee1",
-  "cb8bebf5b30d",
-  "cc72d0a85c1b",
-  "9e04c39d1f2a",
-  "0f8be5781b4d",
-  "3874d0d4dfa3",
-  "996d92c37f8f",
-  "4540995dac44",
-  "c4f593963a3f",
-  "60f8acd2ebef",
-  "6ecda923ccc7",
-  "daa3cfbbdac6",
-  "64ca72b22d64",
-  "2ca7dda77387",
-  "6611f777d6a6",
-  "e970dc199b6d",
-  "9b0fa8e46eac",
-  "665aeda3b402",
-  "68306edb13a2",
-  "7ad4ff843a6f",
-  "a97ffa170659",
-  "03ed7f1e553f",
-  "20245eb48fb2",
-  "d42ff1257c51",
-  "581c967fd2f7",
-  "2887b58af1a0",
-  "2d00fd3a70df",
-  "7c4d78671061",
-  "1b59e25f9983",
-  "18d8d6d34c91",
   "cc92aa0da61b",
   "a8f9e56daaef",
   "2f3d159cbf81",
@@ -21075,9 +21060,41 @@
   "86fb481e5d62",
   "e540b0f0ffcc",
   "b04fb11598d8",
-  "122ff0d16930"
+  "122ff0d16930",
+  "d43a3b936a2d",
+  "c82decb2e7b7",
+  "d778275fb922",
+  "a8c0945acaa0",
+  "f9d63edfd6e2",
+  "4f6c1bacf9a4",
+  "69fd22d3fe25",
+  "0483dcd41b22",
+  "6a0b6b982039",
+  "69f665efb4d2",
+  "c307433960a5",
+  "a41cb52b29a8",
+  "b81288ee50f0",
+  "dac673ff4db3",
+  "831e630aca44",
+  "6cbdaee276d8",
+  "6a1e191d1f3c",
+  "f51b14f24f7d",
+  "f0d80c6dbbe0",
+  "4f9c04adbd78",
+  "a77531371da4",
+  "09f9cb8550f0",
+  "0cc88daeb32d",
+  "9ee408470239",
+  "09a651f5dd4f",
+  "caa398f5ea6b",
+  "8b30d574dcb5",
+  "526aecdca576",
+  "e70bd576dccd",
+  "3c2adde6edda",
+  "82e12702f99f",
+  "a574c773530d"
  ],
  "standings_at": "2027-01-01T21:38:10+00:00",
- "stock_cursor": 36,
- "trades_since": "2027-01-01T21:39:47.94934Z"
+ "stock_cursor": 0,
+ "trades_since": "2027-01-01T22:07:41.429961Z"
 }
