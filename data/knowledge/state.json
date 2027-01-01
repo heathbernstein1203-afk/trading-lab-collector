@@ -752,61 +752,55 @@
     "Active",
     "RB",
     "",
-    6
+    7
    ],
    "Baltimore Ravens|Emery Jones Jr.": [
     "Active",
     "OT",
     "",
-    6
+    7
    ],
    "Baltimore Ravens|Mark Andrews": [
     "Active",
     "TE",
     "Andrews caught five of six targets for 39 yards in Sunday's 23-20 overtime win over the Browns.",
-    6
+    7
    ],
    "Baltimore Ravens|Tyler Loop": [
     "Active",
     "PK",
     "Loop made all three field-goal attempts and both PATs in Sunday's 23-20 overtime win over the Browns.",
-    6
+    7
    ],
    "Cincinnati Bengals|Cashius Howell": [
     "Injured Reserve",
     "DE",
     "The Bengals have optimism that Howell (wrist) will be activated from injured reserve this season, but he appears to be weeks away from a potential return, Ben Baby of ESPN.com report.s",
-    6
+    7
    ],
    "Cincinnati Bengals|Evan McPherson": [
     "Active",
     "PK",
     "McPherson made both of his field-goal attempts and five PATs in the Bengals' 41-23 win over the Colts on Saturday.",
-    7
+    8
    ],
    "Jacksonville Jaguars|Brenton Strange": [
     "Active",
     "TE",
     "Strange caught three of five targets for 40 yards during Sunday night's 30-24 win over the Cowboys.",
-    8
+    9
    ],
    "Los Angeles Chargers|Ladd McConkey": [
     "Active",
     "WR",
     "McConkey caught five of six targets for 52 yards in Sunday's 22-20 win over the Dolphins.",
-    9
-   ],
-   "Pittsburgh Steelers|Sean Murphy-Bunting": [
-    "Injured Reserve",
-    "CB",
-    "The Steelers placed Murphy-Bunting (quadriceps) on injured reserve Saturday, Teresa Varley of the team's official site reports.",
-    11
+    10
    ],
    "San Francisco 49ers|Keenan Allen": [
     "Active",
     "WR",
     "Allen caught seven of eight targets for 79 yards in Sunday's 20-9 loss to the Chiefs.",
-    9
+    10
    ]
   },
   "NHL": {}
@@ -5990,17 +5984,18 @@
   }
  },
  "last_counts": {
-  "big_trades": 18,
+  "big_trades": 92,
   "box_score_rows": 0,
   "game_injury_rows": 0,
-  "injury_changes": 0,
+  "injury_changes": 1,
   "sec_new_reports": 0,
   "sec_symbols": 0,
-  "sports_news": 1,
-  "stock_news": 3,
-  "world_news": 14
+  "sports_news": 12,
+  "standings_teams": 114,
+  "stock_news": 5,
+  "world_news": 10
  },
- "last_run": "2027-01-01T08:44:32+00:00",
+ "last_run": "2027-01-01T09:12:00+00:00",
  "sec": {},
  "sec_cik": {
   "AAPL": 320193,
@@ -6035,35 +6030,8 @@
  },
  "sec_cik_at": "2026-12-28T04:28:29+00:00",
  "sec_cursor": 6,
- "seconds": 6.0,
+ "seconds": 4.9,
  "seen_ids": [
-  "57c4f82d56e3",
-  "931af3f7dec5",
-  "dc098cb3260a",
-  "6982ce027e16",
-  "24a60e2829fa",
-  "a2fba2ea5992",
-  "d4dcaa7eb265",
-  "9c9789a7a383",
-  "e5c03999be44",
-  "805ef565a4c6",
-  "982afc9b3f2f",
-  "f8c1006e8b39",
-  "cd47870d1c0d",
-  "ef97493374bd",
-  "13fc85bbfa50",
-  "58f6c90eaec7",
-  "b0820e89bd15",
-  "c58f0f23cc26",
-  "4f2ee1059cc0",
-  "3389f051851b",
-  "61220a53c884",
-  "e86bbcaabd7c",
-  "c22c7db4e3c3",
-  "3447a1e15bbc",
-  "3f2476a0509a",
-  "05b081624a5b",
-  "a702acac0337",
   "4d81825732ae",
   "b3707aed31e7",
   "d64dc20b8fd7",
@@ -21036,9 +21004,36 @@
   "244e43d25d95",
   "63e408a838d7",
   "6953e4472266",
-  "a927acddbb2e"
+  "a927acddbb2e",
+  "7a0fa681ede5",
+  "b3d5d9f4466e",
+  "4a101d8d1546",
+  "3305c0d79f7d",
+  "d7965c43f838",
+  "938d55f9c9b6",
+  "3a1dd4ad16f1",
+  "a942340b8fa9",
+  "1535b3dae655",
+  "59010fa8f75f",
+  "c52401044fef",
+  "1e31fed91286",
+  "141c8f0f263e",
+  "84b088fa0f15",
+  "7f278e603239",
+  "4d1798f57799",
+  "09c397e2446a",
+  "1edc2853372c",
+  "fc75f09fe553",
+  "396565487608",
+  "f9c04fc87424",
+  "6c5687089a2a",
+  "6c6ad1771716",
+  "1b78a6b56de2",
+  "9704418ac21d",
+  "aa8fff84e698",
+  "f401473f1181"
  ],
- "standings_at": "2026-12-31T21:08:03+00:00",
- "stock_cursor": 36,
- "trades_since": "2027-01-01T08:46:03.373304Z"
+ "standings_at": "2027-01-01T09:12:00+00:00",
+ "stock_cursor": 0,
+ "trades_since": "2027-01-01T09:13:29.945796Z"
 }
