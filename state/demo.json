@@ -49,10 +49,10 @@
   "2026-12-29": 179.99,
   "2026-12-30": 179.97,
   "2026-12-31": 180.0,
-  "2027-01-01": 79.59
+  "2027-01-01": 177.71
  },
- "last_balance": 2301.25,
- "last_check": "2027-01-01T11:57:20.522150+00:00",
+ "last_balance": 2203.13,
+ "last_check": "2027-01-01T12:24:59.649658+00:00",
  "orders": [
   {
    "bet": "202611131951-KXNCAAFGAME-26NOV14STANVT-VT-yes",
@@ -3936,6 +3936,78 @@
    "resp": "01a2d086-38b8-70fa-a976-8761809aaf77",
    "retry": 0,
    "t": "2027-01-01T09:12:00.173112+00:00"
+  },
+  {
+   "bet": "202701011224-KXWTAMATCH-27JAN01MARTSE-TSE-no",
+   "ok": false,
+   "price": 0.91,
+   "qty": 43,
+   "resp": "{\"error\":{\"code\":\"insufficient_shard_balance\",\"message\":\"insufficient shard balance\",\"details\":\"This account has no balance on the exchange index (shard) this market trades on. API orders are not funded automatically: transfer funds to that exchange index with POST /portfolio/intra_exchange_instance",
+   "retry": 0,
+   "t": "2027-01-01T12:24:59.649658+00:00"
+  },
+  {
+   "bet": "202701011224-KXNCAAWBGAME-27JAN01OREPSU-PSU-no",
+   "ok": true,
+   "price": 0.92,
+   "qty": 43,
+   "resp": "01a2d136-f2e8-7bd8-ab94-89ed140fc2c4",
+   "retry": 0,
+   "t": "2027-01-01T12:24:59.649658+00:00"
+  },
+  {
+   "bet": "202701011224-KXWTAMATCH-27JAN01SELBAR-BAR-no",
+   "ok": false,
+   "price": 0.93,
+   "qty": 43,
+   "resp": "{\"error\":{\"code\":\"insufficient_shard_balance\",\"message\":\"insufficient shard balance\",\"details\":\"This account has no balance on the exchange index (shard) this market trades on. API orders are not funded automatically: transfer funds to that exchange index with POST /portfolio/intra_exchange_instance",
+   "retry": 0,
+   "t": "2027-01-01T12:24:59.649658+00:00"
+  },
+  {
+   "bet": "202701011224-KXNCAAWBGAME-27JAN01CAMPWM-CAMP-no",
+   "ok": true,
+   "price": 0.91,
+   "qty": 43,
+   "resp": "01a2d136-f6d0-76df-9e6b-d85095194393",
+   "retry": 0,
+   "t": "2027-01-01T12:24:59.649658+00:00"
+  },
+  {
+   "bet": "202701011224-KXNCAAWBGAME-27JAN01ORSTPRIN-PRIN-no",
+   "ok": true,
+   "price": 0.27,
+   "qty": 18,
+   "resp": "01a2d136-f6d0-7728-a813-7ee698636746",
+   "retry": 0,
+   "t": "2027-01-01T12:24:59.649658+00:00"
+  },
+  {
+   "bet": "202701011224-KXNCAAWBGAME-27JAN01MANMRMK-MAN-no",
+   "ok": true,
+   "price": 0.38,
+   "qty": 13,
+   "resp": "01a2d136-f6d0-7143-b6bd-86a3b5c9f412",
+   "retry": 0,
+   "t": "2027-01-01T12:24:59.649658+00:00"
+  },
+  {
+   "bet": "202701011224-KXNCAAWBGAME-27JAN01ELONDREX-DREX-no",
+   "ok": true,
+   "price": 0.4,
+   "qty": 12,
+   "resp": "01a2d136-fab8-75c1-8790-3d5d80e71685",
+   "retry": 0,
+   "t": "2027-01-01T12:24:59.649658+00:00"
+  },
+  {
+   "bet": "202701011224-KXNCAAWBGAME-27JAN01SIEIONA-IONA-no",
+   "ok": true,
+   "price": 0.21,
+   "qty": 23,
+   "resp": "01a2d136-fab8-7a7e-88d5-0f1ff9d27620",
+   "retry": 0,
+   "t": "2027-01-01T12:24:59.649658+00:00"
   }
  ],
  "retry": []
