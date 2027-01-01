@@ -754,23 +754,31 @@
   "401893043",
   "401929294",
   "401924033",
-  "401922526"
+  "401922526",
+  "401893044",
+  "401893045"
  ],
  "earnings": {},
  "earnings_at": "2027-01-01T17:01:48+00:00",
  "inj_missing": {
   "NBA": {
+   "Denver Nuggets|Trevon Brazile": [
+    "Out",
+    "F",
+    "Brazile (thumb) has been ruled out for Monday's game against Minnesota.",
+    1
+   ],
    "Toronto Raptors|Immanuel Quickley": [
     "Day-To-Day",
     "G",
     "Quickley (finger) is questionable for Friday's game against the Clippers, Michael Grange of Sportsnet.ca reports.",
-    2
+    3
    ],
    "Washington Wizards|Alex Sarr": [
     "Day-To-Day",
     "C",
     "Sarr (thumb) is listed as questionable for Friday's game against the Spurs.",
-    6
+    7
    ]
   },
   "NFL": {
@@ -778,103 +786,103 @@
     "Active",
     "CB",
     "Kone (quadriceps) was activated from injured reserve by the Ravens on Monday.",
-    3
+    4
    ],
    "Baltimore Ravens|John Jenkins": [
     "Injured Reserve",
     "DT",
     "Jenkins (undisclosed) was placed on injured reserve by the Ravens on Monday.",
-    3
+    4
    ],
    "Baltimore Ravens|Lamar Jackson": [
     "Injured Reserve",
     "QB",
     "Jackson (thumb) will not play in Baltimore's final two games of the 2026 season, Brian Wacker of The Baltimore Sun reports.",
-    3
+    4
    ],
    "Cincinnati Bengals|Jacob Bayer": [
     "Active",
     "C",
     "",
-    3
-   ],
-   "Cleveland Browns|Isaiah Bond": [
-    "Active",
-    "WR",
-    "",
-    11
+    4
    ],
    "Detroit Lions|Christian Izien": [
     "Active",
     "S",
     "Izien (quadriceps) is active for Monday's game against the Giants.",
-    4
+    5
    ],
    "Green Bay Packers|Tanner Arkin": [
     "Active",
     "TE",
     "",
-    1
-   ],
-   "Kansas City Chiefs|Garrett Nussmeier": [
-    "Active",
-    "QB",
-    "Nussmeier (coach's decision) is inactive but will serve as the Chiefs' emergency third quarterback against the 49ers on Sunday.",
-    11
+    2
    ],
    "Minnesota Vikings|Jordan Mason": [
     "Active",
     "RB",
     "Mason rushed 10 times for 52 yards and brought in both targets for 13 yards in the Vikings' 17-10 loss to the Commanders on Saturday.",
-    8
+    9
    ],
    "New England Patriots|Hunter Henry": [
     "Active",
     "TE",
     "Henry caught two of three targets for 17 yards in Sunday's 34-0 loss to the Jets.",
-    4
+    5
    ],
    "New York Giants|Malik Nabers": [
     "Active",
     "WR",
     "Nabers secured three of eight targets for 34 yards and rushed once for two yards in the Giants' 17-10 loss to the Lions on Monday night.",
-    4
+    5
    ],
    "New York Giants|Tyrone Tracy Jr.": [
     "Active",
     "RB",
     "Tracy rushed 10 times for 34 yards and brought in two of three targets for 14 yards in the Giants' 17-10 loss to the Lions on Monday night. He also committed a fumble that remained with New York.",
-    3
+    4
+   ],
+   "San Francisco 49ers|Eddy Pineiro": [
+    "Active",
+    "PK",
+    "Pineiro made all three field-goal attempts in Sunday's 20-9 loss to the Chiefs.",
+    1
    ],
    "San Francisco 49ers|George Kittle": [
     "Active",
     "TE",
     "Kittle caught two of four targets for 27 yards in Sunday's 20-9 loss to the Chiefs.",
-    1
+    2
    ],
    "Seattle Seahawks|Sam Darnold": [
     "Active",
     "QB",
     "Darnold completed 19 of 23 passes for 173 yards with one touchdown and no interceptions and rushed twice for three yards in the Seahawks' 20-13 win over the Rams on Friday.",
-    1
+    2
    ],
    "Tampa Bay Buccaneers|Alex Anzalone": [
     "Active",
     "LB",
     "Anzalone (ankle) is active for Sunday's game against the Falcons.",
-    7
+    8
    ],
    "Tampa Bay Buccaneers|Justin Skule": [
     "Active",
     "OT",
     "Skule (calf) is active for Sunday's game against the Falcons.",
-    7
+    8
    ],
    "Tampa Bay Buccaneers|Sean Tucker": [
     "Active",
     "RB",
     "Tucker rushed 30 times for 125 yards and a touchdown and brought in three of four targets for four yards in the Buccaneers' 26-9 win over the Falcons on Sunday.",
-    7
+    8
+   ],
+   "Washington Commanders|Rachaad White": [
+    "Active",
+    "RB",
+    "White caught one of two targets for 22 yards and returned three kickoffs for 85 yards in the Commanders' 17-10 win over the Vikings on Saturday.",
+    1
    ]
   },
   "NHL": {
@@ -882,37 +890,31 @@
     "Day-To-Day",
     "RW",
     "day-to-day",
-    10
-   ],
-   "Nashville Predators|Ross Colton": [
-    "Day-To-Day",
-    "C",
-    "day-to-day",
     11
    ],
    "Nashville Predators|Ryan O'Reilly": [
     "Out",
     "C",
     "out",
-    10
+    11
    ],
    "New Jersey Devils|Luke Hughes": [
     "Day-To-Day",
     "D",
     "day-to-day",
-    6
+    7
    ],
    "San Jose Sharks|Michael Misa": [
     "Day-To-Day",
     "C",
     "Misa (upper body) is expected to be a game-time decision Friday versus Philadelphia, per Curtis Pashelka of The San Jose Mercury News.",
-    6
+    7
    ],
    "San Jose Sharks|Yaroslav Askarov": [
     "Injured Reserve",
     "G",
     "Askarov (hand) is considered day-to-day, Sheng Peng of San Jose Hockey Now reports Thursday.",
-    10
+    11
    ]
   }
  },
@@ -1024,7 +1026,7 @@
     "Martin (left ankle contusion) is doubtful for Friday's game against the Rockets."
    ],
    "Dallas Mavericks|Cooper Flagg": [
-    "Day-To-Day",
+    "Out",
     "F",
     "Flagg (arm) is listed as doubtful for Friday's game against the Rockets."
    ],
@@ -1072,11 +1074,6 @@
     "Out",
     "F",
     "Jones (thumb) has been ruled out for Monday's game against the Timberwolves."
-   ],
-   "Denver Nuggets|Trevon Brazile": [
-    "Out",
-    "F",
-    "Brazile (thumb) has been ruled out for Monday's game against Minnesota."
    ],
    "Detroit Pistons|Cade Cunningham": [
     "Out",
@@ -1389,14 +1386,14 @@
     "Hukporti has sustained a season-ending ruptured right Achilles tendon, per Shams Charania of ESPN."
    ],
    "Philadelphia 76ers|Kentavious Caldwell-Pope": [
-    "Day-To-Day",
+    "Out",
     "G",
-    "Caldwell-Pope (toe) is listed as questionable for Friday's game against the Bucks."
+    "Caldwell-Pope (toe) is out for Friday's game versus the Bucks, Adam Aaronson of PhillyVoice.com reports."
    ],
    "Philadelphia 76ers|VJ Edgecombe": [
-    "Day-To-Day",
+    "Out",
     "G",
-    "Edgecombe (lumbar spine contusion) is questionable for Friday's game in Milwaukee, Austin Krell of Vertical 76 reports."
+    "Edgecombe (back) is listed as out for Friday's game in Milwaukee."
    ],
    "Phoenix Suns|Dejounte Murray": [
     "Day-To-Day",
@@ -3283,7 +3280,7 @@
    "Indianapolis Colts|Justin Walley": [
     "Active",
     "CB",
-    ""
+    "Walley has cleared the league's concussion protocol and does not have an injury designation for Sunday's game against the Browns, James Boyd of The Athletic reports."
    ],
    "Indianapolis Colts|Laquon Treadwell": [
     "Active",
@@ -3608,7 +3605,7 @@
    "Las Vegas Raiders|Dont'e Thornton Jr.": [
     "Out",
     "WR",
-    "out"
+    "Thornton did not practice Friday due to a concussion and has been ruled out for Sunday's game against the Cardinals, Sam Warren of The Athletic reports."
    ],
    "Las Vegas Raiders|Dylan Laube": [
     "Active",
@@ -3663,7 +3660,7 @@
    "Las Vegas Raiders|Maxx Crosby": [
     "Questionable",
     "DE",
-    "Raiders head coach Klint Kubiak said that Crosby (shoulder) will not practice Wednesday, but added he is nearing a return, Levi Edwards of the Raiders' official site reports."
+    "Crosby (shoulder) is listed as questionable, but head coach Klint Kubiak said Friday that he expects the veteran pass rusher to play against the Cardinals on Sunday, Ryan McFadden of ESPN.com reports."
    ],
    "Las Vegas Raiders|Michael Mayer": [
     "Injured Reserve",
@@ -4058,7 +4055,7 @@
    "Miami Dolphins|Michael Taaffe": [
     "Doubtful",
     "S",
-    "doubtful"
+    "Taaffe (elbow) is listed as doubtful for Sunday's game against the Bills, David Furones of the South Florida Sun Sentinel reports."
    ],
    "Miami Dolphins|Ollie Gordon II": [
     "Active",
@@ -4123,7 +4120,7 @@
    "Minnesota Vikings|James Pierre": [
     "Active",
     "CB",
-    ""
+    "Pierre (concussion) does not have an injury designation for Sunday's game against the Jets, Craig Peters of the Vikings' official site reports."
    ],
    "Minnesota Vikings|Jeshaun Jones": [
     "Active",
@@ -4143,7 +4140,7 @@
    "Minnesota Vikings|Josh Oliver": [
     "Injured Reserve",
     "TE",
-    "Oliver (biceps, IR) was a full participant in Wednesday's practice."
+    "Oliver (biceps) is listed as questionable for Sunday's game against the Jets, Craig Peters of the Vikings' official site reports."
    ],
    "Minnesota Vikings|Josh Ross": [
     "Active",
@@ -4158,7 +4155,7 @@
    "Minnesota Vikings|Kyle Van Noy": [
     "Out",
     "LB",
-    "out"
+    "Van Noy (hamstring) has been ruled out for Sunday's game against the Jets, Craig Peters of the Vikings' official site reports."
    ],
    "Minnesota Vikings|Kyler Murray": [
     "Active",
@@ -4193,7 +4190,7 @@
    "Minnesota Vikings|Tyrion Ingram-Dawkins": [
     "Active",
     "DE",
-    ""
+    "Ingram-Dawkins (ankle) does not have an injury designation for Sunday's game against the Jets, Craig Peters of the Vikings' official site reports."
    ],
    "Minnesota Vikings|Will Reichard": [
     "Active",
@@ -4313,7 +4310,7 @@
    "New England Patriots|Rhamondre Stevenson": [
     "Questionable",
     "RB",
-    "Stevenson (knee) is listed as questionable for Sunday' nights game against the Broncos, after returning to a limited practice Friday."
+    "Stevenson (knee) is listed as questionable for Sunday night's game against the Broncos, after returning to a limited practice Friday."
    ],
    "New England Patriots|Romeo Doubs": [
     "Active",
@@ -4473,7 +4470,7 @@
    "New York Giants|Carson Wentz": [
     "Active",
     "QB",
-    "The Giants have claimed Wentz off waivers from the Vikinngs, Evan Barnes of Newsday reports."
+    "The Giants have claimed Wentz off waivers from the Vikings, Evan Barnes of Newsday reports."
    ],
    "New York Giants|Darnell Mooney": [
     "Active",
@@ -4978,7 +4975,7 @@
    "San Francisco 49ers|Demarcus Robinson": [
     "Active",
     "WR",
-    "Robinson caught five of nine targets for 74 yards in Sunday's 20-9 loss to the Chiefs."
+    "Robinson likely will start again with Mike Evans (Achilles) and Deebo Samuel (shoulder) ruled out for Sunday's game against Philadelphia, Nick Wagoner of ESPN.com reports."
    ],
    "San Francisco 49ers|Deommodore Lenoir": [
     "Active",
@@ -4994,11 +4991,6 @@
     "Questionable",
     "LB",
     "questionable"
-   ],
-   "San Francisco 49ers|Eddy Pineiro": [
-    "Active",
-    "PK",
-    "Pineiro made all three field-goal attempts in Sunday's 20-9 loss to the Chiefs."
    ],
    "San Francisco 49ers|Fred Warner": [
     "Active",
@@ -5029,6 +5021,11 @@
     "Active",
     "RB",
     "Black is poised to be the 49ers' No. 1 running back Sunday against the Eagles due to  Christian McCaffrey (kidney) being expected to miss that contest, Ian Rapoport of NFL Network reports."
+   ],
+   "San Francisco 49ers|Keenan Allen": [
+    "Active",
+    "WR",
+    "Allen should have a key role in San Francisco's passing game with Mike Evans (Achilles) and Deebo Samuel (shoulder) ruled out for Sunday's game against Philadelphia, Nick Wagoner of ESPN.com reports."
    ],
    "San Francisco 49ers|Khalid Kareem": [
     "Active",
@@ -5505,6 +5502,11 @@
     "LB",
     "Luvu (ankle) logged seven tackles (three solo), including 1.0 sacks, in the Commanders' 17-10 win over the Vikings on Saturday."
    ],
+   "Washington Commanders|Jauan Jennings": [
+    "Active",
+    "WR",
+    "The Commanders elevated Jennings from their practice squad to their active roster Friday, ahead of Saturday's game in Jacksonville."
+   ],
    "Washington Commanders|John Bates": [
     "Active",
     "TE",
@@ -5534,11 +5536,6 @@
     "Out",
     "S",
     "Martin (groin) has been ruled out for Saturday's game against Jacksonville, Nicki Jhabvala of The Athletic reports."
-   ],
-   "Washington Commanders|Rachaad White": [
-    "Active",
-    "RB",
-    "White caught one of two targets for 22 yards and returned three kickoffs for 85 yards in the Commanders' 17-10 win over the Vikings on Saturday."
    ],
    "Washington Commanders|Robert Henry Jr.": [
     "Active",
@@ -6135,17 +6132,17 @@
   }
  },
  "last_counts": {
-  "big_trades": 87,
-  "box_score_rows": 0,
-  "game_injury_rows": 0,
-  "injury_changes": 23,
+  "big_trades": 82,
+  "box_score_rows": 76,
+  "game_injury_rows": 11,
+  "injury_changes": 8,
   "sec_new_reports": 0,
   "sec_symbols": 0,
-  "sports_news": 8,
-  "stock_news": 1,
-  "world_news": 13
+  "sports_news": 4,
+  "stock_news": 4,
+  "world_news": 25
  },
- "last_run": "2027-01-01T23:30:11+00:00",
+ "last_run": "2027-01-01T23:58:00+00:00",
  "sec": {},
  "sec_cik": {
   "AAPL": 320193,
@@ -6180,41 +6177,8 @@
  },
  "sec_cik_at": "2026-12-28T04:28:29+00:00",
  "sec_cursor": 6,
- "seconds": 7.0,
+ "seconds": 6.4,
  "seen_ids": [
-  "c0f8d7611575",
-  "3742251a8b3a",
-  "90a723364cdc",
-  "7daa2b3c5662",
-  "2b9e1e408eef",
-  "eb381dae03ef",
-  "fa657bd15a65",
-  "b6adb74e3058",
-  "1a3a266ed80f",
-  "62c1d12946f8",
-  "e402900fb9bc",
-  "50793ee9e4ae",
-  "63d6c6db0e0d",
-  "a1ad9b0e9a87",
-  "bb92eaf5ead5",
-  "aa9389734bf3",
-  "03f8fb044d38",
-  "ab94b1c1091f",
-  "9ec738c2aa3c",
-  "db76c749958f",
-  "fb299d58c0b3",
-  "98015da86cb1",
-  "c534444c65ce",
-  "a8a71fe4a2b7",
-  "29e498d259b6",
-  "65fd45845705",
-  "e1bee67a87ca",
-  "c90a52f5e71e",
-  "92bf57526395",
-  "42a6a3a2c58d",
-  "6eb1e91cd231",
-  "6efde0259864",
-  "b2644fe17ecc",
   "e95c556244e5",
   "ebddb8b85878",
   "16b6e6aa4784",
@@ -21181,9 +21145,42 @@
   "b97f7899395a",
   "134093daca75",
   "cc28d584c8d8",
-  "a33bfaebb9e3"
+  "a33bfaebb9e3",
+  "88eb97cb7e40",
+  "10d29858c6f8",
+  "6adc4656c9ff",
+  "9d78eae18559",
+  "fa9e4c4913e8",
+  "78821e9e9982",
+  "fcd56367f05d",
+  "c605c237e00c",
+  "f6faef9553d3",
+  "3c93eccfca8b",
+  "54882fb450e4",
+  "6a5e58b7852c",
+  "6015fa324782",
+  "96f640350e97",
+  "835feae92480",
+  "18c50062c57d",
+  "7a0720a1f48a",
+  "5fc65969c189",
+  "2f99ea34fff2",
+  "281fb8de124a",
+  "51ccd6c76ee1",
+  "e4bc76e9791e",
+  "663768a89cf4",
+  "335f14f3c2c6",
+  "591f78e9c256",
+  "788e18f28d2b",
+  "7321523d925b",
+  "4af5902ef717",
+  "f11b91ca35a8",
+  "cc8216f52a77",
+  "646d61acc8ac",
+  "301233ab8d5d",
+  "5a799421bdcb"
  ],
  "standings_at": "2027-01-01T21:38:10+00:00",
- "stock_cursor": 36,
- "trades_since": "2027-01-01T23:31:44.037823Z"
+ "stock_cursor": 0,
+ "trades_since": "2027-01-01T23:59:29.585635Z"
 }
