@@ -744,15 +744,22 @@
   "401893041"
  ],
  "earnings": {},
- "earnings_at": "2027-01-01T04:34:35+00:00",
+ "earnings_at": "2027-01-01T11:01:37+00:00",
  "inj_missing": {
-  "NBA": {},
+  "NBA": {
+   "Golden State Warriors|Anthony Davis": [
+    "Day-To-Day",
+    "F",
+    "Davis (trade pending) will not play in Wednesday's game against the Rockets, Anthony Slater of ESPN.com reports.",
+    1
+   ]
+  },
   "NFL": {
    "Miami Dolphins|Chris Bell": [
     "Active",
     "WR",
     "Bell caught four of his five targets for 32 yards, logged one carry for 34 yards and fumbled once in the Dolphins' 22-20 loss to the Chargers on Sunday.",
-    2
+    3
    ]
   },
   "NHL": {
@@ -760,79 +767,79 @@
     "Injured Reserve",
     "D",
     "Grzelcyk (lower body) suffered a \"flare-up\" and could be out for at least \"a few days,\" head coach Lindy Ruff told Rachel Lenzi of The Buffalo News on Tuesday.",
-    2
+    3
    ],
    "Detroit Red Wings|Sam Montembeault": [
     "Injured Reserve",
     "G",
     "Montembeault (lower body) was reassigned to AHL Grand Rapids on a conditioning assignment Thursday.",
-    1
+    2
    ],
    "Florida Panthers|Jonah Gadjovich": [
     "Injured Reserve",
     "LW",
     "Gadjovich (neck) took the ice Thursday in a non-contact sweater, George Richards of Florida Hockey Now reports.",
-    2
+    3
    ],
    "New York Islanders|Alexander Romanov": [
     "Injured Reserve",
     "D",
     "ir",
-    2
+    3
    ],
    "New York Rangers|Igor Shesterkin": [
     "Injured Reserve",
     "G",
     "Shesterkin will require surgery and a lengthy rehab process to address his season-ending right knee injury, Vince Z. Mercogliano of The Athletic reports Sunday.",
-    2
+    3
    ],
    "New York Rangers|Oliver Bjorkstrand": [
     "Injured Reserve",
     "RW",
     "Bjorkstrand (upper body) is expected to be sidelined for 2-3 months, Peter Baugh of The Athletic reports Saturday.",
-    2
+    3
    ],
    "Philadelphia Flyers|Nikita Grebenkin": [
     "Injured Reserve",
     "RW",
     "Grebenkin (back) underwent successful surgery and is expected to miss at least four months.",
-    2
+    3
    ],
    "Pittsburgh Penguins|Ryan Graves": [
     "Injured Reserve",
     "D",
     "Graves (lower body) is out indefinitely and was placed on injured reserve Sunday.",
-    2
+    3
    ],
    "St. Louis Blues|Torey Krug": [
     "Injured Reserve",
     "D",
     "Krug (ankle) was placed on long-term injured reserve by the Blues on Monday, per PuckPedia.",
-    2
+    3
    ],
    "Toronto Maple Leafs|Max Domi": [
     "Injured Reserve",
     "C",
     "Domi (back) was transferred from the non-roster list to long-term injured reserve Wednesday, per PuckPedia.",
-    2
+    3
    ],
    "Toronto Maple Leafs|Miles Wood": [
     "Injured Reserve",
     "LW",
     "Wood (undisclosed) was transferred to long-term injured reserve Wednesday, David Alter of The Hockey News reports.",
-    2
+    3
    ],
    "Vancouver Canucks|Thatcher Demko": [
     "Injured Reserve",
     "G",
     "Co-president of hockey operations Henrik Sedin said Monday that he hopes Demko (hip) will be ready to return before Christmas, Kevin Woodley of NHL.com reports.",
-    2
+    3
    ],
    "Winnipeg Jets|Nick Bjugstad": [
     "Injured Reserve",
     "C",
     "Bjugstad (pectoral), Dawson Mercer, Nico Daws, Alexander Command and a pair of draft picks were traded to the Jets from the Devils on Friday in exchange for Connor Hellebuyck.",
-    2
+    3
    ]
   }
  },
@@ -1007,11 +1014,6 @@
     "Day-To-Day",
     "C",
     "Onyenso agreed to a two-way contract with the Pistons on Thursday."
-   ],
-   "Golden State Warriors|Anthony Davis": [
-    "Day-To-Day",
-    "F",
-    "Davis (trade pending) will not play in Wednesday's game against the Rockets, Anthony Slater of ESPN.com reports."
    ],
    "Golden State Warriors|Brandin Podziemski": [
     "Out",
@@ -2496,7 +2498,7 @@
     "Downs recorded five tackles (four solo) and one interception in a 30-24 loss to the Jaguars on Sunday."
    ],
    "Dallas Cowboys|CeeDee Lamb": [
-    "Questionable",
+    "Doubtful",
     "WR",
     "Lamb (concussion) was a non-participant at Thursday's practice, Patrik Walker of the Cowboys&#39; official site reports."
    ],
@@ -4518,7 +4520,7 @@
    "New York Jets|Geno Smith": [
     "Questionable",
     "QB",
-    "Smith (knee) was officially limited at practice Thursday, Rich Cimini of ESPN.com reports."
+    "Smith (knee) will be listed as questionable for Sunday's game against the Vikings, according to Eric Allen of the Jets&#39; official site."
    ],
    "New York Jets|Isaiah Davis": [
     "Active",
@@ -5955,17 +5957,19 @@
   }
  },
  "last_counts": {
-  "big_trades": 67,
+  "big_trades": 41,
   "box_score_rows": 0,
+  "earnings_days": 0,
+  "earnings_results": 0,
   "game_injury_rows": 0,
-  "injury_changes": 0,
+  "injury_changes": 1,
   "sec_new_reports": 0,
   "sec_symbols": 0,
-  "sports_news": 2,
-  "stock_news": 12,
-  "world_news": 24
+  "sports_news": 1,
+  "stock_news": 10,
+  "world_news": 14
  },
- "last_run": "2027-01-01T16:33:34+00:00",
+ "last_run": "2027-01-01T17:01:37+00:00",
  "sec": {},
  "sec_cik": {
   "AAPL": 320193,
@@ -6000,33 +6004,8 @@
  },
  "sec_cik_at": "2026-12-28T04:28:29+00:00",
  "sec_cursor": 6,
- "seconds": 6.4,
+ "seconds": 17.7,
  "seen_ids": [
-  "2361e4249726",
-  "1c07821d1160",
-  "16a38167922c",
-  "87690e0ceadf",
-  "1b490259b177",
-  "7a063051855f",
-  "04de9ba20046",
-  "a8e967fccde7",
-  "175c91363a98",
-  "7c772cc81d2e",
-  "c8944fd12798",
-  "1ffd1e6a9328",
-  "f47ce706b1ba",
-  "be950de709a2",
-  "b21907daaaf9",
-  "a8f83f50fd63",
-  "91880df13d66",
-  "081a1488372b",
-  "7e2fa93a8f0e",
-  "244045147c0c",
-  "e9f9ec52727d",
-  "446fb25cb38f",
-  "056d8733fbea",
-  "dba787db9293",
-  "8b6c13cca7f2",
   "fe0c3a76c46a",
   "f3ddf2cab774",
   "d8d93342ffd9",
@@ -21001,9 +20980,34 @@
   "e36f5e3944b5",
   "542548bde0b3",
   "8dca9f54ca29",
-  "bec03ad11ce2"
+  "bec03ad11ce2",
+  "c1e81be52cb4",
+  "b54b41f68f5a",
+  "4a35f119b898",
+  "ae59dd488601",
+  "1ecb31245a01",
+  "191f4775a7c9",
+  "8190b8e7314c",
+  "4261bfbb3f39",
+  "6e8536609a4a",
+  "3db5f7ec2411",
+  "27dd756ec405",
+  "463eceb720dd",
+  "7e06e7e293ec",
+  "38a84ed608ea",
+  "b37dddada849",
+  "784e0d6824a0",
+  "04519dff5b59",
+  "33e1674570c0",
+  "dd0ad1de7dee",
+  "bae51cd0f869",
+  "de4f0ca44374",
+  "e2d9a57fcd54",
+  "4b201a801c02",
+  "aecd169eb22c",
+  "1d32e694887c"
  ],
  "standings_at": "2027-01-01T09:12:00+00:00",
- "stock_cursor": 0,
- "trades_since": "2027-01-01T16:35:05.922781Z"
+ "stock_cursor": 12,
+ "trades_since": "2027-01-01T17:03:09.883087Z"
 }
