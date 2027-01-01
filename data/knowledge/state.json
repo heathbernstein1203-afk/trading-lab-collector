@@ -746,7 +746,9 @@
   "401924865",
   "401924783",
   "401924034",
-  "401920284"
+  "401920284",
+  "401924849",
+  "401924032"
  ],
  "earnings": {},
  "earnings_at": "2027-01-01T11:01:37+00:00",
@@ -756,13 +758,13 @@
     "Day-To-Day",
     "F",
     "Davis (trade pending) will not play in Wednesday's game against the Rockets, Anthony Slater of ESPN.com reports.",
-    10
+    11
    ],
    "Washington Wizards|Alex Sarr": [
     "Day-To-Day",
     "C",
     "Sarr (thumb) is listed as questionable for Friday's game against the Spurs.",
-    1
+    2
    ]
   },
   "NFL": {
@@ -770,37 +772,37 @@
     "Active",
     "WR",
     "",
-    6
+    7
    ],
    "Kansas City Chiefs|Garrett Nussmeier": [
     "Active",
     "QB",
     "Nussmeier (coach's decision) is inactive but will serve as the Chiefs' emergency third quarterback against the 49ers on Sunday.",
-    6
+    7
    ],
    "Minnesota Vikings|Jordan Mason": [
     "Active",
     "RB",
     "Mason rushed 10 times for 52 yards and brought in both targets for 13 yards in the Vikings' 17-10 loss to the Commanders on Saturday.",
-    3
+    4
    ],
    "Tampa Bay Buccaneers|Alex Anzalone": [
     "Active",
     "LB",
     "Anzalone (ankle) is active for Sunday's game against the Falcons.",
-    2
+    3
    ],
    "Tampa Bay Buccaneers|Justin Skule": [
     "Active",
     "OT",
     "Skule (calf) is active for Sunday's game against the Falcons.",
-    2
+    3
    ],
    "Tampa Bay Buccaneers|Sean Tucker": [
     "Active",
     "RB",
     "Tucker rushed 30 times for 125 yards and a touchdown and brought in three of four targets for four yards in the Buccaneers' 26-9 win over the Falcons on Sunday.",
-    2
+    3
    ]
   },
   "NHL": {
@@ -808,43 +810,37 @@
     "Day-To-Day",
     "RW",
     "day-to-day",
-    5
-   ],
-   "Detroit Red Wings|Sam Montembeault": [
-    "Injured Reserve",
-    "G",
-    "Montembeault (lower body) was reassigned to AHL Grand Rapids on a conditioning assignment Thursday.",
-    11
+    6
    ],
    "Nashville Predators|Ross Colton": [
     "Day-To-Day",
     "C",
     "day-to-day",
-    6
+    7
    ],
    "Nashville Predators|Ryan O'Reilly": [
     "Out",
     "C",
     "out",
-    5
+    6
    ],
    "New Jersey Devils|Luke Hughes": [
     "Day-To-Day",
     "D",
     "day-to-day",
-    1
+    2
    ],
    "San Jose Sharks|Michael Misa": [
     "Day-To-Day",
     "C",
     "Misa (upper body) is expected to be a game-time decision Friday versus Philadelphia, per Curtis Pashelka of The San Jose Mercury News.",
-    1
+    2
    ],
    "San Jose Sharks|Yaroslav Askarov": [
     "Injured Reserve",
     "G",
     "Askarov (hand) is considered day-to-day, Sheng Peng of San Jose Hockey Now reports Thursday.",
-    5
+    6
    ]
   }
  },
@@ -919,6 +915,11 @@
     "Out",
     "F",
     "Smith (calf) will be re-evaluated in one week, K.C. Johnson of Chicago Sports Network reports."
+   ],
+   "Chicago Bulls|Josh Giddey": [
+    "Day-To-Day",
+    "G",
+    "Giddey (right low back spasms) is questionable for Saturday's game against the Lakers."
    ],
    "Chicago Bulls|Tobe Awaka": [
     "Day-To-Day",
@@ -1113,7 +1114,7 @@
    "Memphis Grizzlies|Karim Lopez": [
     "Out",
     "F",
-    "Lopez (hamstring) has been ruled out for Monday's game at New Orleans."
+    "Lopez underwent successful surgery to repair a high-grade musculotendinous right hamstring injury and will miss the rest of the regular season, Michael Scotto of HoopsHype.com reports."
    ],
    "Memphis Grizzlies|Kris Murray": [
     "Day-To-Day",
@@ -1491,9 +1492,9 @@
     "Vukcevic (hip) was waived by the Wizards on Thursday, per Josh Robbins of The Athletic."
    ],
    "Washington Wizards|Will Riley": [
-    "Day-To-Day",
+    "Out",
     "G",
-    "Riley (head) is listed as questionable for Friday's game against the Spurs."
+    "Riley (head) is listed as out for Friday's game against the Spurs."
    ]
   },
   "NFL": {
@@ -1610,7 +1611,7 @@
    "Arizona Cardinals|Trey McBride": [
     "Active",
     "TE",
-    ""
+    "McBride (knee) doesn't have a designation for Sunday's game against the Raiders, Tyler Drake of ArizonaSports.com reports."
    ],
    "Arizona Cardinals|Tyler Allgeier": [
     "Active",
@@ -1940,12 +1941,12 @@
    "Buffalo Bills|Keon Coleman": [
     "Active",
     "WR",
-    "Coleman caught one of four targets for 12 yards during the Bills' 24-20 win over the Broncos on Friday."
+    "Coleman figures to take on a larger role in Buffalo's passing game with DJ Moore (knee) ruled out for Sunday's matchup in Miami, ESPN.com's Nick Suss reports."
    ],
    "Buffalo Bills|Khalil Shakir": [
     "Active",
     "WR",
-    "Shakir caught seven of 10 targets for 103 yards and a touchdown in Friday's 24-20 win over the Broncos."
+    "Shakir's teammate DJ Moore (knee) has been ruled out for Sunday's game at Miami."
    ],
    "Buffalo Bills|Landon Jackson": [
     "Questionable",
@@ -2520,7 +2521,7 @@
    "Dallas Cowboys|CeeDee Lamb": [
     "Doubtful",
     "WR",
-    "Cowboys coach Brian Schottenheimer doesn't expect Lamb (concussion) to play Sunday against the Giants, Tommy Yarrish of the Cowboys&#39; official site reports."
+    "Lamb (concussion) is listed as doubtful for Week 17 against the Giants, Jon Machota of The Athletic reports."
    ],
    "Dallas Cowboys|Dak Prescott": [
     "Active",
@@ -3110,7 +3111,7 @@
    "Houston Texans|Woody Marks": [
     "Questionable",
     "RB",
-    "Marks (ankle) did not practice Friday, Jonathan M. Alexander of the Houston Chronicle reports."
+    "Marks (ankle) didn't practice Friday, Jonathan M. Alexander of the Houston Chronicle reports."
    ],
    "Houston Texans|Wyatt Teller": [
     "Active",
@@ -3495,7 +3496,7 @@
    "Kansas City Chiefs|Xavier Worthy": [
     "Out",
     "WR",
-    "Worthy (shoulder) won't play Saturday against the Chargers."
+    "Worthy (shoulder) won't play Sunday against the Chargers but isn't believed to have a serious injury, Ian Rapoport of NFL Network reports."
    ],
    "Las Vegas Raiders|Adam Butler": [
     "Questionable",
@@ -3538,9 +3539,9 @@
     "Mendoza completed 29 of 35 passes for 241 yards with no touchdowns or interceptions and rushed six times for 16 yards in the Raiders' 16-10 win over the Titans on Sunday."
    ],
    "Las Vegas Raiders|Folorunso Fatukasi": [
-    "Questionable",
+    "Active",
     "DT",
-    "questionable"
+    ""
    ],
    "Las Vegas Raiders|Ian Thomas": [
     "Out",
@@ -4650,7 +4651,7 @@
    "Philadelphia Eagles|DeVonta Smith": [
     "Out",
     "WR",
-    "out"
+    "Smith (calf) has been ruled out for Sunday's game at San Francisco."
    ],
    "Philadelphia Eagles|Elijah Moore": [
     "Active",
@@ -4960,7 +4961,7 @@
    "San Francisco 49ers|Mike Evans": [
     "Questionable",
     "WR",
-    "Evans (Achilles) didn't practice Thursday, Matt Maiocco of NBC Sports Bay Area reports."
+    "Evans (Achilles) wasn't present for Friday's practice, Matt Barrows of The Athletic reports."
    ],
    "San Francisco 49ers|Mykel Williams": [
     "Questionable",
@@ -5118,9 +5119,9 @@
     "Jones caught his lone target for seven yards and recovered a fumble during the Seahawks' 20-13 win over the Rams on Friday."
    ],
    "Seattle Seahawks|Zach Charbonnet": [
-    "Questionable",
+    "Active",
     "RB",
-    "Charbonnet (concussion) was a full practice participant Thursday, John Boyle of the Seahawks' official site reports."
+    ""
    ],
    "Tampa Bay Buccaneers|A'Shawn Robinson": [
     "Questionable",
@@ -5827,7 +5828,7 @@
    "Pittsburgh Penguins|Evgeni Malkin": [
     "Out",
     "C",
-    "out"
+    "Malkin won't be in the lineup Friday versus Minnesota because he missed a team meeting."
    ],
    "Pittsburgh Penguins|Owen Pickering": [
     "Out",
@@ -6027,17 +6028,18 @@
   }
  },
  "last_counts": {
-  "big_trades": 111,
-  "box_score_rows": 122,
+  "big_trades": 80,
+  "box_score_rows": 58,
   "game_injury_rows": 0,
-  "injury_changes": 8,
+  "injury_changes": 5,
   "sec_new_reports": 0,
   "sec_symbols": 0,
-  "sports_news": 13,
-  "stock_news": 14,
-  "world_news": 26
+  "sports_news": 5,
+  "standings_teams": 114,
+  "stock_news": 4,
+  "world_news": 14
  },
- "last_run": "2027-01-01T21:10:29+00:00",
+ "last_run": "2027-01-01T21:38:10+00:00",
  "sec": {},
  "sec_cik": {
   "AAPL": 320193,
@@ -6072,31 +6074,8 @@
  },
  "sec_cik_at": "2026-12-28T04:28:29+00:00",
  "sec_cursor": 6,
- "seconds": 7.4,
+ "seconds": 9.2,
  "seen_ids": [
-  "8a29942dccc7",
-  "ba1c4818ac88",
-  "48567da34270",
-  "45b6b032014c",
-  "89137cfba918",
-  "846f681bfaba",
-  "3662f25726c0",
-  "67f2f9b784de",
-  "845ba41d6c54",
-  "3c2d8655848f",
-  "7e9c498f0f5b",
-  "4c96849a6952",
-  "5db4816d5a4a",
-  "c91ed633a676",
-  "704291309057",
-  "c78ed83e18e1",
-  "f6ff7e3fded2",
-  "fcac71219556",
-  "bc8db9d9c9c1",
-  "93b753b2f498",
-  "f6dd6afe7733",
-  "7933c0277a10",
-  "13194ab3221f",
   "a87ca1096a1f",
   "36d5f1b1053c",
   "e524f57f3ee1",
@@ -21073,9 +21052,32 @@
   "893b7aee142a",
   "b37840b56d81",
   "47851e6d4995",
-  "8f908ae3f617"
+  "8f908ae3f617",
+  "6fbd780cb3b7",
+  "71fd8e019c17",
+  "3afafc3a9ea4",
+  "268a9c73e99a",
+  "e06ae774c673",
+  "76d9936ea24d",
+  "64c9869a6532",
+  "a6708c3d2814",
+  "94ee5e777dfa",
+  "81599cfb7296",
+  "c01abb119e22",
+  "b1503332251f",
+  "da95c70d38d3",
+  "470b837a00fd",
+  "61a20352a2d8",
+  "e0f5a155b645",
+  "e08a8f9c07e7",
+  "b91ee5462afd",
+  "3d98a15b44be",
+  "86fb481e5d62",
+  "e540b0f0ffcc",
+  "b04fb11598d8",
+  "122ff0d16930"
  ],
- "standings_at": "2027-01-01T09:12:00+00:00",
- "stock_cursor": 24,
- "trades_since": "2027-01-01T21:12:05.252132Z"
+ "standings_at": "2027-01-01T21:38:10+00:00",
+ "stock_cursor": 36,
+ "trades_since": "2027-01-01T21:39:47.94934Z"
 }
