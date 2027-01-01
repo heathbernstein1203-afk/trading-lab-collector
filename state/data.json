@@ -159907,7 +159907,7 @@
    "fair": null,
    "fee": 0.16,
    "id": "202701010746-KXT20MATCH-27JAN010745BLUSTRSVRCMT-BLUSTR-yes",
-   "last_seen": 0.475,
+   "last_seen": 0.48,
    "league": "",
    "mid": 0.525,
    "payout": null,
@@ -160057,7 +160057,7 @@
    "fair": null,
    "fee": 0.18,
    "id": "202701011034-KXSAUDIPLGAME-27JAN01ALNHIL-HIL-yes",
-   "last_seen": 0.495,
+   "last_seen": 0.545,
    "league": "",
    "mid": 0.495,
    "payout": null,
@@ -160074,9 +160074,34 @@
    "team": "Al Hilal",
    "ticker": "KXSAUDIPLGAME-27JAN01ALNHIL-HIL",
    "volume": 14679
+  },
+  {
+   "close": null,
+   "cost": 4.83,
+   "event": "KXNCAAFGAME-27JAN01IOWAND",
+   "fair": 0.2169,
+   "fee": 0.27,
+   "id": "202701011102-KXNCAAFGAME-27JAN01IOWAND-IOWA-yes",
+   "last_seen": 0.225,
+   "league": "CFB",
+   "mid": 0.225,
+   "payout": null,
+   "placed": "2027-01-01T11:02:17.512604+00:00",
+   "pnl": null,
+   "price": 0.23,
+   "qty": 21,
+   "series": "KXNCAAFGAME",
+   "settled": null,
+   "side": "yes",
+   "spread": 0.01,
+   "start": "2027-01-01T17:00:00+00:00",
+   "status": "open",
+   "team": "Iowa",
+   "ticker": "KXNCAAFGAME-27JAN01IOWAND-IOWA",
+   "volume": 1794906
   }
  ],
- "cash": 4752.44,
+ "cash": 4747.34,
  "refills": [
   {
    "added": 635.09,
@@ -160090,7 +160115,6 @@
   }
  ],
  "seen_events": [
-  "KXNCAAFGAME-26DEC05NAUSDAK",
   "KXNCAAFGAME-26DEC05PEAYLAM",
   "KXNCAAFGAME-26DEC05TEXUGA",
   "KXNCAAFGAME-26DEC05TNTCYSU",
@@ -160470,6 +160494,7 @@
   "KXNCAAFGAME-26NOV28UVAVT",
   "KXNCAAFGAME-26NOV28WASHORE",
   "KXNCAAFGAME-26NOV28WIUWEB",
+  "KXNCAAFGAME-27JAN01IOWAND",
   "KXNCAAMBGAME-26DEC01AAMUCHAT",
   "KXNCAAMBGAME-26DEC01ALBYPSU",
   "KXNCAAMBGAME-26DEC01ARKUNC",
@@ -166083,5 +166108,5 @@
    "won": 17
   }
  },
- "updated": "2027-01-01T10:34:35.252760+00:00"
+ "updated": "2027-01-01T11:02:17.512604+00:00"
 }
