@@ -747,38 +747,7 @@
  "earnings_at": "2027-01-01T04:34:35+00:00",
  "inj_missing": {
   "NBA": {},
-  "NFL": {
-   "Baltimore Ravens|Adam Randall": [
-    "Active",
-    "RB",
-    "",
-    11
-   ],
-   "Baltimore Ravens|Emery Jones Jr.": [
-    "Active",
-    "OT",
-    "",
-    11
-   ],
-   "Baltimore Ravens|Mark Andrews": [
-    "Active",
-    "TE",
-    "Andrews caught five of six targets for 39 yards in Sunday's 23-20 overtime win over the Browns.",
-    11
-   ],
-   "Baltimore Ravens|Tyler Loop": [
-    "Active",
-    "PK",
-    "Loop made all three field-goal attempts and both PATs in Sunday's 23-20 overtime win over the Browns.",
-    11
-   ],
-   "Cincinnati Bengals|Cashius Howell": [
-    "Injured Reserve",
-    "DE",
-    "The Bengals have optimism that Howell (wrist) will be activated from injured reserve this season, but he appears to be weeks away from a potential return, Ben Baby of ESPN.com report.s",
-    11
-   ]
-  },
+  "NFL": {},
   "NHL": {}
  },
  "injuries": {
@@ -5960,17 +5929,17 @@
   }
  },
  "last_counts": {
-  "big_trades": 25,
+  "big_trades": 28,
   "box_score_rows": 0,
   "game_injury_rows": 0,
-  "injury_changes": 1,
+  "injury_changes": 5,
   "sec_new_reports": 0,
   "sec_symbols": 0,
-  "sports_news": 4,
-  "stock_news": 6,
-  "world_news": 11
+  "sports_news": 0,
+  "stock_news": 7,
+  "world_news": 4
  },
- "last_run": "2027-01-01T11:02:17+00:00",
+ "last_run": "2027-01-01T11:29:52+00:00",
  "sec": {},
  "sec_cik": {
   "AAPL": 320193,
@@ -6005,19 +5974,8 @@
  },
  "sec_cik_at": "2026-12-28T04:28:29+00:00",
  "sec_cursor": 6,
- "seconds": 8.9,
+ "seconds": 6.9,
  "seen_ids": [
-  "2e3babd46506",
-  "22dc3e74a529",
-  "aab488c14349",
-  "4e728bc10352",
-  "53b3ae8f6a3f",
-  "eb5184cbc247",
-  "f289f11300f0",
-  "9e95b8e2c872",
-  "696079dd4868",
-  "20c1a68e921c",
-  "e96cefd8687d",
   "18087bcda3fc",
   "5d3a00850f49",
   "b691656c1dcd",
@@ -21006,9 +20964,20 @@
   "25dc5a3337d0",
   "f1ddeb5da7d3",
   "7a5fd6ded490",
-  "489604db5fee"
+  "489604db5fee",
+  "17e286fa9a3f",
+  "4de9db411dd6",
+  "1ebb955808c6",
+  "f5c06b8bfc59",
+  "4fa25fd4f851",
+  "c236a7f18306",
+  "41b35f4e1e0c",
+  "6c7dcc1568d8",
+  "09348b9a8fd1",
+  "772a8e7d0378",
+  "ac2c916e2851"
  ],
  "standings_at": "2027-01-01T09:12:00+00:00",
- "stock_cursor": 0,
- "trades_since": "2027-01-01T11:03:51.450044Z"
+ "stock_cursor": 12,
+ "trades_since": "2027-01-01T11:31:22.474291Z"
 }
