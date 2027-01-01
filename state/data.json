@@ -159607,7 +159607,7 @@
    "fair": null,
    "fee": 0.22,
    "id": "202701010309-KXWTAMATCH-27JAN01CHWBEN-CHW-yes",
-   "last_seen": 0.405,
+   "last_seen": 0.415,
    "league": "",
    "mid": 0.365,
    "payout": null,
@@ -159632,7 +159632,7 @@
    "fair": null,
    "fee": 0.16,
    "id": "202701010337-KXT20MATCH-27JAN010245WALTCTZBNK-WALT-yes",
-   "last_seen": 0.54,
+   "last_seen": 0.545,
    "league": "",
    "mid": 0.515,
    "payout": null,
@@ -159799,9 +159799,59 @@
    "team": "Hubert Hurkacz",
    "ticker": "KXATPMATCH-27JAN01HURKYM-HUR",
    "volume": 7479
+  },
+  {
+   "close": null,
+   "cost": 4.97,
+   "event": "KXATPMATCH-27JAN01HURKYM",
+   "fair": null,
+   "fee": 0.11,
+   "id": "202701010651-KXATPMATCH-27JAN01HURKYM-HUR-yes",
+   "last_seen": 0.705,
+   "league": "",
+   "mid": 0.705,
+   "payout": null,
+   "placed": "2027-01-01T06:51:07.879832+00:00",
+   "pnl": null,
+   "price": 0.71,
+   "qty": 7,
+   "series": "KXATPMATCH",
+   "settled": null,
+   "side": "yes",
+   "spread": 0.01,
+   "start": "2027-01-01T10:10:00+00:00",
+   "status": "open",
+   "team": "Hubert Hurkacz",
+   "ticker": "KXATPMATCH-27JAN01HURKYM-HUR",
+   "volume": 8167
+  },
+  {
+   "close": null,
+   "cost": 4.92,
+   "event": "KXSAUDIPLGAME-27JAN01ABHFAT",
+   "fair": null,
+   "fee": 0.21,
+   "id": "202701010651-KXSAUDIPLGAME-27JAN01ABHFAT-ABH-yes",
+   "last_seen": 0.405,
+   "league": "",
+   "mid": 0.405,
+   "payout": null,
+   "placed": "2027-01-01T06:51:07.879832+00:00",
+   "pnl": null,
+   "price": 0.41,
+   "qty": 12,
+   "series": "KXSAUDIPLGAME",
+   "settled": null,
+   "side": "yes",
+   "spread": 0.01,
+   "start": "2027-01-01T12:50:00+00:00",
+   "status": "open",
+   "team": "Abha",
+   "ticker": "KXSAUDIPLGAME-27JAN01ABHFAT-ABH",
+   "volume": 4279
   }
  ],
- "cash": 4796.42,
+ "cash": 4786.21,
  "refills": [
   {
    "added": 635.09,
@@ -159815,7 +159865,6 @@
   }
  ],
  "seen_events": [
-  "KXNCAAFGAME-26DEC05HARVMTST",
   "KXNCAAFGAME-26DEC05INDUCLA",
   "KXNCAAFGAME-26DEC05LEHSFA",
   "KXNCAAFGAME-26DEC05MONTTARL",
@@ -163923,6 +163972,7 @@
   "KXSAUDIPLGAME-26NOV28AASALT",
   "KXSAUDIPLGAME-26NOV28HAZALN",
   "KXSAUDIPLGAME-26NOV28ITTHIL",
+  "KXSAUDIPLGAME-27JAN01ABHFAT",
   "KXSERIEAGAME-26DEC04BFCROM",
   "KXSERIEAGAME-26DEC05FROINT",
   "KXSERIEAGAME-26DEC05MONCOM",
@@ -165808,5 +165858,5 @@
    "won": 17
   }
  },
- "updated": "2027-01-01T06:23:34.637566+00:00"
+ "updated": "2027-01-01T06:51:07.879832+00:00"
 }
