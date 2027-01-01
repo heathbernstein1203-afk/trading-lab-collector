@@ -159657,7 +159657,7 @@
    "fair": null,
    "fee": 0.18,
    "id": "202701010337-KXT20MATCH-27JAN010315HHUBH-HHU-yes",
-   "last_seen": 0.465,
+   "last_seen": 0.435,
    "league": "",
    "mid": 0.465,
    "payout": null,
@@ -159974,9 +159974,34 @@
    "team": "Tie",
    "ticker": "KXSAUDIPLGAME-27JAN01NEOAAS-TIE",
    "volume": 634
+  },
+  {
+   "close": null,
+   "cost": 4.32,
+   "event": "KXATPMATCH-27JAN01HURKYM",
+   "fair": null,
+   "fee": 0.09,
+   "id": "202701010844-KXATPMATCH-27JAN01HURKYM-HUR-yes",
+   "last_seen": 0.715,
+   "league": "",
+   "mid": 0.715,
+   "payout": null,
+   "placed": "2027-01-01T08:44:32.991319+00:00",
+   "pnl": null,
+   "price": 0.72,
+   "qty": 6,
+   "series": "KXATPMATCH",
+   "settled": null,
+   "side": "yes",
+   "spread": 0.01,
+   "start": "2027-01-01T10:10:00+00:00",
+   "status": "open",
+   "team": "Hubert Hurkacz",
+   "ticker": "KXATPMATCH-27JAN01HURKYM-HUR",
+   "volume": 11555
   }
  ],
- "cash": 4762.85,
+ "cash": 4758.44,
  "refills": [
   {
    "added": 635.09,
@@ -165983,5 +166008,5 @@
    "won": 17
   }
  },
- "updated": "2027-01-01T08:14:50.514981+00:00"
+ "updated": "2027-01-01T08:44:32.991319+00:00"
 }
