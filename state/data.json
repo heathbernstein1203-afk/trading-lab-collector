@@ -159507,7 +159507,7 @@
    "fair": null,
    "fee": 0.14,
    "id": "202701010023-KXT20MATCH-27JAN010000SSMR-SS-yes",
-   "last_seen": 0.425,
+   "last_seen": 0.485,
    "league": "",
    "mid": 0.575,
    "payout": null,
@@ -159607,7 +159607,7 @@
    "fair": null,
    "fee": 0.22,
    "id": "202701010309-KXWTAMATCH-27JAN01CHWBEN-CHW-yes",
-   "last_seen": 0.375,
+   "last_seen": 0.415,
    "league": "",
    "mid": 0.365,
    "payout": null,
@@ -159632,7 +159632,7 @@
    "fair": null,
    "fee": 0.16,
    "id": "202701010337-KXT20MATCH-27JAN010245WALTCTZBNK-WALT-yes",
-   "last_seen": 0.515,
+   "last_seen": 0.535,
    "league": "",
    "mid": 0.515,
    "payout": null,
@@ -159682,7 +159682,7 @@
    "fair": null,
    "fee": 0.11,
    "id": "202701010432-KXATPMATCH-27JAN01HURKYM-HUR-yes",
-   "last_seen": 0.705,
+   "last_seen": 0.7,
    "league": "",
    "mid": 0.705,
    "payout": null,
@@ -159707,7 +159707,7 @@
    "fair": null,
    "fee": 0.11,
    "id": "202701010500-KXATPMATCH-27JAN01HURKYM-HUR-yes",
-   "last_seen": 0.705,
+   "last_seen": 0.7,
    "league": "",
    "mid": 0.705,
    "payout": null,
@@ -159732,7 +159732,7 @@
    "fair": null,
    "fee": 0.11,
    "id": "202701010527-KXATPMATCH-27JAN01HURKYM-HUR-yes",
-   "last_seen": 0.705,
+   "last_seen": 0.7,
    "league": "",
    "mid": 0.705,
    "payout": null,
@@ -159749,9 +159749,34 @@
    "team": "Hubert Hurkacz",
    "ticker": "KXATPMATCH-27JAN01HURKYM-HUR",
    "volume": 6659
+  },
+  {
+   "close": null,
+   "cost": 4.97,
+   "event": "KXATPMATCH-27JAN01HURKYM",
+   "fair": null,
+   "fee": 0.11,
+   "id": "202701010555-KXATPMATCH-27JAN01HURKYM-HUR-yes",
+   "last_seen": 0.7,
+   "league": "",
+   "mid": 0.7,
+   "payout": null,
+   "placed": "2027-01-01T05:55:55.864234+00:00",
+   "pnl": null,
+   "price": 0.71,
+   "qty": 7,
+   "series": "KXATPMATCH",
+   "settled": null,
+   "side": "yes",
+   "spread": 0.02,
+   "start": "2027-01-01T10:10:00+00:00",
+   "status": "open",
+   "team": "Hubert Hurkacz",
+   "ticker": "KXATPMATCH-27JAN01HURKYM-HUR",
+   "volume": 6949
   }
  ],
- "cash": 4806.58,
+ "cash": 4801.5,
  "refills": [
   {
    "added": 635.09,
@@ -165758,5 +165783,5 @@
    "won": 17
   }
  },
- "updated": "2027-01-01T05:27:57.831133+00:00"
+ "updated": "2027-01-01T05:55:55.864234+00:00"
 }
