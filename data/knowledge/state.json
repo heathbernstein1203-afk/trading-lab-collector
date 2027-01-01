@@ -751,7 +751,7 @@
     "Day-To-Day",
     "F",
     "Davis (trade pending) will not play in Wednesday's game against the Rockets, Anthony Slater of ESPN.com reports.",
-    5
+    6
    ]
   },
   "NFL": {
@@ -759,32 +759,50 @@
     "Active",
     "WR",
     "",
-    1
+    2
    ],
    "Kansas City Chiefs|Garrett Nussmeier": [
     "Active",
     "QB",
     "Nussmeier (coach's decision) is inactive but will serve as the Chiefs' emergency third quarterback against the 49ers on Sunday.",
-    1
+    2
    ],
    "Miami Dolphins|Chris Bell": [
     "Active",
     "WR",
     "Bell caught four of his five targets for 32 yards, logged one carry for 34 yards and fumbled once in the Dolphins' 22-20 loss to the Chargers on Sunday.",
-    7
+    8
    ]
   },
   "NHL": {
+   "Chicago Blackhawks|Patrick Kane": [
+    "Day-To-Day",
+    "RW",
+    "day-to-day",
+    1
+   ],
    "Detroit Red Wings|Sam Montembeault": [
     "Injured Reserve",
     "G",
     "Montembeault (lower body) was reassigned to AHL Grand Rapids on a conditioning assignment Thursday.",
-    6
+    7
    ],
    "Nashville Predators|Ross Colton": [
     "Day-To-Day",
     "C",
     "day-to-day",
+    2
+   ],
+   "Nashville Predators|Ryan O'Reilly": [
+    "Out",
+    "C",
+    "out",
+    1
+   ],
+   "San Jose Sharks|Yaroslav Askarov": [
+    "Injured Reserve",
+    "G",
+    "Askarov (hand) is considered day-to-day, Sheng Peng of San Jose Hockey Now reports Thursday.",
     1
    ]
   }
@@ -1094,7 +1112,7 @@
    "Milwaukee Bucks|Kyle Kuzma": [
     "Out",
     "F",
-    "Kuzma (right external oblique muscle strain) is out for Thursday's game against the Hawks."
+    "Kuzma (right external oblique muscle strain) is out for Friday's game against the 76ers."
    ],
    "Milwaukee Bucks|Myles Turner": [
     "Out",
@@ -1104,7 +1122,7 @@
    "Milwaukee Bucks|Ryan Rollins": [
     "Day-To-Day",
     "G",
-    "Rollins (lumbar spine spasm) is out for Thursday's game against the Hawks."
+    "Rollins (lumbar spine spasm) is questionable for Friday's game against the 76ers."
    ],
    "Minnesota Timberwolves|Anthony Edwards": [
     "Out",
@@ -1826,7 +1844,7 @@
    "Buffalo Bills|Dalton Kincaid": [
     "Questionable",
     "TE",
-    "Kincaid (hip) was on the practice field Friday after missing Thursday's session, Joe Buscaglia of The Athletic reports."
+    "Kincaid (hip) is listed as questionable for Sunday's game against the Dolphins, Joe Buscaglia of The Athletic reports."
    ],
    "Buffalo Bills|Dawson Knox": [
     "Out",
@@ -2326,7 +2344,7 @@
    "Cleveland Browns|Denzel Boston": [
     "Active",
     "WR",
-    "Boston (hamstring) was on the field for Friday's practice, Chris Easterling of the Akron Beacon Journal reports."
+    "Boston (hamstring) doesn't  carry an injury designation for Sunday's game against the Colts, Kelsey Russo of the Browns&#39; official site reports."
    ],
    "Cleveland Browns|Denzel Ward": [
     "Active",
@@ -4694,9 +4712,9 @@
     "Shipley (abdomen) was a non-participant at Thursday's practice."
    ],
    "Pittsburgh Steelers|Chris Boswell": [
-    "Questionable",
+    "Active",
     "PK",
-    "Boswell (illness) logged a limited practice Thursday, Teresa Varley of the Steelers' official site reports."
+    "Boswell (illness) doesn't have an injury designation for Sunday's game at Tennessee, Brooke Pryor of ESPN.com reports."
    ],
    "Pittsburgh Steelers|Cooper Rush": [
     "Active",
@@ -4774,14 +4792,14 @@
     "Pittman caught one pass for four yards on one target in Sunday's 16-6 loss to the Panthers."
    ],
    "Pittsburgh Steelers|Nick Herbig": [
-    "Questionable",
+    "Active",
     "LB",
-    "questionable"
+    ""
    ],
    "Pittsburgh Steelers|Pat Freiermuth": [
-    "Questionable",
+    "Active",
     "TE",
-    "Freiermuth  (knee/hamstring) was limited at practice Thursday."
+    "Freiermuth (knee/hamstring) doesn't have an injury designation for Sunday's game at Tennessee, Brooke Pryor of ESPN.com reports."
    ],
    "Pittsburgh Steelers|Patrick Queen": [
     "Active",
@@ -4799,9 +4817,9 @@
     "Dowdle carried the ball seven times for 20 yards and caught one of four targets for 11 yards in Sunday's 16-6 loss to the Panthers."
    ],
    "Pittsburgh Steelers|Robert Tonyan": [
-    "Questionable",
+    "Active",
     "TE",
-    "questionable"
+    ""
    ],
    "Pittsburgh Steelers|Roman Wilson": [
     "Active",
@@ -5535,11 +5553,6 @@
     "C",
     "Bedard underwent successful shoulder surgery Monday and is expected to make a full recovery in approximately four months, the Blackhawks announced."
    ],
-   "Chicago Blackhawks|Patrick Kane": [
-    "Day-To-Day",
-    "RW",
-    "day-to-day"
-   ],
    "Colorado Avalanche|Mackenzie Blackwood": [
     "Injured Reserve",
     "G",
@@ -5664,11 +5677,6 @@
     "Injured Reserve",
     "D",
     "Guhle (upper body) will join the Habs for their three-game road trip, Stu Cowan of The Montreal Gazette reports Thursday."
-   ],
-   "Nashville Predators|Ryan O'Reilly": [
-    "Out",
-    "C",
-    "out"
    ],
    "New Jersey Devils|Anton Silaev": [
     "Injured Reserve",
@@ -5798,12 +5806,7 @@
    "San Jose Sharks|Michael Misa": [
     "Day-To-Day",
     "C",
-    "day-to-day"
-   ],
-   "San Jose Sharks|Yaroslav Askarov": [
-    "Injured Reserve",
-    "G",
-    "Askarov (hand) is considered day-to-day, Sheng Peng of San Jose Hockey Now reports Thursday."
+    "Misa (upper body) is expected to be a game-time decision Friday versus Philadelphia, per Curtis Pashelka of The San Jose Mercury News."
    ],
    "San Jose Sharks|Zack Ostapchuk": [
     "Injured Reserve",
@@ -5831,9 +5834,9 @@
     "Krug (ankle) was placed on long-term injured reserve by the Blues on Monday, per PuckPedia."
    ],
    "Tampa Bay Lightning|Brandon Hagel": [
-    "Day-To-Day",
+    "Out",
     "LW",
-    "day-to-day"
+    "Hagel (lower body) will miss Saturday's tilt against Buffalo, per Erik Erlendsson of LightningInsider.com."
    ],
    "Tampa Bay Lightning|Conor Geekie": [
     "Injured Reserve",
@@ -5886,9 +5889,9 @@
     "Wood (undisclosed) was transferred to long-term injured reserve Wednesday, David Alter of The Hockey News reports."
    ],
    "Toronto Maple Leafs|Nick Paul": [
-    "Day-To-Day",
+    "Injured Reserve",
     "LW",
-    "Paul (lower body) won't return to Wednesday's game versus the Kings."
+    "Paul (lower body) was put on injured reserve Friday."
    ],
    "Toronto Maple Leafs|William Villeneuve": [
     "Injured Reserve",
@@ -5988,17 +5991,17 @@
   }
  },
  "last_counts": {
-  "big_trades": 28,
+  "big_trades": 84,
   "box_score_rows": 0,
   "game_injury_rows": 0,
-  "injury_changes": 11,
+  "injury_changes": 6,
   "sec_new_reports": 0,
   "sec_symbols": 0,
-  "sports_news": 3,
-  "stock_news": 17,
-  "world_news": 27
+  "sports_news": 5,
+  "stock_news": 13,
+  "world_news": 15
  },
- "last_run": "2027-01-01T18:52:24+00:00",
+ "last_run": "2027-01-01T19:19:56+00:00",
  "sec": {},
  "sec_cik": {
   "AAPL": 320193,
@@ -6033,41 +6036,8 @@
  },
  "sec_cik_at": "2026-12-28T04:28:29+00:00",
  "sec_cursor": 6,
- "seconds": 5.6,
+ "seconds": 7.2,
  "seen_ids": [
-  "effce938f3a8",
-  "0bb67c099a7b",
-  "dc72871ae51b",
-  "00f471ee7a61",
-  "e7f2ac002d96",
-  "3b297f3ea544",
-  "c2557454c5c6",
-  "69b6b2ce1925",
-  "44999fbf05f7",
-  "0c5214deb407",
-  "dc8129a0f4d3",
-  "6d92f25b6a88",
-  "1a5381fa078b",
-  "5e001aef06ae",
-  "77c75aa46dd4",
-  "66964ad1a41c",
-  "00880bace461",
-  "1a2f107c8a35",
-  "56409b7bebd8",
-  "4611061f19bb",
-  "8e61474ae745",
-  "92f2ca52f377",
-  "6349963713e3",
-  "f012b0626a0d",
-  "b2290116bbdf",
-  "8fc1a4e8c423",
-  "7e192070107c",
-  "ca498c33b58e",
-  "277b9b5de6e6",
-  "f34d65036f94",
-  "883411fb7d3b",
-  "f31a41c27ab0",
-  "2895aaecb907",
   "45328951eb85",
   "805d6a1096e9",
   "3410438f108c",
@@ -21034,9 +21004,42 @@
   "7e2af3d538b1",
   "b00f8bf322ee",
   "75e0b0dc6128",
-  "a38b25c8df0c"
+  "a38b25c8df0c",
+  "48fa6f758286",
+  "ada273547ef7",
+  "11c5510e8ea1",
+  "b33bf717c3e4",
+  "87e5ad15e435",
+  "05caabb82a2f",
+  "3b56b15bf525",
+  "388af8dabf4e",
+  "72410ea4c4fb",
+  "b6aab94bf43a",
+  "ab3171cc1ff6",
+  "3295eccbc302",
+  "c8dc0932f1d0",
+  "cf2e81deff93",
+  "69b986429168",
+  "9d3b66666e51",
+  "4c633d14028f",
+  "a558bd0e291d",
+  "fe9922e8cd71",
+  "f38cf81c8ec0",
+  "7695fbd005d3",
+  "df71c7e523bc",
+  "89ac397b784d",
+  "cfdcbd5a0f1c",
+  "7f0557d885d2",
+  "90183ee9602b",
+  "779ebd1ca6e2",
+  "67c96bcdf73d",
+  "7f58c67da22a",
+  "4e1b955d6a7a",
+  "b404d05982f9",
+  "1d99631546a6",
+  "ec6ebad58326"
  ],
  "standings_at": "2027-01-01T09:12:00+00:00",
- "stock_cursor": 12,
- "trades_since": "2027-01-01T18:53:54.072477Z"
+ "stock_cursor": 24,
+ "trades_since": "2027-01-01T19:21:29.490885Z"
 }
