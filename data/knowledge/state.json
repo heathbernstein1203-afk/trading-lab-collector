@@ -741,7 +741,8 @@
   "401874431",
   "401910234",
   "401873156",
-  "401893041"
+  "401893041",
+  "401874320"
  ],
  "earnings": {},
  "earnings_at": "2027-01-01T11:01:37+00:00",
@@ -751,7 +752,7 @@
     "Day-To-Day",
     "F",
     "Davis (trade pending) will not play in Wednesday's game against the Rockets, Anthony Slater of ESPN.com reports.",
-    8
+    9
    ]
   },
   "NFL": {
@@ -759,24 +760,42 @@
     "Active",
     "WR",
     "",
-    4
+    5
    ],
    "Kansas City Chiefs|Garrett Nussmeier": [
     "Active",
     "QB",
     "Nussmeier (coach's decision) is inactive but will serve as the Chiefs' emergency third quarterback against the 49ers on Sunday.",
-    4
+    5
    ],
    "Miami Dolphins|Chris Bell": [
     "Active",
     "WR",
     "Bell caught four of his five targets for 32 yards, logged one carry for 34 yards and fumbled once in the Dolphins' 22-20 loss to the Chargers on Sunday.",
-    10
+    11
    ],
    "Minnesota Vikings|Jordan Mason": [
     "Active",
     "RB",
     "Mason rushed 10 times for 52 yards and brought in both targets for 13 yards in the Vikings' 17-10 loss to the Commanders on Saturday.",
+    2
+   ],
+   "Tampa Bay Buccaneers|Alex Anzalone": [
+    "Active",
+    "LB",
+    "Anzalone (ankle) is active for Sunday's game against the Falcons.",
+    1
+   ],
+   "Tampa Bay Buccaneers|Justin Skule": [
+    "Active",
+    "OT",
+    "Skule (calf) is active for Sunday's game against the Falcons.",
+    1
+   ],
+   "Tampa Bay Buccaneers|Sean Tucker": [
+    "Active",
+    "RB",
+    "Tucker rushed 30 times for 125 yards and a touchdown and brought in three of four targets for four yards in the Buccaneers' 26-9 win over the Falcons on Sunday.",
     1
    ]
   },
@@ -785,31 +804,31 @@
     "Day-To-Day",
     "RW",
     "day-to-day",
-    3
+    4
    ],
    "Detroit Red Wings|Sam Montembeault": [
     "Injured Reserve",
     "G",
     "Montembeault (lower body) was reassigned to AHL Grand Rapids on a conditioning assignment Thursday.",
-    9
+    10
    ],
    "Nashville Predators|Ross Colton": [
     "Day-To-Day",
     "C",
     "day-to-day",
-    4
+    5
    ],
    "Nashville Predators|Ryan O'Reilly": [
     "Out",
     "C",
     "out",
-    3
+    4
    ],
    "San Jose Sharks|Yaroslav Askarov": [
     "Injured Reserve",
     "G",
     "Askarov (hand) is considered day-to-day, Sheng Peng of San Jose Hockey Now reports Thursday.",
-    3
+    4
    ]
   }
  },
@@ -2093,9 +2112,9 @@
     "Etienne recorded 44 yards as a kick returner and 12 yards as a punt returner during Sunday's 16-6 win over the Steelers."
    ],
    "Chicago Bears|Buddy Johnson": [
-    "Questionable",
+    "Out",
     "LB",
-    "questionable"
+    "out"
    ],
    "Chicago Bears|Cairo Santos": [
     "Active",
@@ -2108,9 +2127,9 @@
     "Williams completed 17 of 28 passes for 120 yards and a touchdown in Friday's 21-19 win over the Packers. He also gained six yards on five carries and lost a fumble."
    ],
    "Chicago Bears|Cam Lewis": [
-    "Questionable",
+    "Active",
     "CB",
-    "Lewis registered six tackles (three solo) and two pass defenses (including an interception) during the Bears' 21-19 win over the Packers on Christmas Day."
+    ""
    ],
    "Chicago Bears|Case Keenum": [
     "Active",
@@ -2118,9 +2137,9 @@
     ""
    ],
    "Chicago Bears|Clark Phillips III": [
-    "Questionable",
+    "Active",
     "CB",
-    "Phillips (knee) was a limited participant in Wednesday's practice."
+    ""
    ],
    "Chicago Bears|Coby Bryant": [
     "Injured Reserve",
@@ -2138,14 +2157,14 @@
     "questionable"
    ],
    "Chicago Bears|Dillon Thieneman": [
-    "Questionable",
+    "Active",
     "S",
-    "Thieneman (hamstring) was limited in practice Thursday."
+    ""
    ],
    "Chicago Bears|Garrett Bradbury": [
-    "Questionable",
+    "Active",
     "C",
-    "questionable"
+    ""
    ],
    "Chicago Bears|Jahdae Walker": [
     "Active",
@@ -2163,9 +2182,9 @@
     "Simmons recorded nine tackles (two solo), including 1.0 sacks, during the Bears' 21-19 win over the Packers on Christmas Day."
    ],
    "Chicago Bears|Jonah Jackson": [
-    "Questionable",
+    "Active",
     "G",
-    "Jackson (Back) did not participate in Wednesday's practice."
+    ""
    ],
    "Chicago Bears|Jordan van den Berg": [
     "Active",
@@ -2183,9 +2202,9 @@
     "Bears head coach Ben Johnson confirmed Tuesday that Monangai (knee) \"will miss some time\" after sustaining a left MCL sprain in Friday's 21-19 win over the Packers, Chris Emma of 104.3 The Score Chicago reports."
    ],
    "Chicago Bears|Kyler Gordon": [
-    "Doubtful",
+    "Out",
     "CB",
-    "Bears head coach Ben Johnson said Gordon (hamstring) won't practice Wednesday and \"is going to be a little bit longer\" than fellow defensive backs Coby Bryant (knee) and Clark Phillips (knee) in returning to game action, Chris Emma of 104.3 The Score Chicago reports."
+    "out"
    ],
    "Chicago Bears|Luther Burden III": [
     "Active",
@@ -2368,14 +2387,14 @@
     "Mascarenas-Arnold posted seven tackles (three solo), including 1.0 sacks, one pass defense and one forced fumble during the Browns' 23-20 overtime loss to the Ravens on Sunday."
    ],
    "Cleveland Browns|Elgton Jenkins": [
-    "Questionable",
+    "Active",
     "C",
-    "questionable"
+    ""
    ],
    "Cleveland Browns|Emmanuel McNeil-Warren": [
-    "Questionable",
+    "Active",
     "S",
-    "questionable"
+    ""
    ],
    "Cleveland Browns|Grant Delpit": [
     "Questionable",
@@ -2383,9 +2402,9 @@
     "questionable"
    ],
    "Cleveland Browns|Jared Verse": [
-    "Questionable",
+    "Active",
     "DE",
-    "Verse (knee) posted 10 tackles (five solo), including 1.0 sacks, and one forced fumble during the Browns' 23-20 overtime loss to the Ravens on Sunday."
+    ""
    ],
    "Cleveland Browns|Justin Jefferson": [
     "Active",
@@ -2408,24 +2427,24 @@
     "The Browns placed Collins (Achilles) on injured reserve Tuesday."
    ],
    "Cleveland Browns|Mason Graham": [
-    "Questionable",
+    "Active",
     "DT",
-    "questionable"
+    ""
    ],
    "Cleveland Browns|Mekhi Blackmon": [
-    "Questionable",
+    "Active",
     "CB",
-    "questionable"
+    ""
    ],
    "Cleveland Browns|Mike Hall Jr.": [
-    "Questionable",
+    "Active",
     "DT",
-    "Browns' head coach said Monday that Hall (concussion) is expected to return to practice in preparation for Week 17, NFL reporter Andrew Siciliano reports."
+    ""
    ],
    "Cleveland Browns|Myles Harden": [
-    "Questionable",
+    "Active",
     "CB",
-    "questionable"
+    ""
    ],
    "Cleveland Browns|Parker Brailsford": [
     "Active",
@@ -2443,9 +2462,9 @@
     "Sanders logged one carry for three yards, caught his lone target for one yard and returned one kickoff for 16 yards during the Browns' 23-20 overtime loss to the Ravens on Sunday."
    ],
    "Cleveland Browns|Ronnie Hickman": [
-    "Questionable",
+    "Active",
     "S",
-    "questionable"
+    ""
    ],
    "Cleveland Browns|Taylen Green": [
     "Active",
@@ -2463,9 +2482,9 @@
     "out"
    ],
    "Cleveland Browns|Tytus Howard": [
-    "Questionable",
+    "Active",
     "OT",
-    "questionable"
+    ""
    ],
    "Dallas Cowboys|Ameer Speed": [
     "Questionable",
@@ -2790,7 +2809,7 @@
    "Detroit Lions|Jahmyr Gibbs": [
     "Questionable",
     "RB",
-    "Gibbs (ankle) is practicing Friday, and Lions coach Dan Campbell said the running back is \"good to go\" for Sunday's game against the Bears, Nolan Bianchi of The Detroit News reports."
+    "Gibbs (ankle) said Friday that he isn't dealing with any soreness in his ankle and that his absence from Thursday's practice was purely precautionary, Jeremy Reisman of PrideOfDetroit.com reports."
    ],
    "Detroit Lions|Jake Bates": [
     "Active",
@@ -3080,7 +3099,7 @@
    "Houston Texans|Woody Marks": [
     "Questionable",
     "RB",
-    "Marks (ankle) was present for Friday's practice, Jonathan M. Alexander of the Houston Chronicle reports."
+    "Marks (ankle) did not practice Friday, Jonathan M. Alexander of the Houston Chronicle reports."
    ],
    "Houston Texans|Wyatt Teller": [
     "Active",
@@ -3168,9 +3187,9 @@
     "Taylor carried the ball 13 times for 62 yards and a touchdown and caught one of two targets for three yards in Saturday's 41-23 loss to the Bengals."
    ],
    "Indianapolis Colts|Justin Walley": [
-    "Questionable",
+    "Active",
     "CB",
-    "questionable"
+    ""
    ],
    "Indianapolis Colts|Laquon Treadwell": [
     "Active",
@@ -3390,7 +3409,7 @@
    "Kansas City Chiefs|Jadon Canady": [
     "Out",
     "CB",
-    "Canady (shoulder) has been ruled out for Saturday's battle against the Chargers."
+    "Canady (shoulder) has been ruled out for Saturday's game against the Chargers."
    ],
    "Kansas City Chiefs|Josh Downs": [
     "Active",
@@ -3513,7 +3532,7 @@
     "questionable"
    ],
    "Las Vegas Raiders|Ian Thomas": [
-    "Questionable",
+    "Out",
     "TE",
     "Thomas (concussion) didn't take part in practice Thursday, Ryan McFadden of ESPN.com reports."
    ],
@@ -3743,7 +3762,7 @@
     "Daniels caught his lone pass for three yards during the Rams' 20-13 loss to the Seahawks on Friday."
    ],
    "Los Angeles Rams|Colby Parkinson": [
-    "Questionable",
+    "Active",
     "TE",
     "Parkinson (hip) didn't practice Thursday, Greg Beacham of the Associated Press reports."
    ],
@@ -3763,9 +3782,9 @@
     ""
    ],
    "Los Angeles Rams|Emmanuel Forbes Jr.": [
-    "Questionable",
+    "Active",
     "CB",
-    "Forbes sustained a dislocated elbow in Friday's 20-13 loss to the Seahawks, Cameron DaSilva of Rams Wire reports."
+    ""
    ],
    "Los Angeles Rams|Josh Wallace": [
     "Active",
@@ -3808,9 +3827,9 @@
     "Garrett (knee) didn't take part in Thursday's practice."
    ],
    "Los Angeles Rams|Omar Speights": [
-    "Doubtful",
+    "Out",
     "LB",
-    "doubtful"
+    "out"
    ],
    "Los Angeles Rams|Quentin Lake": [
     "Active",
@@ -4238,9 +4257,9 @@
     "Estime (illness) is listed as questionable for Sunday's game against the Falcons, Matthew Paras of The New Orleans Times-Picayune reports."
    ],
    "New Orleans Saints|Barion Brown": [
-    "Questionable",
+    "Active",
     "WR",
-    "questionable"
+    ""
    ],
    "New Orleans Saints|Bryce Lance": [
     "Active",
@@ -4273,9 +4292,9 @@
     "Stutsman recorded 10 tackles (five solo) and a fumble recovery during the Saints' 41-16 win over the Cardinals in Week 16."
    ],
    "New Orleans Saints|David Edwards": [
-    "Questionable",
+    "Active",
     "G",
-    "questionable"
+    ""
    ],
    "New Orleans Saints|Devaughn Vele": [
     "Active",
@@ -5092,15 +5111,15 @@
     "RB",
     "Charbonnet (concussion) was a full practice participant Thursday, John Boyle of the Seahawks' official site reports."
    ],
+   "Tampa Bay Buccaneers|A'Shawn Robinson": [
+    "Questionable",
+    "DT",
+    "questionable"
+   ],
    "Tampa Bay Buccaneers|Al-Quadin Muhammad": [
     "Active",
     "LB",
     ""
-   ],
-   "Tampa Bay Buccaneers|Alex Anzalone": [
-    "Active",
-    "LB",
-    "Anzalone (ankle) is active for Sunday's game against the Falcons."
    ],
    "Tampa Bay Buccaneers|Antoine Winfield Jr.": [
     "Injured Reserve",
@@ -5147,10 +5166,20 @@
     "QB",
     ""
    ],
+   "Tampa Bay Buccaneers|Elijah Simmons": [
+    "Questionable",
+    "DT",
+    "questionable"
+   ],
    "Tampa Bay Buccaneers|Emeka Egbuka": [
     "Active",
     "WR",
     "Egbuka brought in eight of nine targets for 89 yards and a touchdown in the Buccaneers' 26-9 win over the Falcons on Sunday."
+   ],
+   "Tampa Bay Buccaneers|Graham Barton": [
+    "Out",
+    "C",
+    "out"
    ],
    "Tampa Bay Buccaneers|Jack Pyburn": [
     "Active",
@@ -5158,9 +5187,9 @@
     ""
    ],
    "Tampa Bay Buccaneers|Jacob Parrish": [
-    "Questionable",
+    "Out",
     "CB",
-    "Parrish (concussion) was estimated as a nonparticipant in Wednesday's practice walkthrough."
+    "out"
    ],
    "Tampa Bay Buccaneers|Jalen McMillan": [
     "Active",
@@ -5177,20 +5206,10 @@
     "LB",
     "The Buccaneers placed Trotter (knee - ACL) on injured reserve Wednesday, Scott Smith of the team's official site reports."
    ],
-   "Tampa Bay Buccaneers|Justin Skule": [
-    "Active",
-    "OT",
-    "Skule (calf) is active for Sunday's game against the Falcons."
-   ],
    "Tampa Bay Buccaneers|Kenny Gainwell": [
     "Injured Reserve",
     "RB",
     "According to head coach Todd Bowles, Gainwell (shoulder) is not expected to return to the active roster this season, Scott Smith of the Buccaneers' official site reports."
-   ],
-   "Tampa Bay Buccaneers|Sean Tucker": [
-    "Active",
-    "RB",
-    "Tucker rushed 30 times for 125 yards and a touchdown and brought in three of four targets for four yards in the Buccaneers' 26-9 win over the Falcons on Sunday."
    ],
    "Tampa Bay Buccaneers|Ted Hurst III": [
     "Active",
@@ -5897,7 +5916,7 @@
    "Toronto Maple Leafs|Nick Paul": [
     "Injured Reserve",
     "LW",
-    "Paul (lower body) was put on injured reserve Friday."
+    "Paul (lower body) is considered week-by-week, David Alter of The Hockey News reports Friday."
    ],
    "Toronto Maple Leafs|William Villeneuve": [
     "Injured Reserve",
@@ -5997,17 +6016,17 @@
   }
  },
  "last_counts": {
-  "big_trades": 113,
-  "box_score_rows": 0,
+  "big_trades": 47,
+  "box_score_rows": 84,
   "game_injury_rows": 0,
-  "injury_changes": 11,
+  "injury_changes": 27,
   "sec_new_reports": 0,
   "sec_symbols": 0,
-  "sports_news": 6,
-  "stock_news": 12,
-  "world_news": 19
+  "sports_news": 1,
+  "stock_news": 11,
+  "world_news": 18
  },
- "last_run": "2027-01-01T20:15:15+00:00",
+ "last_run": "2027-01-01T20:42:42+00:00",
  "sec": {},
  "sec_cik": {
   "AAPL": 320193,
@@ -6042,38 +6061,8 @@
  },
  "sec_cik_at": "2026-12-28T04:28:29+00:00",
  "sec_cursor": 6,
- "seconds": 6.7,
+ "seconds": 8.7,
  "seen_ids": [
-  "6abd0b3806c1",
-  "d8a4b44ad31f",
-  "b47dfca029d9",
-  "0e3f5c1ed3b9",
-  "6285225dab8c",
-  "5869d031d9b0",
-  "2af98fb2b682",
-  "3a790bc04c84",
-  "f1c62cb832e4",
-  "1dec9fe97191",
-  "95dc74ba2328",
-  "1620af0c4f75",
-  "ced580441e46",
-  "a2d55d0f9340",
-  "bbdfff3d1c97",
-  "78b962471e8e",
-  "9d1af1ac5abd",
-  "2ecdb8d409e0",
-  "3d2514e2dc08",
-  "c86297e49f56",
-  "4137694df214",
-  "d70a3b249080",
-  "66164df4c4f7",
-  "99f77099b565",
-  "c00c3bb405c1",
-  "bac70a2a5a36",
-  "9e03b18e0f94",
-  "4234ec839f1e",
-  "cdc595361e74",
-  "167a9afebdd7",
   "a4852553460d",
   "5ee08c5d5361",
   "3bd84058963c",
@@ -21043,9 +21032,39 @@
   "b2dfea1b8fea",
   "206790535dcf",
   "b61fbe56214d",
-  "ed108c15c0bc"
+  "ed108c15c0bc",
+  "ea5049caebc4",
+  "1f35efe04240",
+  "d3260cfa823c",
+  "551ae496d8ae",
+  "de3a55419c7d",
+  "afb84c501e96",
+  "136878320633",
+  "17008e2a44b9",
+  "f3df8def8d90",
+  "343e1ba5425c",
+  "eeca8a88a4a1",
+  "74acf34a4d53",
+  "f6e66c987d65",
+  "5635fc9370d2",
+  "f837f3ac9167",
+  "60c995261276",
+  "c81370462255",
+  "c278dc877765",
+  "68d0f21405c9",
+  "0ed758b75212",
+  "2997d3cb0d7b",
+  "1c071d2230fa",
+  "c9dc9440ff74",
+  "87df08f16202",
+  "2241eef83fd4",
+  "1e77ffb000e2",
+  "bb5172b157be",
+  "d6030fb413a1",
+  "7c2c81cf4473",
+  "513a038cff13"
  ],
  "standings_at": "2027-01-01T09:12:00+00:00",
- "stock_cursor": 0,
- "trades_since": "2027-01-01T20:16:45.953222Z"
+ "stock_cursor": 12,
+ "trades_since": "2027-01-01T20:44:19.783619Z"
 }
