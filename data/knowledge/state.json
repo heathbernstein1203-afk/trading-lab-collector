@@ -751,15 +751,27 @@
     "Day-To-Day",
     "F",
     "Davis (trade pending) will not play in Wednesday's game against the Rockets, Anthony Slater of ESPN.com reports.",
-    4
+    5
    ]
   },
   "NFL": {
+   "Cleveland Browns|Isaiah Bond": [
+    "Active",
+    "WR",
+    "",
+    1
+   ],
+   "Kansas City Chiefs|Garrett Nussmeier": [
+    "Active",
+    "QB",
+    "Nussmeier (coach's decision) is inactive but will serve as the Chiefs' emergency third quarterback against the 49ers on Sunday.",
+    1
+   ],
    "Miami Dolphins|Chris Bell": [
     "Active",
     "WR",
     "Bell caught four of his five targets for 32 yards, logged one carry for 34 yards and fumbled once in the Dolphins' 22-20 loss to the Chargers on Sunday.",
-    6
+    7
    ]
   },
   "NHL": {
@@ -767,7 +779,13 @@
     "Injured Reserve",
     "G",
     "Montembeault (lower body) was reassigned to AHL Grand Rapids on a conditioning assignment Thursday.",
-    5
+    6
+   ],
+   "Nashville Predators|Ross Colton": [
+    "Day-To-Day",
+    "C",
+    "day-to-day",
+    1
    ]
   }
  },
@@ -1558,7 +1576,7 @@
    "Atlanta Falcons|Bijan Robinson": [
     "Active",
     "RB",
-    "Robinson (knee) practiced fully Wednesday, Tori McElhaney of the Falcons' official site reports."
+    "Robinson (knee) has been cleared to play in Sunday's game against the Saints."
    ],
    "Atlanta Falcons|Billy Bowman Jr.": [
     "Injured Reserve",
@@ -1603,7 +1621,7 @@
    "Atlanta Falcons|Drake London": [
     "Active",
     "WR",
-    "London (concussion) was a full participant at Thursday's practice, Tori McElhaney of the Falcons' official site reports."
+    "London (concussion) doesn't have a designation for Sunday's game against the Saints, Tori McElhaney of the Falcons' official site reports."
    ],
    "Atlanta Falcons|Gervon Dexter Sr.": [
     "Questionable",
@@ -1648,7 +1666,7 @@
    "Atlanta Falcons|Kyle Pitts Sr.": [
     "Active",
     "TE",
-    "Pitts (foot) practiced in a limited capacity Thursday, Tori McElhaney of the Falcons' official site reports."
+    "Pitts (foot) doesn't have a designation for Sunday's game versus the Saints, Tori McElhaney of the Falcons' official site reports."
    ],
    "Atlanta Falcons|Michael Penix Jr.": [
     "Injured Reserve",
@@ -1801,9 +1819,9 @@
     "Flowers brought in seven of 11 targets for 120 yards and recorded a 39-yard gain on his one carry in the Ravens' 37-30 overtime loss to the Bengals on Thursday."
    ],
    "Buffalo Bills|DJ Moore": [
-    "Questionable",
+    "Out",
     "WR",
-    "Moore (knee) wasn't spotted at Friday's practice, Joe Buscaglia of The Athletic reports."
+    "Head coach Joe Brady said that Moore (knee) will be ruled out for Sunday's game against the Dolphins, Katherine Fitzgerald of The Buffalo News reports."
    ],
    "Buffalo Bills|Dalton Kincaid": [
     "Questionable",
@@ -1811,9 +1829,9 @@
     "Kincaid (hip) was on the practice field Friday after missing Thursday's session, Joe Buscaglia of The Athletic reports."
    ],
    "Buffalo Bills|Dawson Knox": [
-    "Questionable",
+    "Out",
     "TE",
-    "Knox (ankle) did not participate in practice Wednesday, C. Isaiah Smalls II of the Miami Herald reports."
+    "out"
    ],
    "Buffalo Bills|DeWayne Carter": [
     "Questionable",
@@ -1861,9 +1879,9 @@
     ""
    ],
    "Buffalo Bills|Keleki Latu": [
-    "Questionable",
+    "Out",
     "TE",
-    "questionable"
+    "out"
    ],
    "Buffalo Bills|Keon Coleman": [
     "Active",
@@ -2300,8 +2318,13 @@
     "WR",
     "Higgins secured seven of 13 targets for 106 yards in the Bengals' 37-30 overtime win over the Ravens on Thursday."
    ],
-   "Cleveland Browns|Denzel Boston": [
+   "Cleveland Browns|Blake Whiteheart": [
     "Questionable",
+    "TE",
+    "questionable"
+   ],
+   "Cleveland Browns|Denzel Boston": [
+    "Active",
     "WR",
     "Boston (hamstring) was on the field for Friday's practice, Chris Easterling of the Akron Beacon Journal reports."
    ],
@@ -2334,11 +2357,6 @@
     "Questionable",
     "S",
     "questionable"
-   ],
-   "Cleveland Browns|Isaiah Bond": [
-    "Active",
-    "WR",
-    ""
    ],
    "Cleveland Browns|Jared Verse": [
     "Questionable",
@@ -2416,9 +2434,9 @@
     "Wallace failed to catch either of his two targets in Sunday's 23-20 overtime loss to the Ravens."
    ],
    "Cleveland Browns|Tyson Campbell": [
-    "Doubtful",
+    "Out",
     "CB",
-    "Browns head coach Todd Monken said that Campbell (knee) will not practice Wednesday, and he doesn't expect him to play Sunday versus the Colts, Chris Easterling of the Akron Beacon Journal reports."
+    "out"
    ],
    "Cleveland Browns|Tytus Howard": [
     "Questionable",
@@ -3305,6 +3323,11 @@
     "DE",
     "Gillotte recorded four tackles (two solo), including 2.0 sacks, one pass defense and a forced fumble during the Chiefs' 20-9 win over the 49ers on Sunday."
    ],
+   "Kansas City Chiefs|Bryson Eason": [
+    "Out",
+    "DT",
+    "out"
+   ],
    "Kansas City Chiefs|Cyrus Allen": [
     "Active",
     "WR",
@@ -3335,15 +3358,10 @@
     "OT",
     ""
    ],
-   "Kansas City Chiefs|Garrett Nussmeier": [
-    "Active",
-    "QB",
-    "Nussmeier (coach's decision) is inactive but will serve as the Chiefs' emergency third quarterback against the 49ers on Sunday."
-   ],
    "Kansas City Chiefs|Harrison Butker": [
-    "Active",
+    "Out",
     "PK",
-    "Butker (coach's decision) is inactive for Sunday's game against the 49ers."
+    "out"
    ],
    "Kansas City Chiefs|Jadon Canady": [
     "Out",
@@ -4081,9 +4099,9 @@
     ""
    ],
    "New England Patriots|Darius Muasau": [
-    "Questionable",
+    "Out",
     "LB",
-    "Muasau (shoulder) has been ruled out for the remainder of Sunday's game against the Jets, Doug Kyed of the Boston Herald reports."
+    "out"
    ],
    "New England Patriots|DeMario Douglas": [
     "Active",
@@ -4106,9 +4124,9 @@
     "Raridon did not get any targets or touches Sunday in a blowout loss to the Jets."
    ],
    "New England Patriots|Eric Gregory": [
-    "Questionable",
+    "Out",
     "DT",
-    "questionable"
+    "out"
    ],
    "New England Patriots|Erick Hunter": [
     "Questionable",
@@ -4173,7 +4191,7 @@
    "New England Patriots|TreVeyon Henderson": [
     "Injured Reserve",
     "RB",
-    "Henderson (illness) was not spotted during the media-access portion of Friday's practice, Doug Kyed of the Boston Herald reports."
+    "Patriots head coach Mike Vrabel noted Friday that Henderson (illness) will be ruled out for Sunday's game against the Broncos, Doug Kyed of the Boston Herald reports."
    ],
    "New Orleans Saints|Alvin Kamara": [
     "Active",
@@ -5647,10 +5665,10 @@
     "D",
     "Guhle (upper body) will join the Habs for their three-game road trip, Stu Cowan of The Montreal Gazette reports Thursday."
    ],
-   "Nashville Predators|Ross Colton": [
-    "Day-To-Day",
+   "Nashville Predators|Ryan O'Reilly": [
+    "Out",
     "C",
-    "day-to-day"
+    "out"
    ],
    "New Jersey Devils|Anton Silaev": [
     "Injured Reserve",
@@ -5970,17 +5988,17 @@
   }
  },
  "last_counts": {
-  "big_trades": 69,
+  "big_trades": 28,
   "box_score_rows": 0,
   "game_injury_rows": 0,
-  "injury_changes": 9,
+  "injury_changes": 11,
   "sec_new_reports": 0,
   "sec_symbols": 0,
-  "sports_news": 2,
-  "stock_news": 19,
-  "world_news": 31
+  "sports_news": 3,
+  "stock_news": 17,
+  "world_news": 27
  },
- "last_run": "2027-01-01T18:24:39+00:00",
+ "last_run": "2027-01-01T18:52:24+00:00",
  "sec": {},
  "sec_cik": {
   "AAPL": 320193,
@@ -6015,55 +6033,8 @@
  },
  "sec_cik_at": "2026-12-28T04:28:29+00:00",
  "sec_cursor": 6,
- "seconds": 9.6,
+ "seconds": 5.6,
  "seen_ids": [
-  "62b7c49a876a",
-  "00b55a5b39cf",
-  "962bc5a65a67",
-  "8069dc6b9a6b",
-  "a4fa828ff594",
-  "d7e7c939ef48",
-  "80b71c973dc8",
-  "9f735b335b00",
-  "57719fc4136c",
-  "9fd634f70484",
-  "83444b9e3e6b",
-  "e4fca98e19b8",
-  "1cf5cf02a5f5",
-  "d9147e219458",
-  "9aef9a01f0eb",
-  "5e30eee54310",
-  "70d71a7877ea",
-  "c5f1039a6380",
-  "89e9e69f3e88",
-  "6894e9d06a62",
-  "87e5ad15e435",
-  "47486cb07159",
-  "b925dcd80a8f",
-  "8610bf57ce2e",
-  "56597890f2ae",
-  "7c2b3580ceb9",
-  "cad10bf8c6d8",
-  "3dd2e9cb2254",
-  "103f134ad220",
-  "0947fe8af5b0",
-  "fa437a1b96cc",
-  "8450da00b6b0",
-  "b220e0160e6a",
-  "5cc297ac2e43",
-  "cb3b23ef04fc",
-  "c2420c2c07e9",
-  "b296aec3bef1",
-  "9d9071ee3e56",
-  "b3056c9318cd",
-  "924000d1f49c",
-  "f9ea608ee451",
-  "ac0ad051b26e",
-  "60f2a2306fcb",
-  "28fc0a70ccd0",
-  "444a20a51458",
-  "1663517b7824",
-  "e328a1af5bb2",
   "effce938f3a8",
   "0bb67c099a7b",
   "dc72871ae51b",
@@ -21016,9 +20987,56 @@
   "527a0a1012cb",
   "55418208901e",
   "ec0a00858164",
-  "443af07c7261"
+  "443af07c7261",
+  "45c677bcb769",
+  "649417d741df",
+  "afb22dbecfbe",
+  "7221179255cc",
+  "0ef45068a1fb",
+  "d7d717b25968",
+  "aeca4d80e2f3",
+  "a01e06219d2c",
+  "37f3d3fa33ba",
+  "6396ff5ad849",
+  "cee81a85fc0e",
+  "3f02307e482f",
+  "13667b8bf66c",
+  "795c3094919d",
+  "eacb9aaae34b",
+  "8ffc2dfb5ef2",
+  "e71591af845f",
+  "c89c0455147f",
+  "f04b03448229",
+  "6fdb231660a5",
+  "9e6e413e6679",
+  "8e4aac2d35e9",
+  "af1feeda21a8",
+  "6b3ee307736b",
+  "d8109a6cc8cd",
+  "2e32e299c758",
+  "8ee8e0b76c68",
+  "5d8e1909dc80",
+  "0507b65b33f1",
+  "b70bba0f207c",
+  "76615ac991f1",
+  "807078a86a91",
+  "f441c786a5d7",
+  "d96953935b44",
+  "018d84bb5d9f",
+  "cf0024cbcb3a",
+  "0343219a623f",
+  "167a774383fd",
+  "7f4a2a6552a0",
+  "a648c66b5202",
+  "e65c8e50c3d0",
+  "ddc7f75235f0",
+  "0f07c909df6c",
+  "7e2af3d538b1",
+  "b00f8bf322ee",
+  "75e0b0dc6128",
+  "a38b25c8df0c"
  ],
  "standings_at": "2027-01-01T09:12:00+00:00",
- "stock_cursor": 0,
- "trades_since": "2027-01-01T18:26:13.84644Z"
+ "stock_cursor": 12,
+ "trades_since": "2027-01-01T18:53:54.072477Z"
 }
