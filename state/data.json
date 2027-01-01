@@ -155785,17 +155785,17 @@
    "last_seen": 0.825,
    "league": "NCAAMB",
    "mid": 0.815,
-   "payout": null,
+   "payout": 6.0,
    "placed": "2026-12-31T17:23:39.985131+00:00",
-   "pnl": null,
+   "pnl": 1.01,
    "price": 0.82,
    "qty": 6,
    "series": "KXNCAAMBGAME",
-   "settled": null,
+   "settled": "2027-01-01T01:18:25.391737+00:00",
    "side": "yes",
    "spread": 0.01,
    "start": "2026-12-31T23:00:00+00:00",
-   "status": "open",
+   "status": "won",
    "team": "UC Irvine",
    "ticker": "KXNCAAMBGAME-26DEC31UCILBSU-UCI",
    "volume": 199
@@ -155860,17 +155860,17 @@
    "last_seen": 0.125,
    "league": "",
    "mid": 0.15,
-   "payout": null,
+   "payout": 0.0,
    "placed": "2026-12-31T17:23:39.985131+00:00",
-   "pnl": null,
+   "pnl": -5.26,
    "price": 0.16,
    "qty": 31,
    "series": "KXNCAAWBGAME",
-   "settled": null,
+   "settled": "2027-01-01T01:18:25.391737+00:00",
    "side": "yes",
    "spread": 0.02,
    "start": "2026-12-31T23:00:00+00:00",
-   "status": "open",
+   "status": "lost",
    "team": "Stanford",
    "ticker": "KXNCAAWBGAME-26DEC31STANCLEM-STAN",
    "volume": 633
@@ -155910,17 +155910,17 @@
    "last_seen": 0.725,
    "league": "",
    "mid": 0.745,
-   "payout": null,
+   "payout": 6.0,
    "placed": "2026-12-31T17:23:39.985131+00:00",
-   "pnl": null,
+   "pnl": 1.42,
    "price": 0.75,
    "qty": 6,
    "series": "KXNCAAWBGAME",
-   "settled": null,
+   "settled": "2027-01-01T01:18:25.391737+00:00",
    "side": "yes",
    "spread": 0.01,
    "start": "2026-12-31T23:00:00+00:00",
-   "status": "open",
+   "status": "won",
    "team": "North Carolina",
    "ticker": "KXNCAAWBGAME-26DEC31UNCSYR-UNC",
    "volume": 378
@@ -156726,7 +156726,7 @@
    "volume": 145
   },
   {
-   "close": null,
+   "close": 0.59,
    "cost": 4.56,
    "event": "KXAHLGAME-26DEC312000SANCOA",
    "fair": null,
@@ -156751,7 +156751,7 @@
    "volume": 141
   },
   {
-   "close": null,
+   "close": 0.475,
    "cost": 5.0,
    "event": "KXAHLGAME-26DEC312000SJBONT",
    "fair": null,
@@ -156851,7 +156851,7 @@
    "volume": 53153
   },
   {
-   "close": null,
+   "close": 0.845,
    "cost": 4.2,
    "event": "KXNBAGAME-26DEC31LALNOP",
    "fair": 0.8369,
@@ -156876,7 +156876,7 @@
    "volume": 135472
   },
   {
-   "close": null,
+   "close": 0.445,
    "cost": 4.6,
    "event": "KXNBAGAME-26DEC31MIAOKC",
    "fair": 0.4546,
@@ -156951,7 +156951,7 @@
    "volume": 59027
   },
   {
-   "close": null,
+   "close": 0.815,
    "cost": 4.98,
    "event": "KXNCAAMBGAME-26DEC31UNTWICH",
    "fair": 0.8176,
@@ -157001,7 +157001,7 @@
    "volume": 533
   },
   {
-   "close": null,
+   "close": 0.915,
    "cost": 4.5,
    "event": "KXNCAAWBGAME-26DEC31DUKEUVA",
    "fair": null,
@@ -157026,7 +157026,7 @@
    "volume": 619
   },
   {
-   "close": null,
+   "close": 0.325,
    "cost": 4.8,
    "event": "KXNCAAWBGAME-26DEC31OKLAMISS",
    "fair": null,
@@ -157051,7 +157051,7 @@
    "volume": 1391
   },
   {
-   "close": null,
+   "close": 0.845,
    "cost": 4.2,
    "event": "KXNCAAWBGAME-26DEC31UVUCSB",
    "fair": null,
@@ -157076,7 +157076,7 @@
    "volume": 188
   },
   {
-   "close": null,
+   "close": 0.825,
    "cost": 4.2,
    "event": "KXNFLGAME-26DEC31BALCIN",
    "fair": 0.8466,
@@ -157101,7 +157101,7 @@
    "volume": 1410842
   },
   {
-   "close": null,
+   "close": 0.435,
    "cost": 4.84,
    "event": "KXNHLGAME-26DEC31WPGCGY",
    "fair": 0.4453,
@@ -157126,7 +157126,7 @@
    "volume": 12292
   },
   {
-   "close": null,
+   "close": 0.285,
    "cost": 4.76,
    "event": "KXWTAMATCH-26DEC31KOKBRO",
    "fair": null,
@@ -157151,7 +157151,7 @@
    "volume": 240
   },
   {
-   "close": null,
+   "close": 0.465,
    "cost": 4.8,
    "event": "KXWTAMATCH-26DEC31KUDSRA",
    "fair": null,
@@ -157176,7 +157176,7 @@
    "volume": 454
   },
   {
-   "close": null,
+   "close": 0.685,
    "cost": 4.83,
    "event": "KXWTAMATCH-26DEC31OLIGAD",
    "fair": null,
@@ -157201,7 +157201,7 @@
    "volume": 253
   },
   {
-   "close": null,
+   "close": 0.305,
    "cost": 4.8,
    "event": "KXWTAMATCH-26DEC31SOBNOH",
    "fair": null,
@@ -157251,7 +157251,7 @@
    "volume": 145
   },
   {
-   "close": null,
+   "close": 0.59,
    "cost": 4.56,
    "event": "KXAHLGAME-26DEC312000SANCOA",
    "fair": null,
@@ -157276,7 +157276,7 @@
    "volume": 141
   },
   {
-   "close": null,
+   "close": 0.475,
    "cost": 4.9,
    "event": "KXAHLGAME-26DEC312000SJBONT",
    "fair": null,
@@ -157376,7 +157376,7 @@
    "volume": 63544
   },
   {
-   "close": null,
+   "close": 0.845,
    "cost": 4.98,
    "event": "KXNBAGAME-26DEC31LALNOP",
    "fair": 0.8369,
@@ -157401,7 +157401,7 @@
    "volume": 136614
   },
   {
-   "close": null,
+   "close": 0.445,
    "cost": 4.6,
    "event": "KXNBAGAME-26DEC31MIAOKC",
    "fair": 0.4546,
@@ -157551,7 +157551,7 @@
    "volume": 145
   },
   {
-   "close": null,
+   "close": 0.59,
    "cost": 4.56,
    "event": "KXAHLGAME-26DEC312000SANCOA",
    "fair": null,
@@ -157576,7 +157576,7 @@
    "volume": 141
   },
   {
-   "close": null,
+   "close": 0.475,
    "cost": 4.8,
    "event": "KXAHLGAME-26DEC312000SJBONT",
    "fair": null,
@@ -157651,7 +157651,7 @@
    "volume": 89082
   },
   {
-   "close": null,
+   "close": 0.845,
    "cost": 4.2,
    "event": "KXNBAGAME-26DEC31LALNOP",
    "fair": 0.8369,
@@ -157676,7 +157676,7 @@
    "volume": 143796
   },
   {
-   "close": null,
+   "close": 0.445,
    "cost": 4.6,
    "event": "KXNBAGAME-26DEC31MIAOKC",
    "fair": 0.4546,
@@ -157876,7 +157876,7 @@
    "volume": 185
   },
   {
-   "close": null,
+   "close": 0.59,
    "cost": 4.56,
    "event": "KXAHLGAME-26DEC312000SANCOA",
    "fair": null,
@@ -157901,7 +157901,7 @@
    "volume": 141
   },
   {
-   "close": null,
+   "close": 0.475,
    "cost": 4.8,
    "event": "KXAHLGAME-26DEC312000SJBONT",
    "fair": null,
@@ -157976,7 +157976,7 @@
    "volume": 165991
   },
   {
-   "close": null,
+   "close": 0.845,
    "cost": 4.2,
    "event": "KXNBAGAME-26DEC31LALNOP",
    "fair": 0.8369,
@@ -158001,7 +158001,7 @@
    "volume": 149499
   },
   {
-   "close": null,
+   "close": 0.445,
    "cost": 4.6,
    "event": "KXNBAGAME-26DEC31MIAOKC",
    "fair": 0.4546,
@@ -158201,7 +158201,7 @@
    "volume": 185
   },
   {
-   "close": null,
+   "close": 0.59,
    "cost": 4.56,
    "event": "KXAHLGAME-26DEC312000SANCOA",
    "fair": null,
@@ -158226,7 +158226,7 @@
    "volume": 141
   },
   {
-   "close": null,
+   "close": 0.475,
    "cost": 4.8,
    "event": "KXAHLGAME-26DEC312000SJBONT",
    "fair": null,
@@ -158276,7 +158276,7 @@
    "volume": 19692
   },
   {
-   "close": null,
+   "close": 0.845,
    "cost": 4.2,
    "event": "KXNBAGAME-26DEC31LALNOP",
    "fair": 0.8369,
@@ -158301,7 +158301,7 @@
    "volume": 156864
   },
   {
-   "close": null,
+   "close": 0.445,
    "cost": 4.6,
    "event": "KXNBAGAME-26DEC31MIAOKC",
    "fair": 0.4546,
@@ -158426,7 +158426,7 @@
    "volume": 185
   },
   {
-   "close": null,
+   "close": 0.59,
    "cost": 4.56,
    "event": "KXAHLGAME-26DEC312000SANCOA",
    "fair": null,
@@ -158451,7 +158451,7 @@
    "volume": 141
   },
   {
-   "close": null,
+   "close": 0.475,
    "cost": 4.8,
    "event": "KXAHLGAME-26DEC312000SJBONT",
    "fair": null,
@@ -158501,7 +158501,7 @@
    "volume": 20985
   },
   {
-   "close": null,
+   "close": 0.845,
    "cost": 4.2,
    "event": "KXNBAGAME-26DEC31LALNOP",
    "fair": 0.8369,
@@ -158526,7 +158526,7 @@
    "volume": 161889
   },
   {
-   "close": null,
+   "close": 0.445,
    "cost": 4.6,
    "event": "KXNBAGAME-26DEC31MIAOKC",
    "fair": 0.4546,
@@ -158610,17 +158610,17 @@
    "last_seen": 0.315,
    "league": "NCAAMB",
    "mid": 0.335,
-   "payout": null,
+   "payout": 0.0,
    "placed": "2026-12-31T21:35:45.911676+00:00",
-   "pnl": null,
+   "pnl": -4.98,
    "price": 0.34,
    "qty": 14,
    "series": "KXNCAAMBGAME",
-   "settled": null,
+   "settled": "2027-01-01T01:18:25.391737+00:00",
    "side": "yes",
    "spread": 0.01,
    "start": "2026-12-31T23:00:00+00:00",
-   "status": "open",
+   "status": "lost",
    "team": "Northern Colorado",
    "ticker": "KXNCAAMBGAME-26DEC31UNCOMONT-UNCO",
    "volume": 120
@@ -158651,7 +158651,7 @@
    "volume": 185
   },
   {
-   "close": null,
+   "close": 0.59,
    "cost": 4.56,
    "event": "KXAHLGAME-26DEC312000SANCOA",
    "fair": null,
@@ -158676,7 +158676,7 @@
    "volume": 141
   },
   {
-   "close": null,
+   "close": 0.475,
    "cost": 4.8,
    "event": "KXAHLGAME-26DEC312000SJBONT",
    "fair": null,
@@ -158726,7 +158726,7 @@
    "volume": 26945
   },
   {
-   "close": null,
+   "close": 0.845,
    "cost": 4.2,
    "event": "KXNBAGAME-26DEC31LALNOP",
    "fair": 0.8369,
@@ -158751,7 +158751,7 @@
    "volume": 167467
   },
   {
-   "close": null,
+   "close": 0.445,
    "cost": 4.6,
    "event": "KXNBAGAME-26DEC31MIAOKC",
    "fair": 0.4546,
@@ -158851,7 +158851,7 @@
    "volume": 185
   },
   {
-   "close": null,
+   "close": 0.59,
    "cost": 4.56,
    "event": "KXAHLGAME-26DEC312000SANCOA",
    "fair": null,
@@ -158876,7 +158876,7 @@
    "volume": 141
   },
   {
-   "close": null,
+   "close": 0.475,
    "cost": 4.8,
    "event": "KXAHLGAME-26DEC312000SJBONT",
    "fair": null,
@@ -158926,7 +158926,7 @@
    "volume": 46107
   },
   {
-   "close": null,
+   "close": 0.845,
    "cost": 4.2,
    "event": "KXNBAGAME-26DEC31LALNOP",
    "fair": 0.8369,
@@ -158951,7 +158951,7 @@
    "volume": 186254
   },
   {
-   "close": null,
+   "close": 0.445,
    "cost": 4.6,
    "event": "KXNBAGAME-26DEC31MIAOKC",
    "fair": 0.4546,
@@ -159001,7 +159001,7 @@
    "volume": 110280
   },
   {
-   "close": null,
+   "close": 0.59,
    "cost": 4.56,
    "event": "KXAHLGAME-26DEC312000SANCOA",
    "fair": null,
@@ -159026,7 +159026,7 @@
    "volume": 158
   },
   {
-   "close": null,
+   "close": 0.475,
    "cost": 4.8,
    "event": "KXAHLGAME-26DEC312000SJBONT",
    "fair": null,
@@ -159051,7 +159051,7 @@
    "volume": 675
   },
   {
-   "close": null,
+   "close": 0.845,
    "cost": 4.2,
    "event": "KXNBAGAME-26DEC31LALNOP",
    "fair": 0.8369,
@@ -159076,7 +159076,7 @@
    "volume": 213581
   },
   {
-   "close": null,
+   "close": 0.445,
    "cost": 4.6,
    "event": "KXNBAGAME-26DEC31MIAOKC",
    "fair": 0.4546,
@@ -159126,7 +159126,7 @@
    "volume": 120343
   },
   {
-   "close": null,
+   "close": 0.59,
    "cost": 4.56,
    "event": "KXAHLGAME-26DEC312000SANCOA",
    "fair": null,
@@ -159151,7 +159151,7 @@
    "volume": 158
   },
   {
-   "close": null,
+   "close": 0.475,
    "cost": 4.8,
    "event": "KXAHLGAME-26DEC312000SJBONT",
    "fair": null,
@@ -159176,7 +159176,7 @@
    "volume": 675
   },
   {
-   "close": null,
+   "close": 0.845,
    "cost": 4.98,
    "event": "KXNBAGAME-26DEC31LALNOP",
    "fair": 0.8265,
@@ -159201,7 +159201,7 @@
    "volume": 233645
   },
   {
-   "close": null,
+   "close": 0.445,
    "cost": 4.6,
    "event": "KXNBAGAME-26DEC31MIAOKC",
    "fair": 0.4546,
@@ -159251,7 +159251,7 @@
    "volume": 129959
   },
   {
-   "close": null,
+   "close": 0.59,
    "cost": 4.56,
    "event": "KXAHLGAME-26DEC312000SANCOA",
    "fair": null,
@@ -159276,7 +159276,7 @@
    "volume": 158
   },
   {
-   "close": null,
+   "close": 0.475,
    "cost": 4.8,
    "event": "KXAHLGAME-26DEC312000SJBONT",
    "fair": null,
@@ -159301,7 +159301,7 @@
    "volume": 675
   },
   {
-   "close": null,
+   "close": 0.845,
    "cost": 4.98,
    "event": "KXNBAGAME-26DEC31LALNOP",
    "fair": 0.8265,
@@ -159326,7 +159326,7 @@
    "volume": 297987
   },
   {
-   "close": null,
+   "close": 0.445,
    "cost": 4.6,
    "event": "KXNBAGAME-26DEC31MIAOKC",
    "fair": 0.4546,
@@ -159376,7 +159376,7 @@
    "volume": 321652
   },
   {
-   "close": null,
+   "close": 0.59,
    "cost": 4.56,
    "event": "KXAHLGAME-26DEC312000SANCOA",
    "fair": null,
@@ -159401,7 +159401,7 @@
    "volume": 158
   },
   {
-   "close": null,
+   "close": 0.475,
    "cost": 4.8,
    "event": "KXAHLGAME-26DEC312000SJBONT",
    "fair": null,
@@ -159426,7 +159426,7 @@
    "volume": 715
   },
   {
-   "close": null,
+   "close": 0.845,
    "cost": 4.2,
    "event": "KXNBAGAME-26DEC31LALNOP",
    "fair": 0.8265,
@@ -159451,7 +159451,7 @@
    "volume": 434846
   },
   {
-   "close": null,
+   "close": 0.445,
    "cost": 4.95,
    "event": "KXNBAGAME-26DEC31MIAOKC",
    "fair": 0.4546,
@@ -159549,9 +159549,59 @@
    "team": "New York",
    "ticker": "KXNBAGAME-26DEC31NYKPHX-NYK",
    "volume": 564572
+  },
+  {
+   "close": null,
+   "cost": 4.77,
+   "event": "KXNBAGAME-26DEC31NYKPHX",
+   "fair": 0.5234,
+   "fee": 0.16,
+   "id": "202701010118-KXNBAGAME-26DEC31NYKPHX-NYK-yes",
+   "last_seen": 0.525,
+   "league": "NBA",
+   "mid": 0.525,
+   "payout": null,
+   "placed": "2027-01-01T01:18:25.391737+00:00",
+   "pnl": null,
+   "price": 0.53,
+   "qty": 9,
+   "series": "KXNBAGAME",
+   "settled": null,
+   "side": "yes",
+   "spread": 0.01,
+   "start": "2027-01-01T02:00:00+00:00",
+   "status": "open",
+   "team": "New York",
+   "ticker": "KXNBAGAME-26DEC31NYKPHX-NYK",
+   "volume": 588264
+  },
+  {
+   "close": null,
+   "cost": 4.84,
+   "event": "KXWTAMATCH-26DEC31WANYAN",
+   "fair": null,
+   "fee": 0.27,
+   "id": "202701010118-KXWTAMATCH-26DEC31WANYAN-WAN-yes",
+   "last_seen": 0.215,
+   "league": "",
+   "mid": 0.215,
+   "payout": null,
+   "placed": "2027-01-01T01:18:25.391737+00:00",
+   "pnl": null,
+   "price": 0.22,
+   "qty": 22,
+   "series": "KXWTAMATCH",
+   "settled": null,
+   "side": "yes",
+   "spread": 0.01,
+   "start": "2027-01-01T02:20:00+00:00",
+   "status": "open",
+   "team": "Mia Wan",
+   "ticker": "KXWTAMATCH-26DEC31WANYAN-WAN",
+   "volume": 106
   }
  ],
- "cash": 4283.61,
+ "cash": 4285.57,
  "refills": [
   {
    "added": 635.09,
@@ -159565,7 +159615,6 @@
   }
  ],
  "seen_events": [
-  "KXNCAAFGAME-26DEC04NDSUUNM",
   "KXNCAAFGAME-26DEC04SDSUBSU",
   "KXNCAAFGAME-26DEC04UTAHTTU",
   "KXNCAAFGAME-26DEC05AAMUPV",
@@ -164533,6 +164582,7 @@
   "KXWTAMATCH-26DEC31SOBNOH",
   "KXWTAMATCH-26DEC31TEIKAW",
   "KXWTAMATCH-26DEC31TIMKOS",
+  "KXWTAMATCH-26DEC31WANYAN",
   "KXWTAMATCH-26DEC31ZAKBEG",
   "KXWTAMATCH-26DEC31ZHAHUN",
   "KXWTAMATCH-26NOV13ANDSHN",
@@ -165010,7 +165060,7 @@
      34
     ],
     "30-40c": [
-     178,
+     179,
      68
     ],
     "40-50c": [
@@ -165030,21 +165080,21 @@
      112
     ],
     "80-90c": [
-     143,
-     119
+     144,
+     120
     ],
     "90-100c": [
      397,
      386
     ]
    },
-   "clv_n": 1727,
-   "n": 1728,
-   "pnl": -40.25,
-   "roi": -0.009,
-   "staked": 4524.25,
+   "clv_n": 1729,
+   "n": 1730,
+   "pnl": -44.22,
+   "roi": -0.01,
+   "staked": 4534.22,
    "win_rate": 0.626,
-   "won": 1082
+   "won": 1083
   },
   "KXNCAAWBGAME": {
    "avg_clv": -0.0091,
@@ -165055,7 +165105,7 @@
      0
     ],
     "10-20c": [
-     168,
+     169,
      21
     ],
     "20-30c": [
@@ -165079,8 +165129,8 @@
      60
     ],
     "70-80c": [
-     120,
-     83
+     121,
+     84
     ],
     "80-90c": [
      138,
@@ -165091,13 +165141,13 @@
      424
     ]
    },
-   "clv_n": 1455,
-   "n": 1481,
-   "pnl": -210.61,
-   "roi": -0.053,
-   "staked": 3956.61,
+   "clv_n": 1457,
+   "n": 1483,
+   "pnl": -214.45,
+   "roi": -0.054,
+   "staked": 3966.45,
    "win_rate": 0.608,
-   "won": 900
+   "won": 901
   },
   "KXNFLGAME": {
    "avg_clv": -0.0047,
@@ -165558,5 +165608,5 @@
    "won": 12
   }
  },
- "updated": "2027-01-01T00:50:50.033083+00:00"
+ "updated": "2027-01-01T01:18:25.391737+00:00"
 }
