@@ -733,53 +733,45 @@
   "401924727",
   "401910232",
   "401893040",
-  "401927753"
+  "401927753",
+  "401910233",
+  "401917389",
+  "401913427",
+  "401911711"
  ],
  "earnings": {},
  "earnings_at": "2026-12-31T16:31:45+00:00",
  "inj_missing": {
   "NBA": {
-   "Houston Rockets|Fred VanVleet": [
-    "Day-To-Day",
-    "G",
-    "VanVleet (right knee injury management) is out for Wednesday's game against the Warriors.",
-    11
-   ],
-   "Houston Rockets|Kevin Durant": [
-    "Day-To-Day",
-    "F",
-    "Durant (rest) is out for Wednesday's game against the Warriors.",
-    11
-   ],
    "New Orleans Pelicans|Saddiq Bey": [
     "Day-To-Day",
     "F",
     "Bey (illness) is questionable for Thursday's game against the Lakers.",
-    7
+    8
    ],
    "New York Knicks|Jalen Brunson": [
     "Day-To-Day",
     "G",
     "Brunson (neck) is listed as questionable for Thursday's game against the Suns.",
-    9
+    10
    ],
    "Philadelphia 76ers|Joel Embiid": [
     "Day-To-Day",
     "C",
     "Embiid (ankle) is out for Wednesday's game against Phoenix, Kris Rhim of ESPN.com reports.",
-    10
+    11
    ],
    "Philadelphia 76ers|LeBron James": [
     "Day-To-Day",
     "F",
     "James (back) is out for Wednesday's game against the Suns, Noah Levick of NBC Sports Philadelphia reports.",
-    10
+    11
    ],
    "Sacramento Kings|Domantas Sabonis": [
     "Day-To-Day",
     "F",
     "Sabonis exited to the locker room during Thursday's game against Brooklyn after taking a shot to the face, per Darius Joshua of KCRA News in Sacramento.",
-    5
+    6
    ]
   },
   "NFL": {
@@ -787,55 +779,43 @@
     "Active",
     "WR",
     "Lane caught five of seven targets for 78 yards during Sunday's 23-20 overtime win against the Browns.",
-    9
+    10
    ],
    "Dallas Cowboys|Camden Brown": [
     "Injured Reserve",
     "WR",
     "ir",
-    9
+    10
    ],
    "Denver Broncos|Taylor Rapp": [
     "Active",
     "S",
     "",
-    8
-   ],
-   "Detroit Lions|Tyler Lacy": [
-    "Questionable",
-    "DT",
-    "Lacy (shoulder) is active for Monday's game against the Giants.",
-    11
-   ],
-   "Houston Texans|Dominique Robinson": [
-    "Injured Reserve",
-    "DE",
-    "Robinson (knee) was placed on injured reserve by the Texans on Monday.",
-    11
-   ],
-   "Houston Texans|Trent Brown": [
-    "Active",
-    "OT",
-    "Brown (finger) is active for Sunday's game against the Jaguars.",
-    11
+    9
    ],
    "Jacksonville Jaguars|Kaevon Merriweather": [
     "Active",
     "S",
     "",
-    8
+    9
+   ],
+   "Pittsburgh Steelers|Sean Murphy-Bunting": [
+    "Injured Reserve",
+    "CB",
+    "The Steelers placed Murphy-Bunting (quadriceps) on injured reserve Saturday, Teresa Varley of the team's official site reports.",
+    1
    ],
    "San Francisco 49ers|Brock Purdy": [
     "Active",
     "QB",
     "Purdy completed 20 of 33 passes for 206 yards, no touchdowns and two interceptions in Sunday's 20-9 loss to the Chiefs. He added two rushing attempts for four yards and lost a fumble.",
-    9
+    10
    ],
    "Tampa Bay Buccaneers|Craig Reynolds": [
     "Active",
     "RB",
     "Reynolds signed to the Buccaneers' active roster Wednesday.",
-    7
+    8
    ]
   },
   "NHL": {}
@@ -1191,6 +1171,11 @@
     "Out",
     "F",
     "Williamson (lower back pain) is out for Thursday's game against the Lakers."
+   ],
+   "New York Knicks|Jordan Clarkson": [
+    "Out",
+    "G",
+    "Clarkson (foot) won't return to Thursday's game against Phoenix. He finished with three points (1-4 FG, 1-2 FT), one rebound and one assist over 12 minutes."
    ],
    "New York Knicks|Landry Shamet": [
     "Out",
@@ -3042,7 +3027,7 @@
    "Houston Texans|Marlin Klein": [
     "Questionable",
     "TE",
-    "questionable"
+    "Klein (concussion) practiced in full Thursday."
    ],
    "Houston Texans|Marvin Harrison Jr.": [
     "Active",
@@ -3057,7 +3042,7 @@
    "Houston Texans|Nikko Remigio": [
     "Questionable",
     "WR",
-    "questionable"
+    "Remigio (concussion) didn't practice Thursday."
    ],
    "Houston Texans|Reed Blankenship": [
     "Active",
@@ -4744,6 +4729,11 @@
     "DE",
     ""
    ],
+   "Pittsburgh Steelers|Donte Kent": [
+    "Out",
+    "CB",
+    "Kent (knee) wasn't activated from the reserve/PUP list by the expiration of his 21-day practice window, so he's no longer eligible to play this season, Teresa Varley of the Steelers' official site reports."
+   ],
    "Pittsburgh Steelers|Drew Allar": [
     "Active",
     "QB",
@@ -4828,11 +4818,6 @@
     "Active",
     "WR",
     "Wilson caught two passes for 18 yards on three targets in Sunday's 16-6 loss to the Panthers."
-   ],
-   "Pittsburgh Steelers|Sean Murphy-Bunting": [
-    "Injured Reserve",
-    "CB",
-    "The Steelers placed Murphy-Bunting (quadriceps) on injured reserve Saturday, Teresa Varley of the team's official site reports."
    ],
    "Pittsburgh Steelers|T.J. Watt": [
     "Active",
@@ -6010,16 +5995,16 @@
  },
  "last_counts": {
   "big_trades": 118,
-  "box_score_rows": 96,
-  "game_injury_rows": 10,
-  "injury_changes": 0,
+  "box_score_rows": 120,
+  "game_injury_rows": 6,
+  "injury_changes": 7,
   "sec_new_reports": 0,
   "sec_symbols": 0,
-  "sports_news": 6,
-  "stock_news": 2,
-  "world_news": 14
+  "sports_news": 11,
+  "stock_news": 8,
+  "world_news": 15
  },
- "last_run": "2027-01-01T03:37:01+00:00",
+ "last_run": "2027-01-01T04:04:26+00:00",
  "sec": {},
  "sec_cik": {
   "AAPL": 320193,
@@ -6054,42 +6039,8 @@
  },
  "sec_cik_at": "2026-12-28T04:28:29+00:00",
  "sec_cursor": 6,
- "seconds": 5.2,
+ "seconds": 9.4,
  "seen_ids": [
-  "44e3edb9ced3",
-  "26b09bf18208",
-  "074a9c6018a6",
-  "d95c7926f349",
-  "2536ebf6a4dd",
-  "075711170dd3",
-  "887814ba141f",
-  "29a3cc4dd9b3",
-  "46bd5430c6ad",
-  "e2d923afcbc2",
-  "35519294b3ae",
-  "dc1d8405c308",
-  "04aa1d0a6b8f",
-  "99acdce030d6",
-  "b37e4b223b50",
-  "718df00d1c61",
-  "8b2d92c854d0",
-  "7bd904514a5d",
-  "56241e26de5e",
-  "8627cbad10f4",
-  "bb4dde3f9a5d",
-  "391ed9f64d3d",
-  "98b493df25de",
-  "06d1a9161762",
-  "331962c3f774",
-  "81cdb0dad43b",
-  "f2141a9c8960",
-  "05510a0f62fa",
-  "a0f52a611aa0",
-  "576ff3632e81",
-  "87e47e88c0d4",
-  "fb682287bc02",
-  "6eedaf356ab9",
-  "5338eb9a19a0",
   "844dad6d5c8c",
   "fdf2e28eb32d",
   "3648cf5667de",
@@ -21055,9 +21006,43 @@
   "b17941ff8ddf",
   "09484ae9e15c",
   "de836248df97",
-  "941e5ce0db41"
+  "941e5ce0db41",
+  "ade73d8f732f",
+  "d51b8ca58a3c",
+  "2a87ae0d0682",
+  "44e9b73592fa",
+  "f142e2821f42",
+  "6593f5cd8d70",
+  "0bbba8babf7d",
+  "de57dbd50ac1",
+  "7ccaac605998",
+  "7feeb7ecb3a3",
+  "44594d974568",
+  "de83bce8b5ad",
+  "a18bf8e548b8",
+  "e6a579b5d103",
+  "9c777922de25",
+  "323cbe3d136f",
+  "61bb24a0b22f",
+  "11f41bb450dd",
+  "ebf43d494a3d",
+  "d5d2a86c183f",
+  "b1530c7dfaf0",
+  "e78d634fc72e",
+  "abe27d369d7b",
+  "04dfd105b55b",
+  "ad6945a65e39",
+  "4f96c409bd5c",
+  "ad9586e16eab",
+  "132626dd7e27",
+  "893960aeffe7",
+  "30409c143c84",
+  "a0c02bfaf18f",
+  "e21d03aabe18",
+  "c22a829aa2c6",
+  "678a8552c8e4"
  ],
  "standings_at": "2026-12-31T21:08:03+00:00",
- "stock_cursor": 0,
- "trades_since": "2027-01-01T03:38:30.788555Z"
+ "stock_cursor": 12,
+ "trades_since": "2027-01-01T04:06:02.337884Z"
 }
