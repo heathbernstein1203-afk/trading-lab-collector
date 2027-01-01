@@ -159676,7 +159676,7 @@
    "volume": 3684
   },
   {
-   "close": null,
+   "close": 0.715,
    "cost": 4.97,
    "event": "KXATPMATCH-27JAN01HURKYM",
    "fair": null,
@@ -159701,7 +159701,7 @@
    "volume": 4235
   },
   {
-   "close": null,
+   "close": 0.715,
    "cost": 4.97,
    "event": "KXATPMATCH-27JAN01HURKYM",
    "fair": null,
@@ -159726,7 +159726,7 @@
    "volume": 6301
   },
   {
-   "close": null,
+   "close": 0.715,
    "cost": 4.97,
    "event": "KXATPMATCH-27JAN01HURKYM",
    "fair": null,
@@ -159751,7 +159751,7 @@
    "volume": 6659
   },
   {
-   "close": null,
+   "close": 0.715,
    "cost": 4.97,
    "event": "KXATPMATCH-27JAN01HURKYM",
    "fair": null,
@@ -159776,7 +159776,7 @@
    "volume": 6949
   },
   {
-   "close": null,
+   "close": 0.715,
    "cost": 4.97,
    "event": "KXATPMATCH-27JAN01HURKYM",
    "fair": null,
@@ -159801,7 +159801,7 @@
    "volume": 7479
   },
   {
-   "close": null,
+   "close": 0.715,
    "cost": 4.97,
    "event": "KXATPMATCH-27JAN01HURKYM",
    "fair": null,
@@ -159851,7 +159851,7 @@
    "volume": 4279
   },
   {
-   "close": null,
+   "close": 0.715,
    "cost": 4.32,
    "event": "KXATPMATCH-27JAN01HURKYM",
    "fair": null,
@@ -159876,7 +159876,7 @@
    "volume": 8277
   },
   {
-   "close": null,
+   "close": 0.715,
    "cost": 4.32,
    "event": "KXATPMATCH-27JAN01HURKYM",
    "fair": null,
@@ -159907,7 +159907,7 @@
    "fair": null,
    "fee": 0.16,
    "id": "202701010746-KXT20MATCH-27JAN010745BLUSTRSVRCMT-BLUSTR-yes",
-   "last_seen": 0.485,
+   "last_seen": 0.475,
    "league": "",
    "mid": 0.525,
    "payout": null,
@@ -159926,7 +159926,7 @@
    "volume": 294
   },
   {
-   "close": null,
+   "close": 0.715,
    "cost": 4.32,
    "event": "KXATPMATCH-27JAN01HURKYM",
    "fair": null,
@@ -159976,7 +159976,7 @@
    "volume": 634
   },
   {
-   "close": null,
+   "close": 0.715,
    "cost": 4.32,
    "event": "KXATPMATCH-27JAN01HURKYM",
    "fair": null,
@@ -160001,7 +160001,7 @@
    "volume": 11555
   },
   {
-   "close": null,
+   "close": 0.715,
    "cost": 4.32,
    "event": "KXATPMATCH-27JAN01HURKYM",
    "fair": null,
@@ -160026,7 +160026,7 @@
    "volume": 12987
   },
   {
-   "close": null,
+   "close": 0.715,
    "cost": 4.32,
    "event": "KXATPMATCH-27JAN01HURKYM",
    "fair": null,
@@ -160049,9 +160049,34 @@
    "team": "Hubert Hurkacz",
    "ticker": "KXATPMATCH-27JAN01HURKYM-HUR",
    "volume": 13647
+  },
+  {
+   "close": null,
+   "cost": 5.0,
+   "event": "KXSAUDIPLGAME-27JAN01ALNHIL",
+   "fair": null,
+   "fee": 0.18,
+   "id": "202701011034-KXSAUDIPLGAME-27JAN01ALNHIL-HIL-yes",
+   "last_seen": 0.495,
+   "league": "",
+   "mid": 0.495,
+   "payout": null,
+   "placed": "2027-01-01T10:34:35.252760+00:00",
+   "pnl": null,
+   "price": 0.5,
+   "qty": 10,
+   "series": "KXSAUDIPLGAME",
+   "settled": null,
+   "side": "yes",
+   "spread": 0.01,
+   "start": "2027-01-01T16:30:00+00:00",
+   "status": "open",
+   "team": "Al Hilal",
+   "ticker": "KXSAUDIPLGAME-27JAN01ALNHIL-HIL",
+   "volume": 14679
   }
  ],
- "cash": 4757.62,
+ "cash": 4752.44,
  "refills": [
   {
    "added": 635.09,
@@ -160065,7 +160090,6 @@
   }
  ],
  "seen_events": [
-  "KXNCAAFGAME-26DEC05MONTTARL",
   "KXNCAAFGAME-26DEC05NAUSDAK",
   "KXNCAAFGAME-26DEC05PEAYLAM",
   "KXNCAAFGAME-26DEC05TEXUGA",
@@ -164171,6 +164195,7 @@
   "KXSAUDIPLGAME-26NOV28HAZALN",
   "KXSAUDIPLGAME-26NOV28ITTHIL",
   "KXSAUDIPLGAME-27JAN01ABHFAT",
+  "KXSAUDIPLGAME-27JAN01ALNHIL",
   "KXSAUDIPLGAME-27JAN01NEOAAS",
   "KXSERIEAGAME-26DEC04BFCROM",
   "KXSERIEAGAME-26DEC05FROINT",
@@ -166058,5 +166083,5 @@
    "won": 17
   }
  },
- "updated": "2027-01-01T10:07:03.043727+00:00"
+ "updated": "2027-01-01T10:34:35.252760+00:00"
 }
