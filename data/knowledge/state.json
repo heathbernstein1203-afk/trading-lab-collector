@@ -752,58 +752,131 @@
     "Active",
     "RB",
     "",
-    7
+    8
    ],
    "Baltimore Ravens|Emery Jones Jr.": [
     "Active",
     "OT",
     "",
-    7
+    8
    ],
    "Baltimore Ravens|Mark Andrews": [
     "Active",
     "TE",
     "Andrews caught five of six targets for 39 yards in Sunday's 23-20 overtime win over the Browns.",
-    7
+    8
    ],
    "Baltimore Ravens|Tyler Loop": [
     "Active",
     "PK",
     "Loop made all three field-goal attempts and both PATs in Sunday's 23-20 overtime win over the Browns.",
-    7
+    8
    ],
    "Cincinnati Bengals|Cashius Howell": [
     "Injured Reserve",
     "DE",
     "The Bengals have optimism that Howell (wrist) will be activated from injured reserve this season, but he appears to be weeks away from a potential return, Ben Baby of ESPN.com report.s",
-    7
+    8
    ],
    "Cincinnati Bengals|Evan McPherson": [
     "Active",
     "PK",
     "McPherson made both of his field-goal attempts and five PATs in the Bengals' 41-23 win over the Colts on Saturday.",
-    8
+    9
    ],
    "Jacksonville Jaguars|Brenton Strange": [
     "Active",
     "TE",
     "Strange caught three of five targets for 40 yards during Sunday night's 30-24 win over the Cowboys.",
-    9
+    10
    ],
    "Los Angeles Chargers|Ladd McConkey": [
     "Active",
     "WR",
     "McConkey caught five of six targets for 52 yards in Sunday's 22-20 win over the Dolphins.",
-    10
+    11
    ],
    "San Francisco 49ers|Keenan Allen": [
     "Active",
     "WR",
     "Allen caught seven of eight targets for 79 yards in Sunday's 20-9 loss to the Chiefs.",
-    10
+    11
    ]
   },
-  "NHL": {}
+  "NHL": {
+   "Buffalo Sabres|Matt Grzelcyk": [
+    "Injured Reserve",
+    "D",
+    "Grzelcyk (lower body) suffered a \"flare-up\" and could be out for at least \"a few days,\" head coach Lindy Ruff told Rachel Lenzi of The Buffalo News on Tuesday.",
+    1
+   ],
+   "Florida Panthers|Jonah Gadjovich": [
+    "Injured Reserve",
+    "LW",
+    "Gadjovich (neck) took the ice Thursday in a non-contact sweater, George Richards of Florida Hockey Now reports.",
+    1
+   ],
+   "New York Islanders|Alexander Romanov": [
+    "Injured Reserve",
+    "D",
+    "ir",
+    1
+   ],
+   "New York Rangers|Igor Shesterkin": [
+    "Injured Reserve",
+    "G",
+    "Shesterkin will require surgery and a lengthy rehab process to address his season-ending right knee injury, Vince Z. Mercogliano of The Athletic reports Sunday.",
+    1
+   ],
+   "New York Rangers|Oliver Bjorkstrand": [
+    "Injured Reserve",
+    "RW",
+    "Bjorkstrand (upper body) is expected to be sidelined for 2-3 months, Peter Baugh of The Athletic reports Saturday.",
+    1
+   ],
+   "Philadelphia Flyers|Nikita Grebenkin": [
+    "Injured Reserve",
+    "RW",
+    "Grebenkin (back) underwent successful surgery and is expected to miss at least four months.",
+    1
+   ],
+   "Pittsburgh Penguins|Ryan Graves": [
+    "Injured Reserve",
+    "D",
+    "Graves (lower body) is out indefinitely and was placed on injured reserve Sunday.",
+    1
+   ],
+   "St. Louis Blues|Torey Krug": [
+    "Injured Reserve",
+    "D",
+    "Krug (ankle) was placed on long-term injured reserve by the Blues on Monday, per PuckPedia.",
+    1
+   ],
+   "Toronto Maple Leafs|Max Domi": [
+    "Injured Reserve",
+    "C",
+    "Domi (back) was transferred from the non-roster list to long-term injured reserve Wednesday, per PuckPedia.",
+    1
+   ],
+   "Toronto Maple Leafs|Miles Wood": [
+    "Injured Reserve",
+    "LW",
+    "Wood (undisclosed) was transferred to long-term injured reserve Wednesday, David Alter of The Hockey News reports.",
+    1
+   ],
+   "Vancouver Canucks|Thatcher Demko": [
+    "Injured Reserve",
+    "G",
+    "Co-president of hockey operations Henrik Sedin said Monday that he hopes Demko (hip) will be ready to return before Christmas, Kevin Woodley of NHL.com reports.",
+    1
+   ],
+   "Winnipeg Jets|Nick Bjugstad": [
+    "Injured Reserve",
+    "C",
+    "Bjugstad (pectoral), Dawson Mercer, Nico Daws, Alexander Command and a pair of draft picks were traded to the Jets from the Devils on Friday in exchange for Connor Hellebuyck.",
+    1
+   ]
+  }
  },
  "injuries": {
   "NBA": {
@@ -5491,11 +5564,6 @@
     "C",
     "Norris (lower body) was put on injured reserve Wednesday, per Rachel Lenzi of The Buffalo News."
    ],
-   "Buffalo Sabres|Matt Grzelcyk": [
-    "Injured Reserve",
-    "D",
-    "Grzelcyk (lower body) suffered a \"flare-up\" and could be out for at least \"a few days,\" head coach Lindy Ruff told Rachel Lenzi of The Buffalo News on Tuesday."
-   ],
    "Buffalo Sabres|Mattias Samuelsson": [
     "Injured Reserve",
     "D",
@@ -5621,11 +5689,6 @@
     "LW",
     "ir"
    ],
-   "Florida Panthers|Jonah Gadjovich": [
-    "Injured Reserve",
-    "LW",
-    "Gadjovich (neck) took the ice Thursday in a non-contact sweater, George Richards of Florida Hockey Now reports."
-   ],
    "Los Angeles Kings|Mikey Anderson": [
     "Injured Reserve",
     "D",
@@ -5686,11 +5749,6 @@
     "D",
     "day-to-day"
    ],
-   "New York Islanders|Alexander Romanov": [
-    "Injured Reserve",
-    "D",
-    "ir"
-   ],
    "New York Islanders|Anthony Duclair": [
     "Injured Reserve",
     "LW",
@@ -5741,16 +5799,6 @@
     "RW",
     "Tolvanen (lower body) is expected to be sidelined for the next three and a half to four months, per Vince Z. Mercogliano of The Athletic."
    ],
-   "New York Rangers|Igor Shesterkin": [
-    "Injured Reserve",
-    "G",
-    "Shesterkin will require surgery and a lengthy rehab process to address his season-ending right knee injury, Vince Z. Mercogliano of The Athletic reports Sunday."
-   ],
-   "New York Rangers|Oliver Bjorkstrand": [
-    "Injured Reserve",
-    "RW",
-    "Bjorkstrand (upper body) is expected to be sidelined for 2-3 months, Peter Baugh of The Athletic reports Saturday."
-   ],
    "Ottawa Senators|Warren Foegele": [
     "Injured Reserve",
     "LW",
@@ -5760,11 +5808,6 @@
     "Injured Reserve",
     "LW",
     "Eklund (ankle) will not be back until the New Year, TSN 1200 Ottawa reports Friday."
-   ],
-   "Philadelphia Flyers|Nikita Grebenkin": [
-    "Injured Reserve",
-    "RW",
-    "Grebenkin (back) underwent successful surgery and is expected to miss at least four months."
    ],
    "Philadelphia Flyers|Owen Tippett": [
     "Injured Reserve",
@@ -5790,11 +5833,6 @@
     "Injured Reserve",
     "RW",
     "Rakell (upper body) was placed on injured reserve Friday and is considered week-to-week."
-   ],
-   "Pittsburgh Penguins|Ryan Graves": [
-    "Injured Reserve",
-    "D",
-    "Graves (lower body) is out indefinitely and was placed on injured reserve Sunday."
    ],
    "San Jose Sharks|Michael Misa": [
     "Day-To-Day",
@@ -5825,11 +5863,6 @@
     "Injured Reserve",
     "C",
     "General manager Alex Steen said Monday that Dube (neck) will likely be unavailable until at least early January, Lou Korac of NHL.com reports."
-   ],
-   "St. Louis Blues|Torey Krug": [
-    "Injured Reserve",
-    "D",
-    "Krug (ankle) was placed on long-term injured reserve by the Blues on Monday, per PuckPedia."
    ],
    "Tampa Bay Lightning|Brandon Hagel": [
     "Out",
@@ -5875,16 +5908,6 @@
     "Injured Reserve",
     "D",
     "ir"
-   ],
-   "Toronto Maple Leafs|Max Domi": [
-    "Injured Reserve",
-    "C",
-    "Domi (back) was transferred from the non-roster list to long-term injured reserve Wednesday, per PuckPedia."
-   ],
-   "Toronto Maple Leafs|Miles Wood": [
-    "Injured Reserve",
-    "LW",
-    "Wood (undisclosed) was transferred to long-term injured reserve Wednesday, David Alter of The Hockey News reports."
    ],
    "Toronto Maple Leafs|Nick Paul": [
     "Day-To-Day",
@@ -5946,11 +5969,6 @@
     "LW",
     "ir-nr"
    ],
-   "Vancouver Canucks|Thatcher Demko": [
-    "Injured Reserve",
-    "G",
-    "Co-president of hockey operations Henrik Sedin said Monday that he hopes Demko (hip) will be ready to return before Christmas, Kevin Woodley of NHL.com reports."
-   ],
    "Vancouver Canucks|Zeev Buium": [
     "Injured Reserve",
     "D",
@@ -5975,27 +5993,21 @@
     "Injured Reserve",
     "C",
     "ir"
-   ],
-   "Winnipeg Jets|Nick Bjugstad": [
-    "Injured Reserve",
-    "C",
-    "Bjugstad (pectoral), Dawson Mercer, Nico Daws, Alexander Command and a pair of draft picks were traded to the Jets from the Devils on Friday in exchange for Connor Hellebuyck."
    ]
   }
  },
  "last_counts": {
-  "big_trades": 92,
+  "big_trades": 36,
   "box_score_rows": 0,
   "game_injury_rows": 0,
-  "injury_changes": 1,
+  "injury_changes": 0,
   "sec_new_reports": 0,
   "sec_symbols": 0,
-  "sports_news": 12,
-  "standings_teams": 114,
-  "stock_news": 5,
-  "world_news": 10
+  "sports_news": 1,
+  "stock_news": 9,
+  "world_news": 7
  },
- "last_run": "2027-01-01T09:12:00+00:00",
+ "last_run": "2027-01-01T09:39:29+00:00",
  "sec": {},
  "sec_cik": {
   "AAPL": 320193,
@@ -6030,25 +6042,8 @@
  },
  "sec_cik_at": "2026-12-28T04:28:29+00:00",
  "sec_cursor": 6,
- "seconds": 4.9,
+ "seconds": 5.8,
  "seen_ids": [
-  "4d81825732ae",
-  "b3707aed31e7",
-  "d64dc20b8fd7",
-  "feec6aaa68ed",
-  "cd0744743296",
-  "df6e37aad86b",
-  "eb722072ab54",
-  "3563a7706ac8",
-  "9db36daf7b32",
-  "d373df54a4af",
-  "a55c6054346e",
-  "fdbd6eb2eae3",
-  "22bab9db949c",
-  "14276a88beb2",
-  "a0f9e3ba8c1a",
-  "c33c3955795e",
-  "10b2675a85f4",
   "5fec004e548e",
   "f0308ff0694f",
   "dcf89ba7ac81",
@@ -21031,9 +21026,26 @@
   "1b78a6b56de2",
   "9704418ac21d",
   "aa8fff84e698",
-  "f401473f1181"
+  "f401473f1181",
+  "a23be16a199b",
+  "805da3c4f6aa",
+  "64b07b92b9f7",
+  "984eb1917aa3",
+  "3a1cd43c02e4",
+  "39614f2b3cb0",
+  "629f0bdcfdba",
+  "4041326b067f",
+  "08172b15345d",
+  "d9332bb3dd7d",
+  "6bab99afe2eb",
+  "4cb1d41f7f46",
+  "c666df5e6ecd",
+  "7e994602013a",
+  "f797109a0fb2",
+  "bc0da01f8ec6",
+  "1c4bff48120d"
  ],
  "standings_at": "2027-01-01T09:12:00+00:00",
- "stock_cursor": 0,
- "trades_since": "2027-01-01T09:13:29.945796Z"
+ "stock_cursor": 12,
+ "trades_since": "2027-01-01T09:40:58.281482Z"
 }

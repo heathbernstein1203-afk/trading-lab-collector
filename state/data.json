@@ -159651,7 +159651,7 @@
    "volume": 122
   },
   {
-   "close": null,
+   "close": 0.335,
    "cost": 4.7,
    "event": "KXT20MATCH-27JAN010315HHUBH",
    "fair": null,
@@ -160024,9 +160024,34 @@
    "team": "Hubert Hurkacz",
    "ticker": "KXATPMATCH-27JAN01HURKYM-HUR",
    "volume": 12987
+  },
+  {
+   "close": null,
+   "cost": 4.32,
+   "event": "KXATPMATCH-27JAN01HURKYM",
+   "fair": null,
+   "fee": 0.09,
+   "id": "202701010939-KXATPMATCH-27JAN01HURKYM-HUR-yes",
+   "last_seen": 0.715,
+   "league": "",
+   "mid": 0.715,
+   "payout": null,
+   "placed": "2027-01-01T09:39:29.709779+00:00",
+   "pnl": null,
+   "price": 0.72,
+   "qty": 6,
+   "series": "KXATPMATCH",
+   "settled": null,
+   "side": "yes",
+   "spread": 0.01,
+   "start": "2027-01-01T10:10:00+00:00",
+   "status": "open",
+   "team": "Hubert Hurkacz",
+   "ticker": "KXATPMATCH-27JAN01HURKYM-HUR",
+   "volume": 13647
   }
  ],
- "cash": 4762.03,
+ "cash": 4757.62,
  "refills": [
   {
    "added": 635.09,
@@ -166033,5 +166058,5 @@
    "won": 17
   }
  },
- "updated": "2027-01-01T09:12:00.173112+00:00"
+ "updated": "2027-01-01T09:39:29.709779+00:00"
 }
