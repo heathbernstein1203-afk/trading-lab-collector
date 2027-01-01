@@ -156335,17 +156335,17 @@
    "last_seen": 0.185,
    "league": "NCAAMB",
    "mid": 0.225,
-   "payout": null,
+   "payout": 0.0,
    "placed": "2026-12-31T18:19:19.338553+00:00",
-   "pnl": null,
+   "pnl": -5.1,
    "price": 0.23,
    "qty": 21,
    "series": "KXNCAAMBGAME",
-   "settled": null,
+   "settled": "2027-01-01T02:41:58.878806+00:00",
    "side": "yes",
    "spread": 0.01,
    "start": "2027-01-01T00:00:00+00:00",
-   "status": "open",
+   "status": "lost",
    "team": "Butler",
    "ticker": "KXNCAAMBGAME-26DEC31CONNBUT-BUT",
    "volume": 4921
@@ -156410,17 +156410,17 @@
    "last_seen": 0.325,
    "league": "",
    "mid": 0.335,
-   "payout": null,
+   "payout": 0.0,
    "placed": "2026-12-31T18:19:19.338553+00:00",
-   "pnl": null,
+   "pnl": -4.98,
    "price": 0.34,
    "qty": 14,
    "series": "KXNCAAWBGAME",
-   "settled": null,
+   "settled": "2027-01-01T02:41:58.878806+00:00",
    "side": "yes",
    "spread": 0.01,
    "start": "2027-01-01T00:00:00+00:00",
-   "status": "open",
+   "status": "lost",
    "team": "UC Riverside",
    "ticker": "KXNCAAWBGAME-26DEC31UCRVCP-UCRV",
    "volume": 6078
@@ -156685,17 +156685,17 @@
    "last_seen": 0.915,
    "league": "",
    "mid": 0.915,
-   "payout": null,
+   "payout": 5.0,
    "placed": "2026-12-31T18:47:27.148222+00:00",
-   "pnl": null,
+   "pnl": 0.37,
    "price": 0.92,
    "qty": 5,
    "series": "KXNCAAWBGAME",
-   "settled": null,
+   "settled": "2027-01-01T02:41:58.878806+00:00",
    "side": "no",
    "spread": 0.01,
    "start": "2027-01-01T00:30:00+00:00",
-   "status": "open",
+   "status": "won",
    "team": "Coastal Carolina",
    "ticker": "KXNCAAWBGAME-26DEC31CCARLT-CCAR",
    "volume": 326
@@ -158076,7 +158076,7 @@
    "volume": 108
   },
   {
-   "close": null,
+   "close": 0.385,
    "cost": 4.94,
    "event": "KXWTAMATCH-26DEC31TEIKAW",
    "fair": null,
@@ -158101,7 +158101,7 @@
    "volume": 433
   },
   {
-   "close": null,
+   "close": 0.295,
    "cost": 4.96,
    "event": "KXWTAMATCH-26DEC31TIMKOS",
    "fair": null,
@@ -158126,7 +158126,7 @@
    "volume": 468
   },
   {
-   "close": null,
+   "close": 0.635,
    "cost": 4.41,
    "event": "KXWTAMATCH-26DEC31ZHAHUN",
    "fair": null,
@@ -159576,7 +159576,7 @@
    "volume": 588264
   },
   {
-   "close": null,
+   "close": 0.215,
    "cost": 4.84,
    "event": "KXWTAMATCH-26DEC31WANYAN",
    "fair": null,
@@ -159601,7 +159601,7 @@
    "volume": 106
   }
  ],
- "cash": 4446.57,
+ "cash": 4451.57,
  "refills": [
   {
    "added": 635.09,
@@ -165048,15 +165048,15 @@
    "won": 218
   },
   "KXNCAAMBGAME": {
-   "avg_clv": -0.0054,
-   "avg_price": 0.622,
+   "avg_clv": -0.0055,
+   "avg_price": 0.621,
    "buckets": {
     "10-20c": [
      107,
      18
     ],
     "20-30c": [
-     133,
+     134,
      34
     ],
     "30-40c": [
@@ -165088,11 +165088,11 @@
      386
     ]
    },
-   "clv_n": 1731,
-   "n": 1732,
-   "pnl": -45.7,
-   "roi": -0.01,
-   "staked": 4543.7,
+   "clv_n": 1732,
+   "n": 1733,
+   "pnl": -50.8,
+   "roi": -0.011,
+   "staked": 4548.8,
    "win_rate": 0.626,
    "won": 1084
   },
@@ -165113,7 +165113,7 @@
      37
     ],
     "30-40c": [
-     115,
+     116,
      46
     ],
     "40-50c": [
@@ -165137,17 +165137,17 @@
      117
     ],
     "90-100c": [
-     447,
-     426
+     448,
+     427
     ]
    },
-   "clv_n": 1460,
-   "n": 1486,
-   "pnl": -219.31,
-   "roi": -0.055,
-   "staked": 3981.31,
+   "clv_n": 1462,
+   "n": 1488,
+   "pnl": -223.92,
+   "roi": -0.056,
+   "staked": 3990.92,
    "win_rate": 0.608,
-   "won": 903
+   "won": 904
   },
   "KXNFLGAME": {
    "avg_clv": -0.0047,
@@ -165608,5 +165608,5 @@
    "won": 14
   }
  },
- "updated": "2027-01-01T02:14:07.686892+00:00"
+ "updated": "2027-01-01T02:41:58.878806+00:00"
 }
