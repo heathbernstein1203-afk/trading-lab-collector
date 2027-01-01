@@ -751,7 +751,7 @@
     "Day-To-Day",
     "F",
     "Davis (trade pending) will not play in Wednesday's game against the Rockets, Anthony Slater of ESPN.com reports.",
-    3
+    4
    ]
   },
   "NFL": {
@@ -759,7 +759,7 @@
     "Active",
     "WR",
     "Bell caught four of his five targets for 32 yards, logged one carry for 34 yards and fumbled once in the Dolphins' 22-20 loss to the Chargers on Sunday.",
-    5
+    6
    ]
   },
   "NHL": {
@@ -767,7 +767,7 @@
     "Injured Reserve",
     "G",
     "Montembeault (lower body) was reassigned to AHL Grand Rapids on a conditioning assignment Thursday.",
-    4
+    5
    ]
   }
  },
@@ -999,14 +999,19 @@
     "Haliburton (hamstring) will be re-evaluated in approximately three weeks, Tony East of Forbes.com reports."
    ],
    "LA Clippers|Baba Miller": [
-    "Day-To-Day",
+    "Out",
     "F",
-    "Miller (right foot injury management) is out for Thursday's game against the Cavaliers, Danny Cunningham of Sports Radio 92.3 The Fan Cleveland reports."
+    "Miller (foot) is out for Friday's game against Toronto."
    ],
    "LA Clippers|Bradley Beal": [
     "Out",
     "G",
     "Beal (knee) will not be ready for the start of the regular season, NBA writer Justin Russo reports."
+   ],
+   "LA Clippers|Darius Garland": [
+    "Out",
+    "G",
+    "Garland has been ruled out for Friday's game against the Raptors due to a left ankle sprain, Ohm Youngmisuk of ESPN reports."
    ],
    "LA Clippers|Jordan Miller": [
     "Out",
@@ -1533,7 +1538,7 @@
    "Arizona Cardinals|Trey McBride": [
     "Questionable",
     "TE",
-    "McBride (knee) practiced on a limited basis Thursday, Josh Weinfuss of ESPN.com reports."
+    "Cardinals coach Mike LaFleur said McBride (knee) will be a full practice participant Friday, according to Darren Urban of the Cardinals&#39; official site."
    ],
    "Arizona Cardinals|Tyler Allgeier": [
     "Active",
@@ -1596,7 +1601,7 @@
     "Hellams (foot) was limited in practice Wednesday, Tori McElhaney of the Falcons' official site reports."
    ],
    "Atlanta Falcons|Drake London": [
-    "Questionable",
+    "Active",
     "WR",
     "London (concussion) was a full participant at Thursday's practice, Tori McElhaney of the Falcons' official site reports."
    ],
@@ -1641,7 +1646,7 @@
     "Herbert caught two of three passes for 12 yards and returned six kickoffs for 161 yards during the Falcons' 26-9 loss to the Buccaneers on Sunday. He also added a tackle on special teams."
    ],
    "Atlanta Falcons|Kyle Pitts Sr.": [
-    "Questionable",
+    "Active",
     "TE",
     "Pitts (foot) practiced in a limited capacity Thursday, Tori McElhaney of the Falcons' official site reports."
    ],
@@ -2743,7 +2748,7 @@
    "Detroit Lions|Jahmyr Gibbs": [
     "Questionable",
     "RB",
-    "Gibbs (ankle) didn't practice Thursday due to an ankle injury, Justin Rogers of DetroitFootball.net reports."
+    "Lions coach Dan Campbell said Friday that Gibbs (ankle) is good to go for Sunday's game against the Bears,Jeremy Reisman of PrideOfDetroit.com reports."
    ],
    "Detroit Lions|Jake Bates": [
     "Active",
@@ -3273,7 +3278,7 @@
    "Jacksonville Jaguars|Travis Hunter": [
     "Questionable",
     "WR",
-    "Hunter (thumb) is officially questionable to suit up Saturday against Washington."
+    "Hunter (thumb) is expected to play Saturday against the Commanders, Ian Rapoport of NFL Network reports."
    ],
    "Jacksonville Jaguars|Trevor Lawrence": [
     "Active",
@@ -5493,9 +5498,9 @@
     "Klapka (upper body) won't return to Thursday's game versus the Jets, Eric Francis of Sportsnet reports."
    ],
    "Calgary Flames|Devin Cooley": [
-    "Out",
+    "Day-To-Day",
     "G",
-    "Cooley (undisclosed) will miss Thursday's game against Winnipeg."
+    "day-to-day"
    ],
    "Calgary Flames|Kevin Bahl": [
     "Injured Reserve",
@@ -5533,9 +5538,9 @@
     "out"
    ],
    "Dallas Stars|Arttu Hyry": [
-    "Out",
+    "Day-To-Day",
     "RW",
-    "out"
+    "day-to-day"
    ],
    "Dallas Stars|Jake Oettinger": [
     "Day-To-Day",
@@ -5808,9 +5813,9 @@
     "Krug (ankle) was placed on long-term injured reserve by the Blues on Monday, per PuckPedia."
    ],
    "Tampa Bay Lightning|Brandon Hagel": [
-    "Out",
+    "Day-To-Day",
     "LW",
-    "out"
+    "day-to-day"
    ],
    "Tampa Bay Lightning|Conor Geekie": [
     "Injured Reserve",
@@ -5938,9 +5943,14 @@
     "ir"
    ],
    "Vegas Golden Knights|Rasmus Andersson": [
-    "Out",
+    "Day-To-Day",
     "D",
-    "out"
+    "day-to-day"
+   ],
+   "Vegas Golden Knights|Victor Olofsson": [
+    "Day-To-Day",
+    "LW",
+    "day-to-day"
    ],
    "Washington Capitals|Boone Jenner": [
     "Injured Reserve",
@@ -5960,17 +5970,17 @@
   }
  },
  "last_counts": {
-  "big_trades": 109,
+  "big_trades": 69,
   "box_score_rows": 0,
   "game_injury_rows": 0,
-  "injury_changes": 3,
+  "injury_changes": 9,
   "sec_new_reports": 0,
   "sec_symbols": 0,
-  "sports_news": 1,
-  "stock_news": 6,
-  "world_news": 28
+  "sports_news": 2,
+  "stock_news": 19,
+  "world_news": 31
  },
- "last_run": "2027-01-01T17:57:13+00:00",
+ "last_run": "2027-01-01T18:24:39+00:00",
  "sec": {},
  "sec_cik": {
   "AAPL": 320193,
@@ -6005,60 +6015,8 @@
  },
  "sec_cik_at": "2026-12-28T04:28:29+00:00",
  "sec_cursor": 6,
- "seconds": 5.1,
+ "seconds": 9.6,
  "seen_ids": [
-  "99a8d0e670a4",
-  "422bb9053924",
-  "f1dfe21944f8",
-  "ade31aac8047",
-  "c9a6cc7af1d6",
-  "5eb532360c93",
-  "7840f696e376",
-  "d42c9979c25f",
-  "6974a1804829",
-  "d4138d311233",
-  "3f97f6abb0cb",
-  "acbb34587542",
-  "b4235c2c6ab1",
-  "f9c6b1311100",
-  "26d97d08ced0",
-  "6e02f377b8bc",
-  "30d7a971ff4a",
-  "b32283dc33ab",
-  "c3b7fc874a21",
-  "2ee56f0c56b4",
-  "b6b0aedfc048",
-  "3214a6603c71",
-  "dc4a6b113df5",
-  "b84aedef697e",
-  "bf25d44df1ee",
-  "32a221cdd514",
-  "a8604a362a60",
-  "476ca54e2aa5",
-  "c55c1b58bb50",
-  "313d3cac4bfd",
-  "308eb2c7c920",
-  "56155fe6d51e",
-  "9e84f618bf67",
-  "ffaf95502895",
-  "5a2efb0a407f",
-  "22e0d4d45a7f",
-  "e780165e1dc9",
-  "6520bdd7e66f",
-  "5a1fdb603ad4",
-  "fea0f4ba8e2f",
-  "c12134c58394",
-  "fea62a47c7b9",
-  "fef9340de842",
-  "bb09873051b0",
-  "b5ab55ac0e11",
-  "60a0a1b676ec",
-  "44e5c9ddaf51",
-  "1c0b55e60443",
-  "f25b62c81791",
-  "ff668190adeb",
-  "73a88c7e62f8",
-  "d73b2adeb18b",
   "62b7c49a876a",
   "00b55a5b39cf",
   "962bc5a65a67",
@@ -21006,9 +20964,61 @@
   "3c63d74d66ff",
   "07124faf1cab",
   "d8a2ede5605a",
-  "e5777d5c288d"
+  "e5777d5c288d",
+  "4a4c490ad4bd",
+  "3a18e4352b73",
+  "3333dea51553",
+  "c7f144849274",
+  "3846d7d27201",
+  "897e7d6ea1d9",
+  "5098d01256a0",
+  "201cf6bede09",
+  "253727cf2879",
+  "2ee19e1963b8",
+  "1cda471f3fc1",
+  "099017c251ee",
+  "c025e0203a0d",
+  "026773643451",
+  "d6962dc9c29e",
+  "92733241ba24",
+  "82e82c36d77e",
+  "cb1c423f9079",
+  "642a5b012a0c",
+  "5ef69ae5f09d",
+  "03493f526539",
+  "fd190d9d604c",
+  "6bae16a9666e",
+  "06744d6ea7b2",
+  "90881550ca5c",
+  "8ace40767579",
+  "8341d9480718",
+  "bc3d5b2dbd9c",
+  "59c3ebf5a86a",
+  "205398972925",
+  "f481c826bfed",
+  "d1c1b56c96c9",
+  "15662daf0cab",
+  "c368403451d2",
+  "34913f898338",
+  "38cc6de579cc",
+  "3c2320e8f38d",
+  "3d74807b0070",
+  "27cc227a5175",
+  "ae247480a471",
+  "4f6781778fd4",
+  "4410f7309163",
+  "c1ccf09fe4bb",
+  "5ed2a65cb42c",
+  "18059222eb09",
+  "8291fcbc7232",
+  "7d2044285aba",
+  "b47160e763a6",
+  "527a0a1012cb",
+  "55418208901e",
+  "ec0a00858164",
+  "443af07c7261"
  ],
  "standings_at": "2027-01-01T09:12:00+00:00",
- "stock_cursor": 36,
- "trades_since": "2027-01-01T17:58:41.82377Z"
+ "stock_cursor": 0,
+ "trades_since": "2027-01-01T18:26:13.84644Z"
 }
