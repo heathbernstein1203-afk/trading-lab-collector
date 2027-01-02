@@ -161410,17 +161410,17 @@
    "last_seen": 0.275,
    "league": "",
    "mid": 0.26,
-   "payout": null,
+   "payout": 0.0,
    "placed": "2027-01-01T17:01:37.965939+00:00",
-   "pnl": null,
+   "pnl": -5.11,
    "price": 0.27,
    "qty": 18,
    "series": "KXNCAAWBGAME",
-   "settled": null,
+   "settled": "2027-01-02T01:20:58.277304+00:00",
    "side": "yes",
    "spread": 0.02,
    "start": "2027-01-01T23:00:00+00:00",
-   "status": "open",
+   "status": "lost",
    "team": "UNC Wilmington",
    "ticker": "KXNCAAWBGAME-27JAN01MONMUNCW-UNCW",
    "volume": 865
@@ -161435,17 +161435,17 @@
    "last_seen": 0.33,
    "league": "",
    "mid": 0.355,
-   "payout": null,
+   "payout": 0.0,
    "placed": "2027-01-01T17:01:37.965939+00:00",
-   "pnl": null,
+   "pnl": -4.89,
    "price": 0.36,
    "qty": 13,
    "series": "KXNCAAWBGAME",
-   "settled": null,
+   "settled": "2027-01-02T01:20:58.277304+00:00",
    "side": "yes",
    "spread": 0.01,
    "start": "2027-01-01T23:00:00+00:00",
-   "status": "open",
+   "status": "lost",
    "team": "Saint Peter's",
    "ticker": "KXNCAAWBGAME-27JAN01QUINSPC-SPC",
    "volume": 1268
@@ -161560,17 +161560,17 @@
    "last_seen": 0.415,
    "league": "",
    "mid": 0.405,
-   "payout": null,
+   "payout": 0.0,
    "placed": "2027-01-01T17:29:32.898144+00:00",
-   "pnl": null,
+   "pnl": -5.13,
    "price": 0.41,
    "qty": 12,
    "series": "KXWTAMATCH",
-   "settled": null,
+   "settled": "2027-01-02T01:20:58.277304+00:00",
    "side": "yes",
    "spread": 0.01,
    "start": "2027-01-01T23:10:00+00:00",
-   "status": "open",
+   "status": "lost",
    "team": "Julia Grabher",
    "ticker": "KXWTAMATCH-27JAN01GRAYEO-GRA",
    "volume": 707
@@ -162901,7 +162901,7 @@
    "volume": 54655
   },
   {
-   "close": null,
+   "close": 0.175,
    "cost": 4.93,
    "event": "KXNBAGAME-27JAN01PHIMIL",
    "fair": 0.1423,
@@ -163276,7 +163276,7 @@
    "volume": 55511
   },
   {
-   "close": null,
+   "close": 0.175,
    "cost": 4.86,
    "event": "KXNBAGAME-27JAN01PHIMIL",
    "fair": 0.1618,
@@ -163335,17 +163335,17 @@
    "last_seen": 0.725,
    "league": "",
    "mid": 0.725,
-   "payout": null,
+   "payout": 6.0,
    "placed": "2027-01-01T19:47:34.914201+00:00",
-   "pnl": null,
+   "pnl": 1.53,
    "price": 0.73,
    "qty": 6,
    "series": "KXWTAMATCH",
-   "settled": null,
+   "settled": "2027-01-02T01:20:58.277304+00:00",
    "side": "yes",
    "spread": 0.01,
    "start": "2027-01-01T23:10:00+00:00",
-   "status": "open",
+   "status": "won",
    "team": "Mai Hontama",
    "ticker": "KXWTAMATCH-27JAN01BURHON-HON",
    "volume": 225
@@ -163701,7 +163701,7 @@
    "volume": 56804
   },
   {
-   "close": null,
+   "close": 0.175,
    "cost": 4.93,
    "event": "KXNBAGAME-27JAN01PHIMIL",
    "fair": 0.1682,
@@ -164032,7 +164032,7 @@
    "fair": 0.7329,
    "fee": 0.09,
    "id": "202701012042-KXNBAGAME-27JAN01BOSUTA-BOS-yes",
-   "last_seen": 0.75,
+   "last_seen": 0.755,
    "league": "NBA",
    "mid": 0.735,
    "payout": null,
@@ -164126,7 +164126,7 @@
    "volume": 64821
   },
   {
-   "close": null,
+   "close": 0.175,
    "cost": 4.93,
    "event": "KXNBAGAME-27JAN01PHIMIL",
    "fair": 0.1682,
@@ -164507,7 +164507,7 @@
    "fair": 0.7329,
    "fee": 0.09,
    "id": "202701012110-KXNBAGAME-27JAN01BOSUTA-BOS-yes",
-   "last_seen": 0.75,
+   "last_seen": 0.755,
    "league": "NBA",
    "mid": 0.735,
    "payout": null,
@@ -164601,7 +164601,7 @@
    "volume": 69641
   },
   {
-   "close": null,
+   "close": 0.175,
    "cost": 4.93,
    "event": "KXNBAGAME-27JAN01PHIMIL",
    "fair": 0.1682,
@@ -164957,7 +164957,7 @@
    "fair": 0.7329,
    "fee": 0.09,
    "id": "202701012138-KXNBAGAME-27JAN01BOSUTA-BOS-yes",
-   "last_seen": 0.75,
+   "last_seen": 0.755,
    "league": "NBA",
    "mid": 0.735,
    "payout": null,
@@ -165051,7 +165051,7 @@
    "volume": 72243
   },
   {
-   "close": null,
+   "close": 0.175,
    "cost": 4.93,
    "event": "KXNBAGAME-27JAN01PHIMIL",
    "fair": 0.1682,
@@ -165432,7 +165432,7 @@
    "fair": 0.7398,
    "fee": 0.08,
    "id": "202701012206-KXNBAGAME-27JAN01BOSUTA-BOS-yes",
-   "last_seen": 0.75,
+   "last_seen": 0.755,
    "league": "NBA",
    "mid": 0.745,
    "payout": null,
@@ -165526,7 +165526,7 @@
    "volume": 76204
   },
   {
-   "close": null,
+   "close": 0.175,
    "cost": 4.86,
    "event": "KXNBAGAME-27JAN01PHIMIL",
    "fair": 0.1682,
@@ -165857,7 +165857,7 @@
    "fair": 0.7398,
    "fee": 0.08,
    "id": "202701012233-KXNBAGAME-27JAN01BOSUTA-BOS-yes",
-   "last_seen": 0.75,
+   "last_seen": 0.755,
    "league": "NBA",
    "mid": 0.745,
    "payout": null,
@@ -165951,7 +165951,7 @@
    "volume": 81466
   },
   {
-   "close": null,
+   "close": 0.175,
    "cost": 4.86,
    "event": "KXNBAGAME-27JAN01PHIMIL",
    "fair": 0.1682,
@@ -165982,7 +165982,7 @@
    "fair": null,
    "fee": 0.18,
    "id": "202701012233-KXT20MATCH-27JAN012145CKCS-CK-yes",
-   "last_seen": 0.475,
+   "last_seen": 0.465,
    "league": "",
    "mid": 0.485,
    "payout": null,
@@ -166332,7 +166332,7 @@
    "fair": 0.7487,
    "fee": 0.08,
    "id": "202701012301-KXNBAGAME-27JAN01BOSUTA-BOS-yes",
-   "last_seen": 0.75,
+   "last_seen": 0.755,
    "league": "NBA",
    "mid": 0.755,
    "payout": null,
@@ -166507,7 +166507,7 @@
    "fair": 0.7487,
    "fee": 0.08,
    "id": "202701012358-KXNBAGAME-27JAN01BOSUTA-BOS-yes",
-   "last_seen": 0.75,
+   "last_seen": 0.755,
    "league": "NBA",
    "mid": 0.745,
    "payout": null,
@@ -166582,7 +166582,7 @@
    "fair": 0.7487,
    "fee": 0.08,
    "id": "202701020025-KXNBAGAME-27JAN01BOSUTA-BOS-yes",
-   "last_seen": 0.75,
+   "last_seen": 0.755,
    "league": "NBA",
    "mid": 0.745,
    "payout": null,
@@ -166626,7 +166626,7 @@
    "volume": 124041
   },
   {
-   "close": null,
+   "close": 0.175,
    "cost": 4.86,
    "event": "KXNBAGAME-27JAN01PHIMIL",
    "fair": 0.1716,
@@ -166657,7 +166657,7 @@
    "fair": null,
    "fee": 0.19,
    "id": "202701020025-KXT20MATCH-27JAN012145AANB-AA-yes",
-   "last_seen": 0.415,
+   "last_seen": 0.43,
    "league": "",
    "mid": 0.42,
    "payout": null,
@@ -166707,7 +166707,7 @@
    "fair": 0.7554,
    "fee": 0.08,
    "id": "202701020053-KXNBAGAME-27JAN01BOSUTA-BOS-yes",
-   "last_seen": 0.75,
+   "last_seen": 0.755,
    "league": "NBA",
    "mid": 0.75,
    "payout": null,
@@ -166749,9 +166749,59 @@
    "team": "Houston",
    "ticker": "KXNBAGAME-27JAN01DALHOU-HOU",
    "volume": 192554
+  },
+  {
+   "close": null,
+   "cost": 4.73,
+   "event": "KXATPMATCH-27JAN01COBRUN",
+   "fair": null,
+   "fee": 0.19,
+   "id": "202701020120-KXATPMATCH-27JAN01COBRUN-COB-yes",
+   "last_seen": 0.425,
+   "league": "",
+   "mid": 0.425,
+   "payout": null,
+   "placed": "2027-01-02T01:20:58.277304+00:00",
+   "pnl": null,
+   "price": 0.43,
+   "qty": 11,
+   "series": "KXATPMATCH",
+   "settled": null,
+   "side": "yes",
+   "spread": 0.01,
+   "start": "2027-01-02T03:10:00+00:00",
+   "status": "open",
+   "team": "Flavio Cobolli",
+   "ticker": "KXATPMATCH-27JAN01COBRUN-COB",
+   "volume": 3944
+  },
+  {
+   "close": null,
+   "cost": 4.56,
+   "event": "KXNBAGAME-27JAN01BOSUTA",
+   "fair": 0.7554,
+   "fee": 0.08,
+   "id": "202701020120-KXNBAGAME-27JAN01BOSUTA-BOS-yes",
+   "last_seen": 0.755,
+   "league": "NBA",
+   "mid": 0.755,
+   "payout": null,
+   "placed": "2027-01-02T01:20:58.277304+00:00",
+   "pnl": null,
+   "price": 0.76,
+   "qty": 6,
+   "series": "KXNBAGAME",
+   "settled": null,
+   "side": "yes",
+   "spread": 0.01,
+   "start": "2027-01-02T02:30:00+00:00",
+   "status": "open",
+   "team": "Boston",
+   "ticker": "KXNBAGAME-27JAN01BOSUTA-BOS",
+   "volume": 284076
   }
  ],
- "cash": 3705.93,
+ "cash": 3702.37,
  "refills": [
   {
    "added": 635.09,
@@ -172259,11 +172309,11 @@
      21
     ],
     "20-30c": [
-     137,
+     138,
      37
     ],
     "30-40c": [
-     118,
+     119,
      48
     ],
     "40-50c": [
@@ -172291,12 +172341,12 @@
      433
     ]
    },
-   "clv_n": 1482,
-   "n": 1508,
-   "pnl": -202.85,
-   "roi": -0.05,
-   "staked": 4087.85,
-   "win_rate": 0.61,
+   "clv_n": 1484,
+   "n": 1510,
+   "pnl": -212.85,
+   "roi": -0.052,
+   "staked": 4097.85,
+   "win_rate": 0.609,
    "won": 920
   },
   "KXNFLGAME": {
@@ -172717,8 +172767,8 @@
    "won": 157
   },
   "KXWTAMATCH": {
-   "avg_clv": -0.0048,
-   "avg_price": 0.551,
+   "avg_clv": -0.0046,
+   "avg_price": 0.552,
    "buckets": {
     "10-20c": [
      2,
@@ -172733,7 +172783,7 @@
      3
     ],
     "40-50c": [
-     3,
+     4,
      1
     ],
     "60-70c": [
@@ -172741,22 +172791,22 @@
      3
     ],
     "70-80c": [
-     5,
-     5
+     6,
+     6
     ],
     "90-100c": [
      7,
      6
     ]
    },
-   "clv_n": 32,
-   "n": 34,
-   "pnl": -6.41,
-   "roi": -0.058,
-   "staked": 110.41,
-   "win_rate": 0.588,
-   "won": 20
+   "clv_n": 34,
+   "n": 36,
+   "pnl": -10.01,
+   "roi": -0.083,
+   "staked": 120.01,
+   "win_rate": 0.583,
+   "won": 21
   }
  },
- "updated": "2027-01-02T00:53:17.760440+00:00"
+ "updated": "2027-01-02T01:20:58.277304+00:00"
 }
