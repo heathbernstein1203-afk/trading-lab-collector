@@ -55809,7 +55809,7 @@
    "fee": 0.17,
    "id": "202701011701-KXHIGHMIA-27JAN02-B74.5-no",
    "kind": "weather",
-   "last_seen": 0.245,
+   "last_seen": 0.24,
    "mid": 0.155,
    "payout": null,
    "placed": "2027-01-01T17:01:37.965939+00:00",
@@ -55834,7 +55834,7 @@
    "fee": 0.12,
    "id": "202701011701-KXHIGHNY-27JAN02-B42.5-no",
    "kind": "weather",
-   "last_seen": 0.37,
+   "last_seen": 0.39,
    "mid": 0.385,
    "payout": null,
    "placed": "2027-01-01T17:01:37.965939+00:00",
@@ -55909,7 +55909,7 @@
    "fee": 0.02,
    "id": "202701011701-KXHIGHMIA-27JAN02-B76.5-no",
    "kind": "weather",
-   "last_seen": 0.885,
+   "last_seen": 0.875,
    "mid": 0.915,
    "payout": null,
    "placed": "2027-01-01T17:01:37.965939+00:00",
@@ -55934,7 +55934,7 @@
    "fee": 0.05,
    "id": "202701011701-KXHIGHNY-27JAN02-B42.5-yes",
    "kind": "weather",
-   "last_seen": 0.63,
+   "last_seen": 0.61,
    "mid": 0.615,
    "payout": null,
    "placed": "2027-01-01T17:01:37.965939+00:00",
@@ -55959,7 +55959,7 @@
    "fee": 0.12,
    "id": "202701011701-KXHIGHPHIL-27JAN02-B45.5-yes",
    "kind": "weather",
-   "last_seen": 0.105,
+   "last_seen": 0.115,
    "mid": 0.12,
    "payout": null,
    "placed": "2027-01-01T17:01:37.965939+00:00",
@@ -55984,7 +55984,7 @@
    "fee": 0.12,
    "id": "202701011824-KXHIGHCHI-27JAN02-B40.5-no",
    "kind": "weather",
-   "last_seen": 0.375,
+   "last_seen": 0.385,
    "mid": 0.405,
    "payout": null,
    "placed": "2027-01-01T18:24:39.048559+00:00",
@@ -56084,7 +56084,7 @@
    "fee": 0.09,
    "id": "202701011919-KXHIGHAUS-27JAN02-B77.5-no",
    "kind": "weather",
-   "last_seen": 0.395,
+   "last_seen": 0.4,
    "mid": 0.545,
    "payout": null,
    "placed": "2027-01-01T19:19:56.746939+00:00",
@@ -56159,7 +56159,7 @@
    "fee": 0.07,
    "id": "202701011919-KXHIGHAUS-27JAN02-B77.5-yes",
    "kind": "weather",
-   "last_seen": 0.605,
+   "last_seen": 0.6,
    "mid": 0.455,
    "payout": null,
    "placed": "2027-01-01T19:19:56.746939+00:00",
@@ -56526,7 +56526,7 @@
    "ticker": "KXETHD-27JAN0120-T1539.99"
   },
   {
-   "close": null,
+   "close": 0.995,
    "close_time": "2027-01-02T02:00:00Z",
    "cost": 1.54,
    "event": "KXBTCD-27JAN0121",
@@ -56536,22 +56536,22 @@
    "kind": "crypto",
    "last_seen": 0.995,
    "mid": 0.76,
-   "payout": null,
+   "payout": 2.0,
    "placed": "2027-01-02T01:20:58.277304+00:00",
-   "pnl": null,
+   "pnl": 0.43,
    "price": 0.77,
    "qty": 2,
    "reason": "random live outcome for calibration",
    "series": "KXBTCD",
-   "settled": null,
+   "settled": "2027-01-02T02:16:26.290370+00:00",
    "side": "yes",
-   "status": "open",
+   "status": "won",
    "strategy": "data",
    "sub": "$46,800 or above",
    "ticker": "KXBTCD-27JAN0121-T46799.99"
   },
   {
-   "close": null,
+   "close": 0.995,
    "close_time": "2027-01-02T02:00:00Z",
    "cost": 1.88,
    "event": "KXETHD-27JAN0121",
@@ -56561,10 +56561,60 @@
    "kind": "crypto",
    "last_seen": 0.995,
    "mid": 0.935,
-   "payout": null,
+   "payout": 2.0,
    "placed": "2027-01-02T01:20:58.277304+00:00",
-   "pnl": null,
+   "pnl": 0.11,
    "price": 0.94,
+   "qty": 2,
+   "reason": "random live outcome for calibration",
+   "series": "KXETHD",
+   "settled": "2027-01-02T02:16:26.290370+00:00",
+   "side": "yes",
+   "status": "won",
+   "strategy": "data",
+   "sub": "$1,530 or above",
+   "ticker": "KXETHD-27JAN0121-T1529.99"
+  },
+  {
+   "close": null,
+   "close_time": "2027-01-02T03:00:00Z",
+   "cost": 1.74,
+   "event": "KXBTCD-27JAN0122",
+   "fair": null,
+   "fee": 0.09,
+   "id": "202701020216-KXBTCD-27JAN0122-T47299.99-yes",
+   "kind": "crypto",
+   "last_seen": 0.285,
+   "mid": 0.285,
+   "payout": null,
+   "placed": "2027-01-02T02:16:26.290370+00:00",
+   "pnl": null,
+   "price": 0.29,
+   "qty": 6,
+   "reason": "random live outcome for calibration",
+   "series": "KXBTCD",
+   "settled": null,
+   "side": "yes",
+   "status": "open",
+   "strategy": "data",
+   "sub": "$47,300 or above",
+   "ticker": "KXBTCD-27JAN0122-T47299.99"
+  },
+  {
+   "close": null,
+   "close_time": "2027-01-02T03:00:00Z",
+   "cost": 1.84,
+   "event": "KXETHD-27JAN0122",
+   "fair": null,
+   "fee": 0.02,
+   "id": "202701020216-KXETHD-27JAN0122-T1539.99-yes",
+   "kind": "crypto",
+   "last_seen": 0.91,
+   "mid": 0.91,
+   "payout": null,
+   "placed": "2027-01-02T02:16:26.290370+00:00",
+   "pnl": null,
+   "price": 0.92,
    "qty": 2,
    "reason": "random live outcome for calibration",
    "series": "KXETHD",
@@ -56572,11 +56622,11 @@
    "side": "yes",
    "status": "open",
    "strategy": "data",
-   "sub": "$1,530 or above",
-   "ticker": "KXETHD-27JAN0121-T1529.99"
+   "sub": "$1,540 or above",
+   "ticker": "KXETHD-27JAN0122-T1539.99"
   }
  ],
- "cash": 553.26,
+ "cash": 553.57,
  "nws_grid": {
   "KXHIGHAUS": "https://api.weather.gov/gridpoints/EWX/159,88/forecast",
   "KXHIGHCHI": "https://api.weather.gov/gridpoints/LOT/72,69/forecast",
@@ -57381,6 +57431,7 @@
   "KXBTCD-27JAN0119",
   "KXBTCD-27JAN0120",
   "KXBTCD-27JAN0121",
+  "KXBTCD-27JAN0122",
   "KXCPI-26NOV",
   "KXETHD-26DEC0104",
   "KXETHD-26DEC0107",
@@ -58156,6 +58207,7 @@
   "KXETHD-27JAN0119",
   "KXETHD-27JAN0120",
   "KXETHD-27JAN0121",
+  "KXETHD-27JAN0122",
   "KXFEDDECISION-26DEC",
   "KXHIGHAUS-26DEC01",
   "KXHIGHAUS-26DEC02",
@@ -58518,9 +58570,9 @@
  ],
  "summary": {
   "data:crypto": {
-   "avg_clv": -0.0074,
+   "avg_clv": -0.0072,
    "avg_fair": null,
-   "avg_price": 0.609,
+   "avg_price": 0.61,
    "buckets": {
     "00-10c": [
      2,
@@ -58551,27 +58603,27 @@
      74
     ],
     "70-80c": [
-     145,
-     106
+     146,
+     107
     ],
     "80-90c": [
      214,
      184
     ],
     "90-100c": [
-     388,
-     356
+     389,
+     357
     ]
    },
-   "clv_n": 1566,
+   "clv_n": 1568,
    "fair": 0.0,
    "fair_n": 0,
-   "n": 1566,
-   "pnl": -216.63,
+   "n": 1568,
+   "pnl": -216.09,
    "roi": -0.071,
-   "staked": 3041.63,
+   "staked": 3045.09,
    "win_rate": 0.598,
-   "won": 936
+   "won": 938
   },
   "data:econ": {
    "avg_clv": -0.0017,
@@ -58701,5 +58753,5 @@
    "won": 142
   }
  },
- "updated": "2027-01-02T01:48:57.303321+00:00"
+ "updated": "2027-01-02T02:16:26.290370+00:00"
 }
